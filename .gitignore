@@ -1,0 +1,17 @@
+# Environments and dependencies
+.venv/
+site/node_modules/
+__pycache__/
+*.pyc
+
+# Build output (regenerate with: cd site && npm run build)
+site/dist/
+
+# Local tool settings
+.claude/
+
+# Past CAT papers are a third-party compilation: not distributed in this repo.
+# Copy them into site/public/papers/ locally (scripts/11_export_site_data.py does this).
+site/public/papers/*.pdf
+data/raw_text/
+data/page_images/

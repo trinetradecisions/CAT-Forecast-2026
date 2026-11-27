@@ -1,0 +1,612 @@
+2017S1-1|TITA|Arun's present age in years is 40% of Barun's. In another few years, Arun's age will be half of Barun's. By what percentage will Barun's age increase during this period?
+2017S1-2|TITA|A person can complete a job in 120 days. He works alone on Day 1. On Day 2, he is joined by another person who also can complete the job in exactly 120 days. On Day 3, they are joined by another person of equal efficiency. Like th
+2017S1-3|TITA|An elevator has a weight limit of 630 kg. It is carrying a group of people of whom the heaviest weighs 57 kg and the lightest weighs 53 kg. What is the maximum possible number of people in the group?
+2017S1-4|TITA|A man leaves his home and walks at a speed of 12 km per hour, reaching the railway station 10 minutes after the train had departed. If instead he had walked at a speed of 15 km per hour, he would have reached the station 10 minute
+2017S1-5|TITA|Ravi invests 50% of his monthly savings in fixed deposits. Thirty percent of the rest of his savings is invested in stocks and the rest goes into Ravi's savings bank account. If the total amount deposited by him in the bank (for s
+2017S1-6|MCQ|If a seller gives a discount of 15% on retail price, she still makes a profit of 2%. Which of the following ensures that she makes a profit of 20%?
+2017S1-7|MCQ|A man travels by a motor boat down a river to his office and back. With the speed of the river unchanged, if he doubles the speed of his motor boat, then his total travel time gets reduced by 75%. The ratio of the original speed o
+2017S1-8|MCQ|Suppose, C1, C2, C3, C4, and C5 are five companies. The profits made by Cl, C2, and C3 are in the ratio 9 : 10 : 8 while the profits made by C2, C4, and C5 are in the ratio 18 : 19 : 20. If C5 has made a profit of Rs 19 crore more
+2017S1-9|MCQ|The number of girls appearing for an admission test is twice the number of boys. If 30% of the girls and 45% of the boys get admission, the percentage of candidates who do not get admission is
+2017S1-10|MCQ| : 6 2  : 7 2 2  : 5 3 A stall sells popcorn and chips in packets of three sizes: large, super, and jumbo. The numbers of large, super, and jumbo packets in its stock are in the ratio 7 : 17 : 16 for popcorn and 6 : 15 : 14 for ch
+2017S1-11|MCQ|In a market, the price of medium quality mangoes is half that of good mangoes. A shopkeeper buys 80 kg good mangoes and 40 kg medium quality mangoes from the market and then sells all these at a common price which is 10% less than
+2017S1-12|MCQ|If Fatima sells 60 identical toys at a 40% discount on the printed price, then she makes 20% profit. Ten of these toys are destroyed in fire. While selling the rest, how much discount should be given on the printed price so that s
+2017S1-13|MCQ|If a and b are integers of opposite signs such that and , then the ratio is
+2017S1-14|MCQ|A class consists of 20 boys and 30 girls. In the mid-semester examination, the average score of the girls was 5 higher than that of the boys. In the final exam, however, the average score of the girls dropped by 3 while the averag
+2017S1-15|MCQ|The area of the closed region bounded by the equation I x I + I y I = 2 in the two-dimensional plane is
+2017S1-16|MCQ|(a + 3) : 2 b = 2 9 : 1 (a −1) : 2 (b −1) = 2 4 : 1 a : 2 b2 4π 2π From a triangle ABC with sides of lengths 40 ft, 25 ft and 35 ft, a triangular portion GBC is cut off where G is the centroid of ABC. The area, in sq ft, of the re
+2017S1-17|MCQ|Let ABC be a right-angled isosceles triangle with hypotenuse BC. Let BQC be a semi-circle, away from A, with diameter BC. Let BPC be an arc of a circle centered at A and lying between BC and BQC. If AB has length 6 cm then the are
+2017S1-18|MCQ|A solid metallic cube is melted to form five solid cubes whose volumes are in the ratio 1 : 1 : 8 : 27 : 27. The percentage by which the sum of the surface areas of these five cubes exceeds the surface area of the original cube is
+2017S1-19|TITA|A ball of diameter 4 cm is kept on top of a hollow cylinder standing vertically. The height of the cylinder is 3 cm, while its volume is cubic centimeters. Then the vertical distance, in cm, of the topmost point of the ball from t
+2017S1-20|TITA|225 3  3 500  3 275  3 250 9π −18 9π 9π Let ABC be a right-angled triangle with BC as the hypotenuse. Lengths of AB and AC are 15 km and 20 km, respectively. The minimum possible time, in minutes, required to reach the hypotenuse 
+2017S1-21|MCQ|Suppose, , where are positive numbers. If is the geometric mean of x and y, and is equal to
+2017S1-22|MCQ|If and , then is [ ||  ||  || ]
+2017S1-23|MCQ|The value of is equal to [1/3 || 2/3 || 5/6 || 7/6]
+2017S1-24|MCQ|log x = 3 log y = 12 a x, y G log G 6 a x + 1 = x2 x > 0 2x4 6 + 4 5 3 + 3 5 5 + 3 5 7 + 3 5 log   + 0.008 5 log 81 − 3 7 If , then  is
+2017S1-25|MCQ|The number of solutions to the equation , where x, y, and z are positive integers such that , and is
+2017S1-26|TITA|For how many integers n, will the inequality be satisfied? []
+2017S1-27|TITA|If and , then the largest positive integer n for which the equation has two distinct real roots is
+2017S1-28|TITA|If and  are integers such that then the minimum possible value of is
+2017S1-29|TITA|Let AB, CD, EF, GH, and JK be five diameters of a circle with center at 0. In how many ways can three points be chosen out of A, B, C, D, E, F, G, H, J, K, and O so as to form a triangle?
+2017S1-30|MCQ|9 − 2x−1 81 = x−1 1944 x (x, y, z) x −y −z = 25 x ≤40, y ≤12 z ≤12 (n −5)(n −10) −3(n −2) ≤0 f (x) = 1 x + 2 11x + n f (x) = 2 x f (x) = 1 f (x) 2 a, b, c, d a + b + c + d = 30 (a −b) + 2 (a −c) + 2 (a −d)2 The shortest distance o
+2017S1-31|MCQ|If the square of the 7th term of an arithmetic progression with positive common difference equals the product of the 3rd and 17th terms, then the ratio of the first term to the common difference is
+2017S1-32|MCQ|In how many ways can 7 identical erasers be distributed among 4 kids in such a way that each kid gets at least one eraser but nobody gets more than 3 erasers?
+2017S1-33|MCQ|( , 1) 2 1 2  2 3 and , then the value of is [2 ||  || 6 || ]
+2017S1-34|MCQ|Let , ,............., be an arithmetic progression with = 3 and = 7. If + +...+ = 1830, then what is the smallest positive integer m such that m( + +...+ ) > 1830?
+2017S2-1|TITA|The numbers 1, 2, ..., 9 are arranged in a 3 X 3 square grid in such a way that each number occurs once and the entries along each column, each row, and each of the two diagonals add up to the same value. If the top left and the t
+2017S2-2|TITA|In a 10 km race, A, B, and C, each running at uniform speed, get the gold, silver, and bronze medals, respectively. I f A beats B by 1 km and B beats C by 1 km, then by how many metres does A beat C?
+2017S2-3|MCQ|Bottle 1 contains a mixture of milk and water in 7: 2 ratio and Bottle 2 contains a mixture of milk and water in 9: 4 ratio. In what ratio of volumes should the liquids in Bottle 1 and Bottle 2 be combined to obtain a mixture of m
+2017S2-4|MCQ|Arun drove from home to his hostel at 60 miles per hour. While returning home he drove half way along the same route at a speed of 25 miles per hour and then took a bypass road which increased his driving distance by 5 miles, but 
+2017S2-5|MCQ|Out of the shirts produced in a factory, 15% are defective, while 20% of the rest are sold in the domestic market. If the remaining 8840 shirts are left for export, then the number of shirts produced in the factory is
+2017S2-6|MCQ|The average height of 22 toddlers increases by 2 inches when two of them leave this group. If the average height of these two toddlers is one-third the average height of the original 22, then the average height, in inches, of the 
+2017S2-7|MCQ|The manufacturer of a table sells it to a wholesale dealer at a profit of 10%. The wholesale dealer sells the table to a retailer at a profit of 30% Finally, the retailer sells it to a customer at a profit of 50%. If the customer 
+2017S2-8|MCQ|A tank has an inlet pipe and an outlet pipe. If the outlet pipe is closed then the inlet pipe fills the empty tank in 8 hours. If the outlet pipe is open then the inlet pipe fills the empty tank in 10 hours. If only the outlet pip
+2017S2-9|MCQ|Mayank buys some candies for Rs 15 a dozen and an equal number of different candies for Rs 12 a dozen. He sells all for Rs 16.50 a dozen and makes a profit of Rs 150. How many dozens of candies did he buy altogether?
+2017S2-10|MCQ|In a village, the production of food grains increased by 40% and the per capita production of food grains increased by 27% during a certain period. The percentage by which the population of the village increased during the same pe
+2017S2-11|MCQ|If a, b, c are three positive integers such that a and b are in the ratio 3 : 4 while b and c are in the ratio 2:1, then which one of the following is a possible value of (a + b + c)?
+2017S2-12|MCQ|A motorbike leaves point A at 1 pm and moves towards point B at a uniform speed. A car leaves point B at 2 pm and moves towards point A at a uniform speed which is double that of the motorbike. They meet at 3:40 pm at a point whic
+2017S2-13|MCQ|Amal can complete a job in 10 days and Bimal can complete it in 8 days. Amal, Bimal and Kamal together complete the job in 4 days and are paid a total amount of Rs 1000 as remuneration. If this amount is shared by them in proporti
+2017S2-14|MCQ|Consider three mixtures — the first having water and liquid A in the ratio 1:2, the second having water and liquid B in the ratio 1:3, and the third having water and liquid C in the ratio 1:4. These three mixtures of A, B, and C, 
+2017S2-15|MCQ|Let ABCDEF be a regular hexagon with each side of length 1 cm. The area (in sq cm) of a square with AC as one side is
+2017S2-16|MCQ|The base of a vertical pillar with uniform cross section is a trapezium whose parallel sides are of lengths 10 cm and 20 cm while the other two sides are of equal length. The perpendicular distance between the parallel sides of th
+2017S2-17|MCQ|3 2 3 4 3 The points (2, 5) and (6, 3) are two end points of a diagonal of a rectangle. If the other diagonal has the equation y =3x+c,then c is
+2017S2-18|TITA|ABCD is a quadrilateral inscribed in a circle with centre O such that O lies inside the quadrilateral. If degrees and degrees, then the value of (in degrees) is
+2017S2-19|TITA|If three sides of a rectangular park have a total length 400 ft, then the area of the park is maximum when the length (in ft) of its longer side is
+2017S2-20|TITA|Let P be an interior point of a right-angled isosceles triangle ABC with hypotenuse AB. If the perpendicular distance of P from each of AB,BC,and CA is cm,then the area, in sq cm, of the triangle ABC is
+2017S2-21|MCQ|If the product of three consecutive positive integers is 15600 then the sum of the squares of these integers is
+2017S2-22|MCQ|∠COD = 120 ∠BAC = 30 ∠BCD 4(  − 2 1) If x is a real number such that , then which of the following is true?
+2017S2-23|MCQ|Let and , for all real x. Then the value of f[f(g(x)) + g(f(x))] at x = 1 is
+2017S2-24|MCQ|The minimum possible value of the sum of the squares of the roots of the equation is
+2017S2-25|MCQ|If , then  is [3/2 || 2/5 || 3/4 || 4/9]
+2017S2-26|TITA|log 5 = 3 log (2 + 5 x) f(x) = x2 g(x) = 2x x + 2 (a + 3)x −(a + 5) = 0 9 − x− 2 1 2 = 2x−2 4 − x 32x−3 x If is the arithmetic mean of , , and , then a equals
+2017S2-27|TITA|Let be a sequence of five consecutive odd numbers. Consider a new sequence of five consecutive even numbers ending with If the sum of the numbers in the new sequence is 450, then is
+2017S2-28|TITA|How many different pairs(a,b) of positive integers are there such that and ?
+2017S2-29|TITA|In how many ways can 8 identical pens be distributed among Amal, Bimal, and Kamal so that Amal gets at least 1 pen, Bimal gets at least 2 pens, and Kamal gets at least 3 pens?
+2017S2-30|TITA|How many four digit numbers, which are divisible by 6, can be formed using the digits 0, 2, 3, 4, 6, such that no digit is used more than once and 0 does not occur in the left-most position?
+2017S2-31|TITA|If f(ab) = f(a)f(b) for all positive integers a and b, then the largest possible value of f(1) is
+2017S2-32|MCQ|Let and . Then |f(x)+ g(x)| = |f(x)|+ |g(x)| if and only if [ || or || or || ]
+2017S2-33|MCQ|log(2 × a 3 × b 5 ) c log(2 × 2 3 × 3 5) log(2 × 6 3 × 5 ) 7 log(2 × 3 × 2 5 ) 4 a , a , a , a , a  1 2 3 4 5 2a 3 a 5 a ≥b  + a 1  = b 1 9 1 f(x) = 2x −5 g(x) = 7 −2x  < 2 5 x < 2 7 x ≤ 2 5 x ≥ 2 7 x < 2 5 x ≥ 2 7  ≤ 2 5 x ≤ 2 7 
+2017S2-34|MCQ|If then is [ ||  ||  || ]
+2018S1-1|MCQ|If x is a positive quantity such that . then x is equal to [ ||  ||  || ]
+2018S1-2|MCQ|In a circle, two parallel chords on the same side of a diameter have lengths 4 cm and 6 cm. If the distance between these chords is 1 cm, then the radius of the circle, in cm, is
+2018S1-3|MCQ|Humans and robots can both perform a job but at different efficiencies. Fifteen humans and five robots working together take thirty days to finish the job, whereas five humans and fifteen robots working together take sixty days to
+2018S1-4|MCQ|2 = x 3log  2 5 log 8 5 1 + log ( ) 3 3 5 log 9 5 1 + log ( ) 5 5 3  13  14  11  12 Let ABCD be a rectangle inscribed in a circle of radius 13 cm. Which one of the following pairs can represent, in cm, the possible length and brea
+2018S1-5|MCQ|Points E, F, G, H lie on the sides AB, BC, CD, and DA, respectively, of a square ABCD. If EFGH is also a square whose area is 62.5% of that of ABCD and CG is longer than EB, then the ratio of length of EB to that of CG is
+2018S1-6|TITA|Point P lies between points A and B such that the length of BP is thrice that of AP. Car 1 starts from A and moves towards B. Simultaneously, car 2 starts from B and moves towards A. Car 2 reaches P one hour after car 1 reaches P.
+2018S1-7|TITA|Let f(x) = min ( ) where x is any positive real number. Then the maximum possible value of f(x) is
+2018S1-8|TITA|While multiplying three real numbers, Ashok took one of the numbers as 73 instead of 37. As a result, the product went up by 720. Then the minimum possible value of the sum of squares of the other two numbers is
+2018S1-9|TITA|Train T leaves station X for station Y at 3 pm. Train S, traveling at three quarters of the speed of T, leaves Y for X at 4 pm. The two trains pass each other at a station Z, where the distance between X and Z is three-fifths of t
+2018S1-10|MCQ|2x , 52 −5x 2 Two types of tea, A and B, are mixed and then sold at Rs. 40 per kg. The profit is 10% if A and B are mixed in the ratio 3 : 2, and 5% if this ratio is 2 : 3. The cost prices, per kg, of A and B are in the ratio
+2018S1-11|MCQ|Given an equilateral triangle T1 with side 24 cm, a second triangle T2 is formed by joining the midpoints of the sides of T1. Then a third triangle T3 is formed by joining the midpoints of the sides of T2. If this process of formi
+2018S1-12|MCQ|If , then is equal to [ ||  ||  || ]
+2018S1-13|TITA|John borrowed Rs. 2,10,000 from a bank at an interest rate of 10% per annum, compounded annually. The loan was repaid in two equal instalments, the first after one year and the second after another year. The first instalment was i
+2018S1-14|MCQ|188 3 248 3 164 3 192 3 log 81 = 12 p 3( ) 4 + p 4 −p log 16 4 log 16 6 log 8 2 log 8 6 When they work alone, B needs 25% more time to finish a job than A does. They two finish the job in 13 days in the following manner: A works a
+2018S1-15|TITA|How many numbers with two or more digits can be formed with the digits 1,2,3,4,5,6,7,8,9, so that in every such number, each digit is used at most once and the digits appear in the ascending order?
+2018S1-16|TITA|A right circular cone, of height 12 ft, stands on its base which has diameter 8 ft. The tip of the cone is cut off with a plane which is parallel to the base and 9 ft from the base. With  = 22/7, the volume, in cubic ft, of the re
+2018S1-17|MCQ|Raju and Lalitha originally had marbles in the ratio 4:9. Then Lalitha gave some of her marbles to Raju. As a result, the ratio of the number of marbles with Raju to that with Lalitha became 5:6. What fraction of her original numb
+2018S1-18|TITA|Each of 74 students in a class studies at least one of the three subjects H, E and P. Ten students study all three subjects, while twenty study H and E, but not P. Every student who studies P also studies H or E or both. If the nu
+2018S1-19|MCQ|π 5 1  19 6 4 1  33 7 A wholesaler bought walnuts and peanuts, the price of walnut per kg being thrice that of peanut per kg. He then sold 8 kg of peanuts at a profit of 10% and 16 kg of walnuts at a profit of 20% to a shopkeeper.
+2018S1-20|MCQ|If among 200 students, 105 like pizza and 134 like burger, then the number of students who like only burger can possibly be
+2018S1-21|TITA|If for all positive integers x, and , then equals []
+2018S1-22|MCQ|In an apartment complex, the number of people aged 51 years and above is 30 and there are at most 39 people whose ages are below 51 years. The average age of all the people in the apartment complex is 38 years. What is the largest
+2018S1-23|MCQ|f(x + 2) = f(x) + f(x + 1) f(11) = 91, f(15) = 617 f(10) A trader sells 10 litres of a mixture of paints A and B, where the amount of B in the mixture does not exceed that of A. The cost of paint A per litre is Rs. 8 more than tha
+2018S1-24|MCQ|In a parallelogram ABCD of area 72 sq cm, the sides CD and AD have lengths 9 cm and 16 cm, respectively. Let P be a point on CD such that AP is perpendicular to CD. Then the area, in sq cm, of triangle APD is
+2018S1-25|MCQ|If = − , then what is the value of ? [ ||  ||  || ]
+2018S1-26|MCQ|32 3 18 3 24 3 12 3 U + 2 (U −2V −1)2 4V (U + V ) U + 3V 0 2 1  4 −1 4 1 In a circle with center O and radius 1 cm, an arc AB makes an angle 60 degrees at O. Let R be the region bounded by the radii OA, OB and the arc AB. If C and
+2018S1-27|MCQ|The distance from A to B is 60 km. Partha and Narayan start from A at the same time and move towards B. Partha takes four hours more than Narayan to reach B. Moreover, Partha reaches the mid-point of A and B two hours before Naray
+2018S1-28|MCQ|Let x, y, z be three positive real numbers in a geometric progression such that x < y < z. If 5x, 16y, and 12z are in an arithmetic progression then the common ratio of the geometric progression is
+2018S1-29|MCQ|( ) 4 3 π 2 1 ( ) 6 π 2 1 ( ) 3 3 π 2 1 ( ) 4 π 2 1 6 3 6 1 2 5 2 3 Given that , and , then value of is
+2018S1-30|TITA|A tank is fitted with pipes, some filling it and the rest draining it. All filling pipes fill at the same rate, and all draining pipes drain at the same rate. The empty tank gets completely filled in 6 hours when 6 filling and 5 d
+2018S1-31|MCQ|If and , then a + b is equal to [59 || 40 || 32 || 67]
+2018S1-32|TITA|A CAT aspirant appears for a certain number of tests. His average score increases by 1 if the first 10 tests are not considered, and decreases by 1 if the last 10 tests are not considered. If his average scores for the first 10 an
+2018S1-33|TITA|The number of integers x such that and is perfectly divisible by either 3 or 4, is
+2018S1-34|MCQ|x y = 2018 2017 2 1 x y = 2016 2019 8 x + 2 y3  4 31  4 35  4 37  4 33 log (5 + log a) = 2 3 3 log (4a + 12 + log b) = 5 2 3 0.25 ≤2 ≤ x 200 2 + x 2 In an examination, the maximum possible score is N while the pass mark is 45% of 
+2018S2-1|TITA|A water tank has inlets of two types A and B. All inlets of type A when open, bring in water at the same rate. All inlets of type B, when open, bring in water at the same rate. The empty tank is completely filled in 30 minutes if 
+2018S2-2|TITA|Let f(x)= , where x is any positive real number. Then the minimum possible value of f(x)
+2018S2-3|MCQ|Points A, P, Q and B lie on the same line such that P, Q and B are, respectively, 100 km, 200 km and 300 km away from A. Cars 1 and 2 leave A at the same time and move towards B. Simultaneously, car 3 leaves B and moves towards A.
+2018S2-4|TITA|The smallest integer  such that is []
+2018S2-5|MCQ|The scores of Amal and Bimal in an examination are in the ratio 11 : 14. After an appeal, their scores increase by the same amount and their new scores are in the ratio 47 : 56. The ratio of Bimal’s new score to that of his origin
+2018S2-6|TITA|How many two-digit numbers, with a non-zero digit in the units place, are there which are more than thrice the number formed by interchanging the positions of its digits?
+2018S2-7|TITA|max(5x, 52 −2x ) 2 n n − 3 11n + 2 32n −28 > 0 For two sets A and B, let AΔB denote the set of elements which belong to A or B but not both. If P = {1,2,3,4}, Q = {2,3,5,6}, R = {1,3,7,8,9}, S = {2,4,9,10}, then the number of elem
+2018S2-8|MCQ|A parallelogram ABCD has area 48 sqcm. If the length of CD is 8 cm and that of AD is s cm, then which one of the following is necessarily true?
+2018S2-9|MCQ|A 20% ethanol solution is mixed with another ethanol solution, say, S of unknown concentration in the proportion 1:3 by volume. This mixture is then mixed with an equal volume of 20% ethanol solution. If the resultant mixture is a
+2018S2-10|TITA|In a tournament, there are 43 junior level and 51 senior level participants. Each pair of juniors play one match. Each pair of seniors play one match. There is no junior versus senior match. The number of girl versus girl matches 
+2018S2-11|MCQ|s =6 s ≥6 5 ≤s ≤7 s ≤6 A chord of length 5 cm subtends an angle of 60° at the centre of a circle. The length, in cm, of a chord that subtends an angle of 120° at the centre of the same circle is
+2018S2-12|MCQ|Let be positive integers such that < < ... < . Suppose, their arithmetic mean is one less than arithmetic mean of , , .... . If = 100, then the largest possible value of is
+2018S2-13|TITA|The value of the sum 7 x 11 + 11 x 15 + 15 x 19 + ...+ 95 x 99 is
+2018S2-14|TITA|If N and x are positive integers such that = is an integral multiple of , then the largest possible x is
+2018S2-15|MCQ|5 3 2π 8 6 2 a , a ...a  1 2 52 a 1 a 2 a  52 a 2 a 3 a  52 a  52 a 1 N N 2 and N + 160 2 2N 2x A tank is emptied everyday at a fixed time point. Immediately thereafter, either pump A or pump B or both start working until the tank
+2018S2-16|TITA|The arithmetic mean of x, y and z is 80, and that of x, y, z, u and v is 75, where u=(x+y)/2 and v=(y+z)/2. If x ≥ z, then the minimum possible value of x is
+2018S2-17|TITA|Points A and B are 150 km apart. Cars 1 and 2 travel from A to B, but car 2 starts from A when car 1 is already 20 km away from A. Each car travels at a speed of 100 kmph for the ﬁrst 50 km, at 50 kmph for the next 50 km, and at 2
+2018S2-18|MCQ|If the sum of squares of two numbers is 97, then which one of the following cannot be their product?
+2018S2-19|MCQ|The area of a rectangle and the square of its perimeter are in the ratio 1 ∶ 25. Then the lengths of the shorter and longer sides of the rectangle are in the ratio
+2018S2-20|TITA|On a triangle ABC, a circle with diameter BC is drawn, intersecting AB and AC at points P and Q, respectively. If the lengths of AB, AC, and CP are 30 cm, 25 cm, and 20 cm respectively, then the length of BQ, in cm, is
+2018S2-21|MCQ|A triangle ABC has area 32 sq units and its side BC, of length 8 units, lies on the line x = 4. Then the shortest possible distance between A and the point (0,0) is
+2018S2-22|MCQ|From a rectangle ABCD of area 768 sq cm, a semicircular part with diameter AB and area 72π sq cm is removed. The perimeter of the leftover portion, in cm, is
+2018S2-23|MCQ|8 4 2 2 4 2 If A = { }, where  = 1,2,3,... and B = {35( -1)}, where  = 1,2,3,... then which of the following is true?
+2018S2-24|MCQ|The smallest integer n for which holds, is closest to [37 || 35 || 33 || 39]
+2018S2-25|MCQ|A jar contains a mixture of 175 ml water and 700 ml alcohol. Gopal takes out 10% of the mixture and substitutes it by water of the same amount. The process is repeated once again. The percentage of water in the mixture is now
+2018S2-26|TITA|If a and b are integers such that and for all real numbers , then the largest possible value of is
+2018S2-27|MCQ|6 − 2n 35n −1 n n n 4 > n 1719 2x − 2 ax + 2 > 0 x − 2 bx + 8 ≥0 x 2a −6b =?
+2018S2-28|MCQ|If p = q = r = s , then the value of is equal to [ ||  ||  || ]
+2018S2-29|MCQ|There are two drums, each containing a mixture of paints A and B. In drum 1, A and B are in the ratio 18 : 7. The mixtures from drums 1 and 2 are mixed in the ratio 3 : 4 and in this final mixture, A and B are in the ratio 13 : 7.
+2018S2-30|MCQ| − log 100 2 1  + log 100 4 1  − log 100 5 1  + log 100 10 1  − log 100 20 1  + log 100 25 1  log 100 50 1 2 1 3 4 5 6 log (pqr) s  10 47  5 24  5 16 1 Ramesh and Ganesh can together complete a work in 16 days. After seven days of
+2018S2-31|TITA|Gopal borrows Rs. X from Ankit at 8% annual interest. He then adds Rs. Y of his own money and lends Rs. X+Y to Ishan at 10% annual interest. At the end of the year, after returning Ankit’s dues, the net interest retained by Gopal 
+2018S2-32|MCQ|The strength of a salt solution is p% if 100 ml of the solution contains p grams of salt. If three salt solutions A, B, C are mixed in the proportion 1 : 2 : 3, then the resulting solution has strength 20%. If instead the proporti
+2018S2-33|TITA|On a long stretch of east-west road, A and B are two points such that B is 350 km west of A. One car starts from A and another from B at the same time. If they move towards each other, then they meet after 1 hour. If they both mov
+2018S2-34|TITA|Let ,... be real numbers such that , for every positive integer . If , then k equals
+2019S1-1|MCQ|Two cars travel the same distance starting at 10:00 am and 11:00 am, respectively, on the same day. They reach their common destination at the same point of time. If the first car travelled for at least 6 hours, then the highest p
+2019S1-2|MCQ|If are in A.P., then, is equal to [ ||  ||  || ]
+2019S1-3|MCQ|AB is a diameter of a circle of radius 5 cm. Let P and Q be two points on the circle so that the length of PB is 6 cm, and the length of AP is twice that of AQ. Then the length, in cm, of QB is nearest to
+2019S1-4|MCQ|a , a , ...... 1 2  + +  a 1 a 2 1  + +  a 2 a 3 1 ....... +  +  a n a  n+1 1  +  a 1 a  n+1 n  +  a 1 a  n−1 n −1  +  a 1 a n n −1  −  a 1 a  n+1 n If , then the value of is
+2019S1-5|MCQ|The income of Amala is 20% more than that of Bimala and 20% less than that of Kamala. If Kamala's income goes down by 4% and Bimala's goes up by 10%, then the percentage by which Kamala's income would exceed Bimala's is nearest to
+2019S1-6|MCQ|The wheels of bicycles A and B have radii 30 cm and 40 cm, respectively. While traveling a certain distance, each wheel of A required 5000 more revolutions than each wheel of B. If bicycle B traveled this distance in 45 minutes, t
+2019S1-7|MCQ|(5.55) = x (0.555) = y 1000  − x 1 y 1 3 1 3 2 18π 14π 16π 12π The product of the distinct roots of is
+2019S1-8|TITA|In a race of three horses, the first beat the second by 11 metres and the third by 90 metres. If the second beat the third by 80 metres, what was the length, in metres, of the racecourse?
+2019S1-9|MCQ|If the population of a town is p in the beginning of any year then it becomes 3 + 2p in the beginning of the next year. If the population in the beginning of 2019 is 1000, then the population in the beginning of 2034 will be
+2019S1-10|TITA|Consider a function f satisfying f (x + y) = f (x) f (y) where x,y are positive integers, and f(1) = 2. If f(a + 1) +f (a + 2) + ... + f(a + n) = 16 (2 - 1) then a is equal to
+2019S1-11|MCQ|Amala, Bina, and Gouri invest money in the ratio 3 : 4 : 5 in fixed deposits having respective annual interest rates in the ratio 6 : 5 : 4. What is their total interest income (in Rs) after a year, if Bina's interest income excee
+2019S1-12|TITA|∣x − 2 x −6 ∣= x + 2 (1003) + 15 6 (997) − 15 3 (997)2 + 14 3 (1003)2 − 15 3 n For any positive integer n, let f(n) = n(n + 1) if n is even, and f(n) = n + 3 if n is odd. If m is a positive integer such that 8f(m + 1) - f(m) = 2, 
+2019S1-13|MCQ|The product of two positive numbers is 616. If the ratio of the difference of their cubes to the cube of their difference is 157:3, then the sum of the two numbers is
+2019S1-14|MCQ|One can use three different transports which move at 10, 20, and 30 kmph, respectively to reach from A to B. Amal took each mode of transport for of his total journey time, while Bimal took each mode of transport for of the total 
+2019S1-15|MCQ|Meena scores 40% in an examination and after review, even though her score is increased by 50%, she fails by 35 marks. If her post-review score is increased by 20%, she will have 7 marks more than the passing score. The percentage
+2019S1-16|TITA|3 1 rd 3 1 rd A person invested a total amount of Rs 15 lakh. A part of it was invested in a fixed deposit earning 6% annual interest, and the remaining amount was invested in two other deposits in the ratio 2 : 1, earning annual 
+2019S1-17|MCQ|A club has 256 members of whom 144 can play football, 123 can play tennis, and 132 can play cricket. Moreover, 58 members can play both football and tennis, 25 can play both cricket and tennis, while 63 can play both football and 
+2019S1-18|TITA|If , for every , then equals []
+2019S1-19|MCQ|The number of the real roots of the equation is [2 || 1 || infinite || 0]
+2019S1-20|MCQ|a  + 1 a  + 2 a  + 3 .... + a  = n 3(2 − n+1 2) n ≥1 a  11 2 cos(x(x + 1)) = 2 + x 2−x At their usual efficiency levels, A and B together finish a task in 12 days. If A had worked half as efficiently as she usually does, and B had
+2019S1-21|TITA|In a class, 60% of the students are girls and the rest are boys. There are 30 more girls than boys. If 68% of the students, including 30 boys, pass an examination, the percentage of the girls who do not pass is
+2019S1-22|MCQ|In a circle of radius 11 cm, CD is a diameter and AB is a chord of length 20.5 cm. If AB and CD intersect at a point E inside the circle and CE has length 7 cm, then the difference of the lengths of BE and AE, in cm, is
+2019S1-23|MCQ|On selling a pen at 5% loss and a book at 15% gain, Karim gains Rs. 7. If he sells the pen at 5% gain and the book at 10% gain, he gains Rs. 13. What is the cost price of the book in Rupees?
+2019S1-24|MCQ|A chemist mixes two liquids 1 and 2. One litre of liquid 1 weighs 1 kg and one litre of liquid 2 weighs 800 gm. If half litre of the mixture weighs 480 gm, then the percentage of liquid 1 in the mixture, in terms of volume, is
+2019S1-25|MCQ|Ramesh and Gautam are among 22 students who write an examination. Ramesh scores 82.5. The average score of the 21 students other than Gautam is 62. The average score of all the 22 students is one more than the average score of the
+2019S1-26|MCQ|If m and n are integers such that then m is [-20 || -24 || -12 || -16]
+2019S1-27|TITA|Three men and eight machines can finish a job in half the time taken by three machines and eight men to finish the same job. If two machines can finish the job in 13 days, then how many men can finish the job in 13 days?
+2019S1-28|MCQ|(√2) 3 4 9 8 = 19 4 2 m n 3 16 ( ) n m 4 64 Corners are cut off from an equilateral triangle T to produce a regular hexagon H. Then, the ratio of the area of H to the area of T is
+2019S1-29|MCQ|Let x and y be positive real numbers such that and . Then equals
+2019S1-30|TITA|Let S be the set of all points (x, y) in the x-y plane such that and Then, the area, in square units, of the region represented by S equals
+2019S1-31|TITA|With rectangular axes of coordinates, the number of paths from (1, 1) to (8, 10) via (4, 6), where each step from any point (x, y) is either to (x, y+1) or to (x+1, y), is
+2019S1-32|MCQ|If the rectangular faces of a brick have their diagonals in the ratio , then the ratio of the length of the shortest edge of the brick to that of its longest edge is
+2019S1-33|TITA|log (x + y) + 5 log (x −y) = 5 3, log y − 2 log x = 2 1 −log 3 2 xy ∣x ∣+ ∣y ∣≤2 ∣x ∣≥1. 3 : 2√3 : √15  : 3 2 1 : 3 2 : 5  : 2 3 The number of solutions to the equation is
+2019S1-34|TITA|Let T be the triangle formed by the straight line 3x + 5y - 45 = 0 and the coordinate axes. Let the circumcircle of T have radius of length L, measured in the same unit as the coordinate axes. Then, the integer closest to L is
+2019S2-1|MCQ|The average of 30 integers is 5. Among these 30 integers, there are exactly 20 which do not exceed 5. What is the highest possible value of the average of these 20 integers?
+2019S2-2|TITA|Amal invests Rs 12000 at 8% interest, compounded annually, and Rs 10000 at 6% interest, compounded semi-annually, both investments being for one year. Bimal invests his money at 7.5% simple interest for one year. If Amal and Bimal
+2019S2-3|MCQ|What is the largest positive integer n such that is also a positive integer?
+2019S2-4|TITA|How many pairs (m, n) of positive integers satisfy the equation ?
+2019S2-5|MCQ| n −n −12 2 n + 7n + 12 2 m + 2 105 = n2 Two ants A and B start from a point P on a circle at the same time, with A moving clock-wise and B moving anti-clockwise. They meet for the first time at 10:00 am when A has covered 60% of 
+2019S2-6|MCQ|Let be integers such that for all Then equals [0 || 1 || 10 || -1]
+2019S2-7|MCQ|Two circles, each of radius 4 cm, touch externally. Each of these two circles is touched externally by a third circle. If these three circles have a common tangent, then the radius of the third circle, in cm, is
+2019S2-8|MCQ|a , a , ... 1 2 a  − 1 a  + 2 a  − 3 a  + 4 .... + (−1) a  = n−1 n n, n ≥1. a  + 51 a  + 52 .... + a  1023  √2 1 3 π √2 Let A be a real number. Then the roots of the equation are real and distinct if and only if
+2019S2-9|MCQ|The quadratic equation has two roots 4a and 3a, where a is an integer. Which of the following is a possible value of ?
+2019S2-10|MCQ|The base of a regular pyramid is a square and each of the other four sides is an equilateral triangle, length of each side being 20 cm. The vertical height of the pyramid, in cm, is
+2019S2-11|MCQ|x − 2 4x −log A = 2 0 A >  16 1 A <  16 1 A < 8 1 A > 8 1 x + 2 bx + c = 0 b + 2 c 10√2 8√3 5√5 Let ABC be a right-angled triangle with hypotenuse BC of length 20 cm. If AP is perpendicular on BC, then the maximum possible length 
+2019S2-12|MCQ|If x is a real number, then is a real number if and only if [ ||  ||  || ]
+2019S2-13|TITA|If and , then x + y equals []
+2019S2-14|MCQ|The strength of a salt solution is p% if 100 ml of the solution contains p grams of salt. Each of three vessels A, B, C contains 500 ml of salt solution of strengths 10%, 22%, and 32%, respectively. Now, 100 ml of the solution in 
+2019S2-15|MCQ|8√2 6√2  log   e 3 4x −x2 1 ≤x ≤3 1 ≤x ≤2 −1 ≤x ≤3 −3 ≤x ≤3 5 − x 3 = y 13438 5 + x−1 3 = y+1 9686 A cyclist leaves A at 10 am and reaches B at 11 am. Starting from 10:01 am, every minute a motorcycle leaves A and moves towards B.
+2019S2-16|MCQ|A man makes complete use of 405 cc of iron, 783 cc of aluminium, and 351 cc of copper to make a number of solid right circular cylinders of each type of metal. These cylinders have the same volume and each of these has radius 3 cm
+2019S2-17|MCQ|The real root of the equation is [ ||  ||  || ]
+2019S2-18|TITA|How many factors of are perfect squares which are greater than 1?
+2019S2-19|TITA|1026(1 + π) 8464π 928π 1044(4 + π) 2 + 6x 2 − 3x+2 21 = 0 log 9 2  3 log 3 2 log 27 2  3 log 7 2 2 × 4 3 × 5 104 In a six-digit number, the sixth, that is, the rightmost, digit is the sum of the first three digits, the fifth digit
+2019S2-20|TITA|John jogs on track A at 6 kmph and Mary jogs on track B at 7.5 kmph. The total length of tracks A and B is 325 metres. While John makes 9 rounds of track A, Mary makes 5 rounds of track B. In how many seconds will Mary make one ro
+2019S2-21|MCQ|In 2010, a library contained a total of 11500 books in two categories - fiction and nonfiction. In 2015, the library contained a total of 12760 books in these two categories. During this period, there was 10% increase in the ficti
+2019S2-22|TITA|John gets Rs 57 per hour of regular work and Rs 114 per hour of overtime work. He works altogether 172 hours and his income from overtime hours is 15% of his income from regular hours. Then, for how many hours did he work overtime
+2019S2-23|TITA|If , then whatis the value of []
+2019S2-24|MCQ|(2n + 1) + (2n + 3) + (2n + 5) + ... + (2n + 47) = 5280 1 + 2 + 3 + .. + n? A shopkeeper sells two tables, each procured at cost price p, to Amal and Asim at a profit of 20% and at a loss of 20%, respectively. Amal sells his table
+2019S2-25|MCQ|In a triangle ABC, medians AD and BE are perpendicular to each other, and have lengths 12 cm and 9 cm, respectively. Then, the area of triangle ABC, in sq cm, is
+2019S2-26|MCQ|The number of common terms in the two sequences: 15, 19, 23, 27, . . . . , 415 and 14, 19, 24, 29, . . . , 464 is
+2019S2-27|MCQ|Let a, b, x, y be real numbers such that , and . If , then [ ||  ||  || k = 0]
+2019S2-28|MCQ|Mukesh purchased 10 bicycles in 2017, all at the same price. He sold six of these at a profit of 25% and the remaining four at a loss of 25%. If he made a total profit of Rs. 2000, then his purchase price of a bicycle, in Rupees, 
+2019S2-29|TITA|In an examination, the score of A was 10% less than that of B, the score of B was 25% more than that of C, and the score of C was 20% less than that of D. If A scored 72, then the score of D was
+2019S2-30|MCQ|The salaries of Ramesh, Ganesh and Rajesh were in the ratio 6:5:7 in 2010, and in the ratio 3:4:3 in 2015. If Ramesh’s salary increased by 25% during 2010-2015, then the percentage increase in Rajesh’s salary during this period is
+2019S2-31|TITA|a + 2 b = 2 25, x + 2 y = 2 169 ax + by = 65 k = ay −bx 0 < k ≤  13 5 k >  13 5 k =  13 5 Let A and B be two regular polygons having a and b sides, respectively. If b = 2a and each interior angle of B is  times each interior angle
+2019S2-32|TITA|Let f be a function such that f (mn) = f (m) f (n) for every positive integers m and n. If f (1), f (2) and f (3) are positive integers, f (1) < f (2), and f (24) = 54, then f (18) equals
+2019S2-33|MCQ|Anil alone can do a job in 20 days while Sunil alone can do it in 40 days. Anil starts the job, and after 3 days, Sunil joins him. Again, after a few more days, Bimal joins them and they together finish the job. If Bimal has done 
+2019S2-34|MCQ|In an examination, Rama's score was one-twelfth of the sum of the scores of Mohan and Anjali. After a review, the score of each of them increased by 6. The revised scores of Anjali, Mohan, and Rama were in the ratio 11:10:3. Then 
+2020S1-1|MCQ|If Y is a negative number such that , then Y equals to: [ ||  ||  || ]
+2020S1-2|TITA|A gentleman decided to treat a few children in the following manner. He gives half of his total stock of toffees and one extra to the first child, and then the half of the remaining stock along with one extra to the second and con
+2020S1-3|TITA|How many 3-digit numbers are there, for which the product of their digits is more than 2 but less than 7?
+2020S1-4|MCQ|The number of real-valued solutions of the equation is: [1 || 2 || infinite || 0]
+2020S1-5|MCQ|2 = Y (log  5) 2 3 5log  3 2 log ( ) 2 5 1 log ( ) 2 3 1 −log ( ) 2 5 1 −log ( ) 2 3 1 2 + x 2 = −x 2 −(x −2)2 How many disticnt positive integer-valued solutions exist to the equation ?
+2020S1-6|MCQ|A solid right circular cone of height 27 cm is cut into two pieces along a plane parallel to its base at a height of 18 cm from the base. If the difference in volume of the two pieces is 225 cc, the volume, in cc, of the original 
+2020S1-7|TITA|The area of the region satisfying the inequalities and is []
+2020S1-8|MCQ|On a rectangular metal sheet of area 135 sq in, a circle is painted such that the circle touches two opposite sides. If the area of the sheet left unpainted is two-thirds of the painted area then the perimeter of the rectangle in 
+2020S1-9|MCQ|(x − 2 7x + 11) = (x −13x+42) 2 1 ∣x ∣−y ≤1, y ≥0 y ≤1 3 (5 + π ) π 12 4 (3 + π ) π 9 3 (  + π 2 5 ) π 6 5 (3 + π ) π 9 A circle is inscribed in a rhombus with diagonals 12 cm and 16 cm. The ratio of the area of circle to the area
+2020S1-10|MCQ|Among 100 students, have birthdays in January, have birthdays in February, and so on. If , then the smallest possible value of is
+2020S1-11|MCQ|A straight road connects points A and B. Car 1 travels from A to B and Car 2 travels from B to A, both leaving at the same time. After meeting each other, they take 45 minutes and 20 minutes, respectively, to complete their journe
+2020S1-12|TITA|A person spent Rs 50000 to purchase a desktop computer and a laptop computer. He sold the desktop at 20% profit and the laptop at 10% loss. If overall he made a 2% profit then the purchase price, in rupees, of the desktop is
+2020S1-13|TITA| 25 6π  18 5π  25 3π  15 2π x 1 X 2 x  = 0 max(x , x , ...., x ) 1 2 12 x 0 A solution, of volume 40 litres, has dye and water in the proportion 2 : 3. Water is added to the solution to change this proportion to 2 : 5. If one four
+2020S1-14|MCQ|If , then which of the following equals to 64? [ ||  ||  || ]
+2020S1-15|MCQ|An alloy is prepared by mixing three metals A, B and C in the proportion 3 : 4 : 7 by volume. Weights of the same volume of the metals A. B and C are in the ratio 5 : 2 : 6. In 130 kg of the alloy, the weight, in kg. of the metal 
+2020S1-16|TITA|The number of distinct real roots of the equation equals []
+2020S1-17|TITA|If , then y equals []
+2020S1-18|MCQ|x = (4096)7+4 3  x2 3 x7  x  3 4 x 2 7  x2 3 x 2 7  x4 3 x7 (x + ) − x 1 2 3(x + ) + x 1 2 = 0 log 5 = 4 (log y)(log  ) 4 6 5 Leaving home at the same time, Amal reaches the office at 10:15 am if he travels at 8 km/hr, and at 9:40
+2020S1-19|MCQ|A train travelled at one-thirds of its usual speed, and hence reached the destination 30 minutes after the scheduled time. On its return journey, the train initially travelled at its usual speed for 5 minutes but then stopped for 
+2020S1-20|MCQ|The mean of all 4-digit even natural numbers of the form 'aabb',where , is
+2020S1-21|MCQ|a > 0 Two persons are walking beside a railway track at respective speeds of 2 and 4 km per hour in the same direction. A train came from behind them and crossed them in 90 and 100 seconds, respectively. The time, in seconds, take
+2020S1-22|MCQ|If a, b and c are positive integers such that ab = 432, bc = 96 and c < 9, then the smallest possible value of a + b + c is
+2020S1-23|MCQ|In a group of people, 28% of the members are young while the rest are old. If 65% of the members are literates, and 25% of the literates are young, then the percentage of old people among the illiterates is nearest to
+2020S1-24|TITA|Veeru invested Rs 10000 at 5% simple annual interest, and exactly after two years, Joy invested Rs 8000 at 10% simple annual interest. How many years after Veeru’s investment, will their balances, i.e., principal plus accumulated 
+2020S1-25|MCQ|If for every real x, and has four distinct real roots, then the sum of these roots is
+2020S1-26|MCQ|Let A, B and C be three positive integers such that the sum of A and the mean of B and C is 5. In addition, the sum of B and the mean of A and C is 7. Then the sum of A and B is
+2020S2-1|MCQ|The distance from B to C is thrice that from A to B. Two trains travel from A to C via B. The speed of train 2 is double that of train 1 while traveling from A to B and their speeds are interchanged while traveling from B to C. Th
+2020S2-2|TITA|John takes twice as much time as Jack to finish a job. Jack and Jim together take one-thirds of the time to finish the job than John takes working alone. Moreover, in order to finish the job, John takes three days more than that t
+2020S2-3|MCQ|Let and . If for all real x, and . then the smallest possible value of b is
+2020S2-4|TITA|For the same principal amount, the compound interest for two years at 5% per annum exceeds the simple interest for three years at 3% per annum by Rs 1125. Then the principal amount in rupees is
+2020S2-5|MCQ|f(x) = x + 2 ax + b g(x) = f(x + 1) −f(x −1) f(x) ≥0 g(20) = 72 Let C be a circle of radius 5 meters having center at O. Let PQ be a chord of C that passes through points A and B where A is located 4 meters north of O and B is loc
+2020S2-6|MCQ|In a car race, car A beats car B by 45 km. car B beats car C by 50 km. and car A beats car C by 90 km. The distance (in km) over which the race has been conducted is
+2020S2-7|TITA|How many 4-digit numbers, each greater than 1000 and each having all four digits distinct, are there with 7 coming before 3?
+2020S2-8|MCQ|The sum of the perimeters of an equilateral triangle and a rectangle is 90cm. The area, T, of the triangle and the area, R, of the rectangle, both in sq cm, satisfying the relationship . If the sides of the rectangle are in the ra
+2020S2-9|TITA|R = T 2 A sum of money is split among Amal, Sunil and Mita so that the ratio of the shares of Amal and Sunil is 3:2, while the ratio of the shares of Sunil and Mita is 4:5. If the difference between the largest and the smallest of
+2020S2-10|MCQ|The value of , for cannot be equal to [0 || -1 || 1 || -0.5]
+2020S2-11|MCQ|Students in a college have to choose at least two subjects from chemistry, mathematics and physics. The number of students choosing all three subjects is 18, choosing mathematics as one of their subjects is 23 and choosing physics
+2020S2-12|MCQ|In a group of 10 students, the mean of the lowest 9 scores is 42 while the mean of the highest 9 scores is 47. For the entire group of 10 students, the maximum possible mean exceeds the minimum possible mean by
+2020S2-13|MCQ|log ( ) + a b a log ( ) b a b 1 < a ≤b A and B are two points on a straight line. Ram runs from A to B while Rahim runs from B to A. After crossing each other. Ram and Rahim reach their destination in one minute and four minutes, 
+2020S2-14|MCQ|Two circular tracks T1 and T2 of radii 100 m and 20 m, respectively touch at a point A. Starting from A at the same time, Ram and Rahim are walking on track T1 and track T2 at speeds 15 km/hr and 5 km/hr respectively. The number o
+2020S2-15|TITA|Let C1 and C2 be concentric circles such that the diameter of C1 is 2cm longer than that of C2. If a chord of C1 has length 6cm and is a tangent to C2, then the diameter, in cm, of C1 is
+2020S2-16|MCQ|Anil buys 12 toys and labels each with the same selling price. He sells 8 toys initially at 20% discount on the labeled price. Then he sells the remaining 4 toys at an additional 25% discount on the discounted price. Thus, he gets
+2020S2-17|MCQ|2 1 2 2 2 2 The number of integers that satisfy the equality is
+2020S2-18|TITA|The number of pairs of integers satisfying and []
+2020S2-19|MCQ|From an interior point of an equilateral triangle, perpendiculars are drawn on all three sides. The sum of the lengths of the three perpendiculars is s. Then the area of the triangle is
+2020S2-20|MCQ|Let the m-th and n-th terms of a geometric progression be  and 12. respectively, where . If the common ratio of the progression is an integer r, then the smallest possible value of is
+2020S2-21|MCQ|(x − 2 5x + 7) = x+1 1 (x, y) x ≥y ≥−20 2x + 5y = 99  2 s 3 2  3 2s2  2 3 s2  3 s2 4 3 m < n r + n −m In May, John bought the same amount of rice and the same amount of wheat as he had bought in April, but spent ₹ 150 more due to 
+2020S2-22|TITA|If x and y are non-negative integers such that , and , then the maximum possible value of equals
+2020S2-23|MCQ|Aron bought some pencils and sharpeners. Spending the same amount of money as Aron, Aditya bought twice as many pencils and 10 less sharpeners. If the cost of one sharpener is ₹ 2 more than the cost of a pencil, then the minimum p
+2020S2-24|MCQ|For real x, the maximum possible value of is [ ||  ||  || ]
+2020S2-25|MCQ|x + 9 = z y + 1 = z x + y < z + 5 2x + y   1 + x4 x 2 1 1  3 1  2 1 In how many ways can a pair of integers (x , a) be chosen such that ?
+2020S2-26|TITA|if x and y are positive real numbers satisfying , then the minimum possible valus of is
+2020S3-1|MCQ|Two alcohol solutions, A and B, are mixed in the proportion 1:3 by volume. The volume of the mixture is then doubled by adding solution A such that the resulting mixture has 72% alcohol. If solution A has 60% alcohol, then the per
+2020S3-2|MCQ|A batsman played n + 2 innings and got out on all occasions. His average score in these n + 2 innings was 29 runs and he scored 38 and 15 runs in the last two innings. The batsman scored less than 38 runs in each of the first n in
+2020S3-3|MCQ|Let m and n be positive integers, If and have real roots, then the smallest possible value of is
+2020S3-4|TITA|A contractor agreed to construct a 6 km road in 200 days. He employed 140 persons for the work. After 60 days, he realized that only 1.5 km road has been completed. How many additional people would he need to employ in order to fi
+2020S3-5|MCQ|x + 2 mx + 2n = 0 x + 2 2nx + m = 0 m + n If and for every positive integer m, then equals
+2020S3-6|MCQ|If and , then equals [ ||  ||  || ]
+2020S3-7|TITA|Dick is thrice as old as Tom and Harry is twice as old as Dick. If Dick's age is 1 year less than the average age of all three, then Harry's age, in years, is
+2020S3-8|MCQ|Vimla starts for office every day at 9 am and reaches exactly on time if she drives at her usual speed of 40 km/hr. She is late by 6 minutes if she drives at 35 km/hr. One day, she covers two-thirds of her distance to office in on
+2020S3-9|MCQ|x  = 1 −1 x  = m x  + m+1 (m + 1) X  100 log 30 = a A, log ( ) = a 3 5 −B log a = 2 3 1 log a 3  A + B −3 2  − A + B 2 3  − 2 A + B 3  2 A + B −3 Let m and n be natural numbers such that n is even and . Then equals
+2020S3-10|TITA|How many integers in the set {100, 101, 102, ..., 999} have at least one digit repeated?
+2020S3-11|MCQ|In the final examination, Bishnu scored 52% and Asha scored 64%. The marks obtained by Bishnu is 23 less, and that by Asha is 34 more than the marks obtained by Ramesh. The marks obtained by Geeta, who scored 84%, is
+2020S3-12|TITA|If a,b,c are non-zero and , then is equal to []
+2020S3-13|TITA|A person invested a certain amount of money at 10% annual interest, compounded half-yearly. After one and a half years, the interest and principal together became Rs.18522. The amount, in rupees, that the person had invested is
+2020S3-14|MCQ|0.2 < , ,  < 20 m m n 11 n 0.5 m −2n 14 = a 36 = b 84c 6b(  − c 1 ) a 1 A man buys 35 kg of sugar and sets a marked price in order to make a 20% profit. He sells 5 kg at this price, and 15 kg at a 10% discount. Accidentally, 3 kg 
+2020S3-15|MCQ|The points (2,1) and (-3,-4) are opposite vertices of a parallelogram.If the other two vertices lie on the line , then c is
+2020S3-16|MCQ|A and B are two railway stations 90 km apart. A train leaves A at 9:00 am, heading towards B at a speed of 40 km/hr. Another train leaves B at 10:30 am, heading towards A at a speed of 20 km/hr. The trains meet each other at
+2020S3-17|TITA|Let N, x and y be positive integers such that and . If , then how many distinct values are possible for N?
+2020S3-18|MCQ|x + 9y + c = 0 N = x + y, 2 < x < 10 14 < y < 23 N > 25 Let k be a constant. The equations and have a unique solution if and only if
+2020S3-19|MCQ|How many of the integers 1, 2, … , 120, are divisible by none of 2, 5 and 7?
+2020S3-20|MCQ|How many pairs(a, b) of positive integers are there such that and ?
+2020S3-21|MCQ|Anil, Sunil, and Ravi run along a circular path of length 3 km, starting from the same point at the same time, and going in the clockwise direction. If they run at speeds of 15 km/hr, 10 km/hr, and 8 km/hr, respectively, how much 
+2020S3-22|TITA|kx + y = 3 4x + ky = 4 ∣k ∣=2 ∣k ∣= 2 k =2 k = 2 a ≤b ab = 42017 In a trapezium , is parallel to , is perpendicular to and . If = 5cm, = 4 cm,the area of the trapezium in sq cm is
+2020S3-23|MCQ|The area, in sq. units, enclosed by the lines , the X-axis and the Y-axis is equal to
+2020S3-24|MCQ|If and , then is equal to [14.0625 || 0 || 15.9375 || 3]
+2020S3-25|TITA|equals []
+2020S3-26|MCQ|The vertices of a triangle are (0,0), (4,0) and (3,9). The area of the circle passing through these three points is
+2021S1-1|MCQ|Two trains cross each other in 14 seconds when running in opposite directions along parallel tracks. The faster train is 160 m long and crosses a lamp post in 12 seconds. If the speed of the other train is 6 km/hr less than the fa
+2021S1-2|MCQ|If the area of a regular hexagon is equal to the area of an equilateral triangle of side 12 cm, then the length, in cm, of each side of the hexagon is
+2021S1-3|MCQ|Suppose the length of each side of a regular hexagon ABCDEF is 2 cm.It T is the mid point of CD,then the length of AT, in cm, is
+2021S1-4|MCQ|4 6 6 6 6 2 6  13  14  12  15 Anu, Vinu and Manu can complete a work alone in 15 days, 12 days and 20 days, respectively. Vinu works everyday. Anu works only on alternate days starting from the first day while Manu works only on a
+2021S1-5|MCQ|The amount Neeta and Geeta together earn in a day equals what Sita alone earns in 6 days. The amount Sita and Neeta together earn in a day equals what Geeta alone earns in 2 days. The ratio of the daily earnings of the one who ear
+2021S1-6|MCQ|Onion is sold for 5 consecutive months at the rate of Rs 10, 20, 25, 25, and 50 per kg, respectively. A family spends a fixed amount of money on onion for each of the first three months, and then spends half that amount on onion f
+2021S1-7|TITA|The number of groups of three or more distinct numbers that can be chosen from 1, 2, 3, 4, 5, 6, 7 and 8 so that the groups always include 3 and 5, while 7 and 8 are never included together is
+2021S1-8|TITA|Amal purchases some pens at ₹ 8 each. To sell these, he hires an employee at a fixed wage. He sells 100 of these pens at ₹ 12 each. If the remaining pens are sold at ₹ 11 each, then he makes a net profit of ₹ 300, while he makes a
+2021S1-9|MCQ|A basket of 2 apples, 4 oranges and 6 mangoes costs the same as a basket of 1 apple, 4 oranges and 8 mangoes, or a basket of 8 oranges and 7 mangoes. Then the number of mangoes in a basket of mangoes that has the same cost as the 
+2021S1-10|MCQ|The number of integers n that satisfy the inequalities is [21 || 19 || 18 || 20]
+2021S1-11|TITA|How many three-digit numbers are greater than 100 and increase by 198 when the three digits are arranged in the reverse order?
+2021S1-12|MCQ|∣n −60 ∣<∣n −100 ∣<∣n −20 ∣ Anil invests some money at a fixed rate of interest, compounded annually. If the interests accrued during the second and third year are ₹ 806.25 and ₹ 866.72, respectively, the interest accrued, in INR,
+2021S1-13|TITA|Suppose hospital A admitted 21 less Covid infected patients than hospital B, and all eventually recovered. The sum of recovery days for patients in hospitals A and B were 200 and 152, respectively. If the average recovery days for
+2021S1-14|TITA|A circle of diameter 8 inches is inscribed in a triangle ABC where . If BC = 10 inches then the area of the triangle in square inches is
+2021S1-15|MCQ|is negative if and only if [-5 < x < -2 or 3 < x < 9 || x < -5 or -2 < x < 3 || -2 < x < 3 or x > 9 || x < -]
+2021S1-16|TITA|If , then 100x equals []
+2021S1-17|TITA|∠ABC = 90∘ f(x) =  x −7x −18 2 x + 2x −15 2 5 −log   + 10 1 + x 4 log   = 10 1 −x log   10  1 −x2 1 Amar, Akbar and Anthony are working on a project. Working together Amar and Akbar can complete the project in 1 year, Akbar and An
+2021S1-18|MCQ|If , and then is equal to [4 || 1 || 3 || 2]
+2021S1-19|TITA|The strength of an indigo solution in percentage is equal to the amount of indigo in grams per 100 cc of water. Two 800 cc bottles are filled with indigo solutions of strengths 33% and 17%, respectively. A part of the solution fro
+2021S1-20|MCQ|Identical chocolate pieces are sold in boxes of two sizes, small and large. The large box is sold for twice the price of the small box. If the selling price per gram of chocolate in the large box is 12% less than that in the small
+2021S1-21|MCQ|x  = 0 1, x  = 1 2 x  = n+2 , n = x n 1 + x  n+1 0, 1, 2, 3, ......, x  2021 The natural numbers are divided into groups as (1), (2, 3, 4), (5, 6, 7, 8, 9), ….. and so on. Then, the sum of the numbers in the 15th group is equal to
+2021S1-22|MCQ|If r is a constant such that has exactly three distinct real roots, then the value of r is
+2021S2-1|TITA|For all possible integers n satisfying , then the number of integer values of is:
+2021S2-2|MCQ|Three positive integers x, y and z are in arithmetic progression. If and , then z-x equals
+2021S2-3|TITA|For a 4-digit number, the sum of its digits in the thousands, hundreds and tens places is 14, the sum of its digits in the hundreds, tens and units places is 15, and the tens place digit is 4 more than the units place digit. Then 
+2021S2-4|MCQ|Raj invested ₹ 10000 in a fund. At the end of first year, he incurred a loss but his balance was more than ₹ 5000. This balance, when invested for another year, grew and the percentage of growth in the second year was five times t
+2021S2-5|TITA|The number of ways of distributing 15 identical balloons, 6 identical pencils and 3 identical erasers among 3 children, such that each child gets at least four balloons and one pencil, is
+2021S2-6|MCQ|2.25 ≤2 + 2 ≤ n+2 202 3 + 3n+1 y −x > 2 xyz = 5(x + y + z) Two trains A and B were moving in opposite directions, their speeds being in the ratio 5 : 3. The front end of A crossed the rear end of B 46 seconds after the front ends 
+2021S2-7|MCQ|Suppose one of the roots of the equation is , Where a,b and c are rational numbers and . If then equals.
+2021S2-8|TITA|From a container filled with milk, 9 litres of milk are drawn and replaced with water. Next, from the same container, 9 litres are drawn and again replaced with water. If the volumes of milk and water in the container are now in t
+2021S2-9|MCQ|If a rhombus has area 12 sq cm and side length 5 cm, then the length, in cm, of its longer diagonal is
+2021S2-10|TITA|ax − 2 bx + c = 0 2 + 3 a =0 b = c3 ∣a ∣  + 37  13  + 13  12  2 +  37 13  2 +  13 12 If then 4x equals
+2021S2-11|MCQ|The sides AB and CD of a trapezium ABCD are parallel, with AB being the smaller side. P is the midpoint of CD and ABPD is a parallelogram. If the difference between the areas of the parallelogram ABPD and the triangle BPC is 10 sq
+2021S2-12|MCQ|For all real values of x, the range of the function is: [ ||  ||  || ]
+2021S2-13|MCQ|For a sequence of real numbers , If for all natural numbers n, then the sum equals
+2021S2-14|MCQ|log [3 + 2 log  4 + log (x −1) ] − 3 { 4 } 2 = 0 f(x) =  2x + 4x + 9 2 x + 2x + 4 2 [ , ] 9 4 9 8 [ , ) 7 3 9 8 ( , ) 7 3 2 1 [ , ) 7 3 2 1 x , x , ...x  1 2 n x  − 1 x  + 2 x  − 3 .... + (−1) x  = n+1 n n + 2 2n x  + 49 x  50 For
+2021S2-15|MCQ|Anil can paint a house in 60 days while Bimal can paint it in 84 days. Anil starts painting and after 10 days, Bimal and Charu join him. Together, they complete the painting in 14 more days. If they are paid a total of ₹ 21000 for
+2021S2-16|TITA|A box has 450 balls, each either white or black, there being as many metallic white balls as metallic black balls. If 40% of the white balls and 50% of the black balls are metallic, then the number of non-metallic balls in the box
+2021S2-17|TITA|In a football tournament, a player has played a certain number of matches and 10 more matches are to be played. If he scores a total of one goal over the next 10 matches, his overall average will be 0.15 goals per match. On the ot
+2021S2-18|MCQ|∣3x −20 ∣+ ∣3x −40 ∣= 20 10 < x < 15 9 < x < 14 7 < x < 12 6 < x < 11 A person buys tea of three different qualities at ₹ 800, ₹ 500, and ₹ 300 per kg, respectively, and the amounts bought are in the proportion 2 : 3 : 5. She mixe
+2021S2-19|MCQ|Consider the pair of equations: and . If , then equals [6 || 4 || 7 || 8]
+2021S2-20|TITA|Let D and E be points on sides AB and AC, respectively, of a triangle ABC, such that AD : BD = 2 : 1 and AE : CE = 2 : 3. If the area of the triangle ADE is 8 sq cm, then the area of the triangle ABC, in sq cm, is
+2021S2-21|MCQ|Anil, Bobby, and Chintu jointly invest in a business and agree to share the overall profit in proportion to their investments. Anil’s share of investment is 70%. His share of profit decreases by ₹ 420 if the overall profit goes do
+2021S2-22|MCQ|x − 2 xy −x = 22 y − 2 xy + y = 34 x > y x −y Two pipes A and B are attached to an empty water tank. Pipe A fills the tank while pipe B drains it. If pipe A is opened at 2 pm and pipe B is opened at 3 pm, then the tank becomes ful
+2021S3-1|MCQ|A shop owner bought a total of 64 shirts from a wholesale market that came in two sizes, small and large. The price of a small shirt was INR 50 less than that of a large shirt. She paid a total of INR 5000 for the large shirts, an
+2021S3-2|MCQ|One day, Rahul started a work at 9 AM and Gautam joined him two hours later. They then worked together and completed the work at 5 PM the same day. If both had started at 9 AM and worked together, the work would have been complete
+2021S3-3|MCQ|In a tournament, a team has played 40 matches so far and won 30% of them. If they win 60% of the remaining matches, their overall win percentage will be 50%. Suppose they win 90% of the remaining matches, then the total number of 
+2021S3-4|TITA|The number of distinct pairs of integers (m,n), satisfying is:
+2021S3-5|MCQ|∣1 + mn ∣<∣m + n ∣< 5 For a real number a, if then a must lie in the range
+2021S3-6|MCQ|The total of male and female populations in a city increased by 25% from 1970 to 1980. During the same period, the male population increased by 40% while the female population increased by 20%. From 1980 to 1990, the female popula
+2021S3-7|MCQ|Consider a sequence of real numbers, such that for all . If then is equal to
+2021S3-8|TITA|The arithmetic mean of scores of 25 students in an examination is 50. Five of these students top the examination with the same score. If the scores of the other students are distinct integers with the lowest being 30, then the max
+2021S3-9|MCQ| = (log a)(log a) 15 32 log a + log a 15 32 4 2 < a < 3 3 < a < 4 4 < a < 5 a > 5 x , x , x , ... 1 2 3 x  = n+1 x  + n n −1 n ≥1 x  = 1 −1 x  100 One part of a hostel’s monthly expenses is fixed, and the other part is proportiona
+2021S3-10|MCQ|The cost of fencing a rectangular plot is ₹ 200 per ft along one side, and ₹ 100 per ft along the three other sides. If the area of the rectangular plot is 60000 sq. ft, then the lowest possible cost of fencing all four sides, in 
+2021S3-11|TITA|A park is shaped like a rhombus and has area 96 sq m. If 40 m of fencing is needed to enclose the park, the cost, in INR, of laying electric wires along its two diagonals, at the rate of ₹125 per m, is
+2021S3-12|TITA|A tea shop offers tea in cups of three different sizes. The product of the prices, in INR, of three different sizes is equal to 800. The prices of the smallest size and the medium size are in the ratio 2 : 5. If the shop owner dec
+2021S3-13|TITA|Mira and Amal walk along a circular track, starting from the same point at the same time. If they walk in the same direction, then in 45 minutes, Amal completes exactly 3 more rounds than Mira. If they walk in opposite directions,
+2021S3-14|MCQ|If a certain weight of an alloy of silver and copper is mixed with 3 kg of pure silver, the resulting alloy will have 90% silver by weight. If the same weight of the initial alloy is mixed with 2 kg of another alloy which has 90% 
+2021S3-15|MCQ|If a triangle ABC, . D and E are points on and , respectively, such that . If F is a point on such that , then , in degrees, is equal to
+2021S3-16|MCQ|Bank A offers 6% interest rate per annum compounded half-yearly. Bank B and Bank C offer simple interest but the annual interest rate offered by Bank C is twice that of Bank B. Raju invests a certain amount in Bank B for a certain
+2021S3-17|MCQ|∠BCA = 500 AB AC AD = DE BC BD = DF ∠FDE If and , then the minimum value of is:
+2021S3-18|TITA|Anil can paint a house in 12 days while Barun can paint it in 16 days. Anil, Barun, and Chandu undertake to paint the house for ₹ 24000 and the three of them together complete the painting in 6 days. If Chandu is paid in proportio
+2021S3-19|TITA|If n is a positive integer such that , then the smallest value of n is
+2021S3-20|TITA|A four-digit number is formed by using only the digits 1, 2 and 3 such that both 2 and 3 appear at least once. The number of all such four-digit numbers is
+2021S3-21|MCQ|Let ABCD be a parallelogram. The lengths of the side AD and the diagonal AC are 10cm and 20cm, respectively. If the angle is equal to then the area of the parallelogram, in sq.cm is
+2021S3-22|MCQ|f(x) = x − 2 7x g(x) = x + 3 f(g(x)) −3x ( )( ) ...( ) > 7 10 7 10 2 7 10 n 999 ∠ADC 300  2 25( + ) 5 15 25(  + 3 ) 15  2 25( + ) 3 15 25(  + ) 5 15 If and then is:
+2022S1-1|TITA|In a village, the ratio of number of males to females is 5 : 4. The ratio of number of literate males to literate females is 2 : 3. The ratio of the number of illiterate males to illiterate females is 4 : 3. If 3600 males in the v
+2022S1-2|MCQ|The average weight of students in a class increases by 600 gm when some new students join the class. If the average weight of the new students is 3 kg more than the average weight of the original students, then the ratio of the nu
+2022S1-3|MCQ|For any natural number n, suppose the sum of the first n terms of an arithmetic progression is . If the term of the progression is divisible by 9, then the smallest possible value of n is
+2022S1-4|MCQ|Let and . Then the maximum value of f(x) becomes 100 when a is equal to
+2022S1-5|MCQ|(n + 2n ) 2 nth 0 ≤a ≤x ≤100 f(x) =∣x −a ∣+ ∣x −100 ∣+ ∣x −a −50 ∣ Trains A and B start traveling at the same time towards each other with constant speeds from stations X and Y, respectively. Train A reaches station Y in 10 minute
+2022S1-6|TITA|A trapezium has side parallel to cm and cm. If the perimeter of this trapezium is 36 cm, then its area, in sq. cm, is
+2022S1-7|MCQ|Ankita buys 4 kg cashews, 14 kg peanuts and 6 kg almonds when the cost of 7 kg cashews is the same as that of 30 kg peanuts or 9 kg almonds. She mixes all the three nuts and marks a price for the mixture in order to make a profit 
+2022S1-8|TITA|Let A be the largest positive integer that divides all the numbers of the form , and B be the largest positive integer that divides all the numbers of the form , where k is any positive integer. Then (A + B) equals
+2022S1-9|MCQ|ABCD AD BC, ∠BAD = 90 , BC = ∘ 3 AD = 8 3 + k 4 + k 5k 4 + k 3(4 ) + k 4k+2 Let a, b, c be non-zero real numbers such that , and . If the set S consists of all integers m such that f(m) < 0, then the set S must necessarily be
+2022S1-10|TITA|The number of ways of distributing 20 identical balloons among 4 children such that each child gets some balloons but no child gets an odd number of balloons, is
+2022S1-11|MCQ|Let a and b be natural numbers. If and , then equals [8 || 7 || 10 || 9]
+2022S1-12|TITA|Amal buys 110 kg of syrup and 120 kg of juice, syrup being 20% less costly than juice, per kg. He sells 10 kg of syrup at 10% profit and 20 kg of juice at 20% profit. Mixing the remaining juice and syrup, Amal sells the mixture at
+2022S1-13|MCQ|b < 2 4ac f(x) = ax + 2 bx + c a + 2 ab + a = 14 b + 2 ab + b = 28 (2a + b) All the vertices of a rectangle lie on a circle of radius R. If the perimeter of the rectangle is P, then the area of the rectangle is
+2022S1-14|MCQ|The average of three integers is 13. When a natural number n is included, the average of these four integers remains an odd integer. The minimum possible value of n is
+2022S1-15|MCQ|A mixture contains lemon juice and sugar syrup in equal proportion. If a new mixture is created by adding this mixture and sugar syrup in the ratio 1 : 3, then the ratio of lemon juice and sugar syrup in the new mixture is
+2022S1-16|MCQ| − 16 P 2 R2  − 8 P 2 2R2  − 2 P 2 2PR  − 8 P 2  2 R2 The largest real value of a for which the equation has an infinite number of solutions for x is
+2022S1-17|MCQ|In a class of 100 students, 73 like coffee, 80 like tea and 52 like lemonade. It may be possible that some students do not like any of these three drinks. Then the difference between the maximum and minimum possible number of stud
+2022S1-18|MCQ|Let ABCD be a parallelogram such that the coordinates of its three vertices A, B, C are (1, 1), (3, 4) and (−2, 8), respectively. Then, the coordinates of the vertex D are
+2022S1-19|TITA|For natural numbers x, y, and z, if xy + yz = 19 and yz + xz = 51, then the minimum possible value of xyz is
+2022S1-20|MCQ|∣x + a ∣+ ∣x −1 ∣= 2 Alex invested his savings in two parts. The simple interest earned on the first part at 15% per annum for 4 years is the same as the simple interest earned on the second part at 12% per annum for 3 years. Then
+2022S1-21|TITA|Pinky is standing in a queue at a ticket counter. Suppose the ratio of the number of persons standing ahead of Pinky to the number of persons standing behind her in the queue is 3 : 5. If the total number of persons in the queue i
+2022S1-22|TITA|For any real number x, let [x] be the largest integer less than or equal to x. If then N is
+2022S2-1|TITA|Mr. Pinto invests one-fifth of his capital at 6%, one-third at 10% and the remaining at 1%, each rate being simple interest per annum. Then, the minimum number of years required for the cumulative interest income from these invest
+2022S2-2|TITA|The average of a non-decreasing sequence of N numbers is 300. If , is replaced by , the new average becomes 400. Then, the number of possible values of , is
+2022S2-3|TITA|The number of integer solutions of the equation is []
+2022S2-4|MCQ|Manu earns ₹4000 per month and wants to save an average of ₹550 per month in a year. In the first nine months, his monthly expense was ₹3500, and he foresees that, tenth month onward, his monthly expense will increase to ₹3700. In
+2022S2-5|MCQ|In triangle ABC, altitudes AD and BE are drawn to the corresponding bases. If and , then equals
+2022S2-6|MCQ|a , a , ..., a  1 2 N a 1 6a 1 a 1 x −10 = ( 2 ) x −3x−10 ( 2 ) 1 ∠BAC = 45∘ ∠ABC = θ  BE AD cos θ 2  2 (sin θ + cos θ) sin θ 2 Let be a quadratic polynomial in  such that for all real numbers . If f(2) = 0 and f( 4) = 6, then f(-
+2022S2-7|MCQ|Let r and c be real numbers. If r and -r are roots of , then c equals
+2022S2-8|MCQ|Two ships meet mid-ocean, and then, one ship goes south and the other ship goes west, both travelling at constant speeds. Two hours later, they are 60 km apart. If the speed of one of the ships is 6 km per hour more than the other
+2022S2-9|TITA|Suppose for all integers x, there are two functions f and g such that and . If , then the value of the sum f(g(5)) + g(f(5)) is
+2022S2-10|TITA|f(x) x f(x) ≥0 x 5x + 3 cx − 2 10x + 9 = 0 − 2 9 2 9 f(x) + f(x −1) −1 = 0 g(x) = x2 f x −x = ( 2 ) 5 In an examination, there were 75 questions. 3 marks were awarded for each correct answer, 1 mark was deducted for each wrong ans
+2022S2-11|TITA|Regular polygons A and B have number of sides in the ratio 1 : 2 and interior angles in the ratio 3 : 4. Then the number of sides of B equals
+2022S2-12|MCQ|In an election, there were four candidates and 80% of the registered voters casted their votes. One of the candidates received 30% of the casted votes while the other three candidates received the remaining casted votes in the pro
+2022S2-13|MCQ|On day one, there are 100 particles in a laboratory experiment. On day n, where , one out of every n articles produces another particle. If the total number of particles in the laboratory experiment increases to 1000 on day m, the
+2022S2-14|MCQ|n ≥2 The number of integers greater than 2000 that can be formed with the digits 0, 1, 2, 3, 4, 5, using each digit at most once, is
+2022S2-15|MCQ|For some natural number n, assume that (15,000)! is divisible by (n!)!. The largest possible value of n is
+2022S2-16|TITA|Working alone, the times taken by Anu, Tanu and Manu to complete any job are in the ratio 5 : 8 : 10. They accept a job which they can finish in 4 days if they all work together for 8 hours per day. However, Anu and Tanu work toge
+2022S2-17|MCQ|There are two containers of the same volume, first container half-filled with sugar syrup and the second container half-filled with milk. Half the content of the first container is transferred to the second container, and then the
+2022S2-18|MCQ|Consider the arithmetic progression 3, 7, 11, ... and let denote the sum of the first n terms of this progression. Then the value of is
+2022S2-19|TITA|The number of distinct integer values of n satisfying , is []
+2022S2-20|MCQ|If a and b are non-negative real numbers such that a+ 2b = 6, then the average of the maximum and minimum possible values of (a+ b) is
+2022S2-21|MCQ|Five students, including Amit, appear for an examination in which possible marks are integers between 0 and 50, both inclusive. The average marks for all the students is 38 and exactly three students got more than 32. If no two st
+2022S2-22|MCQ|A n  A  25 1 n=1 ∑ 25 n  < 3 −log n 4 4 −log n 2 0 The length of each side of an equilateral triangle ABC is 3 cm. Let D be a point on BC such that the area of triangle ADC is half the area of triangle ABD. Then the length of AD, 
+2022S3-1|MCQ|If for some non-zero real numbers x and y, then c cannot take the value
+2022S3-2|MCQ|Suppose k is any integer such that the equation has no real roots and the equation has two distinct real roots for x. Then, the number of possible values of k is
+2022S3-3|TITA|If and , for all non-zero real values of a and b, then the value of is
+2022S3-4|MCQ|Consider six distinct natural numbers such that the average of the two smallest numbers is 14, and the average of the two largest numbers is 28. Then, the maximum possible value of the average of these six numbers is
+2022S3-5|TITA|Suppose the medians BD and CE of a triangle ABC intersect at a point O. If area of triangle ABC is 108 sq. cm., then, the area of the triangle EOD, in sq. cm., is
+2022S3-6|MCQ|c =  + y 16x  x 49y 60 −50 −70 −60 2x + 2 kx + 5 = 0 x + 2 (k −5)x + 1 = 0 ( ) = 5 7 3x−y  2401 875 ( ) = b 4a 6x−y ( ) b 2a y−6x x + y If is a root of the equation and is a root of the equation where a, b, c, m and n are integers
+2022S3-7|MCQ|A group of N people worked on a project. They finished 35% of the project by working 7 hours a day for 10 days. Thereafter, 10 people left the group and the remaining people finished the rest of the project in 14 days by working 1
+2022S3-8|MCQ|A glass contains 500 cc of milk and a cup contains 500 cc of water. From the glass, 150 cc of milk is transferred to the cup and mixed thoroughly. Next, 150 cc of this mixture is transferred from the cup to the glass. Now, the amo
+2022S3-9|MCQ|(3 + 2 ) 2 ax + 2 bx + c = 0 (4 + 2 ) 3 ay + 2 my + n = 0 (  + m b ) n c −2b Nitu has an initial capital of ₹20,000. Out of this, she invests ₹8,000 at 5.5% in bank A, ₹5,000 at 5.6% in bank B and the remaining amount at x% in ban
+2022S3-10|MCQ|Two cars travel from different locations at constant speeds. To meet each other after starting at the same time, they take 1.5 hours if they travel towards each other, but 10.5 hours if they travel in the same direction. If the sp
+2022S3-11|MCQ|The arithmetic mean of all the distinct numbers that can be obtained by rearranging the digits in 1421, including itself, is
+2022S3-12|MCQ|The lengths of all four sides of a quadrilateral are integer valued. If three of its sides are of length 1 cm, 2 cm and 4 cm, then the total number of possible lengths of the fourth side is
+2022S3-13|TITA|The average of all 3-digit terms in the arithmetic progression 38, 55, 72, ..., is
+2022S3-14|TITA|In an examination, the average marks of students in sections A and B are 32 and 60, respectively. The number of students in section A is 10 less than that in section B. If the average marks of all the students across both the sect
+2022S3-15|MCQ|Let r be a real number and . Then, the equation holds for all real values of  where
+2022S3-16|MCQ|f(x) =   {2x −r r ifx ≥r ifx < r f(x) = f(f(x)) x x > r x ≤r x =r x ≥r In a triangle ABC, AB = AC = 8 cm. A circle drawn with BC as diameter passes through A. Another circle drawn with center at A passes through Band C. Then the 
+2022S3-17|TITA|A school has less than 5000 students and if the students are divided equally into teams of either 9 or 10 or 12 or 25 each, exactly 4 are always left out. However, if they are divided into teams of 11 each, no one is left out. The
+2022S3-18|MCQ|The minimum possible value of , for , is [ || 2 ||  || -2]
+2022S3-19|TITA|A donation box can receive only cheques of ₹100, ₹250, and ₹500. On one good day, the donation box was found to contain exactly 100 cheques amounting to a total sum of ₹15250. Then, the maximum possible number of cheques of ₹500 t
+2022S3-20|TITA|Moody takes 30 seconds to finish riding an escalator if he walks on it at his normal speed in the same direction. He takes 20 seconds to finish riding the escalator if he walks at twice his normal speed in the same direction. If M
+2022S3-21|MCQ|16π 16(π −1) 32(π −1) 32π  3 −x x −6x + 10 2 x < 3 − 2 1 2 1 Two ships are approaching a port along straight routes at constant speeds. Initially, the two ships and the port formed an equilateral triangle with sides of length 24 k
+2022S3-22|TITA|Bob can finish a job in 40 days, if he works alone. Alex is twice as fast as Bob and thrice as fast as Cole in the same job. Suppose Alex and Bob work together on the first day, Bob and Cole work together on the second day, Cole a
+2023S1-1|MCQ|Let n be the least positive integer such that 168 is a factor of . If m is the least positive integer such that is a factor of , then m + n equals
+2023S1-2|MCQ|If  and  are positive real numbers such that and , then equals
+2023S1-3|MCQ|If , then is equal to [ ||  ||  || ]
+2023S1-4|MCQ|If  and  are real numbers such that , then the value is [0 || 1 || -1 || 2]
+2023S1-5|TITA|1134n 1134n 168m x y log (x + x 2 12) = 4 3 log x = y 1 x + y  + 5x + 9  = 5x −9 3(2 + ) 2  10x + 9 3  31 4 5 3 7 2 7 x y x + 2 (x −2y −1) = 2 −4y(x + y) x −2y The number of integer solutions of equation is
+2023S1-6|TITA|The equation has -2 as one of the roots. If the other two roots are real, then the minimum possible non-negative integer value of r is
+2023S1-7|TITA|Let  and  be the two distinct roots of the equation , such that ( ) and are the distinct roots of the equation . Then, the value of 8(k - p) is
+2023S1-8|MCQ|A mixture P is formed by removing a certain amount of coffee from a coffee jar and replacing the same amount with cocoa powder. The same amount is again removed from mixture P and replaced with same amount of cocoa powder to form 
+2023S1-9|MCQ|The minor angle between the hours hand and minutes hand of a clock was observed at 8:48 am. The minimum duration, in minutes, after 8.48 am when this angle increases by 50% is
+2023S1-10|MCQ|2∣x∣(x + 2 1) = 5x2 x + 3 (2r + 1)x + 2 (4r −1)x + 2 = 0 α β 2x − 2 6x + k = 0 α + β αβ x + 2 px + p = 0  11 36  11 24 Gita sells two objects A and B at the same price such that she makes a profit of 20% on object A and a loss of 
+2023S1-11|MCQ|Brishti went on an 8-hour trip in a car. Before the trip, the car had travelled a total of  km till then, where  is a whole number and is palindromic, i.e.,  remains unchanged when its digits are reversed. At the end of the trip, 
+2023S1-12|MCQ|In an examination, the average marks of 4 girls and 6 boys is 24. Each of the girls has the same marks while each of the boys has the same marks. If the marks of any girl is at most double the marks of any boy, but not less than t
+2023S1-13|MCQ|x x x The salaries of three friends Sita, Gita and Mita are initially in the ratio 5 : 6 : 7, respectively. In the first year, they get salary hikes of 20%, 25% and 20%, respectively. In the second year, Sita and Mita get salary h
+2023S1-14|TITA|Arvind travels from town A to town B, and Surbhi from town B to town A, both starting at the same time along the same route. After meeting each other, Arvind takes 6 hours to reach town B while Surbhi takes 24 hours to reach town 
+2023S1-15|TITA|Anil invests Rs. 22000 for 6 years in a certain scheme with 4% interest per annum, compounded half-yearly. Sunil invests in the same scheme for 5 years, and then reinvests the entire amount received at the end of 5 years for one y
+2023S1-16|TITA|The amount of job that Amal, Sunil and Kamal can individually do in a day, are in harmonic progression. Kamal takes twice as much time as Amal to do the same amount of job. If Amal and Sunil work for 4 days and 9 days, respectivel
+2023S1-17|MCQ|Let C be the circle and L be the locus of the point of intersection of a pair of tangents to C with the angle between the two tangents equal to . Then, the point at which L touches the line  = 6 is
+2023S1-18|MCQ|x + 2 y + 2 4x −6y −3 = 0 60∘ x A quadrilateral ABCD is inscribed in a circle such that AB : CD = 2 : 1 and BC : AD = 5 : 4. If AC and BD intersect at the point E, then AE : CE equals
+2023S1-19|TITA|In a right-angled triangle ∆ABC, the altitude AB is 5 cm, and the base BC is 12 cm. P and Q are two points on BC such that the areas of and are in arithmetic progression. If the area of ∆ABC is 1.5 times the area of , the length o
+2023S1-20|MCQ|For some positive and distinct real numbers and z, if is the arithmetic mean of and , then the relationship which will always hold true, is
+2023S1-21|MCQ|The number of all natural numbers up to 1000 with non-repeating digits is
+2023S1-22|TITA|△ABP, △ABQ △ABC △ABP x, y  +  y z 1  +  x z 1  +  x y 1 ,  x z y ,  x y z A lab experiment measures the number of organisms at 8 am every day. Starting with 2 organisms on the first day, the number of organisms on any day is equal
+2023S2-1|MCQ|Let a, b, m and n be natural numbers such that and . If , then the largest possible value of is
+2023S2-2|MCQ|Any non-zero real numbers x,y such that and , Will satisfy the condition.
+2023S2-3|MCQ|For any natural numbers m, n, and k, such that k divides both and , k must be a common divisor of
+2023S2-4|MCQ|a > 1 b > 1 a b = m n 144145 n −m y =3  < y x  y −3 x + 3  < y x x y y < 0 −x < y y > 10 −x > y x < 0 −x < y m + 2n 3m + 4n The sum of all possible values of x satisfying the equation , is
+2023S2-5|TITA|The number of positive integers less than 50, having exactly two distinct factors other than 1 and itself, is
+2023S2-6|TITA|For some positive real number x, if , then the value of is []
+2023S2-7|TITA|Let k be the largest integer such that the equation has no real roots. If y is a positive real number, then the least possible value of is
+2023S2-8|MCQ|Pipes A and C are fill pipes while Pipe B is a drain pipe of a tank. Pipe B empties the full tank in one hour less than the time taken by Pipe A to fill the empty tank. When pipes A, B and C are turned on together, the empty tank 
+2023S2-9|MCQ|2 − 4x2 2 + 2x +x+16 2 2 = 2x+30 0 3 2 3 2 5 2 1 log (x) + 3  = log (0.008) x log (25) x  3 16 log (3x ) 3 2 (x −1) + 2 2kx + 11 = 0  + 4y k 9y Anil borrows Rs 2 lakhs at an interest rate of 8% per annum, compounded half-yearly. H
+2023S2-10|MCQ|Ravi is driving at a speed of 40 km/h on a road. Vijay is 54 meters behind Ravi and driving in the same direction as Ravi. Ashok is driving along the same road from the opposite direction at a speed of 50 km/h and is 225 meters aw
+2023S2-11|MCQ|Minu purchases a pair of sunglasses at Rs.1000 and sells to Kanu at 20% profit. Then, Kanu sells it back to Minu at 20% loss. Finally, Minu sells the same pair of sunglasses to Tanu. If the total profit made by Minu from all her t
+2023S2-12|MCQ|The price of a precious stone is directly proportional to the square of its weight. Sita has a precious stone weighing 18 units. If she breaks it into four pieces with each piece having distinct integer weight, then the difference
+2023S2-13|MCQ|In a company, 20% of the employees work in the manufacturing department. If the total salary obtained by all the manufacturing employees is one-sixth of the total salary obtained by all the employees in the company, then the ratio
+2023S2-14|TITA|If a certain amount of money is divided equally among n persons, each one receives Rs 352. However, if two persons receive Rs 506 each and the remaining amount is divided equally among the other persons, each of them receive less 
+2023S2-15|TITA|Jayant bought a certain number of white shirts at the rate of Rs 1000 per piece and a certain number of blue shirts at the rate of Rs 1125 per piece. For each shirt, he then set a fixed market price which was 25% higher than the a
+2023S2-16|TITA|A container has 40 liters of milk. Then, 4 liters are removed from the container and replaced with 4 liters of water. This process of replacing 4 liters of the liquid in the container with an equal volume of water is continued rep
+2023S2-17|MCQ|A triangle is drawn with its vertices on the circle C such that one of its sides is a diameter of C and the other two sides have their lengths in the ratio a : b. If the radius of the circle is r, then the area of the triangle is
+2023S2-18|MCQ|In a rectangle ABCD, AB = 9 cm and BC = 6 cm. P and Q are two points on BC such that the areas of the figures ABP, APQ, and AQCD are in geometric progression. If the area of the figure AQCD is four times the area of triangle ABP, 
+2023S2-19|TITA|The area of the quadrilateral bounded by the Y-axis, the line x = 5, and the lines , is
+2023S2-20|MCQ| 2(a + b ) 2 2 abr2  a + b 2 2 2abr2  a + b 2 2 4abr2  a + b 2 2 abr2 ∣x −y ∣−∣x −5 ∣= 2 Let both the series ... and ... be in arithmetic progression such that the common differences of both the series are prime numbers. If and , 
+2023S2-21|MCQ|If , then the difference between the maximum and minimum possible value of
+2023S2-22|TITA|Let and be two sequences such that and for all natural numbers n. Then, the largest three digit integer that is common to both these sequences, is
+2023S3-1|MCQ|If x is a positive real number such that , then the value of is
+2023S3-2|MCQ|Let n and m be two positive integers such that there are exactly 41 integers greater than and less than , which can be expressed as powers of 2. Then, the smallest possible value of n + m is
+2023S3-3|MCQ|For some real numbers a and b, the system of equations and has infinitely many solutions for x and y. Then, the maximum possible value of ab is
+2023S3-4|MCQ|x + 8  = (x 1 ) 8 47 x + 9  (x 1 ) 9 40 5 30 5 36 5 34 5 8m 8n x + y = 4 (a + 5)x + (b − 2 15)y = 8b For a real number x, if , and are in an arithmetic progression, then the common difference is
+2023S3-5|TITA|Let n be any natural number such that . Then, the least integer value of m that satisfies for each such n, is
+2023S3-6|TITA|The sum of the first two natural numbers, each having 15 factors (including 1 and the number itself), is
+2023S3-7|TITA|A quadratic equation has two real roots. If the difference between the reciprocals of the roots is , and the sum of the reciprocals of the squares of the roots is , then the largest possible value of is
+2023S3-8|MCQ|,  2 1 log 4 3 log (2 −9) 3 x  log 4 5 log  2 +  5 ( x 2 17) log   4 (2 3) log 7 4 log   4 ( 2 23) log   4 (2 7) 5 < n−1 3n+1 3 < n+1 2n+m x + 2 bx + c = 0 3 1 9 5 (b + c) A merchant purchases a cloth at a rate of Rs.100 per meter
+2023S3-9|MCQ|Rahul, Rakshita and Gurmeet, working together, would have taken more than 7 days to finish a job. On the other hand, Rahul and Gurmeet, working together would have taken less than 15 days to finish the job. However, they all worke
+2023S3-10|MCQ|The population of a town in 2020 was 100000. The population decreased by y% from the year 2020 to 2021, and increased by x% from the year 2021 to 2022, where x and y are two natural numbers. If population in 2022 was greater than 
+2023S3-11|MCQ|Anil mixes cocoa with sugar in the ratio 3 : 2 to prepare mixture A, and coffee with sugar in the ratio 7 : 3 to prepare mixture B. He combines mixtures A and B in the ratio 2 : 3 to make a new mixture C. If he mixes C with an equ
+2023S3-12|MCQ|There are three persons A, B and C in a room. If a person D joins the room, the average weight of the persons in the room reduces by x kg. Instead of D, if person E joins the room, the average weight of the persons in the room inc
+2023S3-13|MCQ|A boat takes 2 hours to travel downstream a river from port A to port B, and 3 hours to return to port A. Another boat takes a total of 6 hours to travel from port B to port A and return to port B. If the speeds of the boats and t
+2023S3-14|TITA|The number of coins collected per week by two coin-collectors A and B are in the ratio 3 : 4. If the total number of coins collected by A in 5 weeks is a multiple of 7, and the total number of coins collected by B in 3 weeks is a 
+2023S3-15|TITA|12(  − 5 2) 3(3 + ) 5 3(  − 5 1) 3(3 − ) 5 A fruit seller has a stock of mangoes, bananas and apples with at least one fruit of each type. At the beginning of a day, the number of mangoes make up 40% of his stock. That day, he sel
+2023S3-16|TITA|Gautam and Suhani, working together, can finish a job in 20 days. If Gautam does only 60% of his usual work on a day, Suhani must do 150% of her usual work on that day to exactly make up for it. Then, the number of days required b
+2023S3-17|MCQ|Let be an isosceles triangle such that AB and AC are of equal length. AD is the altitude from A on BC and BE is the altitude from B on AC. If AD and BE intersect at O such that , then equals
+2023S3-18|MCQ|A rectangle with the largest possible area is drawn inside a semicircle of radius 2 cm. Then, the ratio of the lengths of the largest to the smallest side of this rectangle is
+2023S3-19|TITA|In a regular polygon, any interior angle exceeds the exterior angle by 120 degrees. Then, the number of diagonals of this polygon is
+2023S3-20|MCQ|△ABC ∠AOB = 105∘  BE AD sin 15∘ cos 15∘ 2 cos 15∘ 2 sin 15∘  : 5 1  : 2 1 The value of is
+2023S3-21|MCQ|Let and be two sequences for natural numbers . Then, the sum of all terms common to both the sequences is
+2023S3-22|TITA|Suppose f(x, y) is a real-valued function such that f(3x + 2y, 2x - 5y) = 19x, for all real numbers x and y. The value of x for which f(x, 2x) = 27, is
+2024S1-1|MCQ|Consider two sets and . Let f be a function from A to B such that for every element in B, there is at least one element a in A such that . Then, the total number of such functions f is
+2024S1-2|MCQ|Let and  be real numbers satisfying The a equals [ ||  ||  || ]
+2024S1-3|TITA|lf the equations and have a common negative root, then the value of is
+2024S1-4|MCQ|Suppose are in arithmetic progression such that and , Then, equals
+2024S1-5|TITA|A = 2, 3, 5, 7, 11, 13 { } B = 1, 8, 27 { } f(a) = b x, y, z 4(x + 2 y + 2 z ) = 2 a, 4(x −y −z) = 3 + a 3 1 3 1 4 1 x + 2 mx + 9 = 0, x + 2 nx + 17 = 0 x + 2 (m + n)x + 35 = 0 (2m + 3n) x , x , x , ..., x  1 2 3 100 x  = 5 −4 2x 
+2024S1-6|MCQ|When is divided by 7, the remainder is [3 || 4 || 1 || 6]
+2024S1-7|MCQ|The sum of all real values of k for which , is [ ||  ||  || ]
+2024S1-8|TITA|For any natural number  let be the largest integer not exceeding . Then the value of is
+2024S1-9|MCQ|10100  × (8 1) k  = (32768 1 ) 3 1 × 8 1  (32768 1 ) k 1 3 2 3 4 − 3 2 − 3 4 n a n n a  + 1 a  + 2 ..... + a  50 In September, the incomes of Kamal, Amal and Vimal are in the ratio 8 ∶ 6 ∶ 5. They rent a house together, and Kamal 
+2024S1-10|TITA|The sum of all four-digit numbers that can be formed with the distinct non-zero digits a, b, c, and d, with each digit appearing exactly once in every number, is 153310 + n, where n is a single digit natural number. Then, the valu
+2024S1-11|TITA|ABCD is a rectangle with sides AB = 56 cm and BC = 45 cm, and E is the midpoint of side CD. Then, the length, in cm, of radius of incircle of is
+2024S1-12|MCQ|In the XY-plane, the area, in sq. units, of the region defined by the inequalities and is
+2024S1-13|TITA|If x is a positive real number such that , then the greatest integer not exceeding x, is
+2024S1-14|MCQ|△ADE y ≥x + 4 −4 ≤x + 2 y + 2 4(x −y) ≤0 2π 4π π 3π 4 log x + 10 4 log x + 100 8 log x = 1000 13 The selling price of a product is fixed to ensure 40% profit. If the product had cost 40% less and had been sold for 5 rupees less, t
+2024S1-15|MCQ|A glass is filled with milk. Two-thirds of its content is poured out and replaced with water. If this process of pouring out two- thirds the content and replacing with water is repeated three more times, then the final ratio of mi
+2024S1-16|TITA|A fruit seller has a total of 187 fruits consisting of apples, mangoes and oranges. The number of apples and mangoes are in the ratio 5 : 2. After she sells 75 apples, 26 mangoes and half of the oranges, the ratio of number of uns
+2024S1-17|MCQ|Two places A and B are 45 kms apart and connected by a straight road. Anil goes from A to B while Sunil goes from B to A. Starting at the same time, they cross each other in exactly 1 hour 30 minutes. If Anil reaches B exactly 1 h
+2024S1-18|TITA|There are four numbers such that average of first two numbers is 1 more than the first number, average of first three numbers is 2 more than average of first two numbers, and average of first four numbers is 3 more than average of
+2024S1-19|MCQ|An amount of Rs 10000 is deposited in bank A for a certain number of years at a simple interest of 5% per annum. On maturity, the total amount received is deposited in bank B for another 5 years at a simple interest of 6% per annu
+2024S1-20|MCQ|A shop wants to sell a certain quantity (in kg) of grains. It sells half the quantity and an additional 3 kg of these grains to the first customer. Then, it sells half of the remaining quantity and an additional 3 kg of these grai
+2024S1-21|MCQ|If is the positive square root of , where a and b are integers, and n is a natural number, then the maximum possible value of is
+2024S1-22|MCQ|(a + b ) n (29 −12 ) 5 (a + b + n) The surface area of a closed rectangular box, which is inscribed in a sphere, is 846 sq cm, and the sum of the lengths of all its edges is 144 cm. The volume, in cubic cm, of the sphere is
+2024S2-1|TITA|Bina incurs 19% loss when she sells a product at Rs. 4860 to Shyam, who in turn sells this product to Hari. If Bina would have sold this product to Shyam at the purchase price of Hari, she would have obtained 17% profit. Then, the
+2024S2-2|TITA|The coordinates of the three vertices of a triangle are: (1, 2), (7, 2), and (1, 10). Then the radius of the incircle of the triangle is
+2024S2-3|TITA|A fruit seller has a stock of mangoes, bananas and apples with at least one fruit of each type. At the beginning of a day, the number of mangoes make up 40% of his stock. That day, he sells half of the mangoes, 96 bananas and 40% 
+2024S2-4|TITA|If a, b and c are positive real numbers such that and , then the greatest possible integer value of a is
+2024S2-5|MCQ|A function f maps the set of natural numbers to whole numbers, such that f(xy) = f(x)f(y) + f(x) + f(y) for all x, y and f(p) = 1 for every prime number p. Then, the value of f(160000) is
+2024S2-6|MCQ|a > 10 ≥b ≥c + log c 2 log (a + b) 8  = log c 3 log (a −b) 27 3 2 The roots of the equation , satisfy . The value of , is
+2024S2-7|MCQ|When Rajesh's age was same as the present age of Garima, the ratio of their ages was 3 : 2. When Garima's age becomes the same as the present age of Rajesh, the ratio of the ages of Rajesh and Garima will become
+2024S2-8|MCQ|Three circles of equal radii touch (but not cross) each other externally. Two other circles, X and Y, are drawn such that both touch (but not cross) each of the three previous circles. If the radius of X is more than that of Y, th
+2024S2-9|MCQ|α, β 3x + 2 λx −1 = 0 + α2 1  = β2 1 15 (α + 3 β ) 3 2 7 + 4  : 3 1 4 + 2  : 3 1 4 +  : 3 1 2 +  : 3 1 ABCD is a trapezium in which AB is parallel to CD. The sides AD and BC when extended, intersect at point E. If AB = 2 cm, CD = 
+2024S2-10|MCQ|A company has 40 employees whose names are listed in a certain order. In the year 2022, the average bonus of the first 30 employees was Rs. 40000, of the last 30 employees was Rs. 60000, and of the first 10 and last 10 employees t
+2024S2-11|TITA|Amal and Vimal together can complete a task in 150 days, while Vimal and Sunil together can complete the same task in 100 days. Amal starts working on the task and works for 75 days, then Vimal takes over and works for 135 days. F
+2024S2-12|MCQ|△AEB All the values of x satisfying the inequality are [or || or || or || or]
+2024S2-13|MCQ|Anil invests Rs 22000 for 6 years in a scheme with 4% interest per annum, compounded half-yearly. Separately, Sunil invests a certain amount in the same scheme for 5 years, and then reinvests the entire amount he receives at the e
+2024S2-14|MCQ|A bus starts at 9 am and follows a fixed route every day. One day, it traveled at a constant speed of 60 km per hour and reached its destination 3.5 hours later than its scheduled arrival time. Next day, it traveled two-thirds of 
+2024S2-15|MCQ| ≤ x + 5 1  2x −3 1 x < −5  < 2 3 x ≤8 −5 < x < 2 3 x > 2 3 x < −5 x > 2 3 −5 < x < 2 3  < 2 3 x ≤8 If and  are natural numbers such that , and , then equals
+2024S2-16|MCQ|When is divided by 11, the remainder is [5 || 10 || 1 || 6]
+2024S2-17|TITA|If x and y are real numbers such that , then the value of is
+2024S2-18|TITA|If , then x equals []
+2024S2-19|TITA|P, Q, R and S are four towns. One can travel between P and Q along 3 direct paths, between Q and S along 4 direct paths, and between P and R along 4 direct paths. There is no direct path between P and S, while there are few direct
+2024S2-20|MCQ|m n n > 1 m = n 2 × 25 340 m −n 3333 4x + 2 4y − 2 4xy −6y + 3 = 0 (4x + 5y) (x + 6 ) − 2 2 1 (x −6 ) = 2 2 1 2 2 If x and y satisfy the equations and , then equals
+2024S2-21|MCQ|A vessel contained a certain amount of a solution of acid and water. When 2 litres of water was added to it, the new solution had 50% acid concentration. When 15 litres of acid was further added to this new solution, the final sol
+2024S2-22|MCQ|The sum of the infinite series is equal to [ ||  ||  || ]
+2024S3-1|MCQ|In a group of 250 students, the percentage of girls was at least 44% and at most 60%.The rest of the students were boys. Each student opted for either swimming or running or both. If 50% of the boys and 80% of the girls opted for 
+2024S3-2|MCQ|If , where a and b are natural numbers, then equals [7 || 8 || 9 || 10]
+2024S3-3|TITA|The average of three distinct real numbers is 28. If the smallest number is increased by 7 and the largest number is reduced by 10, the order of the numbers remains unchanged, and the new arithmetic mean becomes 2 more than the mi
+2024S3-4|MCQ|If is divided by 13, the remainder is [5 || 8 || 9 || 4]
+2024S3-5|MCQ|(a + b ) = 3 2 52 + 30 3 a + b 1068 Sam can complete a job in 20 days when working alone. Mohit is twice as fast as Sam and thrice as fast as Ayna in the same job. They undertake a job with an arrangement where Sam and Mohit work 
+2024S3-6|MCQ|A circular plot of land is divided into two regions by a chord of length meters such that the chord subtends an angle of 120° at the center. Then, the area, in square meters, of the smaller region is
+2024S3-7|MCQ| 20 1  10 3 5 1  20 3 10 3 20 +  ( 3 4π 3) 25 +  ( 3 4π 3) 20 −  ( 3 4π 3) 25 −  ( 3 4π 3) Consider the sequence and for . Then, the value of the sum , is
+2024S3-8|TITA|The number of distinct real values of x, satisfying the equation , is
+2024S3-9|TITA|Aman invests Rs 4000 in a bank at a certain rate of interest, compounded annually. If the ratio of the value of the investment after 3 years to the value of the investment after 5 years is 25 : 36, then the minimum number of years
+2024S3-10|MCQ|The sum of all distinct real values of x that satisfy the equation , is
+2024S3-11|MCQ|t  = 1 1, t  = 2 −1 t  = n  t  (n −1 n −3) n−2 n ≥3 + t 2 1 + t 4 1 + t 6 1 ....... + + t  2022 1  t  2024 1 max x, 2 − { } min x, 2 =∣ { } x + 2 ∣−∣x −2 ∣ 10 + x  = 10x 4  2 81 2 log 2 10 4 log 2 10 log 2 10 3 log 2 10 A train tr
+2024S3-12|TITA|If and , then the value of the product abcdef is []
+2024S3-13|MCQ|Gopi marks a price on a product in order to make 20% profit. Ravi gets 10% discount on this marked price, and thus saves Rs 15. Then, the profit, in rupees, made by Gopi by selling the product to Ravi, is
+2024S3-14|TITA|A certain amount of water was poured into a 300 litre container and the remaining portion of the container was filled with milk. Then an amount of this solution was taken out from the container which was twice the volume of water 
+2024S3-15|MCQ|3 = a 4, 4 = b 5, 5 = c 6, 6 = d 7, 7 = e 8 8 = f 9 A regular octagon ABCDEFGH has sides of length 6 cm each. Then the area, in sq. cm, of the square ACEG is
+2024S3-16|TITA|The number of distinct integer solutions (x, y) of the equation , is
+2024S3-17|MCQ|For any non-zero real number x, let . Then, the sum of all possible values of x for which , is
+2024S3-18|MCQ|For some constant real numbers p, k and a, consider the following system of linear equations in x and y: px - 4y = 2 3x + ky= a A necessary condition for the system to have no solution for (x, y ), is
+2024S3-19|MCQ|72(2 + ) 2 36(1 + ) 2 72(1 + ) 2 36(2 + ) 2 ∣x + y ∣+ ∣x −y ∣= 2 f(x) + 2f  = (x 1) 3x f(x) = 3 ap + 6 = 0 2a + k =0 ap −6 = 0 kp + 12 =0 Rajesh and Vimal own 20 hectares and 30 hectares of agricultural land, respectively, which
+2024S3-20|TITA|The midpoints of sides AB, BC, and AC in ΔABC are M, N, and P, respectively. The medians drawn from A, B, and C intersect the line segments MP, MN and NP at X, Y, and Z, respectively. If the area of ΔABC is 1440 sq cm, then the ar
+2024S3-21|TITA|The number of all positive integers up to 500 with non-repeating digits is
+2024S3-22|MCQ|After two successive increments, Gopal's salary became 187.5% of his initial salary. If the percentage of salary increase in the second increment was twice of that in the first increment, then the percentage of salary increase in 
+2025S1-1|MCQ| [ ||  ||  || ]
+2025S1-2|MCQ|Shruti travels a distance of 224 km in four parts for a total travel time of 3 hours. Her speeds in these four parts follow an arithmetic progression, and the corresponding time taken to cover these four parts follow another arith
+2025S1-3|TITA|In a 3-digit number N, the digits are non-zero and distinct such that none of the digits is a perfect square, and only one of the digits is a prime number. Then, the number of factors of the minimum possible value of N is
+2025S1-4|MCQ| [ ||  ||  || ]
+2025S1-5|TITA|Stocks A, B and C are priced at rupees 120, 90 and 150 per share, respectively. A trader holds a portfolio consisting of 10 shares of stock A, and 20 shares of stocks B and C put together. If the total value of her portfolio is ru
+2025S1-6|MCQ| [ ||  ||  || ]
+2025S1-7|MCQ| [ ||  ||  || ]
+2025S1-8|TITA| []
+2025S1-9|MCQ|At a certain simple rate of interest, a given sum amounts to Rs 13920 in 3 years, and to Rs 18960 in 6 years and 6 months. If the same given sum had been invested for 2 years at the same rate as before but with interest compounded
+2025S1-10|MCQ|A container holds 200 litres of a solution of acid and water, having 30% acid by volume. Atul replaces 20% of this solution with water, then replaces 10% of the resulting solution with acid, and finally replaces 15% of the solutio
+2025S1-11|TITA|In a class, there were more than 10 boys and a certain number of girls. After 40% of the girls and 60% of the boys left the class, the remaining number of girls was 8 more than the remaining number of boys. Then, the minimum possi
+2025S1-12|MCQ|A cafeteria offers 5 types of sandwiches. Moreover, for each type of sandwich, a customer can choose one of 4 breads and opt for either small or large sized sandwich. Optionally, the customer may also add up to 2 out of 6 availabl
+2025S1-13|MCQ| [41 || 39 || 43 || 37]
+2025S1-14|MCQ|Arun, Varun and Tarun, if working alone, can complete a task in 24, 21, and 15 days, respectively. They charge Rs 2160, Rs 2400, and Rs 2160 per day, respectively, even if they are employed for a partial day. On any given day, any
+2025S1-15|TITA|Kamala divided her investment of Rs 100000 between stocks, bonds, and gold. Her investment in bonds was 25% of her investment in gold. With annual returns of 10%, 6%, 8% on stocks, bonds, and gold, respectively, she gained a total
+2025S1-16|MCQ| [ ||  ||  || ]
+2025S1-17|MCQ| [ ||  ||  || ]
+2025S1-18|MCQ| [ ||  ||  || ]
+2025S1-19|MCQ|The ratio of the number of students in the morning shift and afternoon shift of a school was 13 : 9. After 21 students moved from the morning shift to the afternoon shift, this ratio became 19 : 14. Next, some new students joined 
+2025S1-20|TITA|If the length of a side of a rhombus is 36 cm and the area of the rhombus is 396 sq. cm, then the absolute value of the difference between the lengths, in cm, of the diagonals of the rhombus is
+2025S1-21|TITA| []
+2025S1-22|TITA|A shopkeeper offers a discount of 22% on the marked price of each chair, and gives 13 chairs to a customer for the discounted price of 12 chairs to earn a profit of 26% on the transaction. If the cost price of each chair is Rs 100
+2025S2-1|MCQ|If then the product of all possible values of x is [30 || 20 || 5 || 15]
+2025S2-2|TITA|The average number of copies of a book sold per day by a shopkeeper is 60 in the initial seven days and 63 in the initial eight days, after the book launch. On the ninth day, she sells 11 copies less than the eighth day, and the a
+2025S2-3|MCQ|The set of all real values of x for which , is [ ||  ||  || ]
+2025S2-4|MCQ|An item with a cost price of Rs. 1650 is sold at a certain discount on a fixed marked price to earn a profit of 20% on the cost price. If the discount was doubled, the profit would have been Rs. 110. The rate of discount, in perce
+2025S2-5|TITA|If m and n are integers such that , then the maximum possible value of is
+2025S2-6|TITA|9 − x +2x−3 2 4(3 ) + x +2x−2 2 27 = 0 (x −∣ 2 x + 9 ∣+x) > 0 (−∞, −3) ∪(3, ∞) (−∞, −9) ∪(3, ∞) (−9, −3) ∪(3, ∞) (−∞, −9) ∪(9, ∞) (m + 2n)(2m + n) = 27 2m −3n The sum of digits of the number is
+2025S2-7|MCQ|The equations and have one common root. The sum of the other roots of this equations is
+2025S2-8|MCQ|If , where x,y and z are positive real numbers, then the minimum possible value of is
+2025S2-9|TITA|Rita and Sneha can row a boat at 5 km/h and 6 km/h in still water, respectively. In a river flowing with a constant velocity, Sneha takes 48 minutes more to row 14 km upstream than to row the same distance downstream. If Rita star
+2025S2-10|TITA|Suppose a,b,c are three distinct natural numbers, such that . Then, the smallest possible value of is
+2025S2-11|MCQ|(625) × 65 (128)36 3x − 2 5x + p = 0 2x − 2 2x + q = 0  − 3 8 p + q 2 3  − 3 2 p + q 2 3  + 3 8 p + q 3 1  − 3 2 2p + q 3 2 log x + log   + 3 log ( z) = 64 2 8 y 512 y 4 (x + y + z) 3ac = 8(a + b) 3a + 2b + c Let and . Then the do
+2025S2-12|MCQ|A loan of Rs 1000 is fully repaid by two installments of Rs 530 and Rs 594, paid at the end of first and second year, respectively. If the interest is compounded annually, then the rate of interest, in percentage, is
+2025S2-13|TITA|Two tangents drawn from a point P and a circle with center O at point Q and R. Point A and B lie on PQ and PR, repectively, such that AB is also a tangent to the same circle. If , then , in degrees equals
+2025S2-14|MCQ|The number of divisors of , which are of the form , where r is a non-negative integer, is
+2025S2-15|MCQ|f(x) =  (2x −1) x g(x) =  (x −1) x h(x) = f(g(x)) + g(f(x)) −1, , and1 2 1 , 1, and  2 1 2 3 − , , and1 2 1 2 1 , and1 2 1 ∠AOB = 500 ∠APB (2 × 6 3 × 5 5 × 3 7 ) 2 (3r + 1) Let ABCDEF be a regular hexagon and P and Q be the midpoi
+2025S2-16|TITA|If a,b,c and d are integers such that their sum is 46, then the minimum possible value of is
+2025S2-17|MCQ|The ratio of expenditures of Lakshmi and Meenakshi is 2 : 3, and the ratio of income of Lakshmi to expenditure of Meenakshi is 6 : 7. If excess of income over expenditure is saved by Lakshmi and Meenakshi, and the ratio of their s
+2025S2-18|MCQ|Let be the term of a decreasing infinite geometric progression. If and , then the sum of this geometric progression is
+2025S2-19|MCQ|(a −b) + 2 (a −c) + 2 (a −d)2 a n nth a  + 1 a  + 2 a  = 3 52 a a  + 1 2 a a + 2 3 a a  = 3 1 624 A mixture of coffee and cocoa, 16% of which is coffee, costs Rs 240 per kg. Another mixture of coffee and cocoa, of which 36% is cof
+2025S2-20|MCQ|In , points D and E are on the sides BC and AC, respectively. BE and AD intersect at point T such that AD:AT=4:3, and BE:BT=5:4. Point F lies on AC such that DF is parallel to BE. Then, BD:CD is
+2025S2-21|TITA|Ankita is twice as efficient as Bipin, while Bipin is twice as efficient as Chandan. All three of them start together on a job, and Bipin leaves the job after 20 days. If the job got completed in 60 days, the number of days needed
+2025S2-22|MCQ|A certain amount of money was divided among Pinu, Meena, Rinu and Seema. Pinu received 20% of the total amount and Meena received 40% of the remaining amount. If Seema received 20% less than Pinu, the ratio of the amounts received
+2025S3-1|MCQ|The monthly sales of a product from January to April were 120, 135, 150 and 165 units, respectively. The cost price of the product was Rs. 240 per unit, and a fixed marked price was used for the product in all the four months. Dis
+2025S3-2|MCQ|Teams A, B, and C consist of five, eight, and ten members, respectively, such that every member within a team is equally productive. Working separately, teams A, B, and C can complete a certain job in 40 hours, 50 hours, and 4 hou
+2025S3-3|TITA|In a school with 1500 students, each student chooses any one of the streams out of science, arts, and commerce, by paying a fee of Rs 1100, Rs 1000, and Rs 800, respectively. The total fee paid by all the students is Rs 15,50,000.
+2025S3-4|TITA|In an arithmetic progression, if the sum of fourth, seventh and tenth terms is 99, and the sum of the first fourteen terms is 497, then the sum of first five terms is
+2025S3-5|TITA|Ankita walks from A to C through B, and runs back through the same route at a speed that is 40% more than her walking speed. She takes exactly 3 hours 30 minutes to walk from B to C as well as to run from B to A. The total time, i
+2025S3-6|MCQ|For a 4-digit number (greater than 1000), sum of the digits in the thousands, hundreds, and tens places is 15. Sum of the digits in the hundreds, tens, and units places is 16. Also, the digit in the tens place is 6 more than the d
+2025S3-7|MCQ|Rahul starts on his journey at 5 pm at a constant speed so that he reaches his destination at 11 pm the same day. However, on his way, he stops for 20 minutes, and after that, increases his speed by 3 km per hour to reach on time.
+2025S3-8|MCQ|The rate of water flow through three pipes A, B and C are in the ratio 4 : 9 : 36. An empty tank can be filled up completely by pipe A in 15 hours. If all the three pipes are used simultaneously to fill up this empty tank, the tim
+2025S3-9|MCQ|If then the sum of all real roots of the equation , is [-6 || 6 || 3 || -3]
+2025S3-10|MCQ|For real values of x, the range of the function is [ ||  ||  || ]
+2025S3-11|MCQ|The sum of all the digits of the number , is [212 || 221 || 324 || 255]
+2025S3-12|TITA|A triangle ABC is formed with AB = AC = 50 cm and BC = 80 cm. Then, the sum of the lengths, in cm, of all three altitudes of the triangle ABC is
+2025S3-13|MCQ|f(x) = (x + 2 3x)(x + 2 3x + 2)  = f(x) + 1 9701 f(x) =  2x + 4x −6 2 2x −3 −∞,  ∪ ( 8 1] [1, ∞) −∞,  ∪ ( 4 1] [1, ∞) −∞,  ∪ ( 8 1] [ , ∞) 2 1 −∞,  ∪ ( 4 1] [ , ∞) 2 1 (10 + 50 10 − 25 123) If and , then the value of is
+2025S3-14|MCQ|In a class of 150 students, 75 students chose physics, 111 students chose mathematics and 40 students chose chemistry. All students chose at least one of the three subjects and at least one student chose all three subjects. The nu
+2025S3-15|MCQ|The sum of all possible real values of x for which , is [ ||  ||  || ]
+2025S3-16|MCQ|x +  = ( 2 x2 1 ) 25 x > 0 x +  ( 7 x7 1 ) 44853 3 44856 3 44859 3 44850 3 log (x −9) = x−3 2 log (x + 1) + x−3 2 −3  33 3  2 3 +  33 The average salary of 5 managers and 25 engineers in a company is 60000 rupees. If each of the m
+2025S3-17|MCQ|ABCD is a trapezium in which AB is parallel to DC, AD is perpendicular to AB, and AB = 3DC. If a circle inscribed in the trapezium touching all the sides has a radius of 3 cm , then the area, in sq. cm, of the trapezium is
+2025S3-18|TITA|If , where x , y and z are natural numbers, then equals []
+2025S3-19|MCQ|In , cm and is a point on side such that cm. If is extended to a point such that , then the length, in cm, of is
+2025S3-20|TITA|48 30 3 36 2 54 12 × 12x 4 × 24x+12 5 = 2y 8 × 4z 20 × 12x 2433x−6 x + y + z △ABC AB = AC = 12 D BC AD = 8 AD E ∠ACB = ∠AEB AE Vessels A and B contain 60 litres of alcohol and 60 litres of water, respectively. A certain volume is 
+2025S3-21|TITA|The ratio of the number of coins in boxes A and B was 17:7. After 108 coins were shifted from box A to box B, this ratio became 37:20. The number of coins that needs to be shifted further from A to B, to make this ratio 1:1, is
+2025S3-22|TITA|Let p, q and r be three natural numbers such that their sum is 900, and r is a perfect square whose value lies between 150 and 500. If p is not less than 0.3q and not more than 0.7q, then the sum of the maximum and minimum possibl

@@ -1,0 +1,926 @@
+
+## SET CAT-2017-Nov-26-Slot-1_DILR_S17 (4q): Healthy Bites is a fastfood joint serving three items, burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of Ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare upto to 3 portions of fries at a time, and tak
+2017S1-1|MCQ|Assume that only one client's order can be processed at any given point of time. So, Anish or Bani cannot start preparing a new order while a previous order is being prep
+2017S1-2|MCQ|Assume that only one client's order can be processed at any given point of time. So, Anish or Bani cannot start preparing a new order while a previous order is being prep
+2017S1-3|MCQ|Suppose the employees are allowed to process multiple orders at a time, but the preference would be to finish orders of clients who placed their orders earlier. At what t
+2017S1-4|MCQ|Suppose the employees are allowed to process multiple orders at a time, but the preference would be to finish orders of clients who placed their orders earlier. Also assu
+
+## SET CAT-2017-Nov-26-Slot-1_DILR_S18 (4q): A study to look at the early learning of rural kids was carried out in a number of villages spanning three states, chosen from the North East (NE), the West (W) and the South (S). 50 four-year old kids each were sampled from each of the 150 villages from NE, 250 villages from W and 200 villages from S. It was found that of the 30000 surveyed kids 55% studied in primary schools run by government (G), 37% in private sc
+2017S1-5|MCQ|What percentage of kids from S were studying in P? [37% || 6% || 79% || 56%]
+2017S1-6|MCQ|Among the kids in W whose mothers had completed primary education, how many were not in school?
+2017S1-7|MCQ|In a follow up survey of the same kids two years later, it was found that all the kids were now in school. Of the kids who were not in school earlier, in one region, 25% 
+2017S1-8|MCQ|In a follow up survey of the same kids two years later, it was found that all the kids were now in school. Of the kids who were not in school earlier, in on.e region, 25%
+
+## SET CAT-2017-Nov-26-Slot-1_DILR_S19 (4q): Applicants for the doctoral programmes of Ambi Institute of Engineering (AIE) and Bambi Institute of Engineering (BIE) have to appear for a Common Entrance Test (CET). The test has three sections: Physics (P), Chemistry (C), and Maths (M). Among those appearing for CET, those at or above the 80th percentile in at least two sections, and at or above the 90th percentile overall, are selected for Advanced Entrance Test 
+2017S1-9|MCQ|What best can be concluded about the number of candidates sitting for the separate test for BIE who were at or above the 90th percentile overall in CET?
+2017S1-10|TITA|If the number of candidates who are at or above the 90th percentile overall and also at or above the 80th percentile in all three sections in CET is actually a multiple o
+2017S1-11|TITA|If the number of candidates who are at or above the 90th percentile overall and also at or above the 80th percentile in all three sections in CET is actually a multiple o
+2017S1-12|MCQ|If the number of candidates who are at or above the 90th percentile overall and also are at or above the 80th percentile in P in CET, is more than 100, how many candidate
+
+## SET CAT-2017-Nov-26-Slot-1_DILR_S20 (4q): Simple Happiness index (SHI) of a country is computed on the basis of three, parameters: social support (S),freedom to life choices (F) and corruption perception (C). Each of these three parameters is measured on a scale of 0 to 8 (integers only). A country is then categorised based on the total score obtained by summing the scores of all the three parameters, as shown in the following table: Following diagram depict
+2017S1-13|TITA|What is Amda's score in F? []
+2017S1-14|TITA|What is Zooma's score in S? []
+2017S1-15|MCQ|Benga and Delma, two countries categorized as happy, are tied with the same total score. What is the maximum score they can have?
+2017S1-16|MCQ|If Benga scores 16 and Delma scores 15, then what is the maximum number of countries with a score of 13?
+
+## SET CAT-2017-Nov-26-Slot-1_DILR_S21 (4q): There are 21 employees working in a division, out of whom 10 are special-skilled employees (SE) and the remaining are regular-skilled employees (RE). During the next five months, the division has to complete five projects every month. Out of the 25 projects, 5 projects are "challenging", while the remaining ones are "standard". Each of the challenging projects has to be completed in different months. Every month, fiv
+2017S1-17|MCQ|The number of times in which the composition of team T2 and the number of times in which composition of team T4 remained unchanged in two successive months are:
+2017S1-18|MCQ|The number of SE in T1 and T5 for the projects in the third month are, respectively:
+2017S1-19|MCQ|Which of the following CANNOT be the total credit points earned by any employee from the projects?
+2017S1-20|MCQ|One of the employees named Aneek scored 185 points. Which of the following CANNOT be true?
+
+## SET CAT-2017-Nov-26-Slot-1_DILR_S22 (4q): In a square layout of site 5m ~ 5m 25 equal-sized square platforms of different heights are built. The heights (in metre) of individual platforms are as shown below: Individuals (all of same height) are seated on these platforms. We say an individual A can reach individual B, if all the three following conditions are met; (i) A and B are In the same row or column (ii) A is at a lower height than B (iii) If there is/a
+2017S1-21|MCQ|How many individuals in this layout can be reached by just one individual?
+2017S1-22|MCQ|Which of the following is true for any individual at a platform of height 1 m in this layout?
+2017S1-23|MCQ|We can find two individuals who cannot be reached by anyone in
+2017S1-24|MCQ|Which of the following statements is true about this layout?
+
+## SET CAT-2017-Nov-26-Slot-1_DILR_S23 (4q): A new airlines company is planning to start operations in a country. The company has identified ten different cities which they plan to connect through their network to start with. The flight duration between any pair of cities will be less than one hour. To start operations, the company has to decide on a daily schedule. The underlying principle that they are working on is the following: Any person staying in any of
+2017S1-25|MCQ|If the underlying principle is to be satisfied in such a way that the journey between any two cities can be performed using only direct (non-stop) flights, then the minim
+2017S1-26|MCQ|Suppose three of the ten cities are to be developed as hubs. A hub is a city which is connected with every other city by direct flights each way, both in the morning as w
+2017S1-27|TITA|Suppose the 10 cities are divided into 4 distinct groups G1, G2, G3, G4 having 3, 3, 2 and 2 cities respectively and that G1 consists of cities named A, B and C. Further,
+2017S1-28|TITA|Suppose the 10 cities are divided into 4 distinct groups Gl, G2, G3, G4 having 3, 3, 2 and 2 cities respectively and that Gl consists of cities named A, B and C. Further,
+
+## SET CAT-2017-Nov-26-Slot-1_DILR_S24 (4q): Four cars need to travel from Akala (A) to Bakala (B). Two routes are available, one via Mamur (M) and the other via Nanur (N). The roads from A to M, and from N to B, are both short and narrow. In each case, one car takes 6 minutes to cover the distance, and each additional car increases the travel time per car by 3 minutes because of congestion. (For example, if only two cars drive from A to M, each car takes 9 min
+2017S1-29|TITA|How many cars would be asked to take the route A-N-B, that is Akala-Nanur-Bakala route, by the police department?
+2017S1-30|MCQ|If all the cars follow the police order, what is the difference in travel time (in minutes) between a car which takes the route A-N- B and a car that takes the route A-M-
+2017S1-31|TITA|A new one-way road is built from M to N. Each car now has three possible routes to travel from A to B: A-M-B, A-N-B and A-M- N-B. On the road from M to N, one car takes 7
+2017S1-32|MCQ|A new one-way road is built from M to N. Each car now has three possible routes to travel from A to B: A-M-B, A-N-B and A-M- N-B. On the road from M to N, one car takes 7
+
+## SET CAT-2017-Nov-26-Slot-2_DILR_S15 (4q): Funky Pizzeria was required to supply pizzas to three different parties. The total number of pizzas it had to deliver was 800, 70% of which were to be delivered to Party 3 and the rest equally divided between Party 1 and Party 2. Pizzas could be of Thin Crust (T) or Deep Dish (D) variety and come in either Normal Cheese (NC) or Extra Cheese (EC) versions. Hence, there are four types of pizzas: T-NC, T-EC, D-NC and D-
+2017S2-1|MCQ|How many Thin Crust pizzas were to be delivered to Party 3? [398 || 162 || 96 || 364]
+2017S2-2|MCQ|How many Normal Cheese pizzas were required to be delivered to Party 1?
+2017S2-3|MCQ|For Party 2, if 50% of the Normal Cheese pizzas were of Thin Crust variety, what was the difference between the numbers of T- EC and D-EC pizzas to be delivered to Party 
+2017S2-4|MCQ|Suppose that a T-NC pizza cost as much as a D-NC pizza, but 3/5th of the price of a D-EC pizza.A D-EC pizza costs Rs. 50 more than a T-EC pizza, and the latter costs Rs. 
+
+## SET CAT-2017-Nov-26-Slot-2_DILR_S16 (4q): There were seven elective courses - E1 to E7 - running in a specific term in a college. Each of the 300 students enrolled had chosen just one elective from among these seven. However, before the start of the term, E7 was withdrawn as the instructor concerned had left the college. The students who had opted for E7 were allowed to join any of the remaining electives. Also, the students who had chosen other electives we
+2017S2-5|MCQ|How many elective courses among E1 to E6 had a decrease in their enrollments after the change process?
+2017S2-6|MCQ|After the change process, which of the following is the correct sequence of number of students in the six electives E 1 to E6?
+2017S2-7|MCQ|After the change process, which course among E1 to E6 had the largest change in its enrollment as a percentage of its original enrollment?
+2017S2-8|MCQ|Later, the college imposed a condition that if after the change of electives, the enrollment in any elective (other than E7) dropped to less than 20 students, all the stu
+
+## SET CAT-2017-Nov-26-Slot-2_DILR_S17 (4q): An old woman had the following assets: (a) Rs. 70 lakh in bank deposits (b) 1 house worth Rs. 50 lakh (c) 3 flats, each worth Rs. 30 lakh (d) Certain number of gold coins, each worth Rs. 1 lakh She wanted to distribute her assets among her three children; Neeta, Seeta and Geeta. The house, any of the flats or any of the coins were not to be split. That is, the house went entirely to one child; a flat went to one chil
+2017S2-9|MCQ|Among the three, Neeta received the least amount in bank deposits, while Geeta received the highest. The value of the assets was distributed equally among the children, a
+2017S2-10|TITA|Among the three, Neeta received the least amount in bank deposits, while Geeta received the highest. The value of the assets was distributed equally among the children, a
+2017S2-11|MCQ|The value of the assets distributed among Neeta, Seeta and Geeta was in the ratio of 1:2:3, while the gold coins were distributed among them in the ratio of 2:3:4. One ch
+2017S2-12|TITA|The value of the assets distributed among Neeta, Seeta and Geeta was in the ratio of 1:2:3, while the gold coins were distributed among them in the ratio of 2:3:4. One ch
+
+## SET CAT-2017-Nov-26-Slot-2_DILR_S18 (4q): At a management school, the oldest M dorms, numbered 1 to 10, need to be repaired urgently. This following diagram represents the estimated repair costs (in Rs. Crores for, the 10 dorms. For any dorm, the estimated repair cost (in Rs. Crores ) is an integer. Repairs with estimated cost Rs. 1 or 2 Crores are considered light repairs, repairs with estimated cost Rs. 3 or 4 are considered moderate repairs and repairs wi
+2017S2-13|MCQ|Which of the following is NOT necessarily true? [Dorm 1 needs a moderate repair || Dorm 5 repair will cost no more than Rs. 4 Cro]
+2017S2-14|TITA|What is the total cost of repairing the odd-numbered dorms (in Rs. Crores)?
+2017S2-15|TITA|Suppose further that: 1. 4 of the 10 dorms needing repair are women's dorms and need a total of Rs. 20 Crores for repair. 2. Only one of Dorms 1 to 5 is a women's dorm. W
+2017S2-16|MCQ|Suppose further that: 1. 4 of the 10 dorms needing repair are women's dorms and need a total of Rs. 20 Crores for repair. 2. Only one of Dorms 1 to 5 is a women's dorm. W
+
+## SET CAT-2017-Nov-26-Slot-2_DILR_S19 (4q): A tea taster was assigned to rate teas from six different locations — Munnar, Wayanad, Ooty, Darjeeling, Assam and Himachal: These teas were placed in six cups, numbered 1 to 6, not necessarily in the same order. The tea taster was asked to rate these teas on the strength of their flavour on a scale of 1 to 10. He gave a unique integer rating to each tea. Some other information is given below: a: Cup 6 contained tea 
+2017S2-17|TITA|What was the second highest rating given? []
+2017S2-18|TITA|What was the number of the cup that contained tea from Ooty?
+2017S2-19|MCQ|If the tea from Munnar did not get the minimum rating, what was the rating of the tea from Wayanad?
+2017S2-20|MCQ|If cups containing teas from Wayanad and Ooty had consecutive numbers, which of the following statements may be true?
+
+## SET CAT-2017-Nov-26-Slot-2_DILR_S20 (2q): In an 8 X 8 chess board a queen placed any where can attack another piece if the piece is present in the same row, or in the same column or in any diagonal position in any possible 4 directions, provided there is no other piece in between in the path from the queen to that piece. The columns are labelled a to h (left to right) and the rows are numbered 1 to 8 (bottom to top). The position of a piece is given by the c
+2017S2-21|MCQ|queen is at c5, and the other pieces at positions c2, g1, g3, g5 and a3, how many are under attack by the queen? There are no other pieces on the board.
+2017S2-22|MCQ|other pieces are only at positions a1, a3, b4, d7, h7 and h8, then which of the following positions of the queen results in the maximum number of pieces being under attac
+
+## NOSET 2017S2-23
+2017S2-23|MCQ|cth 5th cth 5th In an 8 X 8 chess board a queen placed any where can attack another piece if the piece is present in the same row, or in the same column or in any diagona
+
+## NOSET 2017S2-24
+2017S2-24|MCQ|In an 8 X 8 chess board a queen placed any where can attack another piece if the piece is present in the same row, or in the same column or in any diagonal position in an
+
+## NOSET 2017S2-25
+2017S2-25|MCQ|cth 5th cth 5th Eight friends: Ajit, Byomkesh, Gargi, Jayanta, Kikira, Manik, Prodosh and Tapesh are going to Delhi from Kolkata by a flight operated by Cheap Air. In the
+
+## SET CAT-2017-Nov-26-Slot-2_DILR_S24 (3q): Eight friends: Ajit, Byomkesh, Gargi, Jayanta, Kikira, Manik, Prodosh and Tapesh are going to Delhi from Kolkata by a flight operated by Cheap Air. In the flight, sitting is arranged in 30 rows, numbered 1 to 30, each consisting of 6 seats, marked by letters A to F from left to right, respectively. Seats A to C are to the left of the aisle (the passage running from the front of the aircraft to the back), and seats D 
+2017S2-26|MCQ|How much extra did Jayanta pay for his choice of seat? [Rs. 300 || Rs. 400 || Rs. 500 || Rs. 1000]
+2017S2-27|MCQ|How much extra did Gargi pay for her choice of seat? [0 || Rs. 300 || Rs. 400 || Rs. 1000]
+2017S2-28|MCQ|Who among the following did not pay any extra amount for his his/her choice of seat?
+
+## SET CAT-2017-Nov-26-Slot-2_DILR_S25 (4q): A high security research lab requires the researchers to set a pass key sequence based on the scan of the five fingers of their left hands. When an employee first joins the lab, her fingers are scanned in an order of her choice, and then when she wants to re-enter the facility, she has to scan the five fingers in the same sequence. The lab authorities are considering some relaxations of the scan order requirements, s
+2017S2-29|TITA|decided to allow a variation in the sequence of scans of the five fingers so that at most two scans (out of five) are out of place. For example, if the original sequence 
+2017S2-30|MCQ|decided to allow variations of the original sequence so that input of the scanned sequence of five fingers is allowed to vary from the original sequence by one place for 
+2017S2-31|TITA|now decided to require six scans in the pass key sequence, where exactly one finger is scanned twice, and the other fingers are scanned exactly once, which can be done in
+2017S2-32|MCQ|now decided to require six scans in the pass key sequence, where exactly one finger is scanned twice, and the other fingers are scanned exactly once, which can be done in
+
+## SET CAT-2018-Nov-25-Slot-1_DILR_S15 (4q): Adriana, Bandita, Chitra, and Daisy are four female students, and Amit, Barun, Chetan, and Deb are four male students. Each of them studies in one of three institutes - X, Y, and Z. Each student majors in one subject among Marketing, Operations, and Finance, and minors in a different one among these three subjects. The following facts are known about the eight students: 1. Three students are from X, three are from Y,
+2018S1-1|MCQ|Who are the students from the institute Z? [Chitra and Daisy || Adriana and Bandita || Bandita and Chitra || Adriana and Dai]
+2018S1-2|MCQ|Which subject does Deb minor in? [Operations || Finance || Marketing || Cannot be determined uniquely from the giv]
+2018S1-3|MCQ|Which subject does Amit major in? [Marketing || Operations || Cannot be determined uniquely from the given informat]
+2018S1-4|MCQ|If Chitra majors in Finance, which subject does Bandita major in?
+
+## SET CAT-2018-Nov-25-Slot-1_DILR_S16 (4q): An ATM dispenses exactly Rs. 5000 per withdrawal using 100, 200 and 500 rupee notes. The ATM requires every customer to give her preference for one of the three denominations of notes. It then dispenses notes such that the number of notes of the customer’s preferred denomination exceeds the total number of notes of other denominations dispensed to her.
+2018S1-5|TITA|In how many different ways can the ATM serve a customer who gives 500 rupee notes as her preference?
+2018S1-6|TITA|If the ATM could serve only 10 customers with a stock of fifty 500 rupee notes and a sufficient number of notes of other denominations, what is the maximum number of cust
+2018S1-7|MCQ|What is the maximum number of customers that the ATM can serve with a stock of fifty 500 rupee notes and a sufficient number of notes of other denominations, if all the c
+2018S1-8|MCQ|What is the number of 500 rupee notes required to serve 50 customers with 500 rupee notes as their preferences and another 50 customers with 100 rupee notes as their pref
+
+## SET CAT-2018-Nov-25-Slot-1_DILR_S17 (4q): You are given an n×n square matrix to be filled with numerals so that no two adjacent cells have the same numeral. Two cells are called adjacent if they touch each other horizontally, vertically or diagonally. So a cell in one of the four corners has three cells adjacent to it, and a cell in the first or last row or column which is not in the corner has five cells adjacent to it. Any other cell has eight cells adjace
+2018S1-9|TITA|What is the minimum number of different numerals needed to fill a 3×3 square matrix?
+2018S1-10|TITA|What is the minimum number of different numerals needed to fill a 5×5 square matrix?
+2018S1-11|MCQ|Suppose you are allowed to make one mistake, that is, one pair of adjacent cells can have the same numeral. What is the minimum number of different numerals required to f
+2018S1-12|MCQ|Suppose that all the cells adjacent to any particular cell must have different numerals. What is the minimum number of different numerals needed to fill a 5×5 square matr
+
+## SET CAT-2018-Nov-25-Slot-1_DILR_S18 (4q): Fuel contamination levels at each of 20 petrol pumps P1, P2, …, P20 were recorded as either high, medium, or low. 1. Contamination levels at three pumps among P1 - P5 were recorded as high. 2. P6 was the only pump among P1 - P10 where the contamination level was recorded as low. 3. P7 and P8 were the only two consecutively numbered pumps where the same levels of contamination were recorded. 4. High contamination leve
+2018S1-13|MCQ|Which of the following MUST be true? [The contamination level at P20 was recorded as medium. || The contamination leve]
+2018S1-14|MCQ|What best can be said about the number of pumps at which the contamination levels were recorded as medium?
+2018S1-15|MCQ|If the contamination level at P11 was recorded as low, then which of the following MUST be true?
+2018S1-16|MCQ|If contamination level at P15 was recorded as medium, then which of the following MUST be FALSE?
+
+## SET CAT-2018-Nov-25-Slot-1_DILR_S19 (4q): The multi-layered pie-chart below shows the sales of LED television sets for a big retail electronics outlet during 2016 and 2017. The outer layer shows the monthly sales during this period, with each label showing the month followed by sales figure of that month. For some months, the sales figures are not given in the chart. The middle-layer shows quarterwise aggregate sales figures (in some cases, aggregate quarter
+2018S1-17|MCQ|What is the percentage increase in sales in December 2017 as compared to the sales in December 2016?
+2018S1-18|MCQ|In which quarter of 2017 was the percentage increase in sales from the same quarter of 2016 the highest?
+2018S1-19|MCQ|During which quarter was the percentage decrease in sales from the previous quarter’s sales the highest?
+2018S1-20|MCQ|During which month was the percentage increase in sales from the previous month’s sales the highest?
+
+## SET CAT-2018-Nov-25-Slot-1_DILR_S20 (4q): Twenty four people are part of three committees which are to look at research, teaching, and administration respectively. No two committees have any member in common. No two committees are of the same size. Each committee has three types of people: bureaucrats, educationalists, and politicians, with at least one from each of the three types in each committee. The following facts are also known about the committees: 1
+2018S1-21|MCQ|Based on the given information, which of the following statements MUST be FALSE?
+2018S1-22|TITA|What is the number of bureaucrats in the administration committee?
+2018S1-23|TITA|What is the number of educationalists in the research committee?
+2018S1-24|MCQ|Which of the following CANNOT be determined uniquely based on the given information?
+
+## SET CAT-2018-Nov-25-Slot-1_DILR_S21 (4q): 1600 satellites were sent up by a country for several purposes. The purposes are classified as broadcasting (B), communication (C), surveillance (S), and others (O). A satellite can serve multiple purposes; however a satellite serving either B, or C, or S does not serve O. The following facts are known about the satellites: 1. The numbers of satellites serving B, C, and S (though may be not exclusively) are in the ra
+2018S1-25|MCQ|What best can be said about the number of satellites serving C?
+2018S1-26|MCQ|What is the minimum possible number of satellites serving B exclusively?
+2018S1-27|MCQ|If at least 100 of the 1600 satellites were serving O, what can be said about the number of satellites serving S?
+2018S1-28|MCQ|If the number of satellites serving at least two among B, C, and S is 1200, which of the following MUST be FALSE?
+
+## SET CAT-2018-Nov-25-Slot-1_DILR_S22 (4q): A company administers a written test comprising of three sections of 20 marks each - Data Interpretation (DI), Written English (WE) and General Awareness (GA), for recruitment. A composite score for a candidate (out of 80) is calculated by doubling her marks in DI and adding it to the sum of her marks in the other two sections. Candidates who score less than 70% marks in two or more sections are disqualified. From am
+2018S1-29|MCQ|Which of the following statements MUST be true? 1. Jatin's composite score was more than that of Danish. 2. Indu scored less than Chetna in DI. 3. Jatin scored more than 
+2018S1-30|MCQ|Which of the following statements MUST be FALSE? [Bala scored same as Jatin in DI || Harini’s composite score was less than that o]
+2018S1-31|TITA|If all the candidates except Ajay and Danish had different marks in DI, and Bala's composite score was less than Chetna's composite score, then what is the maximum marks 
+2018S1-32|TITA|If all the candidates scored different marks in WE then what is the maximum marks that Harini could have scored in WE?
+
+## SET CAT-2018-Nov-25-Slot-2_DILR_S15 (4q): The base exchange rate of a currency X with respect to a currency Y is the number of units of currency Y which is equivalent in value to one unit of currency X. Currency exchange outlets buy currency at buying exchange rates that are lower than base exchange rates, and sell currency at selling exchange rates that are higher than base exchange rates. A currency exchange outlet uses the local currency L to buy and sell
+2018S2-1|TITA|How many units of currency A did the outlet buy on that day?
+2018S2-2|MCQ|How many units of currency C did the outlet sell on that day?
+2018S2-3|TITA|What was the base exchange rate of currency B with respect to currency L on that day ?
+2018S2-4|MCQ|What was the buying exchange rate of currency C with respect to currency L on that day?
+
+## SET CAT-2018-Nov-25-Slot-2_DILR_S16 (4q): Each visitor to an amusement park needs to buy a ticket. Tickets can be Platinum, Gold, or Economy. Visitors are classified as Old, Middle-aged, or Young. The following facts are known about visitors and ticket sales on a particular day: 1. 140 tickets were sold. 2. The number of Middle-aged visitors was twice the number of Old visitors, while the number of Young visitors was twice the number of Middle-aged visitors.
+2018S2-5|MCQ|If the number of Old visitors buying Platinum tickets was equal to the number of Middle-aged visitors buying Platinum tickets, then which among the following could be the
+2018S2-6|TITA|If the number of Old visitors buying Platinum tickets was equal to the number of Middle-aged visitors buying Economy tickets, then the number of Old visitors buying Gold 
+2018S2-7|TITA|If the number of Old visitors buying Gold tickets was strictly greater than the number of Young visitors buying Gold tickets, then the number of Middle-aged visitors buyi
+2018S2-8|MCQ|Which of the following statements MUST be FALSE? [The numbers of Gold and Platinum tickets bought by Young visitors were equal || ]
+
+## NOSET 2018S2-9
+2018S2-9|MCQ|An agency entrusted to accredit colleges looks at four parameters: faculty quality (F), reputation (R), placement quality (P), and infrastructure (I). The four parameters
+
+## NOSET 2018S2-10
+2018S2-10|TITA|Question 9 - continued What is the weight of the faculty quality parameter? 1. 0.2 2. 0.3 3. 0.4 4. 0.1 Question Type : MCQ An agency entrusted to accredit colleges looks
+
+## SET CAT-2018-Nov-25-Slot-2_DILR_S19 (2q): An agency entrusted to accredit colleges looks at four parameters: faculty quality (F), reputation (R), placement quality (P), and infrastructure (I). The four parameters are used to arrive at an overall score, which the agency uses to give an accreditation to the colleges. In each parameter, there are five possible letter grades given, each carrying certain points: A (50 points), B (40 points), C (30 points), D (20 
+2018S2-11|TITA|1. High Q is better than Best Ed; 2. Best Ed is better than Cosmopolitan; and 3. Education Aid is better than A-one. What is the highest overall score among the eight col
+2018S2-12|MCQ| [High Q is better than Best Ed; || Best Ed is better than Cosmopolitan; and || Ed]
+
+## NOSET 2018S2-13
+2018S2-13|TITA|Question 12 - continued How many colleges have overall scores between 31 and 40, both inclusive? 1. 0 2. 2 3. 1 4. 3 Question Type : MCQ Fun Sports (FS) provides training
+
+## SET CAT-2018-Nov-25-Slot-2_DILR_S21 (3q): Fun Sports (FS) provides training in three sports - Gilli-danda (G), Kho-Kho (K), and Ludo (L). Currently it has an enrollment of 39 students each of whom is enrolled in at least one of the three sports. The following details are known: 1. The number of students enrolled only in L is double the number of students enrolled in all the three sports. 2. There are a total of 17 students enrolled in G. 3. The number of stu
+2018S2-14|MCQ|If the numbers of students enrolled in K and L are in the ratio 19:22, then what is the number of students enrolled in L?
+2018S2-15|TITA|Due to academic pressure, students who were enrolled in all three sports were asked to withdraw from one of the three sports. After the withdrawal, the number of students
+2018S2-16|MCQ|Due to academic pressure, students who were enrolled in all three sports were asked to withdraw from one of the three sports. After the withdrawal, the number of students
+
+## SET CAT-2018-Nov-25-Slot-2_DILR_S22 (4q): According to a coding scheme the sentence: "Peacock is designated as the national bird of India" is coded as 5688999 35 1135556678 56 458 13666689 1334 79 13366 This coding scheme has the following rules: a: The scheme is case-insensitive (does not distinguish between upper case and lower case letters). b: Each letter has a unique code which is a single digit from among 1,2,3, …, 9. c: The digit 9 codes two letters, 
+2018S2-17|MCQ|What best can be concluded about the code for the letter L? [1 || 8 || 1 or 8 || 6]
+2018S2-18|MCQ|What best can be concluded about the code for the letter B? [3 or 4 || 1 or 3 or 4 || 1 || 3]
+2018S2-19|MCQ|For how many digits can the complete list of letters associated with that digit be identified?
+2018S2-20|MCQ|Which set of letters CANNOT be coded with the same digit? [S,E,Z || I,B,M || S,U,V || X,Y,Z]
+
+## NOSET 2018S2-21
+2018S2-21|MCQ|Each of the 23 boxes in the picture below represents a product manufactured by one of the following three companies: Alfa, Bravo and Charlie. The area of a box is proport
+
+## NOSET 2018S2-22
+2018S2-22|MCQ|Question 21 - continued 1. Alfa and Bravo had the same number of products in the Blockbuster category. 2. Charlie had more products than Bravo but fewer products than Alf
+
+## NOSET 2018S2-23
+2018S2-23|MCQ|Question 22 - continued 1. Alfa and Bravo had the same number of products in the Blockbuster category. 2. Charlie had more products than Bravo but fewer products than Alf
+
+## NOSET 2018S2-24
+2018S2-24|MCQ|Question 23 - continued 1. Alfa and Bravo had the same number of products in the Blockbuster category. 2. Charlie had more products than Bravo but fewer products than Alf
+
+## NOSET 2018S2-25
+2018S2-25|MCQ|Question 24 - continued 1. Alfa and Bravo had the same number of products in the Blockbuster category. 2. Charlie had more products than Bravo but fewer products than Alf
+
+## SET CAT-2018-Nov-25-Slot-2_DILR_S28 (3q): Seven candidates, Akil, Balaram, Chitra, Divya, Erina, Fatima, and Ganeshan, were invited to interview for a position. Candidates were required to reach the venue before 8 am. Immediately upon arrival, they were sent to one of three interview rooms: 101, 102, and 103. The following venue log shows the arrival times for these candidates. Some of the names have not been recorded in the log and have been marked as ‘?’. 
+2018S2-26|MCQ|Who else was in Room 102 when Ganeshan entered? [Akil || Divya || Chitra || No one]
+2018S2-27|MCQ|When did Erina reach the venue? [7:45 am || 7:25 am || 7:15 am || 7:10 am]
+2018S2-28|MCQ|If Ganeshan entered the venue before Divya, when did Balaram enter the venue?
+
+## SET CAT-2018-Nov-25-Slot-2_DILR_S29 (4q): There are only four brands of entry level smartphones called Azra, Bysi, Cxqi, and Dipq in a country. Details about their market share, unit selling price, and profitability (defined as the profit as a percentage of the revenue) for the year 2016 are given in the table below: In 2017, sales volume of entry level smartphones grew by 40% as compared to that in 2016. Cxqi offered a 40% discount on its unit selling price
+2018S2-29|MCQ|brand that had the highest revenue in 2016 is: [Cxqi || Bysi || Azra || Dipq]
+2018S2-30|MCQ|brand that had the highest profit in 2016 is: [Bysi || Dipq || Cxqi || Azra]
+2018S2-31|MCQ|brand that had the highest profit in 2017 is: [Bysi || Azra || Cxqi || Dipq]
+2018S2-32|MCQ|complete list of brands whose profits went up in 2017 from 2016 is:
+
+## SET CAT-2019-Nov-24-Slot-1_DILR_S15 (4q): A supermarket has to place 12 items (coded A to L) in shelves numbered 1 to 16. Five of these items are types of biscuits, three are types of candies and the rest are types of savouries. Only one item can be kept in a shelf. Items are to be placed such that all items of same type are clustered together with no empty shelf between items of the same type and at least one empty shelf between two different types of items
+2019S1-1|MCQ|In how many different ways can the items be arranged on the shelves?
+2019S1-2|MCQ|Which of the following items is not a type of biscuit? [L || A || B || G]
+2019S1-3|MCQ|Which of the following can represent the numbers of the empty shelves in a possible arrangement?
+2019S1-4|MCQ|Which of the following statements is necessarily true? [All biscuits are kept before candies. || There are two empty shelves between the]
+
+## SET CAT-2019-Nov-24-Slot-1_DILR_S16 (4q): Six players - Tanzi, Umeza, Wangdu, Xyla, Yonita and Zeneca competed in an archery tournament. The tournament had three compulsory rounds, Rounds 1 to 3. In each round every player shot an arrow at a target. Hitting the centre of the target (called bull’s eye) fetched the highest score of 5. The only other possible scores that a player could achieve were 4, 3, 2 and 1. Every bull’s eye score in the first three rounds
+2019S1-5|MCQ|What was the highest total score? [25 || 21 || 24 || 23]
+2019S1-6|MCQ|What was Zeneca's total score? [21 || 22 || 23 || 24]
+2019S1-7|MCQ|Which of the following statements is true? [Xyla’s score was 23. || Zeneca’s score was 23. || Zeneca was the highest scorer.]
+2019S1-8|MCQ|What was Tanzi's score in Round 3? [4 || 5 || 3 || 1]
+
+## SET CAT-2019-Nov-24-Slot-1_DILR_S17 (4q): The following table represents addition of two six-digit numbers given in the first and the second rows, while the sum is given in the third row. In the representation, each of the digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 has been coded with one letter among A, B, C, D, E, F, G, H, J, K, with distinct letters representing distinct digits. Which
+2019S1-9|TITA|digit does the letter A represent? []
+2019S1-10|TITA|digit does the letter B represent? []
+2019S1-11|TITA|among the digits 3, 4, 6 and 7 cannot be represented by the letter D?
+2019S1-12|TITA|among the digits 4, 6, 7 and 8 cannot be represented by the letter G?
+
+## SET CAT-2019-Nov-24-Slot-1_DILR_S18 (4q): Five vendors are being considered for a service. The evaluation committee evaluated each vendor on six aspects - Cost, Customer Service,Features, Quality, Reach, and Reliability. Each of these evaluations are on a scale of 0 (worst) to 100 (perfect). The evaluation scores on these aspects are shown in the radar chart. For example, Vendor 1 obtains a score of 52 on Reliability, Vendor 2 obtains a score of 45 on Featur
+2019S1-13|MCQ|On which aspect is the median score of the five vendors the least?
+2019S1-14|MCQ|A vendor's final score is the average of their scores on all six aspects. Which vendor has the highest final score?
+2019S1-15|MCQ|List of all the vendors who are among the top two scorers on the maximum number of aspects is:
+2019S1-16|MCQ|List of all the vendors who are among the top three vendors on all six aspects is:
+
+## NOSET 2019S1-17
+2019S1-17|TITA|The Ministry of Home Affairs is analysing crimes committed by foreigners in different states and union territories (UT) of India. All cases refer to the ones registered a
+
+## NOSET 2019S1-18
+2019S1-18|MCQ|Question 17 - continued What is the rank of Kerala in the ‘IPC crimes’ category? Question Type : SA The Ministry of Home Affairs is analysing crimes committed by foreigne
+
+## NOSET 2019S1-19
+2019S1-19|MCQ|Question 18 - continued In the two states where the highest total number of cases are registered, the ratio of the total number of cases in IPC crimes to the total number
+
+## NOSET 2019S1-20
+2019S1-20|TITA|Question 19 - continued Which of the following is DEFINITELY true about the ranks of states/UT in the ‘other crimes’ category? i) Tamil Nadu: 2 ii) Puducherry: 3 1. both 
+
+## NOSET 2019S1-21
+2019S1-21|MCQ|Question 20 - continued What is the sum of the ranks of Delhi in the three categories of crimes? Question Type : SA The figure below shows the street map for a certain re
+
+## SET CAT-2019-Nov-24-Slot-1_DILR_S24 (3q): The figure below shows the street map for a certain region with the street intersections marked from a through l. A person standing at an intersection can see along straight lines to other intersections that are in her line of sight and all other people standing at these intersections. For example, a person standing at intersection g can see all people standing at intersections b, c, e, f, h, and k. In particular, th
+2019S1-22|MCQ|Who can V see? [Z only || U, W and Z only || U and Z only || U only]
+2019S1-23|MCQ|What is the minimum number of street segments that X must cross to reach Y?
+2019S1-24|MCQ|Should a new person stand at intersection d, who among the six would she see?
+
+## SET CAT-2019-Nov-24-Slot-1_DILR_S25 (4q): Princess, Queen, Rani and Samragni were the four finalists in a dance competition. Ashman, Badal, Gagan and Dyu were the four music composers who individually assigned items to the dancers. Each dancer had to individually perform in two dance items assigned by the different composers. The first items performed by the four dancers were all assigned by different music composers. No dancer performed her second item befo
+2019S1-25|MCQ|Which of the following is true? [The second performance was composed by Dyu. || The third performance was compose]
+2019S1-26|MCQ|Which of the following is FALSE? [Samragni did not perform in any item composed by Ashman. || Princess did not per]
+2019S1-27|MCQ|The sixth performance was composed by: [Badal || Dyu || Ashman || Gagan]
+2019S1-28|MCQ|Which pair of performances were composed by the same composer?
+
+## SET CAT-2019-Nov-24-Slot-1_DILR_S26 (4q): A new game show on TV has 100 boxes numbered 1, 2, . . . , 100 in a row, each containing a mystery prize. The prizes are items of different types, a, b, c, . . . , in decreasing order of value. The most expensive item is of type a, a diamond ring, and there is exactly one of these. You are told that the number of items at least doubles as you move to the next type. For example, there would be at least twice as many i
+2019S1-29|TITA|What is the minimum possible number of different types of prizes?
+2019S1-30|TITA|What is the maximum possible number of different types of prizes?
+2019S1-31|MCQ|Which of the following is not possible? [There are exactly 75 items of type e. || There are exactly 30 items of type b. |]
+2019S1-32|MCQ|You ask for the type of item in box 45. Instead of being given a direct answer, you are told that there are 31 items of the same type as box 45 in boxes 1 to 44 and 43 it
+
+## SET CAT-2019-Nov-24-Slot-2_DILR_S17 (4q): Ten players, as listed in the table below, participated in a rifle shooting competition comprising of 10 rounds. Each round had 6 participants. Players numbered 1 through 6 participated in Round 1, players 2 through 7 in Round 2,..., players 5 through 10 in Round 5, players 6 through 10 and 1 in Round 6, players 7 through 10, 1 and 2 in Round 7 and so on. The top three performances in each round were awarded 7, 3 and
+2019S2-1|MCQ|What were the scores of Chen, David, and Eric respectively after Round 3?
+2019S2-2|MCQ|Which three players were in the last three positions after Round 4?
+2019S2-3|MCQ|Which player scored points in maximum number of rounds? [Joshin || Chen || Amita || Ikea]
+2019S2-4|MCQ|Which players scored points in the last round? [Amita, Eric, Joshin || Amita, Chen, David || Amita, Bala, Chen || Amita, Chen, E]
+
+## SET CAT-2019-Nov-24-Slot-2_DILR_S18 (4q): To compare the rainfall data, India Meteorological Department (IMD) calculated the Long Period Average (LPA) of rainfall during period June-August for each of the 16 states. The figure given below shows the actual rainfall (measured in mm) during June-August, 2019 and the percentage deviations from LPA of respective states in 2018. Each state along with its actual rainfall is presented in the figure.
+2019S2-5|MCQ|If a ‘Heavy Monsoon State’ is defined as a state with actual rainfall from June-August, 2019 of 900 mm or more, then approximately what percentage of ‘Heavy Monsoon State
+2019S2-6|MCQ|If a ‘Low Monsoon State’ is defined as a state with actual rainfall from June-August, 2019 of 750 mm or less, then what is the median ‘deviation from LPA’ (as defined in 
+2019S2-7|MCQ|What is the average rainfall of all states that have actual rainfall of 600 mm or less in 2019 and have a negative deviation from LPA?
+2019S2-8|MCQ|The LPA of a state for a year is defined as the average rainfall in the preceding 10 years considering the period of June- August. For example, LPA in 2018 is the average
+
+## SET CAT-2019-Nov-24-Slot-2_DILR_S19 (4q): The first year students in a business school are split into six sections. In 2019 the Business Statistics course was taught in these six sections by Annie, Beti, Chetan, Dave, Esha, and Fakir. All six sections had a common midterm (MT) and a common endterm (ET) worth 100 marks each. ET contained more questions than MT. Questions for MT and ET were prepared collectively by the six faculty members. Considering MT and E
+2019S2-9|MCQ|The second question in ET was prepared by: [Chetan || Beti || Esha || Dave]
+2019S2-10|MCQ|How many 5‐mark questions were there in MT and ET combined? [13 || 12 || 10 || Cannot be determined]
+2019S2-11|MCQ|Who prepared 15-mark questions for MT and ET? [Only Beti, Dave, Esha and Fakir || Only Dave and Fakir || Only Esha and Fakir ||]
+2019S2-12|MCQ|Which of the following questions did Beti prepare in ET? [Seventh question || Fourth question || Ninth question || Tenth question]
+
+## SET CAT-2019-Nov-24-Slot-2_DILR_S20 (4q): Three pouches (each represented by a filled circle) are kept in each of the nine slots in a 3 × 3 grid, as shown in the figure. Every pouch has a certain number of one-rupee coins. The minimum and maximum amounts of money (in rupees) among the three pouches in each of the nine slots are given in the table. For example, we know that among the three pouches kept in the second column of the first row, the minimum amount
+2019S2-13|TITA|What is the total amount of money (in rupees) in the three pouches kept in the first column of the second row?
+2019S2-14|TITA|How many pouches contain exactly one coin? []
+2019S2-15|TITA|What is the number of slots for which the average amount (in rupees) of its three pouches is an integer?
+2019S2-16|TITA|The number of slots for which the total amount in its three pouches strictly exceeds Rs. 10 is
+
+## SET CAT-2019-Nov-24-Slot-2_DILR_S21 (4q): Three doctors, Dr. Ben, Dr. Kane and Dr. Wayne visit a particular clinic Monday to Saturday to see patients. Dr. Ben sees each patient for 10 minutes and charges Rs. 100/-. Dr. Kane sees each patient for 15 minutes and charges Rs. 200/-, while Dr. Wayne sees each patient for 25 minutes and charges Rs. 300/-. The clinic has three rooms numbered 1, 2 and 3 which are assigned to the three doctors as per the following ta
+2019S2-17|MCQ|What is the maximum number of patients that the clinic can cater to on any single day?
+2019S2-18|MCQ|The queue is never empty on one particular Saturday. Which of the three doctors would earn the maximum amount in consultation charges on that day?
+2019S2-19|MCQ|Mr. Singh visited the clinic on Monday, Wednesday, and Friday of a particular week, arriving at 8:50 a.m. on each of the three days. His token number was 13 on all three 
+2019S2-20|MCQ|On a slow Thursday, only two patients are waiting at 9 a.m. After that two patients keep arriving at exact 15-minute intervals starting at 9:15 a.m. -- i.e. at 9:15 a.m.,
+
+## SET CAT-2019-Nov-24-Slot-2_DILR_S22 (4q): In the table below the check marks indicate all languages spoken by five people: Paula, Quentin, Robert, Sally and Terence. For example, Paula speaks only Chinese and English. These five people form three teams, Team 1, Team 2 and Team 3. Each team has either 2 or 3 members. A team is said to speak a particular language if at least one of its members speak that language. The following facts are known. (1) Each team s
+2019S2-21|MCQ|Who among the following four is not a member of Team 2? [Paula || Terence || Quentin || Sally]
+2019S2-22|MCQ|Who among the following four people is a part of exactly two teams?
+2019S2-23|MCQ|Who among the five people is a member of all teams? [Terence || Sally || Paula || No one]
+2019S2-24|MCQ|Apart from Chinese and English, which languages are spoken by Team 1?
+
+## NOSET 2019S2-25
+2019S2-25|TITA|A large store has only three departments, Clothing, Produce, and Electronics. The following figure shows the percentages of revenue and cost from the three departments fo
+
+## NOSET 2019S2-26
+2019S2-26|MCQ|Question 25 - continued In this setup, Profit is computed as (Revenue - Cost) and Percentage Profit as Profit/Cost × 100%. It is known that
+
+## NOSET 2019S2-27
+2019S2-27|TITA|Question 26 - continued In this setup, Profit is computed as (Revenue - Cost) and Percentage Profit as Profit/Cost × 100%. It is known that 1. The percentage profit for t
+
+## NOSET 2019S2-28
+2019S2-28|MCQ|Question 27 - continued In this setup, Profit is computed as (Revenue - Cost) and Percentage Profit as Profit/Cost × 100%. It is known that
+
+## NOSET 2019S2-29
+2019S2-29|TITA|Question 28 - continued In this setup, Profit is computed as (Revenue - Cost) and Percentage Profit as Profit/Cost × 100%. It is known that 1. The percentage profit for t
+
+## SET CAT-2019-Nov-24-Slot-2_DILR_S28 (3q): Students in a college are discussing two proposals -- A: a proposal by the authorities to introduce dress code on campus, and B: a proposal by the students to allow multinational food franchises to set up outlets on college campus. A student does not necessarily support either of the two proposals. In an upcoming election for student union president, there are two candidates in fray: Sunita and Ragini. Every student 
+2019S2-30|TITA|What percentage of the students surveyed who did not support proposal A preferred Ragini as student union president?
+2019S2-31|MCQ|What percentage of the students surveyed who supported both proposals A and B preferred Sunita as student union president?
+2019S2-32|MCQ|How many of the students surveyed supported proposal B, did not support proposal A and preferred Ragini as student union president?
+
+## SET CAT-2020-Nov-29-Slot-1_DILR_S12 (6q): In a certain board examination, students were to appear for examination in five subjects: English, Hindi, Mathematics, Science and Social Science. Due to a certain emergency situation, a few of the examinations could not be conducted for some students. Hence, some students missed one examination and some others missed two examinations. Nobody missed more than two examinations. The board adopted the following policy f
+2020S1-1|MCQ|Who among the following did not appear for the Mathematics examination?
+2020S1-2|MCQ|Which students did not appear for the English examination? [Carl and Deep || Cannot be determined || Alva and Bithi || Esha and Foni]
+2020S1-3|MCQ|What BEST can be concluded about the students who did not appear for the Hindi examination?
+2020S1-4|MCQ|What BEST can be concluded about the students who missed the Science examination?
+2020S1-5|TITA|How many out of these six students missed exactly one examination?
+2020S1-6|TITA|For how many students can we be definite about which examinations they missed?
+
+## SET CAT-2020-Nov-29-Slot-1_DILR_S13 (4q): Ten musicians (A, B, C, D, E, F, G, H, I and J) are experts in at least one of the following three percussion instruments: tabla, mridangam, and ghatam. Among them, three are experts in tabla but not in mridangam or ghatam, another three are experts in mridangam but not in tabla or ghatam, and one is an expert in ghatam but not in tabla or mridangam. Further, two are experts in tabla and mridangam but not in ghatam, 
+2020S1-7|MCQ|Who among the following is DEFINITELY an expert in tabla but not in either mridangam or ghatam?
+2020S1-8|MCQ|Who among the following is DEFINITELY an expert in mridangam but not in either tabla or ghatam?
+2020S1-9|MCQ|Which of the following pairs CANNOT have any musician who is an expert in both tabla and mridangam but not in ghatam?
+2020S1-10|MCQ|If C is an expert in mridangam and F is not, then which are the three musicians who are experts in tabla but not in either mridangam or ghatam?
+
+## SET CAT-2020-Nov-29-Slot-1_DILR_S14 (4q): The local office of the APP-CAB company evaluates the performance of five cab drivers, Arun, Barun, Chandan, Damodaran, and Eman for their monthly payment based on ratings in five different parameters (P1 to P5) as given below: P1: timely arrival P2: behaviour P3: comfortable ride P4: driver's familiarity with the route P5: value for money Based on feedback from the customers, the office assigns a rating from 1 to 5 
+2020S1-11|MCQ|Damodaran does not get a bonus, what is the maximum possible value of his final rating?
+2020S1-12|MCQ|Eman gets a bonus, what is the minimum possible value of his final rating?
+2020S1-13|MCQ|all five drivers get bonus, what is the minimum possible value of the monthly payment (in rupees) that a driver gets?
+2020S1-14|MCQ|all five drivers get bonus, what is the maximum possible value of the monthly payment (in rupees) that a driver gets?
+
+## SET CAT-2020-Nov-29-Slot-1_DILR_S15 (4q): 1000 patients currently suffering from a disease were selected to study the effectiveness of treatment of four types of medicines — A, B, C and D. These patients were first randomly assigned into two groups of equal size, called treatment group and control group. The patients in the control group were not treated with any of these medicines; instead they were given a dummy medicine, called placebo, containing only su
+2020S1-15|TITA|How many patients were treated with medicine type B? []
+2020S1-16|TITA|The number of patients who were treated with medicine types B, C and D, but not type A was:
+2020S1-17|TITA|How many patients were treated with medicine types B and D only?
+2020S1-18|TITA|The number of patients who were treated with medicine type D was:
+
+## SET CAT-2020-Nov-29-Slot-1_DILR_S16 (6q): Four institutes, A, B, C, and D, had contracts with four vendors W, X, Y, and Z during the ten calendar years from 2010 to 2019. The contracts were either multi-year contracts running for several consecutive years or single-year contracts. No institute had more than one contract with the same vendor. However, in a calendar year, an institute may have had contracts with multiple vendors, and a vendor may have had cont
+2020S1-19|MCQ|In which of the following years were there two or more contracts?
+2020S1-20|MCQ|Which of the following is true? [B had a contract with Z in 2017 || B had a contract with Y in 2019 || D had a co]
+2020S1-21|MCQ|In how many years during this period was there only one contract?
+2020S1-22|MCQ|What BEST can be concluded about the number of contracts in 2010?
+2020S1-23|MCQ|Which institutes had multiple contracts during the same year?
+2020S1-24|MCQ|Which institutes and vendors had more than one contracts in any year?
+
+## SET CAT-2020-Nov-29-Slot-2_DILR_S12 (4q): A chain of departmental stores has outlets in Delhi, Mumbai, Bengaluru and Kolkata. The sales are categorized by its three departments - ‘Apparel’, ‘Electronics’, and ‘Home Décor’. An Accountant has been asked to prepare a summary of the 2018 and 2019 sales amounts for an internal report. He has collated partial information and prepared the following table. The following additional information is known. 1. The sales 
+2020S2-1|MCQ|In Home Décor departments of which cities were the sales amounts the highest in 2018 and 2019, respectively?
+2020S2-2|MCQ|What was the increase in sales amount, in Crore Rupees, in the Apparel department of Mumbai from 2018 to 2019?
+2020S2-3|MCQ|Among all the 12 departments (i.e., the 3 departments in each of the 4 cities), what was the maximum percentage increase in sales amount from 2018 to 2019?
+2020S2-4|MCQ|What was the total sales amount, in Crore Rupees, in 2019 for the chain of departmental stores?
+
+## SET CAT-2020-Nov-29-Slot-2_DILR_S13 (6q): In an election several candidates contested for a constituency. In any constituency, the winning candidate was the one who polled the highest number of votes, the first runner up was the one who polled the second highest number of votes, the second runner up was the one who polled the third highest number of votes, and so on. There were no ties (in terms of number of votes polled by the candidates) in any of the cons
+2020S2-5|TITA|What is the percentage of votes polled in total by all the candidates who lost their security deposits while contesting for constituency A?
+2020S2-6|TITA|How many candidates who contested in constituency B lost their security deposit?
+2020S2-7|MCQ|What BEST can be concluded about the number of votes polled by the winning candidate in constituency C?
+2020S2-8|MCQ|What was the number of valid votes polled in constituency D?
+2020S2-9|MCQ|The winning margin of a constituency is defined as the difference of votes polled by the winner and that of the first runner up. Which of the following CANNOT be the list
+2020S2-10|MCQ|For all the four constituencies taken together, what was the approximate number of votes polled by all the candidates who lost their security deposit expressed as a perce
+
+## SET CAT-2020-Nov-29-Slot-2_DILR_S14 (4q): Twenty five coloured beads are to be arranged in a grid comprising of five rows and five columns. Each cell in the grid must contain exactly one bead. Each bead is coloured either Red, Blue or Green. While arranging the beads along any of the five rows or along any of the five columns, the rules given below are to be followed: 1. Two adjacent beads along the same row or column are always of different colours. 2. Ther
+2020S2-11|TITA|The total number of possible configurations using beads of only two colours is:
+2020S2-12|TITA|What is the maximum possible number of Red beads that can appear in any configuration?
+2020S2-13|TITA|What is the minimum number of Blue beads in any configuration?
+2020S2-14|TITA|Two Red beads have been placed in ‘second row, third column’ and ‘third row, second column’. How many more Red beads can be placed so as to maximise the number of Red bea
+
+## SET CAT-2020-Nov-29-Slot-2_DILR_S15 (6q): The Humanities department of a college is planning to organize eight seminars, one for each of the eight doctoral students - A, B, C, D, E, F, G and H. Four of them are from Economics, three from Sociology and one from Anthropology department. Each student is guided by one among P, Q, R, S and T. Two students are guided by each of P, R and T, while one student is guided by each of Q and S. Each student is guided by a
+2020S2-15|MCQ|Which one of the following statements is true? [Two seminars are scheduled in the first slot. || Only one seminar is scheduled i]
+2020S2-16|MCQ|Who all are NOT guiding any Economics students? [Q, R and S || P, Q and R || P, R and S || P, Q and S]
+2020S2-17|MCQ|Which of the following statements is necessarily true? [Q is guiding G. || H is an Economics student. || S is guiding F. || B is schedul]
+2020S2-18|MCQ|If D is scheduled in a slot later than Q's, then which of the following two statement(s) is(are) true? (i) E and H are guided by T. (ii) G is guided by Q.
+2020S2-19|MCQ|If E and Q are both scheduled in the same slot, then which of the following statements BEST describes the relationship between D, H, and T?
+2020S2-20|MCQ|If D is scheduled in the slot immediately before Q’s, then which of the following is NOT necessarily true?
+
+## SET CAT-2020-Nov-29-Slot-2_DILR_S16 (4q): A shopping mall has a large basement parking lot with parking slots painted in it along a single row. These slots are quite narrow; a compact car can fit in a single slot but an SUV requires two slots. When a car arrives, the parking attendant guides the car to the first available slot from the beginning of the row into which the car can fit. For our purpose, cars are numbered according to the order in which they arr
+2020S2-21|MCQ|Initially cars numbered 1, 2, 3, and 4 arrive among which 1 and 4 are SUVs while 2 and 3 are compact cars. Car 1 then leaves, followed by the arrivals of car 5 (a compact
+2020S2-22|MCQ|Suppose eight cars have arrived, of which two have left. Also suppose that car 4 is a compact and car 7 is an SUV. Which of the following is a POSSIBLE current configurat
+2020S2-23|MCQ|Suppose the sequence at some point of time is 4, 5, 6, V, 3. Which of the following is NOT necessarily true?
+2020S2-24|MCQ|Suppose that car 4 is not the first car to leave and that the sequence at a time between the arrival of the car 7 and car 8 is V, 7, 3, 6, 5. Then which of the following 
+
+## SET CAT-2020-Nov-29-Slot-3_DILR_S14 (4q): Sixteen patients in a hospital must undergo a blood test for a disease. It is known that exactly one of them has the disease. The hospital has only eight testing kits and has decided to pool blood samples of patients into eight vials for the tests. The patients are numbered 1 through 16, and the vials are labelled A, B, C, D, E, F, G, and H. The following table shows the vials into which each patient’s blood sample i
+2020S3-1|MCQ|Suppose vial C tests positive and vials A, E and H test negative. Which patient has the disease?
+2020S3-2|MCQ|Suppose vial A tests positive and vials D and G test negative. Which of the following vials should we test next to identify the patient with the disease?
+2020S3-3|MCQ|Which of the following combinations of test results is NOT possible?
+2020S3-4|MCQ|Suppose one of the lab assistants accidentally mixed two patients' blood samples before they were distributed to the vials. Which of the following correctly represents th
+
+## SET CAT-2020-Nov-29-Slot-3_DILR_S15 (4q): XYZ organization got into the business of delivering groceries to home at the beginning of the last month. They have a two-day delivery promise. However, their deliveries are unreliable. An order booked on a particular day may be delivered the next day or the day after. If the order is not delivered at the end of two days, then the order is declared as lost at the end of the second day. XYZ then does not deliver the 
+2020S3-5|MCQ|Among the following days, the largest fraction of orders booked on which day was lost?
+2020S3-6|MCQ|On which of the following days was the number of orders booked the highest?
+2020S3-7|MCQ|The delivery ratio for a given day is defined as the ratio of the number of orders booked on that day which are delivered on the next day to the number of orders booked o
+2020S3-8|MCQ|The average time taken to deliver orders booked on a particular day is computed as follows. Let the number of orders delivered the next day be x and the number of orders 
+
+## NOSET 2020S3-9
+2020S3-9|MCQ| (x + y) (x + 2y) A farmer had a rectangular land containing 205 trees. He distributed that land among his four daughters - Abha, Bina, Chitra and Dipti by dividing the l
+
+## NOSET 2020S3-10
+2020S3-10|MCQ|Question 9 - continued How many mango trees were there in total? 1. 49 2. 84 3. 98 4. 126 Question Type : MCQ A farmer had a rectangular land containing 205 trees. He dis
+
+## NOSET 2020S3-11
+2020S3-11|MCQ|Question 10 - continued Which of the following is the correct sequence of trees received by Abha, Bina, Chitra and Dipti in that order? 1. 50, 69, 30, 56 2. 54, 57, 34, 6
+
+## NOSET 2020S3-12
+2020S3-12|MCQ|Question 11 - continued How many pine trees did Chitra receive? 1. 18 2. 30 3. 21 4. 15 Question Type : MCQ A farmer had a rectangular land containing 205 trees. He distr
+
+## NOSET 2020S3-13
+2020S3-13|MCQ|Question 12 - continued Who got the plot with the smallest number of trees and how many trees did that plot have? 1. Dipti, 6 trees 2. Bina, 3 trees 3. Bina, 4 trees 4. A
+
+## NOSET 2020S3-14
+2020S3-14|MCQ|Question 13 - continued Which of the following statements is NOT true? 1. Chitra got 12 mango trees 2. Bina got 32 pine trees. 3. Abha got 41 teak trees. 4. Dipti got 56 
+
+## NOSET 2020S3-15
+2020S3-15|MCQ|Question 14 - continued Which column had the highest number of trees? 1. 4 2. 3 3. Cannot be determined 4. 2 Question Type : MCQ The Hi-Lo game is a four-player game play
+
+## SET CAT-2020-Nov-29-Slot-3_DILR_S23 (5q): The Hi-Lo game is a four-player game played in six rounds. In every round, each player chooses to bid Hi or Lo. The bids are made simultaneously. If all four bid Hi, then all four lose 1 point each. If three players bid Hi and one bids Lo, then the players bidding Hi gain 1 point each and the player bidding Lo loses 3 points. If two players bid Hi and two bid Lo, then the players bidding Hi gain 2 points each and the
+2020S3-16|TITA|how many rounds did Arun bid Hi? []
+2020S3-17|TITA|how many rounds did Bankim bid Lo? []
+2020S3-18|TITA|how many rounds did all four players make identical bids? []
+2020S3-19|TITA|how many rounds did Dipak gain exactly 1 point? []
+2020S3-20|MCQ|which of the following rounds, was Arun DEFINITELY the only player to bid Hi?
+
+## SET CAT-2020-Nov-29-Slot-3_DILR_S24 (4q): A survey of 600 schools in India was conducted to gather information about their online teaching learning processes (OTLP). The following four facilities were studied. F1: Own software for OTLP F2: Trained teachers for OTLP F3: Training materials for OTLP F4: All students having Laptops The following observations were summarized from the survey. 1. 80 schools did not have any of the four facilities - F1, F2, F3, F4. 
+2020S3-21|MCQ|total number of schools having exactly three of the four facilities?
+2020S3-22|MCQ|number of schools having facilities F2 and F4? [185 || 95 || 45 || 85]
+2020S3-23|TITA|number of schools having only facilities F1 and F3? []
+2020S3-24|TITA|number of schools having only facilities F1 and F4? []
+
+## SET CAT-2021-Nov-28-Slot-1_DILR_S14 (6q): A journal plans to publish 18 research papers, written by eight authors (A, B, C, D, E, F, G, and H) in four issues of the journal scheduled in January, April, July and October. Each of the research papers was written by exactly one of the eight authors. Five papers were scheduled in each of the first two issues, while four were scheduled in each of the last two issues. Every author wrote at least one paper and at mo
+2021S1-1|MCQ|What is the correct sequence of number of papers written by B, C, E and G, respectively?
+2021S1-2|TITA|How many papers were written by Indian authors? []
+2021S1-3|MCQ|Which of the following statement(s) MUST be true? Statement A: Every issue had at least one paper by author(s) from each country. Statement B: Every issue had at most two
+2021S1-4|MCQ|Which of the following statements is FALSE? [Every issue had at least one paper by author(s) from Automation area. || Every i]
+2021S1-5|MCQ|Which of the following statements is FALSE? [There were exactly two papers by authors from Manufacturing area in the January ]
+2021S1-6|MCQ|Which of the following is the correct sequence of number of papers by authors from Automation, Manufacturing and Logistics areas, respectively?
+
+## NOSET 2021S1-7
+2021S1-7|MCQ|Ganga, Kaveri, and Narmada are three women who buy four raw materials (Mango, Apple, Banana and Milk) and sell five finished products (Mango smoothie, Apple smoothie, Ban
+
+## NOSET 2021S1-8
+2021S1-8|MCQ|Question 7 - continued What BEST can be concluded about the number of units of fruit salad sold in the first hour? 1. Either 1 or 2. 2. Either 0 or 1 or 2. 3. Exactly 2. 
+
+## NOSET 2021S1-9
+2021S1-9|MCQ|Question 8 - continued Which of the following is NECESSARILY true? 1. Ganga did not sell any leftover mangoes. 2. Ganga did not sell any leftover apples. 3. Narmada sold 
+
+## NOSET 2021S1-10
+2021S1-10|TITA|Question 9 - continued What BEST can be concluded about the total number of units of milk the three women had in the beginning? 1. Either 19 or 20 units. 2. Either 18 or 
+
+## SET CAT-2021-Nov-28-Slot-1_DILR_S19 (6q): Amudha, Bharatan, Chandran, Dhinesh, Ezhil, Fani and Gowtham are seven people in a town. Any pair of them could either be strangers, acquaintances, or friends. All relationships are mutual. For example, if Amudha is a friend of Bharatan, then Bharatan is also a friend of Amudha. Similarly, if Amudha is a stranger to Bharatan, then Bharatan is also a stranger to Amudha. Partial information about the number of friends,
+2021S1-11|MCQ|Who are Gowtham’s acquaintances? [Dhinesh, Ezhil and Fani || Amudha, Dhinesh and Fani || Bharatan, Dhinesh and Ezh]
+2021S1-12|MCQ|Which of these pairs share the same type of relationship? [(Amudha, Gowtham) and (Ezhil, Fani) || (Bharatan, Chandran) and (Dhinesh, Ezhil)]
+2021S1-13|MCQ|Who is an acquaintance of Amudha? [Dhinesh || Fani || Gowtham || Ezhil]
+2021S1-14|MCQ|Who is an acquaintance of Chandran? [Dhinesh || Fani || Ezhil || Bharatan]
+2021S1-15|TITA|How many friends does Ezhil have? []
+2021S1-16|TITA|How many people are either a friend or a friend-of-a-friend of Ezhil?
+
+## SET CAT-2021-Nov-28-Slot-1_DILR_S20 (4q): The horizontal bars in the above diagram represent 2020 aggregate sales (in ₹ million) of a company for the different subcategories of its products. The top four product subcategories (Bookcases, Chairs, Furnishings, Tables) belong to furniture product category; the bottom four product subcategories (Accessories, Copiers, Machines, Phones) belong to the technology product category while all other product subcategorie
+2021S1-17|MCQ|The total sales (in ₹ million) in 2019 from products in office supplies category is closest to
+2021S1-18|MCQ|The percentage increase in sales in Furniture category from 2019 to 2020 is closest to
+2021S1-19|TITA|How many subcategories had sales of ₹ 4 million or more in 2019 and registered an increase in sales in excess of 25% in 2020?
+2021S1-20|MCQ|The improvement index for a category is the maximum percentage increase in sales from 2019 to 2020 among any of its subcategories. The correct order of categories in incr
+
+## SET CAT-2021-Nov-28-Slot-2_DILR_S12 (4q): The different bars in the diagram above provide information about different orders in various categories (Art, Binders, ….) that were booked in the first two weeks of September of a store for one client. The colour and pattern of a bar denotes the ship mode (First Class / Second Class / Standard Class). The left end point of a bar indicates the booking day of the order, while the right end point indicates the dispatc
+2021S2-1|TITA|How many days between Sep 1 and Sep 14 (both inclusive) had no booking from this client considering all the above categories?
+2021S2-2|TITA|What was the average processing time of all orders in the categories which had only one type of ship mode?
+2021S2-3|MCQ|The sequence of categories -- Art, Binders, Paper and Phones -- in decreasing order of average processing time of their orders in this period is:
+2021S2-4|MCQ|Approximately what percentage of orders had a processing time of one day during the period Sep 1 to Sep 22 (both dates inclusive)?
+
+## SET CAT-2021-Nov-28-Slot-2_DILR_S13 (6q): Ten objects o1, o2, …, o10 were distributed among Amar, Barat, Charles, Disha, and Elise. Each item went to exactly one person. Each person got exactly two of the items, and this pair of objects is called her/his bundle. The following table shows how each person values each object. The value of any bundle by a person is the sum of that person’s values of the objects in that bundle. A person X envies another person Y 
+2021S2-5|MCQ|What BEST can be said about object o8? [o8 was given to Amar, Charles, or Disha || o8 was given to Disha || o8 was given]
+2021S2-6|MCQ|Who among the following envies someone else? [Barat || Charles || Amar || Elise]
+2021S2-7|TITA|What is Amar’s value for his own bundle? []
+2021S2-8|MCQ|Object o4 was given to [Elise || Barat || Charles || Disha]
+2021S2-9|MCQ|Object o5 was given to [Disha || Elise || Amar || Charles]
+2021S2-10|MCQ|What BEST can be said about the distribution of object o1? [o1 was given to Disha || o1 was given to Charles || o1 was given to Charles, Dis]
+
+## SET CAT-2021-Nov-28-Slot-2_DILR_S14 (4q): The game of Chango is a game where two people play against each other; one of them wins and the other loses, i.e., there are no drawn Chango games. 12 players participated in a Chango championship. They were divided into four groups: Group A consisted of Aruna, Azul, and Arif; Group B consisted of Brinda, Brij, and Biju; Group C consisted of Chitra, Chetan, and Chhavi; and Group D consisted of Dipen, Donna, and Deb. 
+2021S2-11|MCQ|Who among the following was DEFINITELY NOT ranked first in his/her group?
+2021S2-12|MCQ|Which of the following pairs must have played against each other in the championship?
+2021S2-13|MCQ|Who won the championship? [Chitra || Aruna || Brij || Cannot be determined]
+2021S2-14|MCQ|Who among the following did NOT play against Chitra in the championship?
+
+## SET CAT-2021-Nov-28-Slot-2_DILR_S15 (6q): Ravi works in an online food-delivery company. After each delivery, customers rate Ravi on each of four parameters - Behaviour, Packaging, Hygiene, and Timeliness, on a scale from 1 to 9. If the total of the four rating points is 25 or more, then Ravi gets a bonus of ₹20 for that delivery. Additionally, a customer may or may not give Ravi a tip. If the customer gives a tip, it is either ₹30 or ₹50. One day, Ravi made
+2021S2-15|TITA|What was the minimum rating that Ravi received from any customer in any parameter?
+2021S2-16|MCQ|The COMPLETE list of customers who gave the maximum total rating points to Ravi is
+2021S2-17|TITA|What rating did Atal give on Timeliness? []
+2021S2-18|MCQ|What BEST can be concluded about the tip amount given by Deepak?
+2021S2-19|MCQ|In which parameter did Atal give the maximum rating points to Ravi?
+2021S2-20|MCQ|What rating did Deepak give on Packaging? [7 || 8 || 5 || 6]
+
+## SET CAT-2021-Nov-28-Slot-3_DILR_S12 (4q): Each of the bottles mentioned in this question contains 50 ml of liquid. The liquid in any bottle can be 100% pure content (P) or can have certain amount of impurity (I). Visually it is not possible to distinguish between P and I. There is a testing device which detects impurity, as long as the percentage of impurity in the content tested is 10% or more. For example, suppose bottle 1 contains only P, and bottle 2 con
+2021S3-1|MCQ|5 ml of content from bottle A is mixed with 5 ml of content from bottle B. The resultant mixture, when tested, detects the presence of I. If it is known that bottle A con
+2021S3-2|TITA|There are four bottles. Each bottle is known to contain only P or only I. They will be considered to be “collectively ready for despatch” if all of them contain only P. I
+2021S3-3|TITA|There are four bottles. It is known that three of these bottles contain only P, while the remaining one contains 80% P and 20% I. What is the minimum number of tests requ
+2021S3-4|MCQ|There are four bottles. It is known that either one or two of these bottles contain(s) only P, while the remaining ones contain 85% P and 15% I. What is the minimum numbe
+
+## SET CAT-2021-Nov-28-Slot-3_DILR_S13 (4q): The figure above shows the schedule of four employees - Abani, Bahni, Danni, and Tinni - whom Dhoni supervised in 2020. Altogether there were five projects which started and concluded in 2020 in which they were involved. For each of these projects and for each employee, the starting day was at the beginning of a month and the concluding day was the end of a month, and these are indicated by the left and right end poi
+2021S3-5|MCQ|Which of the following statements is/are true? I: The total project-month was the same for the four employees. II: The total employee-month was the same for the five proj
+2021S3-6|MCQ|Which employees did not work in multiple projects for any of the months in 2020?
+2021S3-7|MCQ|The project duration, measured in terms of the number of months, is the time during which at least one employee worked in the project. Which of the following pairs of the
+2021S3-8|MCQ|The list of employees in decreasing order of annual completion index is:
+
+## NOSET 2021S3-9
+2021S3-9|MCQ|10 players - P1, P2, … , P10 - competed in an international javelin throw event. The number (after P) of a player reflects his rank at the beginning of the event, with ra
+
+## NOSET 2021S3-10
+2021S3-10|MCQ|Question 9 - continued The following facts are also known. i. Among the throws in the second round, only the last two were valid. Both the throws enabled these players to
+
+## NOSET 2021S3-11
+2021S3-11|MCQ|Question 10 - continued The following facts are also known. i. Among the throws in the second round, only the last two were valid. Both the throws enabled these players t
+
+## NOSET 2021S3-12
+2021S3-12|MCQ|Question 11 - continued The following facts are also known. i. Among the throws in the second round, only the last two were valid. Both the throws enabled these players t
+
+## NOSET 2021S3-13
+2021S3-13|MCQ|Question 12 - continued The following facts are also known. i. Among the throws in the second round, only the last two were valid. Both the throws enabled these players t
+
+## NOSET 2021S3-14
+2021S3-14|MCQ|Question 13 - continued The following facts are also known. i. Among the throws in the second round, only the last two were valid. Both the throws enabled these players t
+
+## NOSET 2021S3-15
+2021S3-15|TITA|Question 14 - continued The following facts are also known. i. Among the throws in the second round, only the last two were valid. Both the throws enabled these players t
+
+## SET CAT-2021-Nov-28-Slot-3_DILR_S21 (5q): Three reviewers Amal, Bimal, and Komal are tasked with selecting questions from a pool of 13 questions (Q01 to Q13). Questions can be created by external “subject matter experts” (SMEs) or by one of the three reviewers. Each of the reviewers either approves or disapproves a question that is shown to them. Their decisions lead to eventual acceptance or rejection of the question in the manner described below. If a ques
+2021S3-16|TITA|How many questions were DEFINITELY created by Komal? []
+2021S3-17|TITA|How many questions were DEFINITELY created by the SMEs? []
+2021S3-18|MCQ|How many questions were DEFINITELY disapproved by Bimal? [3 || 4 || 7 || 5]
+2021S3-19|MCQ|The approval ratio of a reviewer is the ratio of the number of questions (s)he approved to the number of questions (s)he reviewed. Which option best describes Amal’s appr
+2021S3-20|MCQ|How many questions created by Amal or Bimal were disapproved by at least one of the other reviewers?
+
+## SET CAT-2022-Nov-27-Slot-1_DILR_S12 (5q): The following facts are known about the goals scored by these four players only. All the questions refer only to the goals scored by these four players. The management of a university hockey team was evaluating performance of four women players - Amla, Bimla, Harita and Sarita for their possible selection in the university team for next year. For this purpose, the management was looking at the number of goals scored 
+2022S1-1|MCQ|How many goals were scored in Match 7? [3 || 2 || 1 || Cannot be determined]
+2022S1-2|MCQ|Which of the following is the correct sequence of goals scored in matches 1, 3, 5 and 7?
+2022S1-3|MCQ|Which of the following statement(s) is/are true? Statement-1: Amla and Sarita never scored goals in the same match. Statement-2: Harita and Sarita never scored goals in t
+2022S1-4|MCQ|Which of the following statement(s) is/are false? Statement-1: In every match at least one player scored a goal. Statement-2: No two players scored goals in the same numb
+2022S1-5|MCQ|If Harita scored goals in one more match as compared to Sarita, which of the following statement(s) is/are necessarily true? Statement-1: Amla scored goals in consecutive
+
+## SET CAT-2022-Nov-27-Slot-1_DILR_S13 (3q): There are 15 girls and some boys among the graduating students in a class. They are planning a get-together, which can be either a 1- day event, or a 2-day event, or a 3-day event. There are 6 singers in the class, 4 of them are boys. There are 10 dancers in the class, 4 of them are girls. No dancer in the class is a singer. Some students are not interested in attending the get-together. Those students who are intere
+2022S1-6|TITA|How many boys are there in the class? []
+2022S1-7|MCQ|Which of the following can be determined from the given information? I. The number of boys who are interested in attending a 1-day event and are neither dancers nor singe
+2022S1-8|MCQ|What fraction of the class are interested in attending a 2-day event?
+
+## NOSET 2022S1-9
+2022S1-9|MCQ| 10 7  13 7  13 9 3 2 There are 15 girls and some boys among the graduating students in a class. They are planning a get-together, which can be either a 1- day event, or 
+
+## NOSET 2022S1-10
+2022S1-10|MCQ|There are 15 girls and some boys among the graduating students in a class. They are planning a get-together, which can be either a 1- day event, or a 2-day event, or a 3-
+
+## SET CAT-2022-Nov-27-Slot-1_DILR_S16 (5q): Comprehension: Adhara, Bithi, Chhaya, Dhanavi, Esther, and Fathima are the interviewers in a process that awards funding for new initiatives. Every interviewer individually interviews each of the candidates individually and awards a token only if she recommends funding. A token has a face value of 2, 3, 5, 7, 11, or 13. Each interviewer awards tokens of a single face value only. Once all six interviews are over for a
+2022S1-11|TITA|How many tokens did Qahira receive? []
+2022S1-12|MCQ|Who among the following definitely received a token from Bithi but not from Dhanavi?
+2022S1-13|TITA|How many tokens did Chhaya award? []
+2022S1-14|TITA|How many tokens did Smera receive? []
+2022S1-15|MCQ|Which of the following could be the amount of funding that Tantra received? (a) Rs. 66,000 (b) Rs. 165,000
+
+## SET CAT-2022-Nov-27-Slot-1_DILR_S17 (5q): Given above is the schematic map of the metro lines in a city with rectangles denoting terminal stations (e.g. A), diamonds denoting junction stations (e.g. R) and small filled-up circles denoting other stations. Each train runs either in east-west or north-south direction, but not both. All trains stop for 2 minutes at each of the junction stations on the way and for 1 minute at each of the other stations. It takes 
+2022S1-16|MCQ|If Hari is ready to board a train at 8:05 am from station M, then when is the earliest that he can reach station N?
+2022S1-17|MCQ|If Priya is ready to board a train at 10:25 am from station T, then when is the earliest that she can reach station S?
+2022S1-18|MCQ|Haripriya is expected to reach station S late. What is the latest time by which she must be ready to board at station S if she must reach station B before 1 am via statio
+2022S1-19|TITA|What is the minimum number of trains that are required to provide the service on the AB line (considering both north and south directions)?
+2022S1-20|TITA|What is the minimum number of trains that are required to provide the service in this city?
+
+## SET CAT-2022-Nov-27-Slot-2_DILR_S12 (5q): A few salesmen are employed to sell a product called TRICCEK among households in various housing complexes. On each day, a salesman is assigned to visit one housing complex. Once a salesman enters a housing complex, he can meet any number of households in the time available. However, if a household makes a complaint against the salesman, then he must leave the housing complex immediately and cannot meet any other hou
+2022S2-1|TITA|What was the total number of households met by Tohri, Hokli and Lahur on the first day?
+2022S2-2|TITA|How many TRICCEK items were sold by Tohri on the first day? []
+2022S2-3|MCQ|How many households did Lahur meet on the second day? [between 21 and 29 || 20 or less || more than 35 || between 30 and 35]
+2022S2-4|MCQ|How many households did Tohri meet on the first day? [between 21 and 40 || between 11 and 20 || more than 40 || 10 or less]
+2022S2-5|MCQ|Which of the following statements is FALSE? [Among the three, Tohri had the highest success rate on the second day. || Tohri ]
+
+## SET CAT-2022-Nov-27-Slot-2_DILR_S13 (5q): Every day a widget supplier supplies widgets from the warehouse (W) to four locations - Ahmednagar (A), Bikrampore (B), Chitrachak (C), and Deccan Park (D). The daily demand for widgets in each location is uncertain and independent of each other. Demands and corresponding probability values (in parenthesis) are given against each location (A, B, C, and D) in the figure below. For example, there is a 40% chance that t
+2022S2-6|TITA|If the last location visited is Ahmednagar, then what is the total distance covered in the route (in km)?
+2022S2-7|TITA|If the total number of widgets delivered in a day is 250 units, then what is the total distance covered in the route (in km)?
+2022S2-8|MCQ|What is the chance that the total number of widgets delivered in a day is 260 units and the route ends at Bikrampore?
+2022S2-9|MCQ|If the first location visited from the warehouse is Ahmednagar, then what is the chance that the total distance covered in the route is 40 km?
+2022S2-10|MCQ|If Ahmednagar is not the first location to be visited in a route and the total route distance is 29 km, then which of the following is a possible number of widgets delive
+
+## NOSET 2022S2-11
+2022S2-11|MCQ|The two plots below show data for four companies code-named A, B, C, and D over three years - 2019, 2020, and 2021. The first plot shows the revenues and costs incurred b
+
+## NOSET 2022S2-12
+2022S2-12|MCQ|Question 11 - continued Considering all three years, which company had the highest annual profit?
+
+## NOSET 2022S2-13
+2022S2-13|MCQ|Question 12 - continued Which of the four companies experienced the highest annual loss in any of the years?
+
+## NOSET 2022S2-14
+2022S2-14|MCQ|Question 13 - continued The ratio of a company's annual profit to its annual costs is a measure of its performance. Which of the four companies had the lowest value of th
+
+## NOSET 2022S2-15
+2022S2-15|MCQ|Question 14 - continued The total number of employees lost in 2019 and 2020 was the least for:
+
+## NOSET 2022S2-16
+2022S2-16|TITA|Question 15 - continued Profit per employee is the ratio of a company's profit to its employee strength. For this purpose, the employee strength in a year is the average 
+
+## SET CAT-2022-Nov-27-Slot-2_DILR_S20 (4q): A speciality supermarket sells 320 products. Each of these products was either a cosmetic product or a nutrition product. Each of these products was also either a foreign product or a domestic product. Each of these products had at least one of the two approvals - FDA or EU. The following facts are also known: 1. There were equal numbers of domestic and foreign products. 2. Half of the domestic products were FDA appr
+2022S2-17|MCQ|How many cosmetic products did not have FDA approval? [10 || Cannot be determined || 50 || 60]
+2022S2-18|MCQ|Which among the following options best represents the number of domestic cosmetic products that had both the approvals?
+2022S2-19|MCQ|If 70 cosmetic products did not have EU approval, then how many nutrition products had both the approvals?
+2022S2-20|TITA|If 50 nutrition products did not have EU approval, then how many domestic cosmetic products did not have EU approval?
+
+## SET CAT-2022-Nov-27-Slot-3_DILR_S12 (5q): In the following, a year corresponds to 1st of January of that year. A study to determine the mortality rate for a disease began in 1980. The study chose 1000 males and 1000 females and followed them for forty years or until they died, whichever came first. The 1000 males chosen in 1980 consisted of 250 each of ages 10 to less than 20, 20 to less than 30, 30 to less than 40, and 40 to less than 50. The 1000 females c
+2022S3-1|MCQ|In 2000, what was the ratio of the number of dead males to dead females among those being tracked?
+2022S3-2|MCQ|How many people who were being tracked and who were between 30 and 40 years of age in 1980 survived until 2010?
+2022S3-3|MCQ|How many individuals who were being tracked and who were less than 30 years of age in 1980 survived until 2020?
+2022S3-4|TITA|How many of the males who were being tracked and who were between 20 and 30 years of age in 1980 died in the period 2000 to 2010?
+2022S3-5|TITA|How many of the females who were being tracked and who were between 20 and 30 years of age in 1980 died between the ages of 50 and 60?
+
+## SET CAT-2022-Nov-27-Slot-3_DILR_S13 (5q): There are only four neighbourhoods in a city - Levmisto, Tyhrmisto, Pesmisto and Kitmisto.During the onset of a pandemic, the number of new cases of a disease in each of these neighbourhoods was recorded over a period of five days. On each day, the number of newcases recorded in any of the neighbourhoods was either 0, 1, 2 or 3. The following facts are also known: 1.There was at least one new case in every neighbourh
+2022S3-6|MCQ|What BEST can be concluded about the total number of new cases in the city on Day2?
+2022S3-7|MCQ|What BEST can be concluded about the number of new cases in Levmisto on Day 3?
+2022S3-8|MCQ|On which day(s) did Pesmisto not have any new case? [Only Day 3 || Only Day 2 || Both Day 2 and Day 3 || Both Day 2 and Day 4]
+2022S3-9|MCQ|Which of the two statements below is/are necessarily false? Statement A: There were 2 new cases in Tyhrmisto on Day 3. Statement B: There were no new cases in Pesmisto on
+2022S3-10|MCQ|On how many days did Levmisto and Tyhrmisto have the same number of new cases?
+
+## SET CAT-2022-Nov-27-Slot-3_DILR_S14 (5q): All the first-year students in the computer science (CS) department in a university take both the courses (i) AI and (ii) ML. Students from other departments (non-CS students) can also take one of these two courses, but not both. Students who fail in a course get an F grade;others pass and are awarded A or B or C grades depending on their performance. The following are some additional facts about the number of studen
+2022S3-11|MCQ|students took AI? [60 || 210 || 90 || 270]
+2022S3-12|TITA|CS students failed in ML? []
+2022S3-13|TITA|non-CS students got A grade in ML? []
+2022S3-14|MCQ|students got A grade in AI? [99 || 42 || 84 || 63]
+2022S3-15|MCQ|non-CS students got B grade in ML? [165 || 75 || 25 || 90]
+
+## SET CAT-2022-Nov-27-Slot-3_DILR_S15 (5q): Pulak, Qasim, Ritesh, and Suresh participated in a tournament comprising of eight rounds. In each round, they formed two pairs, with each of them being in exactly one pair. The only restriction in the pairing was that the pairs would change in successive rounds. For example, if Pulak formed a pair with Qasim in the first round, then he would have to form a pair with Ritesh or Suresh in the second round. He would be f
+2022S3-16|MCQ|What BEST can be said about the amount of money that Ritesh had with him at the end of Round 8?
+2022S3-17|MCQ|What BEST can be said about the amount of money that Pulak had with him at the end of Round 6?
+2022S3-18|TITA|How much money (in ₹) did Ritesh have at the end of Round 4?
+2022S3-19|TITA|How many games were played with a bet of ₹2? []
+2022S3-20|MCQ|Which of the following pairings was made in Round 5? [Qasim and Suresh || Pulak and Ritesh || Pulak and Qasim || Pulak and Suresh]
+
+## SET CAT-2023-Nov-26-Slot-1_DILR_S14 (5q): A visa processing office (VPO) accepts visa applications in four categories - US, UK, Schengen, and Others. The applications are scheduled for processing in twenty 15- minute slots starting at 9:00 am and ending at 2:00 pm. Ten applications are scheduled in each slot. There are ten counters in the office, four dedicated to US applications, and two each for UK applications, Schengen applications and Others application
+2023S1-1|TITA|How many UK applications were scheduled on that day? []
+2023S1-2|TITA|What is the maximum possible value of the total time (in minutes, nearest to its integer value) required to process all applications in the Others category on that day?
+2023S1-3|MCQ|Which of the following is the closest to the time when Nandini’s application process got over?
+2023S1-4|MCQ|Which of the following statements is false? [The application process of Osman was completed before 9:45 am. || The applicatio]
+2023S1-5|MCQ|When did the application processing for all US applicants get over on that day?
+
+## SET CAT-2023-Nov-26-Slot-1_DILR_S15 (5q): The schematic diagram below shows 12 rectangular houses in a housing complex. House numbers are mentioned in the rectangles representing the houses. The houses are located in six columns - Column-A through Column-F, and two rows - Row-1 and Row-2. The houses are divided into two blocks - Block XX and Block YY. The diagram also shows two roads, one passing in front of the houses in Row-2 and another between the two bl
+2023S1-6|TITA|How many houses are vacant in Block XX? []
+2023S1-7|MCQ|Which of the following houses is definitely occupied? [A1 || D2 || B1 || F2]
+2023S1-8|MCQ|Which of the following options best describes the number of vacant houses in Row-2?
+2023S1-9|TITA|What is the maximum possible quoted price (in lakhs of Rs.) for a vacant house in Column-E?
+2023S1-10|MCQ|Which house in Block YY has parking space? [E1 || F2 || E2 || F1]
+
+## SET CAT-2023-Nov-26-Slot-1_DILR_S16 (5q): Five restaurants, coded R1, R2, R3, R4 and R5 gave integer ratings to five gig workers - Ullas, Vasu, Waman, Xavier and Yusuf, on a scale of 1 to 5. The means of the ratings given by R1, R2, R3, R4 and R5 were 3.4, 2.2, 3.8, 2.8 and 3.4 respectively. The summary statistics of these ratings for the five workers is given below. * Range of ratings is defined as the difference between the maximum and minimum ratings awar
+2023S1-11|TITA|How many individual ratings cannot be determined from the above information?
+2023S1-12|TITA|To how many workers did R2 give a rating of 4? []
+2023S1-13|TITA|What rating did R1 give to Xavier? []
+2023S1-14|TITA|What is the median of the ratings given by R3 to the five workers?
+2023S1-15|MCQ|Which among the following restaurants gave its median rating to exactly one of the workers?
+
+## SET CAT-2023-Nov-26-Slot-1_DILR_S17 (5q): Faculty members in a management school can belong to one of four departments - Finance and Accounting (F&A), Marketing and Strategy (M&S), Operations and Quants (O&Q) and Behaviour and Human Resources (B&H). The numbers of faculty members in F&A, M&S, O&Q and B&H departments are 9, 7, 5 and 3 respectively. Prof. Pakrasi, Prof. Qureshi, Prof. Ramaswamy and Prof. Samuel are four members of the school's faculty who were
+2023S1-16|MCQ|Which two candidates can belong to the same department? [Prof. Pakrasi and Prof. Qureshi || Prof. Pakrasi and Prof. Samuel || Prof. Qures]
+2023S1-17|MCQ|Which of the following can be the number of votes that Prof. Qureshi received from a single department?
+2023S1-18|MCQ|If Prof. Samuel belongs to B&H, which of the following statements is/are true? Statement A: Prof. Pakrasi belongs to M&S. Statement B: Prof. Ramaswamy belongs to O&Q
+2023S1-19|MCQ|What best can be concluded about the candidate from O&Q? [It was Prof. Samuel. || It was either Prof. Ramaswamy or Prof. Samuel. || It was]
+2023S1-20|MCQ|Which of the following statements is/are true? Statement A: Non-candidates from M&S voted for Prof. Qureshi. Statement B: Non-candidates from F&A voted for Prof. Qureshi.
+
+## NOSET 2023S2-1
+2023S2-1|MCQ|There are nine boxes arranged in a 3×3 array as shown in Tables 1 and 2. Each box contains three sacks. Each sack has a certain number of coins, between 1 and 9, both inc
+
+## NOSET 2023S2-2
+2023S2-2|MCQ|3rd There are nine boxes arranged in a 3×3 array as shown in Tables 1 and 2. Each box contains three sacks. Each sack has a certain number of coins, between 1 and 9, both
+
+## SET CAT-2023-Nov-26-Slot-2_DILR_S14 (3q): There are nine boxes arranged in a 3×3 array as shown in Tables 1 and 2. Each box contains three sacks. Each sack has a certain number of coins, between 1 and 9, both inclusive. The average number of coins per sack in the boxes are all distinct integers. The total number of coins in each row is the same. The total number of coins in each column is also the same. Table 1 gives information regarding the median of the n
+2023S2-3|TITA|For how many boxes are the average and median of the numbers of coins contained in the three sacks in that box the same?
+2023S2-4|TITA|How many sacks have exactly one coin? []
+2023S2-5|TITA|In how many boxes do all three sacks contain different numbers of coins?
+
+## SET CAT-2023-Nov-26-Slot-2_DILR_S15 (5q): Odsville has five firms - Alfloo, Bzygoo, Czechy, Drjbna and Elavalaki. Each of these firms was founded in some year and also closed down a few years later. Each firm raised Rs. 1 crore in its first and last year of existence. The amount each firm raised every year increased until it reached a maximum, and then decreased until the firm closed down. No firm raised the same amount of money in two consecutive years. Eac
+2023S2-6|MCQ|For which firm(s) can the amounts raised by them be concluded with certainty in each year?
+2023S2-7|MCQ|What best can be concluded about the total amount of money raised in 2015?
+2023S2-8|TITA|What is the largest possible total amount of money (in Rs. crores) that could have been raised in 2013?
+2023S2-9|MCQ|If Elavalaki raised Rs. 3 crores in 2013, then what is the smallest possible total amount of money (in Rs. crores) that could have been raised by all the companies in 201
+2023S2-10|MCQ|If the total amount of money raised in 2014 is Rs. 12 crores, then which of the following is not possible?
+
+## SET CAT-2023-Nov-26-Slot-2_DILR_S16 (5q): Three participants - Akhil, Bimal and Chatur participate in a random draw competition for five days. Every day, each participant randomly picks up a ball numbered between 1 and 9. The number on the ball determines his score on that day. The total score of a participant is the sum of his scores attained in the five days. The total score of a day is the sum of participants’ scores on that day. The 2-day average on a da
+2023S2-11|MCQ|What is Akhil's score on Day 1? [5 || 7 || 6 || 8]
+2023S2-12|MCQ|Who attains the maximum total score? [Cannot be determined || Akhil || Bimal || Chatur]
+2023S2-13|TITA|What is the minimum possible total score of Bimal? []
+2023S2-14|MCQ|If the total score of Bimal is a multiple of 3, what is the score of Akhil on Day 2?
+2023S2-15|TITA|If Akhil attains a total score of 24, then what is the total score of Bimal?
+
+## SET CAT-2023-Nov-26-Slot-2_DILR_S17 (5q): Anjali, Bipasha, and Chitra visited an entertainment park that has four rides. Each ride lasts one hour and can accommodate one visitor at one point. All rides begin at 9 am and must be completed by 5 pm except for Ride-3, for which the last ride has to be completed by 1 pm. Ride gates open every 30 minutes, e.g. 10 am, 10:30 am, and so on. Whenever a ride gate opens, and there is no visitor inside, the first visitor
+2023S2-16|MCQ|What was the total amount spent on tickets (in Rs.) by Bipasha?
+2023S2-17|MCQ|Which were all the rides that Anjali completed by 2:00 pm? [Ride-1 and Ride-3 || Ride-1, Ride-2, and Ride-3 || Ride-1, Ride-2, and Ride-4 ||]
+2023S2-18|MCQ|Which ride was taken by all three visitors? [Ride-1 || Ride-4 || Ride-3 || Ride-2]
+2023S2-19|TITA|How many rides did Anjali and Chitra take in total? []
+2023S2-20|TITA|What was the total amount spent on tickets (in Rs.) by Anjali?
+
+## SET CAT-2023-Nov-26-Slot-3_DILR_S12 (5q): An air conditioner (AC) company has four dealers - D1, D2, D3 and D4 in a city. It is evaluating sales performances of these dealers. The company sells two variants of ACs - Window and Split. Both these variants can be either Inverter type or Non-inverter type. It is known that of the total number of ACs sold in the city, 25% were of Window variant, while the rest were of Split variant. Among the Inverter ACs sold, 2
+2023S3-1|TITA|How many Split Inverter ACs did D2 sell? []
+2023S3-2|MCQ|What percentage of ACs sold were of Non-inverter type? [33.33% || 75.00% || 25.00% || 20.00%]
+2023S3-3|TITA|What was the total number of ACs sold by D2 and D4? []
+2023S3-4|MCQ|Which of the following statements is necessarily false? [D2 sold the highest number of ACs. || D4 sold more Split ACs as compared to D3. ]
+2023S3-5|MCQ|If D3 and D4 sold an equal number of ACs, then what was the number of Non-inverter ACs sold by D2?
+
+## SET CAT-2023-Nov-26-Slot-3_DILR_S13 (5q): Comprehension: A, B, C, D, E and F are the six police stations in an area, which are connected by streets as shown below. Four teams - Team 1, Team 2, Team 3 and Team 4 - patrol these streets continuously between 09:00 hrs. and 12:00 hrs. each day. The teams need 30 minutes to cross a street connecting one police station to another. All four teams start from Station A at 09:00 hrs. and must return to Station A by 12:
+2023S3-6|MCQ|Which one among the following stations is visited the largest number of times?
+2023S3-7|TITA|How many times do the teams pass through Station B in a day?
+2023S3-8|MCQ|Which team patrols the street connecting Stations D and E at 10:15 hrs?
+2023S3-9|TITA|How many times does Team 4 pass through Station E in a day? []
+2023S3-10|MCQ|How many teams pass through Station C in a day? [4 || 3 || 1 || 2]
+
+## SET CAT-2023-Nov-26-Slot-3_DILR_S14 (5q): In a coaching class, some students register online, and some others register offline. No student registers both online and offline; hence the total registration number is the sum of online and offline registrations. The following facts and table pertain to these registration numbers for the five months - January to May of 2023. The table shows the minimum, maximum, median registration numbers of these five months, se
+2023S3-11|TITA|What was the total number of registrations in April? []
+2023S3-12|TITA|What was the number of online registrations in January? []
+2023S3-13|MCQ|Which of the following statements can be true? I. The number of offline registrations was the smallest in May. II. The total number of registrations was the smallest in F
+2023S3-14|MCQ|What best can be concluded about the number of offline registrations in February?
+2023S3-15|MCQ|Which pair of months definitely had the same total number of registrations? I. January and April II. February and May
+
+## SET CAT-2023-Nov-26-Slot-3_DILR_S15 (5q): There are only three female students - Amala, Koli and Rini - and only three male students - Biman, Mathew and Shyamal - in a course. The course has two evaluation components, a project and a test. The aggregate score in the course is a weighted average of the two components, with the weights being positive and adding to 1. The projects are done in groups of two, with each group consisting of a female and a male stud
+2023S3-16|TITA|What was Rini’s score in the project? []
+2023S3-17|MCQ|What was the weight of the test component? [0.60 || 0.50 || 0.75 || 0.40]
+2023S3-18|MCQ|What was the maximum aggregate score obtained by the students?
+2023S3-19|TITA|What was Mathew’s score in the test? []
+2023S3-20|MCQ|Which of the following pairs of students were part of the same project team? i) Amala and Biman ii) Koli and Mathew
+
+## SET CAT-2024-Nov-24-Slot-1_DILR_S12 (4q): The chart below shows the price data for seven shares - A, B, C, D, E, F, and G as a candlestick plot for a particular day. The vertical axis shows the price of the share in rupees. A share whose closing price (price at the end of the day) is more than its opening price (price at the start of the day) is called a bullish share; otherwise, it is called a bearish share. All bullish and bearish shares are shown in green
+2024S1-1|MCQ|Daily Share Price Variability (SPV) is defined as (Day’s high price - Day’s low price) / (Average of the opening and closing prices during the day). Which among the share
+2024S1-2|TITA|Daily Share Price Variability (SPV) is defined as (Day’s high price - Day’s low price) / (Average of the opening and closing prices during the day). How many shares had a
+2024S1-3|MCQ|Daily loss for a share is defined as (Opening price - Closing price) / (Opening price). Which among the shares A, B, F and G had the highest daily loss on that day?
+2024S1-4|MCQ|What would have been the percentage wealth gain for a trader, who bought equal numbers of all bullish shares at opening price and sold them at their day’s high?
+
+## SET CAT-2024-Nov-24-Slot-1_DILR_S13 (4q): Six web surfers M, N, O, P, X, and Y each had 30 stars which they distributed among four bloggers A, B, C, and D. The number of stars received by A and B from the six web surfers is shown in the figure below. The following additional facts are known regarding the number of stars received by the bloggers from the surfers. 1. The numbers of stars received by the bloggers from the surfers were all multiples of 5 (includ
+2024S1-5|TITA|What was the total number of stars received by D? []
+2024S1-6|MCQ|What was the number of stars received by D from Y? [5 || 10 || Cant be determined || 0]
+2024S1-7|TITA|How many surfers distributed their stars among exactly 2 bloggers?
+2024S1-8|MCQ|Which of the following can be determined with certainty? I. The number of stars received by C from M II. The number of stars received by D from O
+
+## SET CAT-2024-Nov-24-Slot-1_DILR_S14 (5q): The game of QUIET is played between two teams. Six teams, numbered 1, 2, 3, 4, 5, and 6, play in a QUIET tournament. These teams are divided equally into two groups. In the tournament, each team plays every other team in the same group only once, and each team in the other group exactly twice. The tournament has several rounds, each of which consists of a few games. Every team plays exactly one game in each round. Th
+2024S1-9|TITA|How many rounds were there in the tournament? []
+2024S1-10|TITA|What is the number of the team that played Team 1 in Round 5?
+2024S1-11|MCQ|Which team among the teams numbered 2, 3, 4, and 5 was not part of the same group?
+2024S1-12|TITA|What is the number of the team that played Team 1 in Round 7?
+2024S1-13|TITA|What is the number of the team that played Team 6 in Round 3?
+
+## SET CAT-2024-Nov-24-Slot-1_DILR_S15 (5q): Two students, Amiya and Ramya are the only candidates in an election for the position of class representative. Students will vote based on the intensity level of Amiya’s and Ramya’s campaigns and the type of campaigns they run. Each campaign is said to have a level of 1 if it is a staid campaign and a level of 2 if it is a vigorous campaign. Campaigns can be of two types, they can either focus on issues, or on attack
+2024S1-14|MCQ|If both of them run staid campaigns attacking the other, then what percentage of students will vote in the election?
+2024S1-15|MCQ|What is the minimum percentage of students who will vote in the election?
+2024S1-16|MCQ|If Amiya runs a campaign focusing on issues, then what is the maximum percentage of votes that she can get?
+2024S1-17|MCQ|If Ramya runs a campaign attacking Amiya, then what is the minimum percentage of votes that she is guaranteed to get?
+2024S1-18|MCQ|What is the maximum possible voting margin with which one of the candidates can win?
+
+## SET CAT-2024-Nov-24-Slot-1_DILR_S16 (4q): The chart below provides complete information about the number of countries visited by Dheeraj, Samantha and Nitesh, in Asia, Europe and the rest of the world (ROW). The following additional facts are known about the countries visited by them. 1. 32 countries were visited by at least one of them. 2. USA (in ROW) is the only country that was visited by all three of them. 3. China (in Asia) is the only country that was
+2024S1-19|TITA|Asia were visited by at least one of Dheeraj, Samantha and Nitesh?
+2024S1-20|TITA|Europe were visited only by Nitesh? []
+2024S1-21|TITA|the ROW were visited by both Nitesh and Samantha? []
+2024S1-22|MCQ|Europe were visited by exactly one of Dheeraj, Samantha and Nitesh?
+
+## SET CAT-2024-Nov-24-Slot-2_DILR_S14 (5q): The numbers 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10 are placed in ten slots of the following grid based on the conditions below. 1. Numbers in any row appear in an increasing order from left to right. 2. Numbers in any column appear in a decreasing order from top to bottom. 3. 1 is placed either in the same row or in the same column as 10. 4. Neither 2 nor 3 is placed in the same row or in the same column as 10. 5. Neither
+2024S2-1|TITA|What is the row number which has the least sum of numbers placed in that row?
+2024S2-2|MCQ|Which of the following statements MUST be true? I. 10 is placed in a slot in Row 1. II. 1 is placed in a slot in Row 4.
+2024S2-3|MCQ|Which of the following statements MUST be true? I. 2 is placed in a slot in Column 2. II. 3 is placed in a slot in Column 3.
+2024S2-4|TITA|For how many slots in the grid, placement of numbers CANNOT be determined with certainty?
+2024S2-5|TITA|What is the sum of the numbers placed in Column 4? []
+
+## SET CAT-2024-Nov-24-Slot-2_DILR_S15 (4q): The above is a schematic diagram of walkways (indicated by all the straight-lines) and lakes (3 of them, each in the shape of rectangles - shaded in the diagram) of a gated area. Different points on the walkway are indicated by letters (A through P) with distances being OP = 150 m, ON = MN = 300 m, ML = 400 m, EL = 200 m, DE = 400 m. The following additional information about the facilities in the area is known. 1. T
+2024S2-6|MCQ|One resident whose house is located at L, needs to visit the post office as well as the bank. What is the minimum distance (in m) he has to walk starting from his residen
+2024S2-7|MCQ|One person enters the gated area and decides to walk as much as possible before leaving the area without walking along any path more than once and always walking next to 
+2024S2-8|TITA|One resident takes a walk within the gated area starting from A and returning to A without going through any point (other than A) more than once. What is the maximum dist
+2024S2-9|TITA|Visitors coming for morning walks are allowed to enter as long as they do not pass by any of the residences and do not cross any point (except C) more than once. What is 
+
+## SET CAT-2024-Nov-24-Slot-2_DILR_S16 (4q): An online e-commerce firm receives daily integer product ratings from 1 through 5 given by buyers. The daily average is the average of the ratings given on that day. The cumulative average is the average of all ratings given on or before that day. The rating system began on Day 1, and the cumulative averages were 3 and 3.1 at the end of Day 1 and Day 2, respectively. The distribution of ratings on Day 2 is given in t
+2024S2-10|TITA|How many buyers gave ratings on Day 1? []
+2024S2-11|MCQ|What is the daily average rating of Day 3? [3.6 || 3.0 || 3.2 || 3.5]
+2024S2-12|TITA|What is the median of all ratings given on Day 3? []
+2024S2-13|MCQ|Which of the following is true about the cumulative average ratings of Day 2 and Day 3?
+
+## SET CAT-2024-Nov-24-Slot-2_DILR_S17 (4q): The two plots below give the following information about six firms A, B, C, D, E, and F for 2019 and 2023. PAT: The firm’s profits after taxes in Rs. crores, ES: The firm’s employee strength, that is the number of employees in the firm, and PRD: The percentage of the firm’s PAT that they spend on Research and Development (R&D). In the plots, the horizontal and vertical coordinates of point representing each firm give
+2024S2-14|MCQ|Assume that the annual rate of growth in PAT over the previous year (ARG) remained constant over the years for each of the six firms. Which among the firms A, B, C, and E
+2024S2-15|MCQ|The ratio of the amount of money spent by Firm C on R&D in 2019 to that in 2023 is closest to
+2024S2-16|MCQ|Which among the firms A, C, E, and F had the maximum PAT per employee in 2023?
+2024S2-17|MCQ|Which among the firms C, D, E, and F had the least amount of R&D spending per employee in 2023?
+
+## SET CAT-2024-Nov-24-Slot-2_DILR_S18 (5q): Eight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three coaches - Xena, Yuki, and Zara. Each coach trained at least two players. Yuki trained only even numbered players, while Zara trained only odd numbered players. After the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by them on a scale of 1 to 7, with 1 being the
+2024S2-18|MCQ|What best can be concluded about the number of players coached by Zara?
+2024S2-19|TITA|What was the rating of Player-7? []
+2024S2-20|TITA|What was the rating of Player-6? []
+2024S2-21|TITA|For how many players the ratings can be determined with certainty?
+2024S2-22|MCQ|Who all were the players trained by Xena? [Player-1, Player-4, Player-6, Player-8 || Player-1, Player-3, Player-4, Player-8]
+
+## SET CAT-2024-Nov-24-Slot-3_DILR_S12 (5q): The figure below shows a network with three parallel roads represented by horizontal lines R-A, R-B, and R-C and another three parallel roads represented by vertical lines V1, V2, and V3. The figure also shows the distance (in km) between two adjacent intersections.Six ATMs are placed at six of the nine road intersections. Each ATM has a distinct integer cash requirement (in Rs. Lakhs), and the numbers at the end of 
+2024S3-1|MCQ|Which of the following statements is correct? [There is no ATM placed at the (R-C, V2) intersection. || The ATM placed at the (]
+2024S3-2|TITA|How many ATMs have cash requirements of Rs. 10 Lakhs or more?
+2024S3-3|MCQ|Which of the following two statements is/are DEFINITELY true? Statement A: Each of R-A, R-B, and R-C has two ATMs. Statement B: Each of V1, V2, and V3 has two ATMs.
+2024S3-4|MCQ|What best can be said about the road distance (in km) between the ATMs having the second highest and the second lowest cash requirements?
+2024S3-5|TITA|What is the number of ATMs whose locations and cash requirements can both be uniquely determined?
+
+## SET CAT-2024-Nov-24-Slot-3_DILR_S13 (4q): The table given below shows the amount, in grams, of carbohydrate, protein, fat and all other nutrients, per 100 grams of nutrients in seven food grains. The first column shows the food grain category and the second column its codename. The table has some missing values. The following additional facts are known. 1. Both the pseudo-cereals had higher amounts of carbohydrate as well as higher amounts of protein than an
+2024S3-6|TITA|How many foodgrains had a higher amount of carbohydrate per 100 grams ofnutrients than M1?
+2024S3-7|TITA|How many grams of protein were there in 100 grams of nutrients in M2?
+2024S3-8|TITA|How many grams of other nutrients were there in 100 grams of nutrients in M3?
+2024S3-9|TITA|What is the median of the number of grams of protein in 100 grams of nutrients among these food grains?
+
+## SET CAT-2024-Nov-24-Slot-3_DILR_S14 (4q): Comprehension: Over the top (OTT) subscribers of a platform are segregated into three categories: i) Kid, ii)Elder, and iii) Others. Some of the subscribers used one app and the others used multiple apps to access the platform. The figure below shows the percentage of the total number of subscribers in 2023 and 2024 who belong to the ‘Kid’ and ‘Elder’ categories. The following additional facts are known about the num
+2024S3-10|MCQ|How many subscribers belonged to the ‘Others’ category in 2024?
+2024S3-11|MCQ|What percentage of subscribers in the ‘Kid’ category used multiple apps in 2023?
+2024S3-12|MCQ|What was the percentage increase in the number of subscribers in the ‘Elder’ categoryfrom 2023 to 2024?
+2024S3-13|MCQ|What could be the minimum percentage of subscribers who used multiple apps in 2024?
+
+## SET CAT-2024-Nov-24-Slot-3_DILR_S15 (4q): Out of 10 countries -- Country 1 through Country 10 -- Country 9 has the highest gross domestic product (GDP), and Country 10 has the highest GDP per capita. GDP per capita is the GDP of a country divided by its population. The table below provides the following data about Country 1 through Country 8 for the year 2024. • Column 1 gives the country's identity. • Column 2 gives the country’s GDP as a fraction of the GD
+2024S3-14|MCQ|Which one among the countries 1 through 8, has the smallest population in 2024?
+2024S3-15|MCQ|The ratio of Country 4’s GDP to Country 5’s GDP in 2026 will be closest to
+2024S3-16|MCQ|Which one among the countries 1, 4, 5, and 7 will have the largest population in 2027?
+2024S3-17|TITA|For how many countries among Country 1 through Country 8 will the GDP per capita in 2027 be lower than that in 2024?
+
+## SET CAT-2024-Nov-24-Slot-3_DILR_S16 (5q): The air-conditioner (AC) in a large room can be operated either in REGULAR mode or in POWER mode to reduce the temperature. If the AC operates in REGULAR mode, then it brings down the temperature inside the room(called inside temperature) at a constant rate to the set temperature in 1 hour. If it operates in POWER mode, then this is achieved in 30 minutes. If the AC is switched off, then the inside temperature rises 
+2024S3-18|MCQ|How many times the AC must have been turned off between 11:01 pm and 1:59 am?
+2024S3-19|TITA|What was the temperature outside, in degree Celsius, at 1 am?
+2024S3-20|TITA|What was the temperature outside, in degree Celsius, at 9 pm?
+2024S3-21|MCQ|What best can be concluded about the number of times the AC must have either been turned on or the AC temperature setting been altered between 11:01 pm and 1:59 am?
+2024S3-22|TITA|What was the maximum difference between temperature outside and inside temperature, in degree Celsius, between 11:01 pm and 1:59 am?
+
+## SET CAT-2025-Nov-30-Slot-1_DILR_S12 (4q): Comprehension: A round table has seven chairs around it. The chairs are numbered 1 through 7 in a clockwise direction. Four friends, Aslam, Bashir, Chhavi, and Davies, sit on four of the chairs. In the starting position, Aslam and Chhavi are sitting next to each other, while for Bashir as well as Davies, there are empty chairs on either side of the chairs that are sitting on. The friends take turns moving either cloc
+2025S1-1|TITA|What is the number of the chair initially occupied by Bashir?
+2025S1-2|MCQ|Who sits on the chair numbered 4 at the end of Turn 3? [Bashir || Chhavi || Davies || No one]
+2025S1-3|MCQ|Which of the chairs are occupied at the end of Turn 6? [Chairs numbered 4, 5, 6, and 7 || Chairs numbered 1, 2, 3, and 4 || Chairs numbe]
+2025S1-4|MCQ|Which of the following BEST describes the friends sitting on chairs adjacent to the one occupied by Bashir at the end of Turn 7?
+
+## SET CAT-2025-Nov-30-Slot-1_DILR_S13 (5q): Comprehension: At InnovateX, six employees, Asha, Bunty, Chintu, Dolly, Eklavya, and Falguni, were split into two groups of three each: Elite led by Manager Kuku, and Novice led by Manager Lalu. At the end of each quarter, Kuku and Lalu handed out ratings to all members in their respective groups. In each group, each employee received a distinct integer rating from 1 to 3. The score for an employee at the end of a qu
+2025S1-5|TITA|What was Eklavya’s score at the end of Quarter 2? []
+2025S1-6|TITA|How many employees changed groups more than once up to the beginning of Quarter 4?
+2025S1-7|TITA|What was Bunty’s score at the end of Quarter 3? []
+2025S1-8|TITA|For how many employees can the scores at the end of Quarter 3 be determined with certainty?
+2025S1-9|MCQ|Which of the following statements is/are NECESSARILY true? I. Asha received a rating of 2 in Quarter 1. II. Asha received a rating of 1 in Quarter 2.
+
+## SET CAT-2025-Nov-30-Slot-1_DILR_S14 (4q): Comprehension: Five countries engage in trade with each other. Each country levies import tariffs on the other countries. The import tariff levied by Country X on Country Y is calculated by multiplying the corresponding tariff percentage with the total imports of Country X from Country Y. The radar chart below depicts different import tariff percentages charged by each of the five countries on the others. For example
+2025S1-10|MCQ|How much is Japan's export to India worth? [8.5 Billion USD || 16.0 Billion USD || 7.0 Billion USD || 1.75 Billion USD]
+2025S1-11|MCQ|Which among the following is the highest? [Exports by Japan to UK || Imports by US from France || Exports by France to Japa]
+2025S1-12|MCQ|What is the trade surplus/trade deficit of India with UK? [Surplus of 15.0 Billion USD || Deficit of 15.0 Billion USD || Surplus of 10.0 Bi]
+2025S1-13|MCQ|Among France and UK, who has/have trade surplus(es) with US?
+
+## SET CAT-2025-Nov-30-Slot-1_DILR_S15 (5q): Comprehension: A train travels from Station A to Station E, passing through stations B, C, and D, in that order. The train has a seating capacity of 200. A ticket may be booked from any station to any other station ahead on the route, but not to any earlier station. A ticket from one station to another reserves one seat on every intermediate segment of the route. For example, a ticket from B to E reserves a seat in t
+2025S1-14|MCQ|What was the occupancy factor for segment D – E? [35% || 70% || 77% || 84%]
+2025S1-15|TITA|How many tickets were booked from Station A to Station E? []
+2025S1-16|TITA|How many tickets were booked from Station C? []
+2025S1-17|TITA|What is the difference between the number of tickets booked to Station C and the number of tickets booked to Station D?
+2025S1-18|TITA|How many tickets were booked to travel in exactly one segment?
+
+## SET CAT-2025-Nov-30-Slot-1_DILR_S16 (4q): Comprehension: Alia, Badal, Clive, Dilshan, and Ehsaan played a game in which each asks a unique question to all the others and they respond by tapping their feet, either once or twice or thrice. One tap means “Yes”, two taps mean “No”, and three taps mean “Maybe”. A total of 40 taps were heard across the five questions. Each question received at least one “Yes”, one “No”, and one “Maybe.” The following information i
+2025S1-19|TITA|How many taps did Clive receive for his question? []
+2025S1-20|MCQ|Which two people tapped an equal number of times in total? [Badal and Dilshan || Clive and Ehsaan || Dilshan and Clive || Alia and Badal]
+2025S1-21|MCQ|What was Clive’s response to Ehsaan’s question? [No || Maybe || Cannot be determined || Yes]
+2025S1-22|TITA|How many “Yes” responses were received across all the questions?
+
+## SET CAT-2025-Nov-30-Slot-2_DILR_S14 (5q): Ananya Raga, Bhaskar Tala, Charu Veena, and Devendra Sur are four musicians. Each of them started and completed their training as students under each of three Gurus — Pandit Meghnath, Ustad Samiran, and Acharya Raghunath between 2013 and 2024, including both the years. Each Guru trains any student for consecutive years only, for a span of 2, 3, or 4 years, with each Guru having a different span. During some of these 
+2025S2-1|MCQ|In which of the following years were Ananya and Bhaskar Gurubhai?
+2025S2-2|MCQ|In which year did Charu begin her training under Pandit Meghnath?
+2025S2-3|MCQ|In which of the following years were Bhaskar and Devendra Gurubhai?
+2025S2-4|MCQ|Which of the following statements is TRUE? [Charu was training under Ustad Samiran in 2018. || Ananya was training under Ust]
+2025S2-5|TITA|In how many of the years between 2013-24, were only two of these four musicians training under these three Gurus?
+
+## NOSET 2025S2-6
+2025S2-6|TITA|The following charts depict details of research papers written by four authors, Arman, Brajen, Chintan, and Devon. The papers were of four types, single-author, two-autho
+
+## NOSET 2025S2-7
+2025S2-7|MCQ|Question 6 - continued The following additional facts are known.
+
+## NOSET 2025S2-8
+2025S2-8|MCQ|Question 7 - continued The following additional facts are known. 1. Each of the authors wrote at least one of each of the four types of papers. 2. The four authors wrote 
+
+## NOSET 2025S2-9
+2025S2-9|TITA|Question 8 - continued The following additional facts are known. 1. Each of the authors wrote at least one of each of the four types of papers. 2. The four authors wrote 
+
+## NOSET 2025S2-10
+2025S2-10|TITA|Question 9 - continued The following additional facts are known. 1. Each of the authors wrote at least one of each of the four types of papers. 2. The four authors wrote 
+
+## SET CAT-2025-Nov-30-Slot-2_DILR_S20 (3q): There are six spherical balls, B1, B2, B3, B4, B5, and B6, and four circular hoops H1, H2, H3, and H4. Each ball was tested on each hoop once, by attempting to pass the ball through the hoop. If the diameter of a ball is not larger than the diameter of the hoop, the ball passes through the hoop and makes a “ping”. Any ball having a diameter larger than that of the hoop gets stuck on that hoop and does not make a ping
+2025S2-11|MCQ|Which of the following statements about the relative sizes of the balls is NOT NECESSARILY true?
+2025S2-12|MCQ|Which of the following statements about the relative sizes of the hoops is true?
+2025S2-13|MCQ|What BEST can be said about the total number of pings from all the tests undertaken?
+
+## SET CAT-2025-Nov-30-Slot-2_DILR_S21 (4q): The Sustainability Index (SI) of a country at a point in time is an integer between 1 and 100. This question is related to SI of six countries - A, B, C, D, E, and F - at three different points in time - 2016, 2020, and 2024. The plot represents the exact changes in their SI, with X-coordinate representing % increase in 2020 from 2016, i.e., (SI in 2020 minus SI in 2016) / (SI in 2016), and Y-coordinate representing 
+2025S2-14|TITA|E in 2016? []
+2025S2-15|TITA|F in 2020? []
+2025S2-16|TITA|C in 2024? []
+2025S2-17|MCQ|B in 2024? [60 || 54 || 80 || 45]
+
+## SET CAT-2025-Nov-30-Slot-2_DILR_S22 (5q): The two most populous cities and the non-urban region (NUR) of each of three states, Whimshire, Fogglia, and Humbleset, are assigned Pollution Measures (PMs). These nine PMs are all distinct multiples of 10, ranging from 10 to 90. The six cities in increasing order of their PMs are: Blusterburg, Noodleton, Splutterville, Quackford, Mumpypore, Zingaloo. The Pollution Index (PI) of a state is a weighted average of the 
+2025S2-18|TITA|What is the PI of Whimshire? []
+2025S2-19|TITA|What is the PI of Fogglia? []
+2025S2-20|TITA|What is the PI of Humbleset? []
+2025S2-21|MCQ|Which pair of cities definitely belong to the same state? [Mumpypore, Zingaloo || Splutterville, Quackford || Blusterburg, Mumpypore || Noo]
+2025S2-22|TITA|For how many of the cities and NURs is it possible to identify their PM and the state they belong to?
+
+## SET CAT-2025-Nov-30-Slot-3_DILR_S12 (4q): Seven children, Aarav, Bina, Chirag, Diya, Eshan, Farhan, and Gaurav, are sitting in a circle facing inside (not necessarily in the same order) and playing a game of 'Passing the Buck'. The game is played over 10 rounds. In each round, the child holding the Buck must pass it directly to a child sitting in one of the following positions: • Immediately to the left; • Immediate to the right; • Second to the left; or • S
+2025S3-1|MCQ|Who is sitting immediately to the right of Bina? [Aarav || Eshan || Farhan || Chirag]
+2025S3-2|MCQ|Who is sitting third to the left of Eshan? [Gaurav || Divya || Chirag || Aarav]
+2025S3-3|MCQ|For which of the following pass types can the total number of occurrences be uniquely determined?
+2025S3-4|MCQ|For which of the following children is it possible to determine how many times they received the Buck?
+
+## SET CAT-2025-Nov-30-Slot-3_DILR_S13 (5q): Aurevia, Brelosia, Cyrenia and Zerathania are four countries with their currencies being Aurels, Brins, Crowns, and Zentars, respectively. The currencies have different exchange values. Crown's currency exchange rate with Zentars = 0.5, i.e., 1 Crown is worth 0.5 Zentars. Three travelers, Jano, Kira, and Lian set out from Zerathania visiting exactly two of the countries. Each country is visited by exactly two travele
+2025S3-5|TITA|What is the sum of Travel Costs for all travelers in Zentars?
+2025S3-6|TITA|How many Zentars did Lian spend in the two countries he visited?
+2025S3-7|TITA|What was Jano's total spend in the two countries he visited, in Aurels?
+2025S3-8|MCQ|One Brin is equivalent to how many Crowns? [8 || 0.125 || 0.5 || 4]
+2025S3-9|MCQ|Which of the following statements is NOT true about money spent in the local currency?
+
+## SET CAT-2025-Nov-30-Slot-3_DILR_S14 (4q): Anirbid, Chandranath, Koushik, and Suranjan participated in a puzzle solving competition. The competition comprised 10 puzzles that had to be solved in the same sequence, i.e., a competitor got access to a puzzle as soon as they solved the previous puzzle. Some of the puzzles were visual puzzles and the others were number-based puzzles. The winner of the competition was the one who solved all puzzles in the least tim
+2025S3-10|MCQ|Who had solved the largest number of puzzles by the 20-th minute from the start of the competition?
+2025S3-11|TITA|How many minutes did Suranjan take to solve the third visual puzzle in the competition?
+2025S3-12|TITA|At what number in the sequence was the fourth number-based puzzle?
+2025S3-13|MCQ|Which of the following is the closest to the average time taken by Anirbid to solve the number-based puzzles in the competition?
+
+## SET CAT-2025-Nov-30-Slot-3_DILR_S15 (5q): Three countries — Pumpland (P), Xiland (X) and Cheeseland (C) — trade among themselves and with the (other countries in) Rest of World (ROW). All trade volumes are given in IC (international currency). The following terminology is used: • Trade balance = Exports - Imports • Total trade = Exports + Imports • Normalized trade balance = Trade balance / Total trade, expressed in percentage terms The following information
+2025S3-14|TITA|How much is exported from C to X, in IC? []
+2025S3-15|TITA|How much is exported from P to ROW, in IC? []
+2025S3-16|TITA|How much is exported from ROW to ROW, in IC? []
+2025S3-17|MCQ|What is the trade balance of ROW? [0 || -200 || 100 || 200]
+2025S3-18|MCQ|Which among the countries P, X, and C has/have the least total trade?
+
+## SET CAT-2025-Nov-30-Slot-3_DILR_S16 (4q): Anu, Bijay, Chetan, Deepak, Eshan, and Faruq are six friends. Each of them uses a mobile number from exactly one of the two mobile operators - Xitel and Yocel. During the last month, the six friends made several calls to each other. Each call was made by one of these six friends to another. The table below summarizes the number of minutes of calls that each of the six made to (outgoing minutes) and received from (inc
+2025S3-19|TITA|duration of calls (in minutes) from Bijay to Anu? []
+2025S3-20|TITA|total duration of calls (in minutes) made by Anu to friends having mobile numbers from Operator Yocel?
+2025S3-21|TITA|total duration of calls (in minutes) made by Faruq to friends having mobile numbers from Operator Yocel?
+2025S3-22|MCQ|duration of calls (in minutes) from Deepak to Chetan? [100 || 125 || 50 || 0]

@@ -1,0 +1,38 @@
+NMF (20 topics) on all-era QA stems
+  T00: real, numbers, let, values, positive, function, non, zero, satisfying, possible
+  T01: cm, length, sq, trapezium, radius, ab, lengths, area, cd, parallel
+  T02: rs, years, price, profit, year, 000, lakh, rate, cost, kg
+  T03: value, possible, minimum, maximum, smallest, natural, numeral, largest, let, expression
+  T04: equals, let, natural, numbers, negative, infinite, 10, arithmetic, 64, suppose
+  T05: integers, positive, pairs, satisfying, possible, distinct, odd, set, satisfy, consecutive
+  T06: ii, sufficient, statement, statements, answered, question, using, odd, help, needed
+  T07: digit, digits, numbers, formed, place, using, number, natural, greater, divisible
+  T08: km, speed, hr, car, hour, time, distance, train, minutes, reaches
+  T09: following, questions, true, necessarily, given, directions, odd, based, answer, information
+  T10: equal, uniquely, zero, consider, elements, quantity, 55, 100, sequence, 17
+  T11: log, 2x, 100, x2, 008, 16, 3x, 2y, 32, 10
+  T12: roots, equation, distinct, real, quadratic, solutions, infinite, equations, satisfy, squares
+  T13: days, job, day, work, complete, finish, working, hours, task, works
+  T14: sum, progression, terms, arithmetic, given, values, series, infinite, term, suppose
+  T15: 10, 15, 20, 12, 13, 25, 14, 11, 30, 19
+  T16: integer, positive, let, smallest, divisible, largest, greatest, exceeding, odd, 12
+  T17: triangle, area, circle, ab, bc, square, points, abc, ac, ratio
+  T18: remainder, divided, leaves, 11, 16, let, 49, 17, 140, 13
+  T19: number, students, coins, average, total, girls, boys, minimum, collected, student
+
+LDA (15 topics) on all-era QA stems
+  T00: rs, number, total, 10, years, coins, 25, year, ratio, 20
+  T01: litres, tank, age, member, members, years, play, anil, race, beats
+  T02: value, real, possible, min, positive, let, numbers, equal, progression, max
+  T03: rs, 19, cost, gets, day, metres, coins, rupees, 20, price
+  T04: kg, water, profit, price, solution, mixture, 20, 10, sells, ratio
+  T05: log, ii, sufficient, statement, statements, red, second, 10, white, number
+  T06: following, questions, true, given, answer, number, based, directions, information, table
+  T07: km, speed, hr, hour, time, car, distance, 10, hours, marks
+  T08: numbers, number, sum, digit, integer, digits, positive, equation, let, integers
+  T09: days, job, work, day, complete, working, finish, time, hr, ram
+  T10: train, minutes, time, pm, station, 10, ratio, 12, tank, taken
+  T11: cm, circle, ab, area, triangle, points, bc, square, sq, length
+  T12: average, answered, students, using, km, score, question, weight, number, statements
+  T13: number, 13, 12, 15, 10, 14, odd, integers, 11, values
+  T14: cm, length, area, sides, point, tank, rectangular, respectively, rectangle, questions

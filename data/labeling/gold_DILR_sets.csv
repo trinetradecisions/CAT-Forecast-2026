@@ -1,0 +1,130 @@
+paper,q_from,q_to,arch,visual,conf,desc
+2017S1,1,4,SCHEDULING,none,H,food prep timing
+2017S1,5,8,CASELET_DI,none,M,rural learning study
+2017S1,9,12,LOGICAL_DEDUCTION,table,M,admission percentile rules
+2017S1,13,16,NUMBER_PUZZLE,table,M,happiness index scores
+2017S1,17,20,DISTRIBUTION,none,H,employees to projects
+2017S1,21,24,LOGICAL_DEDUCTION,grid,M,platform heights reachability
+2017S1,25,28,SCHEDULING,none,H,airline daily schedule
+2017S1,29,32,ROUTES_NETWORK,diagram,H,cars via routes congestion
+2017S2,1,4,CASELET_DI,none,H,pizza deliveries
+2017S2,5,8,TABLE_DI,table,M,elective redistribution
+2017S2,9,12,DISTRIBUTION,none,H,assets among children
+2017S2,13,16,CHART_DI,diagram,M,dorm repair costs
+2017S2,17,20,ARRANGE,none,H,tea cups ratings
+2017S2,21,24,LOGICAL_DEDUCTION,grid,H,chess queens
+2017S2,25,28,ARRANGE,grid,H,flight seating
+2017S2,29,32,LOGICAL_DEDUCTION,none,H,finger scan sequences
+2018S1,1,4,DISTRIBUTION,none,H,students institutes majors
+2018S1,5,8,NUMBER_PUZZLE,none,H,ATM notes
+2018S1,9,12,NUMBER_PUZZLE,grid,H,matrix numeral filling
+2018S1,13,16,LOGICAL_DEDUCTION,none,H,pump contamination sequence
+2018S1,17,20,CHART_DI,pie,H,LED TV sales pie
+2018S1,21,24,DISTRIBUTION,none,H,committee composition
+2018S1,25,28,VENN_SETS,venn,H,satellite purposes
+2018S1,29,32,TABLE_DI,table,M,test composite scores
+2018S2,1,4,TABLE_DI,table,M,currency exchange rates
+2018S2,5,8,DISTRIBUTION,table,M,tickets by visitor class
+2018S2,9,12,TABLE_DI,table,H,college accreditation grades
+2018S2,13,16,VENN_SETS,venn,H,sports enrolment
+2018S2,17,20,LOGICAL_DEDUCTION,none,H,coding scheme
+2018S2,21,24,CHART_DI,treemap,M,product revenue boxes
+2018S2,25,28,SCHEDULING,table,H,interview room log
+2018S2,29,32,TABLE_DI,table,H,smartphone market share
+2019S1,1,4,ARRANGE,none,H,shelf placement
+2019S1,5,8,GAMES_TOURN,none,H,archery rounds
+2019S1,9,12,NUMBER_PUZZLE,table,H,cryptarithm addition
+2019S1,13,16,CHART_DI,radar,H,vendor radar chart
+2019S1,17,20,TABLE_DI,table,M,crime ranks by state
+2019S1,21,24,ROUTES_NETWORK,map,H,street map line of sight
+2019S1,25,28,DISTRIBUTION,none,H,dancers and composers
+2019S1,29,32,NUMBER_PUZZLE,none,M,game show boxes
+2019S2,1,4,TABLE_DI,table,M,shooting competition rounds
+2019S2,5,8,CHART_DI,scatter,H,rainfall deviation
+2019S2,9,12,CASELET_DI,none,M,midterm endterm questions
+2019S2,13,16,NUMBER_PUZZLE,grid,H,pouches in grid
+2019S2,17,20,SCHEDULING,none,H,doctor clinic slots
+2019S2,21,24,DISTRIBUTION,table,H,teams and languages
+2019S2,25,28,CHART_DI,bar,M,department revenue cost
+2019S2,29,32,VENN_SETS,venn,H,proposal support
+2020S1,1,6,CASELET_DI,table,M,board exams missed
+2020S1,7,10,VENN_SETS,venn,H,percussion experts
+2020S1,11,14,TABLE_DI,table,H,cab driver ratings
+2020S1,15,18,TABLE_DI,table,M,medicine trial
+2020S1,19,24,SCHEDULING,none,H,institute vendor contracts
+2020S2,1,4,TABLE_DI,table,H,store sales summary
+2020S2,5,10,CASELET_DI,table,M,election votes
+2020S2,11,14,ARRANGE,grid,H,beads in grid
+2020S2,15,20,SCHEDULING,none,H,seminar schedule
+2020S2,21,24,LOGICAL_DEDUCTION,none,M,parking slot process
+2020S3,1,4,LOGICAL_DEDUCTION,table,H,pooled blood tests
+2020S3,5,8,TABLE_DI,table,M,grocery deliveries
+2020S3,9,14,DISTRIBUTION,grid,M,plots and trees
+2020S3,15,20,GAMES_TOURN,none,H,Hi-Lo game
+2020S3,21,24,VENN_SETS,venn,H,school facilities
+2021S1,1,6,DISTRIBUTION,none,H,papers to journal issues
+2021S1,7,10,CASELET_DI,none,M,smoothie sales
+2021S1,11,16,LOGICAL_DEDUCTION,none,H,friend acquaintance relations
+2021S1,17,20,CHART_DI,bar,H,sales bars
+2021S2,1,4,CHART_DI,bar,H,order ship-mode Gantt
+2021S2,5,10,DISTRIBUTION,table,H,object bundles values
+2021S2,11,14,GAMES_TOURN,none,H,Chango championship
+2021S2,15,20,CASELET_DI,table,M,delivery ratings bonus
+2021S3,1,4,LOGICAL_DEDUCTION,none,H,impurity testing
+2021S3,5,8,CHART_DI,bar,M,project schedule chart
+2021S3,9,14,GAMES_TOURN,none,H,javelin rounds
+2021S3,15,20,LOGICAL_DEDUCTION,table,H,question reviewers
+2022S1,1,5,TABLE_DI,table,M,hockey goals
+2022S1,6,10,DISTRIBUTION,none,M,get-together events
+2022S1,11,15,NUMBER_PUZZLE,table,H,interview tokens
+2022S1,16,20,ROUTES_NETWORK,map,H,metro map
+2022S2,1,5,LOGICAL_DEDUCTION,table,M,salesmen complaints
+2022S2,6,10,TABLE_DI,table,M,widget demand probability
+2022S2,11,16,CHART_DI,scatter,H,company revenue cost plots
+2022S2,17,20,VENN_SETS,venn,H,product approvals
+2022S3,1,5,TABLE_DI,table,M,mortality study
+2022S3,6,10,TABLE_DI,table,M,daily new cases
+2022S3,11,15,CASELET_DI,table,M,course grades
+2022S3,16,20,GAMES_TOURN,none,H,pairing rounds
+2023S1,1,5,CASELET_DI,table,M,visa processing slots
+2023S1,6,10,ARRANGE,diagram,H,house allocation
+2023S1,11,15,TABLE_DI,table,H,restaurant ratings stats
+2023S1,16,20,DISTRIBUTION,none,H,faculty committees
+2023S2,1,5,NUMBER_PUZZLE,grid,H,boxes of coin sacks
+2023S2,6,10,CASELET_DI,chart,M,firm fundraising years
+2023S2,11,15,NUMBER_PUZZLE,table,H,random draw scores
+2023S2,16,20,SCHEDULING,none,H,park rides
+2023S3,1,5,CASELET_DI,none,H,AC dealer sales
+2023S3,6,10,ROUTES_NETWORK,map,H,police patrol streets
+2023S3,11,15,TABLE_DI,table,H,coaching registrations
+2023S3,16,20,CASELET_DI,table,M,weighted course scores
+2024S1,1,4,CHART_DI,candlestick,H,share prices
+2024S1,5,8,DISTRIBUTION,bar,M,stars to bloggers
+2024S1,9,13,GAMES_TOURN,none,H,QUIET tournament
+2024S1,14,18,LOGICAL_DEDUCTION,table,M,campaign election
+2024S1,19,22,VENN_SETS,bar,H,countries visited
+2024S2,1,5,ARRANGE,grid,H,numbers in grid
+2024S2,6,9,ROUTES_NETWORK,map,H,walkways and lakes
+2024S2,10,13,NUMBER_PUZZLE,table,M,daily ratings averages
+2024S2,14,17,CHART_DI,scatter,H,firm PAT plots
+2024S2,18,22,DISTRIBUTION,table,H,coaches and gymnasts
+2024S3,1,5,ROUTES_NETWORK,map,H,ATM road network
+2024S3,6,9,TABLE_DI,table,H,food grain nutrients
+2024S3,10,13,CHART_DI,bar,H,OTT subscribers
+2024S3,14,17,TABLE_DI,table,H,country GDP
+2024S3,18,22,CASELET_DI,none,M,AC modes temperature
+2025S1,1,4,ARRANGE,none,H,round table moves
+2025S1,5,9,NUMBER_PUZZLE,table,M,employee ratings
+2025S1,10,13,CHART_DI,radar,H,tariff radar
+2025S1,14,18,CASELET_DI,none,M,train seat bookings
+2025S1,19,22,LOGICAL_DEDUCTION,none,H,foot taps
+2025S2,1,5,SCHEDULING,none,H,guru training years
+2025S2,6,10,CHART_DI,bar,M,research paper charts
+2025S2,11,13,LOGICAL_DEDUCTION,table,H,balls through hoops
+2025S2,14,17,CHART_DI,scatter,H,sustainability index
+2025S2,18,22,DISTRIBUTION,none,H,pollution measures
+2025S3,1,4,ARRANGE,none,H,passing the buck circle
+2025S3,5,9,CASELET_DI,none,M,currency exchange travel
+2025S3,10,13,SCHEDULING,table,M,puzzle competition timing
+2025S3,14,18,TABLE_DI,table,H,trade balances
+2025S3,19,22,TABLE_DI,table,M,calls between friends

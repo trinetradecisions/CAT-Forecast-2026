@@ -1,0 +1,17 @@
+{
+ "total_questions": 68,
+ "sections": {
+  "VARC": 24,
+  "DILR": 22,
+  "QA": 22
+ },
+ "historical_papers": 42,
+ "historical_questions": 4498,
+ "year_range": [
+  1991,
+  2025
+ ],
+ "exam_date_reported": "29 November 2026",
+ "conducting_iim_reported": "IIM Indore",
+ "generated": "27 November 2026"
+}

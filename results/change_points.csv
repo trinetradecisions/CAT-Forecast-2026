@@ -1,0 +1,9 @@
+series,breakpoints_after_years
+QA_TOPIC:ARITH,"[2001, 2006]"
+QA_TOPIC:ALG,[]
+QA_TOPIC:GEOM,"[2001, 2006]"
+QA_TOPIC:NUM,[]
+QA_TOPIC:MOD,[]
+DILR_FAMILY:DI,"[2001, 2006]"
+DILR_FAMILY:LR,"[2001, 2006]"
+questions_per_paper,"[1996, 2001, 2006, 2019]"

@@ -1,0 +1,576 @@
+{
+ "sections": [
+  {
+   "section": "VARC",
+   "total": 24,
+   "topics": [
+    {
+     "topic": "Reading Comprehension",
+     "code": "RC",
+     "predicted": 16,
+     "expected": 16.0,
+     "p_appear": 1.0,
+     "confidence": "High (structural)",
+     "range80": "16-16",
+     "subtopics": []
+    },
+    {
+     "topic": "Verbal Ability",
+     "code": "VA",
+     "predicted": 8,
+     "expected": 8.0,
+     "p_appear": 1.0,
+     "confidence": "High (structural)",
+     "range80": "8-8",
+     "subtopics": [
+      {
+       "subtopic": "Para Jumbles",
+       "code": "VA_PARA_JUMBLE",
+       "predicted": 2,
+       "expected": 1.87,
+       "p_appear": 0.9,
+       "confidence": "Medium",
+       "range80": "0.6-3.1"
+      },
+      {
+       "subtopic": "Para Summary",
+       "code": "VA_PARA_SUMMARY",
+       "predicted": 2,
+       "expected": 2.32,
+       "p_appear": 0.9,
+       "confidence": "Medium",
+       "range80": "1.6-3.1"
+      },
+      {
+       "subtopic": "Odd Sentence Out",
+       "code": "VA_ODD_ONE_OUT",
+       "predicted": 2,
+       "expected": 1.83,
+       "p_appear": 0.89,
+       "confidence": "Medium",
+       "range80": "0.6-3.1"
+      },
+      {
+       "subtopic": "Sentence Placement",
+       "code": "VA_SENTENCE_PLACEMENT",
+       "predicted": 2,
+       "expected": 1.98,
+       "p_appear": 0.9,
+       "confidence": "Medium",
+       "range80": "0.9-3.0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "DILR",
+   "total": 22,
+   "topics": [
+    {
+     "topic": "Data Interpretation",
+     "code": "DI",
+     "predicted": 10,
+     "expected": 10.06,
+     "p_appear": 1.0,
+     "confidence": "Low",
+     "range80": "8.0-12.1",
+     "subtopics": [
+      {
+       "subtopic": "DI - Tables",
+       "code": "TABLE_DI",
+       "predicted": 4,
+       "expected": 4.06,
+       "p_appear": 0.59,
+       "confidence": "Low",
+       "range80": "1.3-6.8"
+      },
+      {
+       "subtopic": "DI - Charts/Graphs",
+       "code": "CHART_DI",
+       "predicted": 3,
+       "expected": 2.78,
+       "p_appear": 0.5,
+       "confidence": "Low",
+       "range80": "0.2-5.4"
+      },
+      {
+       "subtopic": "DI - Caselets",
+       "code": "CASELET_DI",
+       "predicted": 3,
+       "expected": 3.21,
+       "p_appear": 0.53,
+       "confidence": "Low",
+       "range80": "0.9-5.5"
+      }
+     ]
+    },
+    {
+     "topic": "Logical Reasoning",
+     "code": "LR",
+     "predicted": 12,
+     "expected": 11.94,
+     "p_appear": 1.0,
+     "confidence": "Low",
+     "range80": "9.9-14.0",
+     "subtopics": [
+      {
+       "subtopic": "LR - Arrangements",
+       "code": "ARRANGE",
+       "predicted": 1,
+       "expected": 0.94,
+       "p_appear": 0.25,
+       "confidence": "Medium",
+       "range80": "0.0-2.1"
+      },
+      {
+       "subtopic": "LR - Games & Tournaments",
+       "code": "GAMES_TOURN",
+       "predicted": 1,
+       "expected": 1.06,
+       "p_appear": 0.27,
+       "confidence": "Low",
+       "range80": "0.0-2.6"
+      },
+      {
+       "subtopic": "LR - Scheduling & Timelines",
+       "code": "SCHEDULING",
+       "predicted": 1,
+       "expected": 1.2,
+       "p_appear": 0.3,
+       "confidence": "Low",
+       "range80": "0.0-3.2"
+      },
+      {
+       "subtopic": "LR - Distribution/Matching",
+       "code": "DISTRIBUTION",
+       "predicted": 3,
+       "expected": 2.54,
+       "p_appear": 0.47,
+       "confidence": "Low",
+       "range80": "1.2-3.9"
+      },
+      {
+       "subtopic": "LR - Routes & Networks",
+       "code": "ROUTES_NETWORK",
+       "predicted": 1,
+       "expected": 1.24,
+       "p_appear": 0.31,
+       "confidence": "Low",
+       "range80": "0.0-2.7"
+      },
+      {
+       "subtopic": "LR - Venn/Set-based",
+       "code": "VENN_SETS",
+       "predicted": 1,
+       "expected": 1.02,
+       "p_appear": 0.27,
+       "confidence": "Medium",
+       "range80": "0.0-2.2"
+      },
+      {
+       "subtopic": "LR - Number Puzzles/Grids",
+       "code": "NUMBER_PUZZLE",
+       "predicted": 2,
+       "expected": 1.56,
+       "p_appear": 0.36,
+       "confidence": "Low",
+       "range80": "0.0-3.5"
+      },
+      {
+       "subtopic": "LR - Logical Deduction/Rules",
+       "code": "LOGICAL_DEDUCTION",
+       "predicted": 2,
+       "expected": 2.38,
+       "p_appear": 0.46,
+       "confidence": "Low",
+       "range80": "0.0-5.0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "QA",
+   "total": 22,
+   "topics": [
+    {
+     "topic": "Arithmetic",
+     "code": "ARITH",
+     "predicted": 8,
+     "expected": 8.21,
+     "p_appear": 0.99,
+     "confidence": "High",
+     "range80": "7.8-8.7",
+     "subtopics": [
+      {
+       "subtopic": "Averages",
+       "code": "ARITH_AVG",
+       "predicted": 1,
+       "expected": 0.97,
+       "p_appear": 0.74,
+       "confidence": "Medium",
+       "range80": "0.2-1.7"
+      },
+      {
+       "subtopic": "Simple & Compound Interest",
+       "code": "ARITH_INT",
+       "predicted": 1,
+       "expected": 0.68,
+       "p_appear": 0.64,
+       "confidence": "Medium",
+       "range80": "0.4-1.0"
+      },
+      {
+       "subtopic": "Mixtures & Alligation",
+       "code": "ARITH_MIX",
+       "predicted": 1,
+       "expected": 0.93,
+       "p_appear": 0.73,
+       "confidence": "Medium",
+       "range80": "0.6-1.3"
+      },
+      {
+       "subtopic": "Percentages",
+       "code": "ARITH_PCT",
+       "predicted": 1,
+       "expected": 0.96,
+       "p_appear": 0.74,
+       "confidence": "Medium",
+       "range80": "0.4-1.6"
+      },
+      {
+       "subtopic": "Profit, Loss & Discount",
+       "code": "ARITH_PL",
+       "predicted": 1,
+       "expected": 0.91,
+       "p_appear": 0.72,
+       "confidence": "Medium",
+       "range80": "0.6-1.2"
+      },
+      {
+       "subtopic": "Ratio, Proportion & Variation",
+       "code": "ARITH_RATIO",
+       "predicted": 1,
+       "expected": 0.95,
+       "p_appear": 0.74,
+       "confidence": "Medium",
+       "range80": "0.6-1.3"
+      },
+      {
+       "subtopic": "Time, Speed & Distance",
+       "code": "ARITH_TSD",
+       "predicted": 1,
+       "expected": 1.67,
+       "p_appear": 0.86,
+       "confidence": "Medium",
+       "range80": "0.7-2.6"
+      },
+      {
+       "subtopic": "Time & Work / Pipes",
+       "code": "ARITH_TW",
+       "predicted": 1,
+       "expected": 1.13,
+       "p_appear": 0.78,
+       "confidence": "Medium",
+       "range80": "0.4-1.8"
+      }
+     ]
+    },
+    {
+     "topic": "Algebra",
+     "code": "ALG",
+     "predicted": 8,
+     "expected": 8.0,
+     "p_appear": 0.99,
+     "confidence": "Medium",
+     "range80": "7.3-8.7",
+     "subtopics": [
+      {
+       "subtopic": "Functions & Graphs",
+       "code": "ALG_FUNC",
+       "predicted": 1,
+       "expected": 0.99,
+       "p_appear": 0.75,
+       "confidence": "Medium",
+       "range80": "0.3-1.7"
+      },
+      {
+       "subtopic": "Inequalities, Modulus & Max-Min",
+       "code": "ALG_INEQ",
+       "predicted": 1,
+       "expected": 1.16,
+       "p_appear": 0.79,
+       "confidence": "Medium",
+       "range80": "0.3-2.0"
+      },
+      {
+       "subtopic": "Linear Equations",
+       "code": "ALG_LIN",
+       "predicted": 1,
+       "expected": 0.9,
+       "p_appear": 0.72,
+       "confidence": "Medium",
+       "range80": "0.6-1.2"
+      },
+      {
+       "subtopic": "Logarithms, Exponents & Surds",
+       "code": "ALG_LOG",
+       "predicted": 2,
+       "expected": 2.02,
+       "p_appear": 0.89,
+       "confidence": "Medium",
+       "range80": "1.2-2.8"
+      },
+      {
+       "subtopic": "Progressions & Series",
+       "code": "ALG_PROG",
+       "predicted": 1,
+       "expected": 1.4,
+       "p_appear": 0.83,
+       "confidence": "Medium",
+       "range80": "0.6-2.2"
+      },
+      {
+       "subtopic": "Quadratics & Polynomials",
+       "code": "ALG_QUAD",
+       "predicted": 2,
+       "expected": 1.52,
+       "p_appear": 0.84,
+       "confidence": "Medium",
+       "range80": "0.6-2.4"
+      }
+     ]
+    },
+    {
+     "topic": "Geometry & Mensuration",
+     "code": "GEOM",
+     "predicted": 3,
+     "expected": 3.01,
+     "p_appear": 0.96,
+     "confidence": "High",
+     "range80": "2.6-3.4",
+     "subtopics": [
+      {
+       "subtopic": "Circles",
+       "code": "GEOM_CIRC",
+       "predicted": 1,
+       "expected": 0.61,
+       "p_appear": 0.6,
+       "confidence": "Medium",
+       "range80": "0.2-1.0"
+      },
+      {
+       "subtopic": "Coordinate Geometry",
+       "code": "GEOM_COORD",
+       "predicted": 0,
+       "expected": 0.49,
+       "p_appear": 0.52,
+       "confidence": "Medium",
+       "range80": "0.1-0.9"
+      },
+      {
+       "subtopic": "Mensuration (2D/3D)",
+       "code": "GEOM_MENS",
+       "predicted": 0,
+       "expected": 0.37,
+       "p_appear": 0.42,
+       "confidence": "Medium",
+       "range80": "0.0-0.8"
+      },
+      {
+       "subtopic": "Quadrilaterals & Polygons",
+       "code": "GEOM_POLY",
+       "predicted": 1,
+       "expected": 0.78,
+       "p_appear": 0.68,
+       "confidence": "Medium",
+       "range80": "0.0-1.5"
+      },
+      {
+       "subtopic": "Triangles",
+       "code": "GEOM_TRI",
+       "predicted": 1,
+       "expected": 0.76,
+       "p_appear": 0.67,
+       "confidence": "Medium",
+       "range80": "0.4-1.1"
+      }
+     ]
+    },
+    {
+     "topic": "Number Systems",
+     "code": "NUM",
+     "predicted": 2,
+     "expected": 2.21,
+     "p_appear": 0.92,
+     "confidence": "Medium",
+     "range80": "1.5-2.9",
+     "subtopics": [
+      {
+       "subtopic": "Digits & Number Formation",
+       "code": "NUM_DIGIT",
+       "predicted": 1,
+       "expected": 0.69,
+       "p_appear": 0.64,
+       "confidence": "Medium",
+       "range80": "0.4-1.0"
+      },
+      {
+       "subtopic": "Factors, Divisibility & HCF-LCM",
+       "code": "NUM_FACT",
+       "predicted": 1,
+       "expected": 0.69,
+       "p_appear": 0.64,
+       "confidence": "Medium",
+       "range80": "0.2-1.2"
+      },
+      {
+       "subtopic": "Integer Solutions & Properties",
+       "code": "NUM_INT",
+       "predicted": 0,
+       "expected": 0.61,
+       "p_appear": 0.6,
+       "confidence": "Medium",
+       "range80": "0.1-1.1"
+      },
+      {
+       "subtopic": "Remainders",
+       "code": "NUM_REM",
+       "predicted": 0,
+       "expected": 0.23,
+       "p_appear": 0.27,
+       "confidence": "Medium",
+       "range80": "0.0-0.7"
+      }
+     ]
+    },
+    {
+     "topic": "Modern Maths",
+     "code": "MOD",
+     "predicted": 1,
+     "expected": 0.57,
+     "p_appear": 0.45,
+     "confidence": "Medium",
+     "range80": "0.0-1.1",
+     "subtopics": [
+      {
+       "subtopic": "Permutations & Combinations",
+       "code": "MOD_PNC",
+       "predicted": 1,
+       "expected": 0.41,
+       "p_appear": 0.46,
+       "confidence": "Medium",
+       "range80": "0.0-0.9"
+      },
+      {
+       "subtopic": "Set Theory & Venn",
+       "code": "MOD_SET",
+       "predicted": 0,
+       "expected": 0.16,
+       "p_appear": 0.19,
+       "confidence": "Medium",
+       "range80": "0.0-0.4"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "format": [
+  {
+   "Section": "DILR",
+   "Predicted_TITA_2026": 10,
+   "Predicted_MCQ_2026": 12
+  },
+  {
+   "Section": "QA",
+   "Predicted_TITA_2026": 8,
+   "Predicted_MCQ_2026": 14
+  },
+  {
+   "Section": "VARC",
+   "Predicted_TITA_2026": 3,
+   "Predicted_MCQ_2026": 21
+  }
+ ],
+ "rc_domains": [
+  {
+   "domain": "Sociology & Anthropology",
+   "code": "SOC",
+   "expected_passages": 0.59,
+   "share_2021_25": 0.09,
+   "share_2025": 0.0
+  },
+  {
+   "domain": "Technology & AI",
+   "code": "TECH",
+   "expected_passages": 0.57,
+   "share_2021_25": 0.102,
+   "share_2025": 0.179
+  },
+  {
+   "domain": "Philosophy",
+   "code": "PHIL",
+   "expected_passages": 0.47,
+   "share_2021_25": 0.155,
+   "share_2025": 0.179
+  },
+  {
+   "domain": "Arts, Literature & Culture",
+   "code": "ARTS",
+   "expected_passages": 0.41,
+   "share_2021_25": 0.145,
+   "share_2025": 0.262
+  },
+  {
+   "domain": "Politics & Policy",
+   "code": "POL",
+   "expected_passages": 0.36,
+   "share_2021_25": 0.033,
+   "share_2025": 0.083
+  },
+  {
+   "domain": "Environment & Ecology",
+   "code": "ENV",
+   "expected_passages": 0.34,
+   "share_2021_25": 0.086,
+   "share_2025": 0.083
+  },
+  {
+   "domain": "History",
+   "code": "HIST",
+   "expected_passages": 0.33,
+   "share_2021_25": 0.088,
+   "share_2025": 0.0
+  },
+  {
+   "domain": "Science",
+   "code": "SCI",
+   "expected_passages": 0.31,
+   "share_2021_25": 0.112,
+   "share_2025": 0.131
+  },
+  {
+   "domain": "Economics & Business",
+   "code": "ECON",
+   "expected_passages": 0.24,
+   "share_2021_25": 0.121,
+   "share_2025": 0.083
+  },
+  {
+   "domain": "Language & Linguistics",
+   "code": "LANG",
+   "expected_passages": 0.21,
+   "share_2021_25": 0.05,
+   "share_2025": 0.0
+  },
+  {
+   "domain": "Psychology & Cognition",
+   "code": "PSY",
+   "expected_passages": 0.18,
+   "share_2021_25": 0.017,
+   "share_2025": 0.0
+  }
+ ]
+}

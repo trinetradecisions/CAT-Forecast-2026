@@ -1,0 +1,54 @@
+{
+ "intro": "Only what is worth remembering for the final hours: the highest-priority topics, the key formulas and a few concepts per section.",
+ "exam_mechanics": [
+  {"point": "40 minutes per section, fixed order VARC → DILR → QA; no switching.", "source": "general"},
+  {"point": "+3 correct, −1 wrong MCQ, 0 for a wrong TITA, so always enter a TITA answer you have worked on.", "source": "general"},
+  {"point": "About 100–110 seconds per question: skipping slow questions is part of the test.", "source": "data"}
+ ],
+ "sections": {
+  "QA": {
+   "data_tips": [
+    "Arithmetic and Algebra are about 16 of the 22 questions; revise them first.",
+    "Logarithms & exponents is the single most likely subtopic (about 2 questions).",
+    "About a third of QA is TITA: practise getting exact answers."
+   ],
+   "formulas": [
+    {"topic": "Logs & exponents", "items": ["log(xy) = log x + log y;  log xⁿ = n·log x", "logₐ b = log b / log a", "aˣ equations: put t = aˣ (t > 0)"]},
+    {"topic": "Quadratics", "items": ["α + β = −b/a,  αβ = c/a", "Real & distinct roots ⇔ b² − 4ac > 0", "α² + β² = (α+β)² − 2αβ"]},
+    {"topic": "Progressions", "items": ["AP: Sₙ = n/2 · [2a + (n−1)d]", "GP: S∞ = a/(1 − r), |r| < 1"]},
+    {"topic": "Speed, time & work", "items": ["Boats: stream = (down − up)/2", "Equal distances: avg speed = 2xy/(x + y)", "Work rates add (rate = 1/days)"]},
+    {"topic": "Percent & interest", "items": ["Successive a%, b%: a + b + ab/100", "CI − SI (2 years) = P(r/100)²", "Repeated replacement: (1 − x/V)ⁿ"]},
+    {"topic": "Geometry & counting", "items": ["r = Area/s;  R = abc/(4·Area)", "Power of a point: PA·PB = constant", "x₁+…+xₖ = n (xᵢ ≥ 0): C(n+k−1, k−1)"]}
+   ]
+  },
+  "DILR": {
+   "data_tips": [
+    "Expect about 5 sets of 4–5 questions each.",
+    "Tables, caselets and charts are the most likely set types.",
+    "Over a third of DILR is TITA."
+   ],
+   "strategy": [
+    "Scan all sets for 2–3 minutes, then pick the 2–3 you can finish.",
+    "Draw the table or grid first; most conditions fill a cell.",
+    "No fixed starting point after 5 minutes? Move to another set."
+   ]
+  },
+  "VARC": {
+   "data_tips": [
+    "Reading comprehension is 16 of 24 questions (4 passages × 4).",
+    "'EXCEPT / NOT' is the most common RC question type (34%).",
+    "Verbal ability: about 2 each of jumbles, summary, odd one out, placement."
+   ],
+   "strategy": [
+    "Read the question for NOT / EXCEPT before checking options.",
+    "Para jumbles: find the opener, then lock pronoun and connector pairs.",
+    "Summary: reject options that add a judgement the passage doesn't make."
+   ]
+  }
+ },
+ "final_checklist": [
+  "Revise the formulas above once; don't start new topics now.",
+  "Check your admit card for reporting time, venue and permitted items.",
+  "Sleep well; take each section as a fresh start."
+ ]
+}

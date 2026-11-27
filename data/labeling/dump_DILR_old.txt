@@ -1,0 +1,354 @@
+# CAT-1991
+51-51|DS Is it more profitable for Company M to produce Q? I. Product R sells at a price four times that of Q II. One unit of Q requires 2 units of labour, whi
+52-52|DS A train started from Station A, developed engine trouble and reached Station B, 40 minutes late. What is the distance between Stations A and B? I. The
+53-53|DS What is the value of prime number x? I. is a two-digit number greater than 50 II. is a three digit number.
+54-54|DS x + 2 x x3 The average of three unequal quotations for a particular share is Rs.110. If all are quoted in integral values of rupee, does the highest q
+55-55|DS How many people ( from the group surveyed ) read both Indian Express and Times of India? I. Out of total of 200 readers, 100 read Indian Express, 120 
+56-56|DS X says to Y, 'I am 3 times as old as you were 3 years ago'. How old is X? I. Y's age 17 years from now is same as X.s present age. II. X's age nine ye
+57-57|DS What is the area under the line GHI-JKL in the given quadrilateral OPQR, knowing that all the small spaces are squares of the same area? I. Length ABC
+58-58|DS What is the radius of the circle? I. Ratio of its area to circumference is > 7. II. Diameter of the circle is <=32.
+59-59|DS What is the time difference between New York and London? I. The departure time at New York is exactly 9.00 a.m local time and the arrival time at Lond
+60-60|DS Mr. Murthy takes the morning train to his office from station A to station B, and his colleague Mr.Rahman joins him on the way. There are three statio
+156-156|Question 155 - continued When it was over and we were strolling down a busy street towards Penn Station, his mood altered. Suddenly there was no longe
+157-160|The following table gives the national income and the population of a country for the years 1984 – 85 to 1989 – 90. For each of the following question
+161-165|Read the following information and answer the questions that follows: Ghosh Babu deposited a certain sum of money in a bank in 1986. The bank calculat
+166-170|The graph below shows the end of the month market values of 4 shares for the period from January to June. Answer the following questions based on this
+171-175|Use the following information: Prakash has to decide whether or not to test a batch of 1000 widgets before sending them to the buyer. In case he decid
+176-176|Study the following graph and answer questions that follow. The x-axis denotes the years from 1983 to 1991 The sum of food and fertilizer production h
+177-177|Study the following graph and answer questions that follow. The x-axis denotes the years from 1983 to 1991 If in 1988, the sum of the food and fertili
+178-178|Study the following graph and answer questions that follow. The x-axis denotes the years from 1983 to 1991 From its apparent behaviour, the food produ
+179-179|Study the following graph and answer questions that follow. The x-axis denotes the years from 1983 to 1991 Going according to previous trends, one can
+180-180|Study the following graph and answer questions that follow. The x-axis denotes the years from 1983 to 1991 A scholar observed that if the production o
+# CAT-1993
+151-151|Question 150 - continued useful in future negotiations. The Japanese, then, do not 'do without' business schools, as is sometimes contended. But the p
+152-152|The simple annual growth rate in sales was the highest between the years
+153-153|In which year is the sales per rupee of expenditure the lowest?
+154-154|In which year is sales per rupee of equity the highest?
+155-158|Q155 to 158: Ghosh Babu has recently acquired four companies namely Arc-Net Technologies (ANT), Babu Anta Transport (BAT), Charles Anter Tailor (CAT) 
+159-159|Q159 to 162: Study the graph below (Net Fixed Assets, Net Current Assets and Investments, in Rs. lakh, for the years 1990, 1991, 1992 and 1993) and an
+160-160|In any two consecutive years, the growth rate is lowest for
+161-161|Between 1991 and 1992, the highest growth rate was seen for
+162-162|The only item which has not shown a negative growth in every year between 1990 and 1993 is
+163-166|Q163 to 166: Swetha, Swarna, Sneha and Soumya are four sisters who have an agreement that they share all snacks equally among themselves. One day, unc
+167-171|Q167 to 171: A professor keeps data on students tabulated by performance and sex of the student. The data is kept on a computer disk, but unfortunatel
+172-175|Q172 to 175: Given below are the forecasts of the World and Asian energy demand for the years 1990, 2000 and 2010 AD. The demand is given in million b
+# CAT-1994
+151-151|Answer the questions on the basis of the information given below. Which of the following salts has greatest solubility?
+152-152|Answer the questions on the basis of the information given below. Approximately, how many kg of Potassium Nitrate can be dissolved in 10 litres of wat
+153-153|Answer the questions on the basis of the information given below. By what % is the solubility of Potassium Chlorate in water increased as the water is
+154-154|Answer the questions on the basis of the information given below. If 1 mole of Potassium Chloride weighs 0.07456 kg, approximately how many moles of P
+155-155|Answer the questions on the basis of the information given below. Which of the salts has greater change in solubility in kg/litre of water between 15°
+156-159|Q156-159: Study the information below and answer the questions based on it. A leading socialite decided to organize a dinner and invited a few of her 
+160-163|Q160-163 are based on the following table and information given below: In 1984-85 the value of exports of manufactured articles exceeds the value of e
+164-166|Q164-166: Study the information below and answer the questions based on it. Five of India's leading models are posing for a photograph promoting world
+167-167|Answer the questions on the basis of the information given below. What fraction of Ghosh Babu's weight consists of muscular and skin protein?
+168-168|Answer the questions on the basis of the information given below. Ratio of distribution of protein in muscle to the distribution of protein in skin is
+169-169|Answer the questions on the basis of the information given below. What percent of Ghosh Babu's body weight is made up of skin?
+170-170|Answer the questions on the basis of the information given below. In terms of total body weight, the portion of material other than water and protein 
+171-174|Q171-174: Study the information below and answer the questions based on it. A, B, C, D, E, F and G are brothers. Two brothers had an argument and A sa
+175-178|Q175-178 are based on the following information: the table below gives the sales details for text books and reference books at Primary/Secondary/Highe
+179-182|Q179-182 are based on the bar graph given below, titled 'Number of Engineering Students (in hundreds) at institutions of different kind', for the year
+183-186|Q183-186: Study the information below and answer the questions based on it. The primitive tribes-folk of the island of Lexicophobos have recently deve
+187-190|Q187-190 are based on the table and information given below. Bankatlal works x hours a day and rests y hours a day. This pattern continues for 1 week,
+# CAT-1995
+151-155|Ghosh Babu surveyed his companies and obtained the following data. Income tax is paid from profit before tax, and the remaining amount is apportioned 
+156-160|Answer the questions based on the following table, which shows the market share (%) of four products in four metropolitan cities, as '1993 value - 199
+161-165|Answer the questions based on the following pie charts, which show the break-up of operating profit into Interest, Tax, Retained profit, Dividend and 
+166-170|Answer the questions based on the following graph, which shows India's foreign trade (in billion dollars), read out as a table below. Year Imports Exp
+171-175|Answer the questions based on the following graph, which shows the revenue obtained by a publishing house from selling books, magazines and journals (
+176-180|Machine M1 as well as machine M2 can independently produce either product P or product Q. The time taken by machines M1 and M2 (in minutes) to produce
+181-185|A company produces five types of shirts - A, B, C, D and E - using cloth of three qualities (high, medium, low) and dyes of three qualities (high, med
+# CAT-1996
+141-141|2x + 3y −5 = 0, 5x −7y + 2 = 0 9x −5y −4 = 0 Answer the questions based on the following information. A series of five positive integers is such that 
+142-143|Answer the questions based on the following information. A series of five positive integers is such that the third term is half the first term and the
+144-144|S 1 S 2 S 1 S 2 S 1 S 1 S 2 S 1 S 2 S 2 S 1 S 2 S 1 S 2 S 1 S 2 Answer the questions based on the following information. A series of five positive int
+145-145|Answer the questions based on the following information. A series of five positive integers is such that the third term is half the first term and the
+146-146|S 1 S 2 S 1 S 2 S 1 S 1 S 2 S 1 S 2 S 2 Answer the questions based on the following information. The average revenue collected in the given 7 years is
+147-147|Answer the questions based on the following information. The expenditure for the 7 years together form what per cent of the revenues during the same p
+148-148|Answer the questions based on the following information. Which year showed the greatest percentage increase in profit as compared to the previous year
+149-149|Answer the questions based on the following information. In which year was the growth in expenditure maximum as compared to the previous year?
+150-150|Answer the questions based on the following information. If the profit in 1996 shows the annual rate of growth as it had shown in 1995 over the previo
+151-151|Answer the questions based on the following information, which gives data about certain coffee producers in India. What is the maximum production capa
+152-152|Answer the questions based on the following information, which gives data about certain coffee producers in India. Which company out of the four compa
+153-153|Answer the questions based on the following information, which gives data about certain coffee producers in India. What is the approximate total produ
+154-154|Answer the questions based on the following information, which gives data about certain coffee producers in India. Among the four brands, the highest 
+155-155|Answer the questions based on the following information, which gives data about certain coffee producers in India. What percent of the total market sh
+156-160|Answer the questions based on the following information. Mulayam Software Co., before selling a package to its clients, follows the given schedule. Th
+161-165|Answer the questions based on the following information. The amount of money invested (rupees in crores) in the core infrastructure areas of two distr
+166-166|Answer the questions based on the following graph. Employess in thousand Sales - cost = profit (all values are integers) Which month records the highe
+167-167|Answer the questions based on the following graph. Employess in thousand Sales - cost = profit (all values are integers) In which month is the total i
+168-168|Answer the questions based on the following graph. Employess in thousand Sales - cost = profit (all values are integers) In which month is the percent
+169-169|Answer the questions based on the following graph. Employess in thousand Sales - cost = profit (all values are integers) Which month has the highest p
+170-170|Answer the questions based on the following graph. Employess in thousand Sales - cost = profit (all values are integers) Assuming that no employees le
+171-171|Answer the questions based on the following information. The first table gives the percentage of students in MBA class, who sought employment in the a
+172-172|Question 171 - continued The number of students who get jobs in finance is less than the students getting marketing jobs, in the 5 years, by
+173-173|Question 172 - continued What is the percentage increase in the average salary of finance from 1992 to 1996?
+174-174|Question 173 - continued The average annual rate at which the initial salary offered in software increases is
+175-175|Question 174 - continued What is the average monthly salary offered to a management graduate in 1993?
+176-176|DS Question 175 - continued In 1994, students seeking jobs in finance earned ___ more than those opting for software (per annum). 1. Rs. 43 lakh 2. Rs. 3
+177-177|DS Each question is followed by two statements, I and II. Mark the answer What is the ratio of the two liquids A and B in the mixture finally, if these t
+178-178|DS Each question is followed by two statements, I and II. Mark the answer If a,b and c areintegers,is(a-b+c)>(a+b-c)? I. b is negative. II. c is positive
+179-179|DS Each question is followed by two statements, I and II. Mark the answer If α and β are the roots of the equation , then what is the value of ? I. II.
+180-180|DS Each question is followed by two statements, I and II. Mark the answer What is the cost price of the article? I. After selling the article, a loss of 
+181-181|DS Each question is followed by two statements, I and II. Mark the answer What is the selling price of the article? I. The profit on sales is 20%. II. Th
+182-182|DS (ax + 2 bx + c = 0) (α + 2 β ) 2 α + β =  a −b αβ = a c Each question is followed by two statements, I and II. Mark the answer How many different tria
+183-183|DS Each question is followed by two statements, I and II. Mark the answer What is the total worth of Lakhiram's assets? I. A compound interest at 10% on 
+184-184|DS Each question is followed by two statements, I and II. Mark the answer How old is Sachin in 1997? I. Sachin is 11 years younger than Anil whose age wi
+185-185|DS Each question is followed by two statements, I and II. Mark the answer What is the number of type-2 widgets produced, if the total number of widgets p
+# CAT-1997
+146-146|DS What is the value of ? I. II.
+147-147|DS Is the number completely divisible by 99? I. The number is divisible by 9 and 11 simultaneously. II. If the digits of the number are reversed, the num
+148-148|DS A person is walking from Mali to Pali, which lies to its north-east. What is the distance between Mali and Pali? I. When the person has covered  the d
+149-149|DS a + 3 b3 a + 2 b = 2 22 ab = 3 3 1 3 2 What is the value of x and y? I. 3x + 2y = 45 II. 10.5x + 7y = 157.5
+150-150|DS Three friends P, Q and R are wearing hats, either black or white. Each person can see the hats of the other two persons. What is the colour of P's hat
+151-151|DS What is the speed of the car? I. The speed of a car is 10 (km/hr) more than that of a motorcycle. II. The motorcycle takes 2 hr more than the car to c
+152-152|DS What is the ratio of the volume of the given right circular cone to the one obtained from it? I. The smaller cone is obtained by passing a plane paral
+153-153|DS What is the area bounded by the two lines and the coordinate axes in the first quadrant? I. The lines intersect at a point which also lies on the line
+154-154|DS What is the cost price of the chair? I. The chair and the table are sold at profits of 15% and 20% respectively. II. If the cost price of the chair is
+155-155|DS After what time will the two persons Tez and Gati meet while moving around the circular track? Both of them start at the same point and at the same ti
+156-160|The following table gives the number of rooms in different hotels in Mumbai and the cost of building each one of them. Note that all the projects star
+161-166|The graph given below shows the quantity of milk and food grains consumed annually along with female and male population (in millions). Use the data t
+167-172|The graph given below gives the yearly details of money invested in producing a certain product over the years 1991 to 1995. It also gives the profit 
+173-177|The following table gives the tariff [in paise per kilo-watt-hour (kWh)] levied by the UPSEB in 1994-95, in four sectors and the regions within them. 
+178-185|The table given below gives the annual details of loans from rural banks and agricultural loans over the years 1970 to 1983. Using this data answer th
+# CAT-1998
+146-146|Question 145 - continued ranks a lowly fourth on safety — after bank deposits, gold, and real estate — and fifth on returns — ahead only of bank depos
+147-151|The following table gives the quantities of apples (in tonnes) arriving at New Delhi market from various states in a particular year. The month in whi
+152-157|Answer the questions based on the following information. The following bar chart gives the growth percentage in the number of households in the middle
+158-162|Answer the questions based on the following information. Krishna distributed 10-acre land to Gopal and Ram who paid him the total amount in the ratio 
+163-167|Answer the questions based on the following information. Ghosh Babu has a manufacturing unit. The following graph gives the cost for the various numbe
+168-173|Answer the questions based on the following information. In the following chart, the price of logs shown is per cubic metre that of plywood and saw ti
+174-174|DS Find the length of AB if . I. Radius of the arc is given. II. OA = 5
+175-175|DS Is n odd? I. n is divisible by 3, 5, 7 and 9. II. 0 < n < 400
+176-176|DS ∠Y BC = ∠CAX = ∠Y OX = 90 Find , where need not be equal to I. =3 II. , where a and b are positive.
+177-177|DS Radha and Rani appeared in an examination. What was the total number of questions? I. Radha and Rani together solved 20% of the paper. II. Radha alone
+178-178|DS What is the price of tea? I. Price of coffee is Rs. 5 more than that of tea. II. Price of coffee was Rs. 5 less than the price of a cold drink which c
+179-179|DS What is the value of ‘a’? I. Ratio of a and b is 3 : 5, where b is positive. II. Ratio of 2a and b is 10 12 , where a is positive.
+180-180|DS 2 ⊛3 2 ⊛3 3 ⊛2 1 ⊛2 a ⊛b =  a a + b In a group of 150 students, find the number of girls. I. Each girl was given 50 paise, while each boy was given 25
+181-181|DS There are four envelopes — E1, E2, E3 and E4 — in which one was supposed to put letters L1, L2, L3 and L4 meant for persons C1, C2, C3 and C4 respecti
+182-182|DS There are four racks numbered 1, 2, 3, 4 and four books numbered 1, 2, 3, 4. If an even rack has to contain an odd-numbered book and an odd rack conta
+183-183|DS Find the value of X in terms of ‘a’. I. Arithmetic mean of X and Y is ’a’ while the geometric mean is also ‘a’. II. Y X = R; X - Y = D.
+184-184|DS There are two concentric circles C1 and C2 with radii r1 and r2. The circles are such that C1 fully encloses C2. Then what is the radius of C1? I. The
+185-185|DS A circle circumscribes a square. What is the area of the square? I. Radius of the circle is given. II. Length of the tangent from a point 5 cm away fr
+# CAT-1999
+111-120|DIRECTIONS for questions: Each question consists of five statements followed by options consisting of three statements put together in a specific orde
+121-124|DIRECTIONS for questions: Each question has a main statement followed by four statements labelled A, B, C and D. Choose the ordered pair of statements
+125-134|DIRECTIONS for questions: Each question has a set of four statements. Each statement has three segments. Choose the alternative where the third segmen
+135-138|These questions are based on the situation given below: The figure below presents sales and net profit, in Rs. Crores, of IVP Ltd for the five years f
+139-139|Consider the information provided in the figure below relating to India's foreign trade in 1997-98 and the first eight months of 1998-99. Total trade 
+140-140|Question 139 - continued What is the region with which India had the highest total trade in 1997-98?
+141-141|Question 140 - continued In 1997-98 the amount of Indian exports, in millions US $, to the region with which India had the lowest total trade, is appr
+142-142|Question 141 - continued In 1997-98, the trade deficit with respect to India, in billions of US $, for the region with the highest trade deficit with 
+143-143|Question 142 - continued What is the region with the lowest trade deficit with India in 1997-98?
+144-144|Question 143 - continued Assume that the average monthly exports from India and imports to India during the remaining four months of 1998-99 would be 
+145-145|Question 144 - continued Assume that the average monthly exports from India and imports to India during the remaining four months of 1998-99 would be 
+146-148|These questions are based on the price fluctuations of four commodities - arhar, pepper, sugar and gold during February - July 1999 as described in th
+149-155|These questions are based on the table below presenting data on percentage population covered by drinking water and sanitation facilities in selected 
+156-156|DS Each question is followed by two statements, A and B. Choose the option based on the given statements and questions The average weight of students in 
+157-157|DS Each question is followed by two statements, A and B. Choose the option based on the given statements and questions A small storage tank is spherical 
+158-158|DS Each question is followed by two statements, A and B. Choose the option based on the given statements and questions Mr. X starts walking northwards al
+159-159|DS Each question is followed by two statements, A and B. Choose the option based on the given statements and questions A line graph on a graph sheet show
+160-160|DS Each question is followed by two statements, A and B. Choose the option based on the given statements and questions There is a circle with centre C at
+161-161|DS Each question is followed by two statements, A and B. Choose the option based on the given statements and questions Find a pair of real numbers x and 
+162-162|DS Each question is followed by two statements, A and B. Choose the option based on the given statements and questions Three professors A, B and C are se
+163-163|DS Each question is followed by two statements, A and B. Choose the option based on the given statements and questions How many among the four students A
+164-164|DS Each question is followed by two statements, A and B. Choose the option based on the given statements and questions What is the distance x between two
+165-165|DS log x = 2 x Each question is followed by two statements, A and B. Choose the option based on the given statements and questions Mr. Mendel grew one hu
+# CAT-2000
+111-111|In a recent report, the gross enrolment ratios at the primary level, that is, the number of children enrolled in classes one to five as a proportion o
+112-112|Szymanski suggests that the problem of racism in football may be present even today. He begins by verifying an earlier hypothesis that clubs’ wage bil
+113-113|The pressure on Italy’s 257 jails has been increasing rapidly. These jails are old and overcrowded. They are supposed to hold up to 43,000 people -9,0
+114-114|The offer of the government to make iodised salt available at a low price of one rupee per kilo is welcome, especially since the government seems to b
+115-115|About 96% of Scandinavian moths have ears tuned to the ultrasonic pulses that bats, their predators, emit. But the remaining 4% do not have ears and a
+116-116|Argentina’s beef cattle herd has dropped to under 50 million from 57 million ten years ago in 1990. The animals are worth less, too: prices fell by ov
+117-117|The problem of traffic congestion in Athens has been testing the ingenuity of politicians and town planners for years. But the measures adopted to dat
+118-118|Although in the limited sense of freedom regarding appointments and internal working, the independence of the Central Bank is unequivocally ensured, t
+119-119|The Shveta-chattra or the “White Umbrella” was a symbol of sovereign political authority placed over the monarchy’s head at the time of the coronation
+120-120|The theory of games is suggested to some extent by parlour games such as chess and bridge. Friedman illustrates two distinct features of these games. 
+121-121|Persons X, Y, Z and Q live in red, green, yellow or blue coloured houses placed in a sequence on a street. Z lives in a yellow house. The green house 
+122-122|My bag can carry no more than ten books, I must carry at least one book each of management, mathematics, physics and fiction. Also, for every manageme
+123-123|Five persons with names P, M, U, T and X live separately in any one of the following: a palace, a hut, a fort, a house or a hotel. Each one likes two 
+124-124|There are ten animals — two each of lions, panthers, bison, bears, and deer — in a zoo. The enclosures in the zoo are named X, Y, Z, P and Q and each 
+125-125|Eighty kilograms (kg) of store material is to be transported to a location 10 km away. Any number of couriers can be used to transport the material. T
+126-130|Directions for the next 5 questions: Answer the questions with reference to the table given below: Information Technology Industry in India (Figures a
+131-131|DS Consider three real numbers, X, Y, and Z. Is Z the smallest of these numbers? A. X is greater than at least one of Y and Z. B. Y is greater than at le
+132-132|DS Let X be a real number. Is the modulus of X necessarily less than 3? A. X(X+3)<0 B. X(X-3)>0
+133-133|DS How many people are watching TV programme P? A. Number of people watching TV programme Q is 1000 and number of people watching both the programmes, P 
+134-134|DS Triangle PQR has angle PRQ equal to 90 degrees. What is the value of PR + RQ? A. Diameter of the inscribed circle of the triangle PQR is equal to 10 c
+135-135|DS Harshad bought shares of a company on a certain day, and sold them the next day. While buying and selling he had to pay to the broker one percent of t
+136-136|DS For any two real numbers: a + b = 1 if both a and b are positive or both a and b are negative. a + b = -1 if one of the two numbers a and b is positiv
+137-137|DS There are two straight lines in the x-y plane with equations: ax + by = c dx + ey = f Do the two straight lines intersect? A. a, b, c, d, e and f are 
+138-138|DS O is the centre of two concentric circles. AE is a chord of the outer circle and it intersects the inner circle at points B and D. C is a point on the
+139-139|DS Ghosh Babu has decided to take a non-stop flight from Mumbai to No-man’s-land in South America. He is scheduled to leave Mumbai at 5 am, Indian Standa
+140-140|DS What are the ages of two individuals, X and Y? A. The age difference between them is 6 years. B. The product of their ages is divisible by 6.
+141-145|Directions for the next 5 questions: Answer these questions based on the data provided in the table below: Factory Sector by Type of Ownership. All fi
+146-149|Directions for the next 4 questions: Answer these questions based on the data presented in the figure below. FEI for a country in a year, is the ratio
+150-150|Directions for the next 4 questions: Answer these questions based on the table below: The table shows trends in external transactions of Indian corpor
+151-153|​ DI ​ i−1 DI ​ −DI ​ i i−1 Directions for the next 4 questions: Answer these questions based on the table below: The table shows trends in external t
+154-154| DI  i−1 DI  −DI  i i−1 Answer these questions based on the data given below: The figures below present annual growth rate, expressed as the % change 
+155-159|Answer these questions based on the data given below: The figures below present annual growth rate, expressed as the % change relative to the previous
+160-165|Answer these questions based on the following Information: ABC Ltd. produces widgets for which the demand is unlimited and they can sell all of their 
+# CAT-2001
+101-104|Directions for the following four questions: Answer the questions based on the table given below. The following table describes garments manufactured 
+105-108|Directions for the following four questions: Answer the questions based on the table given below concerning the busiest 20 international airports in t
+109-114|Directions for the following six questions: Answer the questions based on the two graphs shown below. Figure I (the chart on the left) shows the amoun
+115-117|Directions for the following three questions: Answer the questions based on the pipeline diagram below. The following sketch shows the pipelines carry
+118-120|Directions for the following three questions: Answer these questions based on the data given below: There are six companies, 1 through 6. All of these
+121-121|DS What are the values of m and n? I. n is an even integer, m is an odd integer, and m is greater than n. II. Product of m and n is 30.
+122-122|DS Is Country X’s GDP higher than country Y’s GDP? I. GDPs of the countries X and Y have grown over the past 5 years at compounded annual rate of 5% and 
+123-123|DS What is the value of X? I. X and Y are unequal positive even integers, less than 10, and is an odd integer. II. X and Y are positive even integers, ea
+124-124|DS  Y X On a given day a boat ferried 1,500 passengers across the river in 12 hr. How many round trips did it make? I. The boat can carry 200 passengers 
+125-125|DS What will be the time for downloading software? I. Transfer rate is 6 kilobytes per second. II. The size of the software is 4.5 megabytes.
+126-126|DS A square is inscribed in a circle. What is the difference between the area of the circle and that of the square? I. The diameter of the circle is cm. 
+127-127|DS 25 2 25 Two friends, Ram and Gopal, bought apples from a wholesale dealer. How many apples did they buy? I. Ram bought one-half the number of apples t
+128-130|Directions for the following three questions: Answer the questions based on the pie charts given below. Chart 1 shows the distribution of 12 million t
+131-131|At a village mela, the following six nautankis (plays) are scheduled as shown in the table below. You wish to see all the six nautankis. Further, you 
+132-132|Mrs Ranga has three children and has difficulty remembering their ages and months of their birth. The clue below may help her remember. . The boy, who
+133-133|The Bannerjees, the Sharmas, and the Pattabhiramans each have a tradition of eating Sunday lunch as a family. Each family serves a special meal at a c
+134-134|While Balbir had his back turned, a dog ran into his butcher shop, snatched a piece of meat off the counter and ran out. Balbir was mad when he realis
+135-136|Directions for the following two questions: Answer the following questions based on the information given below. Elle is three times older than Yogesh
+137-139|Directions for the following three questions: Answer the questions based on the passage below. A group of three or four has to be selected from seven 
+140-140|On her walk through the park, Hamsa collected 50 coloured leaves, all either maple or oak. She sorted them by category when she got home, and found th
+141-141|Eight people carrying food baskets are going for a picnic on motorcycles. Their names are A, B, C, D, E, F, G, and H. They have 4 motorcycles M1, M2, 
+142-142|In a family gathering there are 2 males who are grandfathers and 4 males who are fathers. In the same gathering there are 2 females who are grandmothe
+143-143|I have a total of Rs. 1,000. Item A costs Rs. 110, item B costs Rs. 90, item C costs Rs. 70, item D costs Rs. 40 and item E costs Rs. 45. For every it
+144-144|Four friends Ashok, Bashir, Chirag and Deepak are out for shopping. Ashok has less money than three times the amount that Bashir has. Chirag has more 
+145-145|In a ‘keep-fit’ gymnasium class there are 15 females enrolled in a weight-loss programme. They all have been grouped in any one of the five weight-gro
+146-146|A king has unflinching loyalty from eight of his ministers M1 to M8, but he has to select only four to make a cabinet committee. He decides to choose 
+147-147|Directions for the following four questions: Answer the questions based on the following information. A and B are two sets (e.g. A = Mothers, B = Wome
+148-148|C = A ∩B D = A ∪B ϕ C = A ∩B ϕ X = M ∩D X = D X = ϕ Directions for the following four questions: Answer the questions based on the following informati
+149-149|Directions for the following four questions: Answer the questions based on the following information. A and B are two sets (e.g. A = Mothers, B = Wome
+150-150|C = A ∩B D = A ∪B ϕ C = A ∩B ϕ Y = F ∩(D ∩V ) C = A ∩B D = A ∪B ϕ C = A ∩B ϕ Z = (P ∩D) ∪M Directions for the following four questions: Answer the que
+# CAT-2002
+1-1|Four students — Ashish, Dhanraj, Felix and Sameer sat for the Common Entrance Exam for Management (CEEM). Each of the students has one profession amon
+2-2|Five boys went to a store to buy sweets. One boy had Rs. 40. Another boy had Rs. 30. Two other boys had Rs. 20 each. The remaining boy had Rs. 10. Bel
+3-3|In a hospital there were 200 diabetes, 150 hyperglycaemia and 150 gastro-enteritis patients. Of these, 80 patients were treated for both diabetices an
+4-4|Three children won the prizes in the Bournvita Quiz contest. They are from the schools: Loyola, Convent and Little Flowers, which are located at diffe
+5-5|Two boys are playing on a ground. Both the boys are less than 10 years old. Age of the younger boy is equal to the cube root of the product of the age
+6-6|Flights A and B are scheduled from an airport within the next one hour. All the booked passengers of the two flights are waiting in the boarding hall 
+7-10|A country has the following types of traffic signals. 3 red lights = stop 2 red lights = turn left 1 red light = turn right 3 green lights = go at 100
+11-13|The following table provides data on the different countries and location of their capitals. (the data may not match the actual Latitude, Longitudes) 
+14-14|DS In a hockey match, the Indian team was behind by 2 goals with 5 min remaining. Did they win the match? A. Deepak Thakur, the Indian striker, scored 3 
+15-15|DS Four students were added to a dance class. Would the teacher be able to divide her students evenly into a dance team (or teams) of 8? A. If 12 student
+16-16|DS Is ? A. B.
+17-17|DS x = y (x + y)(1/x + 1/y) = 4 (x −50) = 2 (y −50)2 A dress was initially listed at a price that would have given the store a profit of 20% of the whole
+18-18|DS Is 500 the average (arithmetic mean) score in the GMAT? A. Half of the people who take the GMAT score above 500 and half of the people score below 500
+19-19|DS Is |x - 2| < 1? A. |x| < 1 B. |x - 1| < 2
+20-20|DS People in a club either speak French or Russian or both. Find the number of people in a club who speak only French. A. There are 300 people in the clu
+21-21|DS A sum of Rs. 38,500 was divided among Jagdish, Punit and Girish. Who received the minimum amount? A. Jadgish received 2/9 of what Punit and Girish rec
+22-25|The following table gives details regarding the total earnings of 15 employees and the number of days they have worked on complex, medium and simple o
+26-33|The following table shows the revenue and expenses in millions of Euros (European currency) associated with REPSOL YPF company’s oil and gas producing
+34-35|Chart 1 shows the distribution by value of top 6 suppliers of MFA Textiles in 1995. Chart 2 shows the distribution by quantity of top 6 suppliers of M
+36-41|There are 6 refineries, 7 depots and 9 districts. The refineries are BB, BC, BD, BE, BF and BG. The depots are AA, AB, AC, AD, AE, AF and AG. The dist
+42-47|The chart given below indicates the annual sales tax revenue collections (in rupees in crores) of seven states from 1997 to 2001. The values given at 
+48-50|The table below gives information about four different crops, their different quality, categories and the regions where they are cultivated. Based on 
+# CAT-2003-Feb-15-Re-test
+101-101| x (x + y) Directions for questions 101 to 103: Answer the questions on the basis of the following information. In a Decathlon, the events are 100 m, 
+102-103|Directions for questions 101 to 103: Answer the questions on the basis of the following information. In a Decathlon, the events are 100 m, 400 m, 100 
+104-104|Directions for questions 104 to 106: Answer the questions on the basis of the following charts. (Note: Availability is defined as production less expo
+105-105|Question 104 - continued In which year during the period 1996-1999 was Chaidesh’s export of tea, as a proportion of tea produced, the highest?
+106-106|Question 105 - continued In which of the following years was the population of Chaidesh the lowest?
+107-107|Question 106 - continued The area under tea cultivation continuously decreased in all four years from 1996 to 1999, by 10%, 7%, 4%, and 1%, respective
+108-110|Directions for questions 107 to 110: Answer the questions on the basis of the following information. The following is the wholesale price index (WPI) 
+111-111|Directions for questions 111 to 114: Answer the questions on the basis of the following table. Below is a table that lists countries region-wise. Each
+112-112|Question 111 - continued In the consolidated list, what would be the overall rank of the Philippines?
+113-113|Question 112 - continued In the consolidated list, how many countries would rank below Spain and above Taiwan?
+114-114|Question 113 - continued In the consolidated list, which country ranks 37th?
+115-115|Question 114 - continued In the consolidated list, how many countries in Asia will rank lower than every country in South America, but higher than at 
+116-116|Directions for questions 115 and 116: Answer the questions on the basis of the data presented in the figure below. Locations 6 and 7 differ from all t
+117-117|Directions for questions 117 to 119: Answer the questions on the basis of the data presented in the figure below. During 1996-2002, the number of comm
+118-118|Directions for questions 117 to 119: Answer the questions on the basis of the data presented in the figure below. The number of commodities that exper
+119-119|Directions for questions 117 to 119: Answer the questions on the basis of the data presented in the figure below. For which commodities did a price in
+120-120|Directions for questions 120 to 123: Answer the questions on the basis of the following charts. The profitability of a company is defined as the ratio
+121-121|Question 120 - continued Which of the following statements is NOT true?
+122-122|Question 121 - continued Which company recorded the highest operating profit in F.Y. 2002-03?
+123-123|Question 122 - continued What is the approximate average operating profit, in F.Y 2001-02, of the two companies excluded from the third chart?
+124-124|Question 123 - continued The average operating profit in F.Y. 2002-03 of companies with profitability exceeding 10% in F.Y. 2002-03, is approximately 
+125-126|Directions for questions 124 to 126: Answer the questions on the basis of the table given below: Sex Ratio (Number of females per 1,000 males) of Sele
+127-128|Directions for questions 127 and 128: Answer the questions on the basis of the following information. Shown below is the layout of major streets in a 
+129-129|DS In a cricket match, the ‘Man of the Match’ award is given to the player scoring the highest number of runs. In case of a tie, the player (out of those
+130-130|DS Four friends — A, B, C and D got the top four ranks in a competitive examination, but A did not get the first, B did not get the second, C did not get
+131-131|DS The members of a local club contributed equally to pay Rs. 600 towards a donation. How much did each one pay? A. If there had been five fewer members,
+132-132|DS A family has only one kid. The father says, “After ‘n’ years, my age will be 4 times the age of my kid.” The mother says, “After ‘n’ years, my age wil
+133-137|Directions for questions 133 to 137: Answer the questions on the basis of the following information. Recently, the answers of a test held nationwide w
+138-138|Seventy percent of the employees in a multinational corporation have VCD players, 75% have microwave ovens, 80% have ACS and 85% have washing machines
+139-142|Directions for questions 139 to 142: Answer the questions on the basis of the following information. Four families decided to attend the marriage cere
+143-146|Directions for questions 143 to 146: Answer the questions on the basis of the following information. Seven faculty members at a management institute f
+147-150|Directions for questions 147 to 150: Answer the questions on the basis of the following information. The plan above shows an office block for six offi
+# CAT-2003-Nov-23
+51-53|DS DIRECTIONS for the following three questions: In each question, there are two statements: A and B, either of which can be true or false on the basis o
+54-57|DIRECTIONS for the following four questions: Answer the questions on the basis of the information given below. The length of an infant is one of the m
+58-60|DIRECTIONS for the following three questions: Answer the questions on the basis of the information given below. The table below provides certain demog
+61-63|DIRECTIONS for the following three questions: Answer the questions on the basis of the information given below. Spam that enters our electronic mailbo
+64-66|DIRECTIONS for the following three questions: Answer the questions on the basis of the information given below. One of the functions of the Reserve Ba
+67-69|DIRECTIONS for the following three questions: Answer the questions on the basis of the information given below. Each point in the graph below shows th
+70-72|DIRECTIONS for the following three questions: Answer the questions on the basis of the information given below. Details of the top 20 MBA schools in t
+73-75|DIRECTIONS for the following three questions: Answer the questions on the basis of the information given below. Table A below provides data about ages
+76-77|DIRECTIONS for the following two questions: Answer the questions on the basis of the information given below. An industry comprises four firms (A, B, 
+78-80|Answer the questions on the basis of the information given below. A, B, C, D, E, and F are a group of friends. There are two housewives, one professor
+81-82|DIRECTIONS for the following two questions: Answer the questions on the basis of the information given below. The Head of a newly formed government de
+83-85|DIRECTIONS for the following three questions: Answer the questions on the basis of the information given below. Rang Barsey Paint Company (RBPC) is in
+86-88|DIRECTIONS for the following three questions: Answer the questions on the basis of the information given below. Seven varsity basketball players (A, B
+89-89|DS F and M are father and mother of S, respectively. S has four uncles and three aunts. F has two siblings. The siblings of F and M are unmarried. How ma
+90-90|DS A game consists of tossing a coin successively. There is an entry fee of Rs. 10 and an additional fee of Re. 1 for each toss of coin. The game is cons
+91-91|DS Each packet of SOAP costs Rs. 10. Inside each packet is a gift coupon labelled with one of the letters S, O, A and P. If a customer submits four such 
+92-92|DS If A and B run a race, then A wins by 60 seconds. If B and C run the same race, then B wins by 30 seconds. Assuming that C maintains a uniform speed w
+93-94|DIRECTIONS for the following two questions: Answer the questions on the basis of the information given below. Some children were taking free throws at
+95-97|DIRECTIONS for the following three questions: Answer the questions on the basis of the information given below. Five women decided to go shopping to M
+98-100|DIRECTIONS for the following three questions: Answer the questions on the basis of the information given below. Five friends meet every morning at Sre
+# CAT-2004
+1-1|Directions for the following four questions: Answer the questions on the basis of the information given below. The Dean’s office recently scanned stud
+2-2|Question 1 - continued In the grading system, A, B, C, D, and F grades fetch 6, 4, 3, 2, and 0 grade points respectively. The Grade Point Average (GPA
+3-4|Directions for the following four questions: Answer the questions on the basis of the information given below. The Dean’s office recently scanned stud
+5-8|Directions for the following four questions: Answer the questions on the basis of the information given below. The data points in the figure below rep
+9-12|Directions for the following four questions: Answer the questions on the basis of the information given below. Prof. Singh has been tracking the numbe
+13-16|Directions for the following four questions: Answer the questions on the basis of the information given below. Purana and Naya are two brands of kitch
+17-20|Directions for the following four questions: Answer the questions on the basis of the information given below. A study was conduced to ascertain the r
+21-21|DS Zakib spends 30% of his income on his children's education, 20% on recreation and 10% on healthcare. The corresponding percentage for Supriyo are 40%,
+22-22|DS Four candidates for an award obtain distinct scores in a test. Each of the four casts a vote to choose the winner of the award. The candidate who gets
+23-23|DS In a class of 30 students, Rashmi secured the third rank among the girls, while her brother Kumar studying in the same class secured the sixth rank in
+24-24|DS Tarak is standing 2 steps to the left of a red mark and 3 steps to the right of a blue mark. He tosses a coin. If it comes up heads, he moves one step
+25-25|DS Ravi spent less than Rs. 75 to buy one kilogram each of potato, onion, and gourd. Which one of the three vegetables bought was the costliest? A. 2 kg 
+26-26|DS Nandini paid for an article using currency notes of denominations Re. 1, Rs. 2, Rs. 5, and Rs. 10 using at least one note of each denomination. The to
+27-30|Directions for the following four questions: Answer the questions on the basis of the information given below. Coach John sat with the score cards of 
+31-34|Directions for the following four questions: Answer the questions on the basis of the information given below. Twenty one participants from four conti
+35-38|Directions for the following four questions: Answer the questions on the basis of the information given below. The year was 2006. All six teams in Poo
+# CAT-2005-Nov-20
+61-61|kiang fingummy A management institute was established on January 1, 2000 with 3, 4, 5, and 6 faculty members in the Marketing, Organisational Behaviou
+62-64|A management institute was established on January 1, 2000 with 3, 4, 5, and 6 faculty members in the Marketing, Organisational Behaviour (OB), Finance
+65-65|The table below reports annual statistics related to rice production in select states of India for a particular year. Which two states account for the
+66-66|The table below reports annual statistics related to rice production in select states of India for a particular year. How many states have a per capit
+67-67|The table below reports annual statistics related to rice production in select states of India for a particular year. An intensive rice producing stat
+68-70|The table below reports the gender, designation and age-group of the employees in an organization. It also provides information on their commitment to
+71-74|In the table below is the listing of players, seeded from highest (#1) to lowest (#32), who are due to play in an Association of Tennis Players (ATP) 
+75-78|Venkat, a stockbroker, invested a part of his money in the stock of four companies --- A, B, C and D. Each of these companies belonged to different in
+79-82|The year is 2089. Beijing, London, New York, and Paris are in contention to host the 2096 Olympics. The eventual winner is determined through several 
+83-86|DS The table below presents the revenue (in million rupees) of four firms in three states. These firms, Honest Ltd., Aggressive Ltd., Truthful Ltd. and P
+87-90|Help Distress (HD) is an NGO involved in providing assistance to people suffering from natural disasters. Currently, it has 37 volunteers. They are in
+# CAT-2006-Nov-19
+1-5|K, L, M, N, P, Q, R, S, U and W are the only ten members in a department. There is a proposal to form a team from within the members of the department
+6-10|In a Class X Board examination, ten papers are distributed over five Groups - PCB, Mathematics, Social Science, Vernacular and English. Each of the te
+11-15|Mathematicians are assigned a number called Erdos number (named after the famous mathematician, Paul Erdos). Only Paul Erdos himself has an Erdos numb
+16-20|Two traders, Chetan and Michael, were involved in the buying and selling Of MCS shares over five trading days. At the beginning of the first day, the 
+21-25|A significant amount of traffic flows from point S to point T in the one-way street network shown below. Points A, B, C, and D are junctions in the ne
+# CAT-2007-Nov-18
+26-26|a  = 1 p b  = 1 q a  = n pb , b = n−1 n qb  n−1 a  = n pa , b  = n−1 n qa  n−1 a  + n b n q(pq) (p + (n/2)−1 q)n/2 q(pq) (p + (n/2)−1 q) qp (p + n/2 q
+27-29|Directions for the following four questions: A health-drink company’s R&D department is trying to make various diet formulations, which can be used fo
+30-33|DS Directions for the following four questions: Each question is followed by two statements, A and B. Answer each question using the following instructio
+34-37|Directions for the following four questions: Answer the following questions based on the information given below. The following table shows the break-
+38-41|DIRECTIONS for the following four questions: The proportion of male students and the proportion of vegetarian students in a school are given below. Th
+42-42|DIRECTIONS for the following four questions: The Table I shows the comparative costs, in US Dollars, of major surgeries in USA and a select few Asian 
+43-43|Question 42 - continued A US citizen is hurt in an accident and requires an angioplasty, hip replacement and a knee replacement. Cost of foreign trave
+44-44|Question 43 - continued Taking the cost of poor quality into account, which country/countries will be the most expensive for knee replacement?
+45-45|Question 44 - continued Approximately, what difference in amount in Bahts will it make to a Thai citizen if she were to get a hysterectomy done in Ind
+46-46|Question 45 - continued The rupee value increases to Rs.35 for a US Dollar, and all other things including quality, remain the same. What is the appro
+47-50|DIRECTIONS for the following five questions: A low-cost airline company connects ten India cities, A to J. The table below gives the distance between 
+# CAT-2008-Nov-16
+26-26| + 1 +  +  12 1 22 1  + 1 +  +  22 1 32 1 .... +  1 + +  20072 1 20082 1 2008 −  2008 1 2007 −  2007 1 2007 −  2008 1 2008 −  2007 1 2008 −  2009 1  3
+27-28|Directions for the following three questions: Answer the following questions based on the statements given below: (i) There are three houses on each s
+29-31|Directions for the next three questions: Answer the following questions based on the information given below: Telecom operators get revenue from trans
+32-34|Answer the following questions based on the information given below: For admission to various affiliated colleges, a university conducts a written tes
+35-38|Answer the following questions based on the information given below: In a sports event, six teams (A, B, C, D, E and F) are competing against each oth
+39-42|Directions for the following four questions: Answer the following questions based on the information given below: The bar chart below shows the revenu
+43-47|Directions for the following five questions: Answer the following questions based on the information given below: Abdul, Bikram and Chetan are three p
+48-50|Directions for following three questions: Answer the following questions based on the information given below: There are 100 employees in an organizat

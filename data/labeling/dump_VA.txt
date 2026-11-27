@@ -1,0 +1,204 @@
+2017S1-7|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the author' s posi
+2017S1-8|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2017S1-15|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2017S1-19|VA_PARA_JUMBLE|The five sentences labelled (1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent p
+2017S1-26|VA_PARA_JUMBLE|The five sentences labelled (1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent p
+2017S1-27|VA_PARA_JUMBLE|The five sentences labelled 1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent pa
+2017S1-28|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the author' s posi
+2017S1-29|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2017S1-30|VA_PARA_JUMBLE|The five sentences labelled (1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent p
+2017S1-34|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the author' s posi
+2017S2-1|VA_PARA_JUMBLE|The five sentences labelled (1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent p
+2017S2-2|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the author' s posi
+2017S2-9|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2017S2-10|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2017S2-11|VA_PARA_JUMBLE|The five sentences (labelled 1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent p
+2017S2-18|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the author's posit
+2017S2-19|VA_PARA_JUMBLE|The five sentences labelled (1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent p
+2017S2-20|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the author' s posi
+2017S2-27|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2017S2-34|VA_PARA_JUMBLE|The five sentences (labelled 1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent p
+2018S1-1|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the author’s posit
+2018S1-2|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent 
+2018S1-3|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the author’s posit
+2018S1-4|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2018S1-20|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent 
+2018S1-21|VA_PARA_JUMBLE|The four sentences (labelled 1,2,3,4) given in this question, when properly sequenced, form a coherent paragra
+2018S1-22|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2018S1-27|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2018S1-28|VA_PARA_JUMBLE|The four sentences (labelled 1,2,3,4) given in this question, when properly sequenced, form a coherent paragra
+2018S1-29|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the author’s posit
+2018S2-1|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2018S2-7|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the author’s posit
+2018S2-17|VA_PARA_JUMBLE|The four sentences (labelled 1,2,3,4) given in this question, when properly sequenced, form a coherent paragra
+2018S2-18|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the author’s posit
+2018S2-24|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent 
+2018S2-25|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2018S2-26|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent 
+2018S2-27|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2018S2-28|VA_PARA_JUMBLE|The four sentences (labelled 1,2,3,4) given in this question, when properly sequenced, form a coherent paragra
+2018S2-29|VA_OTHER|Read the following paragraph and select the option that best captures its essence: A Japanese government panel
+2019S1-1|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2019S1-2|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2019S1-3|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2019S1-9|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2019S1-14|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph
+2019S1-20|VA_ODD_ONE_OUT|Five sentences related to a topic are given below in a jumbled order. Four of them form a coherent and unified
+2019S1-21|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph
+2019S1-27|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph
+2019S1-28|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph
+2019S1-34|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2019S2-16|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2019S2-17|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph
+2019S2-18|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph
+2019S2-19|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph
+2019S2-29|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph
+2019S2-30|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2019S2-31|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2019S2-32|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2019S2-33|VA_ODD_ONE_OUT|Five sentences related to a topic are given below in a jumbled order. Four of them form a coherent and unified
+2019S2-34|VA_ODD_ONE_OUT|Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and c
+2020S1-1|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2020S1-2|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2020S1-3|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2020S1-13|VA_ODD_ONE_OUT|Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coh
+2020S1-14|VA_ODD_ONE_OUT|Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coh
+2020S1-15|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2020S1-21|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2020S1-26|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2020S2-1|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2020S2-7|VA_ODD_ONE_OUT|Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coh
+2020S2-8|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2020S2-9|VA_ODD_ONE_OUT|Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coh
+2020S2-10|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2020S2-11|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2020S2-21|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2020S2-22|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2020S3-5|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2020S3-6|VA_ODD_ONE_OUT|Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coh
+2020S3-7|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2020S3-8|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2020S3-23|VA_ODD_ONE_OUT|Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coh
+2020S3-24|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2020S3-25|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2020S3-26|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2021S1-5|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2021S1-6|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2021S1-15|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2021S1-16|VA_ODD_ONE_OUT|Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coh
+2021S1-17|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2021S1-18|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2021S1-19|VA_ODD_ONE_OUT|Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coh
+2021S1-24|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2021S2-1|VA_ODD_ONE_OUT|Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coh
+2021S2-6|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced would yield a coherent paragraph. D
+2021S2-11|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2021S2-12|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced would yield a coherent paragraph. D
+2021S2-17|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2021S2-18|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2021S2-23|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2021S2-24|VA_ODD_ONE_OUT|Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coh
+2021S3-1|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Deci
+2021S3-6|VA_ODD_ONE_OUT|Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coh
+2021S3-7|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2021S3-8|VA_ODD_ONE_OUT|Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coh
+2021S3-13|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2021S3-14|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced would yield a coherent paragraph. D
+2021S3-23|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2021S3-24|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced would yield a coherent paragraph. D
+2022S1-1|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (o
+2022S1-2|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2022S1-7|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. 
+2022S1-8|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. 
+2022S1-9|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2022S1-10|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2022S1-11|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. 
+2022S1-24|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (o
+2022S2-1|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (o
+2022S2-6|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. 
+2022S2-7|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2022S2-8|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. 
+2022S2-9|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2022S2-10|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. 
+2022S2-19|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2022S2-20|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (o
+2022S3-1|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. 
+2022S3-10|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2022S3-11|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (o
+2022S3-12|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2022S3-21|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. 
+2022S3-22|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. 
+2022S3-23|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2022S3-24|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (o
+2023S1-5|VA_ODD_ONE_OUT|Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can b
+2023S1-6|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2023S1-7|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent parag
+2023S1-8|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2023S1-17|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2023S1-18|VA_ODD_ONE_OUT|Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can b
+2023S1-23|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2023S1-24|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent parag
+2023S2-5|VA_ODD_ONE_OUT|Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can b
+2023S2-6|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2023S2-7|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2023S2-12|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2023S2-17|VA_ODD_ONE_OUT|Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can b
+2023S2-18|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent parag
+2023S2-19|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent parag
+2023S2-24|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2023S3-1|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2023S3-6|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent parag
+2023S3-7|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2023S3-12|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2023S3-13|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2023S3-14|VA_ODD_ONE_OUT|Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can b
+2023S3-15|VA_ODD_ONE_OUT|Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can b
+2023S3-20|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent parag
+2024S1-1|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2024S1-2|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2024S1-3|VA_ODD_ONE_OUT|Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can b
+2024S1-4|VA_ODD_ONE_OUT|Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can b
+2024S1-9|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2024S1-10|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2024S1-19|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2024S1-24|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2024S2-5|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2024S2-14|VA_ODD_ONE_OUT|Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can b
+2024S2-15|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2024S2-16|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2024S2-17|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2024S2-22|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2024S2-23|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2024S2-24|VA_ODD_ONE_OUT|Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can b
+2024S3-1|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2024S3-6|VA_ODD_ONE_OUT|Five jumbled-up sentences (labelled 1, 2, 3, 4 and 5) related to a topic are given below. Four of them can be 
+2024S3-7|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2024S3-8|VA_ODD_ONE_OUT|Five jumbled-up sentences (labelled 1, 2, 3, 4 and 5) related to a topic are given below. Four of them can be 
+2024S3-17|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2024S3-18|VA_PARA_SUMMARY|The passage given below is followed by four alternate summaries. Choose the option that best captures the esse
+2024S3-19|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2024S3-20|VA_SENTENCE_PLACEMENT|There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 
+2025S1-1|VA_ODD_ONE_OUT|Five jumbled sentences (labelled 1, 2, 3, 4, and 5), related to a topic, are given below. Four of them can be 
+2025S1-6|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent para
+2025S1-7|VA_SENTENCE_PLACEMENT|The given sentence is missing in the paragraph below. Decide where it best fits among the options 1, 2, 3, or 
+2025S1-8|VA_SENTENCE_PLACEMENT|The given sentence is missing in the paragraph below. Decide where it best fits among the options 1, 2, 3, or 
+2025S1-13|VA_OTHER|The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent para
+2025S1-14|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the essence of the
+2025S1-19|VA_ODD_ONE_OUT|Five jumbled sentences (labelled 1, 2, 3, 4, and 5), related to a topic, are given below. Four of them can be 
+2025S1-24|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the essence of the
+2025S2-5|VA_SENTENCE_PLACEMENT|The given sentence is missing in the paragraph below. Decide where it best fits among the options 1, 2, 3, or 
+2025S2-6|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the essence of the
+2025S2-7|VA_ODD_ONE_OUT|Five jumbled sentences (labelled 1, 2, 3, 4, and 5), related to a topic, are given below. Four of them can be 
+2025S2-12|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent para
+2025S2-17|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the essence of the
+2025S2-22|VA_ODD_ONE_OUT|Five jumbled sentences (labelled 1, 2, 3, 4, and 5), related to a topic, are given below. Four of them can be 
+2025S2-23|VA_SENTENCE_PLACEMENT|The given sentence is missing in the paragraph below. Decide where it best fits among the options 1, 2, 3, or 
+2025S2-24|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent para
+2025S3-1|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent para
+2025S3-6|VA_PARA_JUMBLE|The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent para
+2025S3-7|VA_ODD_ONE_OUT|Five jumbled sentences (labelled 1, 2, 3, 4, and 5), related to a topic, are given below. Four of them can be 
+2025S3-8|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the essence of the
+2025S3-9|VA_SENTENCE_PLACEMENT|The given sentence is missing in the paragraph below. Decide where it best fits among the options 1, 2, 3, or 
+2025S3-14|VA_ODD_ONE_OUT|Five jumbled sentences (labelled 1, 2, 3, 4, and 5), related to a topic, are given below. Four of them can be 
+2025S3-15|VA_PARA_SUMMARY|The passage given below is followed by four summaries. Choose the option that best captures the essence of the
+2025S3-16|VA_SENTENCE_PLACEMENT|The given sentence is missing in the paragraph below. Decide where it best fits among the options 1, 2, 3, or 
