@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { loadJSON } from "./lib/data.js";
 import { Loading, CONTACT_EMAIL } from "./components/ui.jsx";
 
@@ -51,6 +52,9 @@ export default function App() {
 
   return (
     <div className="flex min-h-screen flex-col">
+      {/* Vercel Web Analytics. The site uses hash routes, so pass the page explicitly
+          to count each page (Home, Predicted Paper, Previous Papers) separately. */}
+      <Analytics route={route.path} path={path} />
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:bg-card focus:p-3">
         Skip to content
       </a>
