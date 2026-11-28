@@ -613,7 +613,7 @@ If clue 4 were not given, which one of the following could NOT be determined uni
 ---
 
 #### DI - Charts/Graphs
-**Set S2 (CHART_DI+CASELET_DI)**
+**Set S2 (CHART_DI)**
 
 A bar chart (reproduced as data below) shows the number of applications received in 2025 by four colleges P, Q, R and S for their MBA and MSc programmes.
 
@@ -666,16 +666,11 @@ Taking both programmes together, which college admitted the highest percentage o
 
 ---
 
-**DILR-S2-Q3** - MCQ - difficulty: Hard - confidence: Low
+**DILR-S2-Q3** - TITA - difficulty: Hard - confidence: Low
 
 If condition 6 were not given, how many different assignments of MBA admission rates to the four colleges would be possible?
 
-1. 1
-2. 2
-3. 3
-4. 4
-
-*Answer:* 3 (3)
+*Answer:* 3
 
 *Solution:* Of the 24 ways to assign the four rates, whole-number admits rule out every assignment giving S 12.5%. Checking conditions 3-5 on the rest leaves exactly three: (P 12.5, Q 15, R 20, S 10), (P 12.5, Q 20, R 15, S 10) and (P 15, Q 12.5, R 20, S 10).
 
@@ -685,7 +680,6 @@ If condition 6 were not given, how many different assignments of MBA admission r
 
 ---
 
-#### DI - Caselets
 **DILR-S2-Q4** - MCQ - difficulty: Medium - confidence: Low
 
 What was R's MBA admission rate?
@@ -701,7 +695,7 @@ What was R's MBA admission rate?
 
 *Archetype:* Rate assignment by elimination
 
-*Prediction rationale:* Blueprint: expected 3.21 q in 2026 (integer allocation 3), P(appears in a given slot) = 0.53; 2025 share 15.2%, 2021-25 share 16.2% of section/VA.
+*Prediction rationale:* Blueprint: expected 2.78 q in 2026 (integer allocation 3), P(appears in a given slot) = 0.50; 2025 share 19.7%, 2021-25 share 13.6% of section/VA.
 
 ---
 
@@ -715,7 +709,7 @@ What was the total number of MBA students admitted by the four colleges together
 
 *Archetype:* Aggregate after deduction
 
-*Prediction rationale:* Blueprint: expected 3.21 q in 2026 (integer allocation 3), P(appears in a given slot) = 0.53; 2025 share 15.2%, 2021-25 share 16.2% of section/VA.
+*Prediction rationale:* Blueprint: expected 2.78 q in 2026 (integer allocation 3), P(appears in a given slot) = 0.50; 2025 share 19.7%, 2021-25 share 13.6% of section/VA.
 
 ---
 
@@ -734,13 +728,13 @@ Which college admitted the fewest MBA students?
 
 *Archetype:* Extremum after deduction
 
-*Prediction rationale:* Blueprint: expected 3.21 q in 2026 (integer allocation 3), P(appears in a given slot) = 0.53; 2025 share 15.2%, 2021-25 share 16.2% of section/VA.
+*Prediction rationale:* Blueprint: expected 2.78 q in 2026 (integer allocation 3), P(appears in a given slot) = 0.50; 2025 share 19.7%, 2021-25 share 13.6% of section/VA.
 
 ---
 
 ### Logical Reasoning
 #### LR - Distribution/Matching
-**Set S3 (DISTRIBUTION+SCHEDULING)**
+**Set S3 (DISTRIBUTION)**
 
 Five analysts - Asha, Bilal, Chen, Dev and Esha - each conducted exactly one of five audits P, Q, R, S and T in a week. Each audit took one full day, and the five audits were conducted on the five weekdays, Monday to Friday, one audit per day. The following is known:
 1. Esha's audit was on Wednesday.
@@ -806,7 +800,6 @@ How many days after Bilal's audit was Chen's audit conducted?
 
 ---
 
-#### LR - Scheduling & Timelines
 **DILR-S3-Q4** - TITA - difficulty: Hard - confidence: Low
 
 If condition 3 were removed (all other conditions, including 10, remaining), how many different complete schedules (analyst, day, audit) would be possible?
@@ -817,12 +810,11 @@ If condition 3 were removed (all other conditions, including 10, remaining), how
 
 *Archetype:* Robustness / count of schedules after relaxing a constraint
 
-*Prediction rationale:* Blueprint: expected 1.20 q in 2026 (integer allocation 1), P(appears in a given slot) = 0.30; 2025 share 13.6%, 2021-25 share 4.4% of section/VA.
+*Prediction rationale:* Blueprint: expected 2.54 q in 2026 (integer allocation 3), P(appears in a given slot) = 0.47; 2025 share 7.6%, 2021-25 share 11.6% of section/VA.
 
 ---
 
-#### LR - Arrangements
-**DILR-S3-Q5** - MCQ - difficulty: Easy - confidence: Medium
+**DILR-S3-Q5** - MCQ - difficulty: Easy - confidence: Low
 
 Arranged in order of their audit days from Monday to Friday, who is in the middle position, and who is immediately after them?
 
@@ -837,12 +829,12 @@ Arranged in order of their audit days from Monday to Friday, who is in the middl
 
 *Archetype:* Linear order read-off
 
-*Prediction rationale:* Blueprint: expected 0.94 q in 2026 (integer allocation 1), P(appears in a given slot) = 0.25; 2025 share 12.1%, 2021-25 share 5.6% of section/VA.
+*Prediction rationale:* Blueprint: expected 2.54 q in 2026 (integer allocation 3), P(appears in a given slot) = 0.47; 2025 share 7.6%, 2021-25 share 11.6% of section/VA.
 
 ---
 
 #### LR - Number Puzzles/Grids
-**Set S4 (NUMBER_PUZZLE+LOGICAL_DEDUCTION)**
+**Set S4 (NUMBER_PUZZLE)**
 
 The digits 1 to 9 are placed in a 3 x 3 grid, each digit used exactly once. The sums of the top, middle and bottom rows are 12, 15 and 18 respectively. The sums of the left, middle and right columns are 11, 15 and 19 respectively. In addition:
 (i) the top-left cell contains 1;
@@ -877,7 +869,6 @@ What is the sum of the numbers in the four corner cells?
 
 ---
 
-#### LR - Logical Deduction/Rules
 **DILR-S4-Q3** - MCQ - difficulty: Hard - confidence: Low
 
 If clue (ii) were removed, how many different grids would satisfy all the remaining conditions?
@@ -893,7 +884,7 @@ If clue (ii) were removed, how many different grids would satisfy all the remain
 
 *Archetype:* Constraint relaxation count
 
-*Prediction rationale:* Blueprint: expected 2.38 q in 2026 (integer allocation 2), P(appears in a given slot) = 0.46; 2025 share 10.6%, 2021-25 share 10.6% of section/VA.
+*Prediction rationale:* Blueprint: expected 1.56 q in 2026 (integer allocation 2), P(appears in a given slot) = 0.36; 2025 share 7.6%, 2021-25 share 7.7% of section/VA.
 
 ---
 
@@ -912,29 +903,32 @@ Considering ONLY the row and column sums (ignore clues (i)-(iii)), which of the 
 
 *Archetype:* Necessity over all solutions
 
-*Prediction rationale:* Blueprint: expected 2.38 q in 2026 (integer allocation 2), P(appears in a given slot) = 0.46; 2025 share 10.6%, 2021-25 share 10.6% of section/VA.
+*Prediction rationale:* Blueprint: expected 1.56 q in 2026 (integer allocation 2), P(appears in a given slot) = 0.36; 2025 share 7.6%, 2021-25 share 7.7% of section/VA.
 
 ---
 
 #### LR - Games & Tournaments
-**Set S5 (GAMES_TOURN+ROUTES_NETWORK+VENN_SETS)**
+**Set S5 (GAMES_TOURN)**
 
-Four clubs - Ants, Bees, Cats and Dogs - are based in towns A, B, C and D respectively. In a league, each club played every other club exactly once. A win earned 3 points, a draw 1 point and a loss 0 points. Final points: Ants 7, Bees 4, Cats 4, Dogs 1. Dogs did not lose to Ants.
-Every match was played in the home town of the club whose name comes first alphabetically; the visiting club travelled there by the shortest road route. Direct roads (km): A-B 40, B-C 30, C-D 50, A-D 120, A-C 80, B-D 70.
-At the Ants-Dogs match, each of the 120 spectators supported at least one of the two clubs. The number of Ants supporters was 10 times Ants' final points, and 60 spectators supported Dogs.
+Five teams - P, Q, R, S and T - played a league in which each team played every other team exactly once. A win earned 3 points, a draw 1 point and a loss 0 points. The final points were: P 10, Q 7, R 5, S 4 and T 1.
 
-**DILR-S5-Q1** - MCQ - difficulty: Hard - confidence: Low
+The following is also known:
+1. No two teams finished with the same number of points (as listed above).
+2. T's only point came from a draw against one of the top two teams.
+3. P drew exactly one of its matches, and that draw was not against T.
 
-What was the result of the match between Bees and Cats?
+**DILR-S5-Q1** - MCQ - difficulty: Medium - confidence: Low
 
-1. Bees won
-2. Cats won
-3. The match was drawn
-4. Cannot be determined
+Against which team did R lose?
 
-*Answer:* 3 (The match was drawn)
+1. P
+2. Q
+3. S
+4. T
 
-*Solution:* Dogs' 1 point must be a draw. Since Dogs did not lose to Ants, Dogs drew with Ants and lost to Bees and Cats. Ants then have 7 = 1 + 3 + 3, so Ants beat Bees and Cats. Bees have 4 = 0 (vs Ants) + 3 (vs Dogs) + 1, so Bees-Cats was a draw (consistent with Cats' 4 = 0 + 3 + 1). Exhaustive enumeration of all 3^6 outcomes confirms that this is the only result table.
+*Answer:* 2 (Q)
+
+*Solution:* Ten matches were played; 30 points would be awarded with no draws, and the teams have 27, so exactly 3 matches were drawn. The points alone allow six result tables. Clue 2 leaves the two in which T drew with P or with Q; clue 3 rules out the P-T draw. Unique table: P-Q: P won; P-R: draw; P-S: P won; P-T: P won; Q-R: Q won; Q-S: Q won; Q-T: draw; R-S: draw; R-T: R won; S-T: S won. R drew with P and S, beat T and lost to Q (5 = 1 + 0 + 1 + 3).
 
 *Archetype:* Points-table reconstruction
 
@@ -942,33 +936,36 @@ What was the result of the match between Bees and Cats?
 
 ---
 
-#### LR - Routes & Networks
-**DILR-S5-Q2** - TITA - difficulty: Medium - confidence: Low
+**DILR-S5-Q2** - MCQ - difficulty: Hard - confidence: Low
 
-What was the total one-way distance, in km, that Dogs travelled for its three away matches?
+What was the result of the match between R and S?
 
-*Answer:* 230
+1. R won
+2. S won
+3. The match was drawn
+4. Cannot be determined
 
-*Solution:* Dogs is alphabetically last, so it played all three matches away (at A, B and C). Shortest routes: D->A = min(120, D-B-A 110, D-C-B-A 120, D-C-A 130) = 110; D->B = min(70, D-C-B 80) = 70; D->C = 50. Total = 230 km.
+*Answer:* 3 (The match was drawn)
 
-*Archetype:* Shortest paths on a small weighted graph
+*Solution:* Ten matches were played; 30 points would be awarded with no draws, and the teams have 27, so exactly 3 matches were drawn. The points alone allow six result tables. Clue 2 leaves the two in which T drew with P or with Q; clue 3 rules out the P-T draw. Unique table: P-Q: P won; P-R: draw; P-S: P won; P-T: P won; Q-R: Q won; Q-S: Q won; Q-T: draw; R-S: draw; R-T: R won; S-T: S won. R vs S: the match was drawn.
 
-*Prediction rationale:* Blueprint: expected 1.24 q in 2026 (integer allocation 1), P(appears in a given slot) = 0.31; 2025 share 0.0%, 2021-25 share 6.1% of section/VA.
+*Archetype:* Points-table reconstruction: a specific result
+
+*Prediction rationale:* Blueprint: expected 1.06 q in 2026 (integer allocation 1), P(appears in a given slot) = 0.27; 2025 share 0.0%, 2021-25 share 6.5% of section/VA.
 
 ---
 
-#### LR - Venn/Set-based
-**DILR-S5-Q3** - TITA - difficulty: Easy - confidence: Medium
+**DILR-S5-Q3** - TITA - difficulty: Hard - confidence: Low
 
-How many spectators at the Ants-Dogs match supported only Ants?
+If clue 3 were not given, how many different result tables would satisfy all the other information?
 
-*Answer:* 60
+*Answer:* 2
 
-*Solution:* Ants supporters = 10 x 7 = 70 and Dogs supporters = 60. Both = 70 + 60 - 120 = 10. Only Ants = 70 - 10 = 60.
+*Solution:* Of the six tables allowed by the points, clue 2 keeps only those in which T's draw was against P or Q. There are exactly 2 such tables (T drew with P in one and with Q in the other).
 
-*Archetype:* Two-set inclusion-exclusion
+*Archetype:* Sufficiency: count of cases when a clue is removed
 
-*Prediction rationale:* Blueprint: expected 1.02 q in 2026 (integer allocation 1), P(appears in a given slot) = 0.27; 2025 share 0.0%, 2021-25 share 2.5% of section/VA.
+*Prediction rationale:* Blueprint: expected 1.06 q in 2026 (integer allocation 1), P(appears in a given slot) = 0.27; 2025 share 0.0%, 2021-25 share 6.5% of section/VA.
 
 ---
 

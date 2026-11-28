@@ -34,10 +34,13 @@ export default function Home() {
   const [s, questions] = data;
 
   const passages = countBy(questions.filter((q) => q.topic === "Reading Comprehension"), (q) => q.set_id);
-  const dilr = questions.filter((q) => q.section === "DILR");
-  const types = (topic) => countBy(dilr.filter((q) => q.topic === topic), (q) => q.code).sort((a, b) => b.n - a.n);
-  const di = types("Data Interpretation");
-  const lr = types("Logical Reasoning");
+  // DILR: one entry per set (each set shares one setting and one set type), in paper order.
+  const sets = countBy(questions.filter((q) => q.section === "DILR"), (q) => q.set_id);
+  // QA: topics with their subtopics, largest first.
+  const qaQs = questions.filter((q) => q.section === "QA");
+  const qa = countBy(qaQs, (q) => q.topic)
+    .map((t) => ({ ...t, subs: [...new Set(qaQs.filter((q) => q.topic === t.topic).map((q) => q.subtopic))] }))
+    .sort((x, y) => y.n - x.n);
   const sum = (a) => a.reduce((t, x) => t + x.n, 0);
 
   return (
@@ -63,7 +66,7 @@ export default function Home() {
       <section aria-labelledby="expect-h" className="mt-16">
         <SectionTitle id="expect-h">What's in the predicted paper</SectionTitle>
         <p className="-mt-2 mb-8 max-w-3xl text-[15px] leading-relaxed text-ink-soft">
-          The reading passages and DILR set types used in the predicted paper, chosen from the forecast.
+          The reading passages, DILR sets and QA topics in the predicted paper, chosen from the forecast.
         </p>
 
         <div className="grid gap-5 lg:grid-cols-3">
@@ -84,12 +87,40 @@ export default function Home() {
             </ul>
           </Panel>
 
-          <Panel kicker="DILR" title="Data Interpretation sets" note={`${sum(di)} questions`}>
-            <TypeList items={di} prefix="DI - " />
+          <Panel kicker="DILR" title="DILR sets" note={`${sets.length} sets, ${sum(sets)} questions; each set shares one setting`}>
+            <ul className="space-y-3">
+              {sets.map((t, i) => (
+                <li key={t.set_id}>
+                  <a href="#/predicted-paper/DILR"
+                     className="block rounded-lg border border-rule px-4 py-3 no-underline transition-colors hover:border-accent">
+                    <span className="flex items-center justify-between gap-3">
+                      <span>
+                        <span className="block text-[12px] text-muted">Set {i + 1} · {t.topic === "Data Interpretation" ? "DI" : "LR"}</span>
+                        <span className="block text-[15px] font-medium text-ink">{t.subtopic.replace(/^(DI|LR) - /, "")}</span>
+                      </span>
+                      <span className="shrink-0 text-[13px] text-muted tnum">{t.n} q</span>
+                    </span>
+                    <span className="mt-1 block text-[12.5px] leading-snug text-muted">{DILR_NOTES[t.code]}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
           </Panel>
 
-          <Panel kicker="DILR" title="Logical Reasoning sets" note={`${sum(lr)} questions`}>
-            <TypeList items={lr} prefix="LR - " />
+          <Panel kicker="QA" title="Quantitative Ability" note={`${sum(qa)} questions across ${qa.length} areas`}>
+            <ul className="space-y-4">
+              {qa.map((t) => (
+                <li key={t.topic} className="text-[14px]">
+                  <div className="mb-1 flex justify-between gap-3">
+                    <span className="text-ink">{t.topic}</span>
+                    <span className="shrink-0 font-medium text-ink tnum">{t.n} q</span>
+                  </div>
+                  <Bar value={t.n} max={qa[0].n} label={`${t.topic}: ${t.n} questions`} />
+                  <p className="mt-1 text-[12.5px] leading-snug text-muted">{t.subs.join(" · ")}</p>
+                </li>
+              ))}
+            </ul>
+            <a href="#/predicted-paper/QA" className="mt-5 inline-block text-[14px] font-medium">Open the QA questions →</a>
           </Panel>
         </div>
       </section>
@@ -100,27 +131,6 @@ export default function Home() {
                   text={`Spotted an error or have an idea? Write to ${CONTACT_EMAIL}.`} />
       </section>
     </div>
-  );
-}
-
-function TypeList({ items, prefix }) {
-  const max = Math.max(...items.map((t) => t.n));
-  return (
-    <ul className="space-y-4">
-      {items.map((t) => {
-        const name = t.subtopic.replace(prefix, "");
-        return (
-          <li key={t.code} className="text-[14px]">
-            <div className="mb-1 flex justify-between gap-3">
-              <span className="text-ink">{name}</span>
-              <span className="shrink-0 font-medium text-ink tnum">{t.n} q</span>
-            </div>
-            <Bar value={t.n} max={max} label={`${name}: ${t.n} questions`} />
-            <p className="mt-1 text-[12.5px] leading-snug text-muted">{DILR_NOTES[t.code]}</p>
-          </li>
-        );
-      })}
-    </ul>
   );
 }
 

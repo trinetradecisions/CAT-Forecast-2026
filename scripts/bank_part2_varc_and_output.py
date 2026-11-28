@@ -289,9 +289,18 @@ for q in Q:
                                  f"P(appears in a given slot) = {r.P_appear_in_a_slot:.2f}; 2025 share {100 * r.Share_2025:.1f}%, 2021-25 share {100 * r.Share_2021_25:.1f}% of section/VA.")
     q["prediction_confidence"] = r.Confidence
 
-cnt_bank = pd.Series([q["code"] for q in Q if q["section"] in ("QA", "DILR") or q["topic"] == "Verbal Ability"]).value_counts()
-for c, r in bp_sub.iterrows():
+# QA and VA follow the subtopic allocation exactly. DILR is checked at topic level (DI / LR): as in the exam, every question in a set
+# shares one setting and one set type, so a set cannot be split across several subtopics just to match fractional forecasts.
+cnt_bank = pd.Series([q["code"] for q in Q if q["section"] == "QA" or q["topic"] == "Verbal Ability"]).value_counts()
+for c, r in bp_sub[bp_sub.Section != "DILR"].iterrows():
     check(cnt_bank.get(c, 0) == int(r.Predicted_Questions_int), f"count mismatch {c}: bank {cnt_bank.get(c, 0)} vs blueprint {r.Predicted_Questions_int}")
+bp_top = BP[(BP.Level == "Topic") & (BP.Section == "DILR")]
+for _, r in bp_top.iterrows():
+    n_ = sum(1 for q in Q if q["section"] == "DILR" and q["topic"] == r.Topic)
+    check(n_ == int(r.Predicted_Questions_int), f"DILR topic count {r.Topic}: {n_} vs {r.Predicted_Questions_int}")
+for sid in {q["set_id"] for q in Q if q["section"] == "DILR"}:
+    sq = [q for q in Q if q.get("set_id") == sid]
+    check(3 <= len(sq) <= 6 and len({q["code"] for q in sq}) == 1, f"DILR set {sid}: size {len(sq)}, one type")
 check(sum(q["section"] == "VARC" for q in Q) == 24 and sum(q["section"] == "DILR" for q in Q) == 22 and sum(q["section"] == "QA" for q in Q) == 22, "section sizes")
 for q in Q:
     if q["format"] == "MCQ":

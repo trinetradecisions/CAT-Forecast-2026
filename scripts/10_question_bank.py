@@ -382,7 +382,7 @@ ctx2 += "\n7. Each college's MSc admission rate was exactly half of its MBA admi
 s2_work = ("S cannot have 12.5% (540 x 0.125 = 67.5 is not a whole number). Conditions 2-5 leave three assignments: (P 12.5, Q 15, R 20, S 10), "
            "(P 12.5, Q 20, R 15, S 10) and (P 15, Q 12.5, R 20, S 10); condition 6 keeps only the first. MBA admits: " +
            ", ".join(f"{c} {int(v)}" for c, v in adm.items()) + ".")
-set_add("S2", "CHART_DI+CASELET_DI", ctx2, [
+set_add("S2", "CHART_DI", ctx2, [
     dict(topic="Data Interpretation", subtopic="DI - Charts/Graphs", code="CHART_DI", format="TITA", difficulty="Medium",
          question="How many MSc students did R admit?",
          options=[], answer=str(int(msc_adm["R"])),
@@ -395,25 +395,25 @@ set_add("S2", "CHART_DI+CASELET_DI", ctx2, [
                   ". Overall admission rate = (MBA + MSc admits) / all applications: " +
                   ", ".join(f"{c} {int(adm[c] + msc_adm[c])}/{sum(apps[c])} = {100 * float(overall[c]):.2f}%" for c in apps) + f". Highest: {best_overall}.",
          archetype="Combined ratio across chart categories after deduction"),
-    dict(topic="Data Interpretation", subtopic="DI - Charts/Graphs", code="CHART_DI", format="MCQ", difficulty="Hard",
+    dict(topic="Data Interpretation", subtopic="DI - Charts/Graphs", code="CHART_DI", format="TITA", difficulty="Hard",
          question="If condition 6 were not given, how many different assignments of MBA admission rates to the four colleges would be possible?",
-         options=["1", "2", "3", "4"], answer=str(n_without6),
+         options=[], answer=str(n_without6),
          solution="Of the 24 ways to assign the four rates, whole-number admits rule out every assignment giving S 12.5%. Checking conditions 3-5 on the rest leaves "
                   "exactly three: (P 12.5, Q 15, R 20, S 10), (P 12.5, Q 20, R 15, S 10) and (P 15, Q 12.5, R 20, S 10).",
          archetype="Sufficiency: count of cases when a clue is removed"),
-    dict(topic="Data Interpretation", subtopic="DI - Caselets", code="CASELET_DI", format="MCQ", difficulty="Medium",
+    dict(topic="Data Interpretation", subtopic="DI - Charts/Graphs", code="CHART_DI", format="MCQ", difficulty="Medium",
          question="What was R's MBA admission rate?",
          options=["10%", "12.5%", "15%", "20%"], answer=f"{float(rt['R']) * 100:g}%",
          solution="S cannot have 12.5% (540 x 0.125 = 67.5 is not a whole number). Conditions 2-5 leave three assignments: (P 12.5, Q 15, R 20, S 10), "
                   "(P 12.5, Q 20, R 15, S 10) and (P 15, Q 12.5, R 20, S 10). Condition 6 (R admits more than P) rules out the last two (54 < 60 and 72 = 72). "
                   "Unique assignment: " + ", ".join(f"{c} {float(v) * 100:g}% ({adm[c]})" for c, v in rt.items()) + ".",
          archetype="Rate assignment by elimination"),
-    dict(topic="Data Interpretation", subtopic="DI - Caselets", code="CASELET_DI", format="TITA", difficulty="Hard",
+    dict(topic="Data Interpretation", subtopic="DI - Charts/Graphs", code="CHART_DI", format="TITA", difficulty="Hard",
          question="What was the total number of MBA students admitted by the four colleges together?",
          options=[], answer=str(int(sum(adm.values()))),
          solution="From the unique assignment: " + ", ".join(f"{c} = {int(v)}" for c, v in adm.items()) + f"; total = {int(sum(adm.values()))}.",
          archetype="Aggregate after deduction"),
-    dict(topic="Data Interpretation", subtopic="DI - Caselets", code="CASELET_DI", format="MCQ", difficulty="Medium",
+    dict(topic="Data Interpretation", subtopic="DI - Charts/Graphs", code="CHART_DI", format="MCQ", difficulty="Medium",
          question="Which college admitted the fewest MBA students?",
          options=["P", "Q", "R", "S"], answer=fewest,
          solution="Admits: " + ", ".join(f"{c} = {int(v)}" for c, v in adm.items()) + f". Fewest: {fewest}.",
@@ -454,7 +454,7 @@ ctx3 = ("Five analysts - Asha, Bilal, Chen, Dev and Esha - each conducted exactl
         "3. Chen's audit was on either Monday or Friday.\n4. Chen conducted neither P nor R.\n5. Audits P and T were conducted exactly three days apart.\n"
         "6. Dev's audit was on a later day than Asha's.\n7. Esha conducted neither S nor Q.\n8. Audit Q was conducted on Monday.\n"
         "9. Asha did not conduct T.\n10. Chen's audit was not on Monday.")
-set_add("S3", "DISTRIBUTION+SCHEDULING", ctx3, [
+set_add("S3", "DISTRIBUTION", ctx3, [
     dict(topic="Logical Reasoning", subtopic="LR - Distribution/Matching", code="DISTRIBUTION", format="MCQ", difficulty="Medium",
          question="Which audit did Esha conduct?", options=["P", "R", "S", "T"], answer=amap['Esha'],
          solution="From 10 and 3, Chen is on Friday, so Q (Monday) is not Chen's. P and T are 3 apart: (Mon, Thu) is impossible since Q is on Monday, so {P, T} are on "
@@ -468,12 +468,12 @@ set_add("S3", "DISTRIBUTION+SCHEDULING", ctx3, [
     dict(topic="Logical Reasoning", subtopic="LR - Distribution/Matching", code="DISTRIBUTION", format="TITA", difficulty="Easy",
          question="How many days after Bilal's audit was Chen's audit conducted?", options=[], answer=str(dmap['Chen'] - dmap['Bilal']),
          solution="Bilal is on Tuesday and Chen on Friday: 3 days.", archetype="Positional difference"),
-    dict(topic="Logical Reasoning", subtopic="LR - Scheduling & Timelines", code="SCHEDULING", format="TITA", difficulty="Hard",
+    dict(topic="Logical Reasoning", subtopic="LR - Distribution/Matching", code="DISTRIBUTION", format="TITA", difficulty="Hard",
          question="If condition 3 were removed (all other conditions, including 10, remaining), how many different complete schedules (analyst, day, audit) would be possible?",
          options=[], answer=str(n_alt),
          solution=f"Exhaustive enumeration of all 5! x 5! day-audit assignments under the remaining conditions gives {n_alt} valid schedule(s).",
          archetype="Robustness / count of schedules after relaxing a constraint"),
-    dict(topic="Logical Reasoning", subtopic="LR - Arrangements", code="ARRANGE", format="MCQ", difficulty="Easy",
+    dict(topic="Logical Reasoning", subtopic="LR - Distribution/Matching", code="DISTRIBUTION", format="MCQ", difficulty="Easy",
          question="Arranged in order of their audit days from Monday to Friday, who is in the middle position, and who is immediately after them?",
          options=[f"{mid} and {thu}", f"Bilal and {mid}", f"{thu} and Chen", f"Asha and Bilal"], answer=f"{mid} and {thu}",
          solution="Order: " + " - ".join(sorted(PPL, key=lambda p: dmap[p])) + f". The middle (Wednesday) is {mid}, followed by {thu} (Thursday).",
@@ -505,7 +505,7 @@ check(len(must) == 1, f"S4 must-be-true options {must}")
 ctx4 = ("The digits 1 to 9 are placed in a 3 x 3 grid, each digit used exactly once. The sums of the top, middle and bottom rows are 12, 15 and 18 respectively. "
         "The sums of the left, middle and right columns are 11, 15 and 19 respectively. In addition:\n"
         "(i) the top-left cell contains 1;\n(ii) the bottom-right cell contains 9;\n(iii) the centre cell contains an even number greater than 5.")
-set_add("S4", "NUMBER_PUZZLE+LOGICAL_DEDUCTION", ctx4, [
+set_add("S4", "NUMBER_PUZZLE", ctx4, [
     dict(topic="Logical Reasoning", subtopic="LR - Number Puzzles/Grids", code="NUMBER_PUZZLE", format="TITA", difficulty="Medium",
          question="What number is in the centre cell?", options=[], answer=str(G[4]),
          solution=f"Enumerating all arrangements that meet the row and column sums gives {len(base4)} grids. Imposing (i)-(iii) leaves exactly one: "
@@ -514,12 +514,12 @@ set_add("S4", "NUMBER_PUZZLE+LOGICAL_DEDUCTION", ctx4, [
     dict(topic="Logical Reasoning", subtopic="LR - Number Puzzles/Grids", code="NUMBER_PUZZLE", format="TITA", difficulty="Medium",
          question="What is the sum of the numbers in the four corner cells?", options=[], answer=str(G[0] + G[2] + G[6] + G[8]),
          solution=f"Corners: {G[0]}, {G[2]}, {G[6]}, {G[8]}; sum = {G[0] + G[2] + G[6] + G[8]}.", archetype="Grid read-off"),
-    dict(topic="Logical Reasoning", subtopic="LR - Logical Deduction/Rules", code="LOGICAL_DEDUCTION", format="MCQ", difficulty="Hard",
+    dict(topic="Logical Reasoning", subtopic="LR - Number Puzzles/Grids", code="NUMBER_PUZZLE", format="MCQ", difficulty="Hard",
          question="If clue (ii) were removed, how many different grids would satisfy all the remaining conditions?",
          options=["1", "2", "3", "4"], answer=str(len(relaxed)),
          solution=f"With only the sums, (i) and (iii), the valid grids are: " + "; ".join(f"{x[0:3]}/{x[3:6]}/{x[6:9]}" for x in relaxed) + f" - {len(relaxed)} grids.",
          archetype="Constraint relaxation count"),
-    dict(topic="Logical Reasoning", subtopic="LR - Logical Deduction/Rules", code="LOGICAL_DEDUCTION", format="MCQ", difficulty="Hard",
+    dict(topic="Logical Reasoning", subtopic="LR - Number Puzzles/Grids", code="NUMBER_PUZZLE", format="MCQ", difficulty="Hard",
          question="Considering ONLY the row and column sums (ignore clues (i)-(iii)), which of the following statements MUST be true?",
          options=list(cand_statements.keys()), answer=must[0],
          solution=f"Over all {len(base4)} grids meeting the sums, only the stated option holds in every case; each of the other statements fails in at least one grid "
@@ -528,58 +528,73 @@ set_add("S4", "NUMBER_PUZZLE+LOGICAL_DEDUCTION", ctx4, [
          archetype="Necessity over all solutions"),
 ])
 
-# ---- Set 5: GAMES + ROUTES + VENN ----
-TEAMS = ['Ants', 'Bees', 'Cats', 'Dogs']; PAIRS = [(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)]
-target = [7, 4, 4, 1]
-gs = []
-for res in itertools.product('HDA', repeat=6):
-    pts = [0] * 4
-    for (x_, y_), r_ in zip(PAIRS, res):
-        if r_ == 'H': pts[x_] += 3
-        elif r_ == 'A': pts[y_] += 3
-        else: pts[x_] += 1; pts[y_] += 1
-    if pts == target and res[2] != 'H':  # Dogs did not lose to Ants
-        gs.append(res)
-check(len(gs) == 1, f"S5 unique {len(gs)}")
-res5 = dict(zip([(TEAMS[x_], TEAMS[y_]) for x_, y_ in PAIRS], gs[0]))
-bc = {'H': 'Bees won', 'A': 'Cats won', 'D': 'The match was drawn'}[res5[('Bees', 'Cats')]]
-roads = {('A', 'B'): 40, ('B', 'C'): 30, ('C', 'D'): 50, ('A', 'D'): 120, ('A', 'C'): 80, ('B', 'D'): 70}
-nodes = 'ABCD'; INF = 10 ** 9
-dist = {(u, v): (0 if u == v else INF) for u in nodes for v in nodes}
-for (u, v), w in roads.items(): dist[(u, v)] = dist[(v, u)] = w
-for k_ in nodes:
-    for i_ in nodes:
-        for j_ in nodes:
-            dist[(i_, j_)] = min(dist[(i_, j_)], dist[(i_, k_)] + dist[(k_, j_)])
-dogs_travel = dist[('D', 'A')] + dist[('D', 'B')] + dist[('D', 'C')]
-ants_fans, dogs_fans, total = 10 * target[0], 60, 120
-only_ants = total - dogs_fans
-ctx5 = ("Four clubs - Ants, Bees, Cats and Dogs - are based in towns A, B, C and D respectively. In a league, each club played every other club exactly once. "
-        "A win earned 3 points, a draw 1 point and a loss 0 points. Final points: Ants 7, Bees 4, Cats 4, Dogs 1. Dogs did not lose to Ants.\n"
-        "Every match was played in the home town of the club whose name comes first alphabetically; the visiting club travelled there by the shortest road route. "
-        "Direct roads (km): A-B 40, B-C 30, C-D 50, A-D 120, A-C 80, B-D 70.\n"
-        "At the Ants-Dogs match, each of the 120 spectators supported at least one of the two clubs. The number of Ants supporters was 10 times Ants' final points, "
-        "and 60 spectators supported Dogs.")
-set_add("S5", "GAMES_TOURN+ROUTES_NETWORK+VENN_SETS", ctx5, [
-    dict(topic="Logical Reasoning", subtopic="LR - Games & Tournaments", code="GAMES_TOURN", format="MCQ", difficulty="Hard",
-         question="What was the result of the match between Bees and Cats?",
-         options=["Bees won", "Cats won", "The match was drawn", "Cannot be determined"], answer=bc,
-         solution="Dogs' 1 point must be a draw. Since Dogs did not lose to Ants, Dogs drew with Ants and lost to Bees and Cats. Ants then have 7 = 1 + 3 + 3, so Ants beat "
-                  "Bees and Cats. Bees have 4 = 0 (vs Ants) + 3 (vs Dogs) + 1, so Bees-Cats was a draw (consistent with Cats' 4 = 0 + 3 + 1). "
-                  "Exhaustive enumeration of all 3^6 outcomes confirms that this is the only result table.",
+# ---- Set 5: GAMES_TOURN (one round-robin league; every question uses the same results table) ----
+T5 = "PQRST"; PAIRS5 = list(itertools.combinations(range(5), 2)); TARGET5 = (10, 7, 5, 4, 1)
+
+
+def s5_points(res):
+    p = [0] * 5
+    for (x_, y_), r_ in zip(PAIRS5, res):
+        if r_ == "W": p[x_] += 3
+        elif r_ == "L": p[y_] += 3
+        else: p[x_] += 1; p[y_] += 1
+    return tuple(p)
+
+
+def s5_draws_of(res, team):
+    i = T5.index(team)
+    return [T5[y_ if x_ == i else x_] for (x_, y_), r_ in zip(PAIRS5, res) if r_ == "D" and i in (x_, y_)]
+
+
+def s5_solutions(use_clue2=True, use_clue3=True):
+    out = []
+    for res in itertools.product("WDL", repeat=10):
+        if s5_points(res) != TARGET5: continue
+        if use_clue2 and not (s5_draws_of(res, "T") and s5_draws_of(res, "T")[0] in "PQ"): continue   # T's point came vs a top-two team
+        if use_clue3 and not (len(s5_draws_of(res, "P")) == 1 and s5_draws_of(res, "P")[0] != "T"): continue
+        out.append(res)
+    return out
+
+
+check(len(s5_solutions(False, False)) == 6, "S5 six tables from points alone")
+s5 = s5_solutions(); check(len(s5) == 1, f"S5 uniqueness {len(s5)}")
+s5_no3 = s5_solutions(True, False); check(len(s5_no3) == 2, f"S5 without clue 3: {len(s5_no3)}")
+R5 = {(T5[x_], T5[y_]): r_ for (x_, y_), r_ in zip(PAIRS5, s5[0])}
+
+
+def s5_result(a, b):
+    r_ = R5[(a, b)]
+    return "The match was drawn" if r_ == "D" else (f"{a} won" if r_ == "W" else f"{b} won")
+
+
+r_lost_to = [o for o in "PQST" if (("R", o) in R5 and R5[("R", o)] == "L") or ((o, "R") in R5 and R5[(o, "R")] == "W")]
+check(len(r_lost_to) == 1, "S5 R lost exactly one match")
+table5 = "; ".join(f"{a}-{b}: {s5_result(a, b).replace('The match was drawn', 'draw')}" for a, b in R5)
+ctx5 = ("Five teams - P, Q, R, S and T - played a league in which each team played every other team exactly once. A win earned 3 points, a draw 1 point "
+        "and a loss 0 points. The final points were: P 10, Q 7, R 5, S 4 and T 1.\n\nThe following is also known:\n"
+        "1. No two teams finished with the same number of points (as listed above).\n"
+        "2. T's only point came from a draw against one of the top two teams.\n"
+        "3. P drew exactly one of its matches, and that draw was not against T.")
+s5_work = ("Ten matches were played; 30 points would be awarded with no draws, and the teams have 27, so exactly 3 matches were drawn. "
+           "The points alone allow six result tables. Clue 2 leaves the two in which T drew with P or with Q; clue 3 rules out the P-T draw. "
+           "Unique table: " + table5 + ".")
+set_add("S5", "GAMES_TOURN", ctx5, [
+    dict(topic="Logical Reasoning", subtopic="LR - Games & Tournaments", code="GAMES_TOURN", format="MCQ", difficulty="Medium",
+         question="Against which team did R lose?", options=["P", "Q", "S", "T"], answer=r_lost_to[0],
+         solution=s5_work + f" R drew with P and S, beat T and lost to {r_lost_to[0]} (5 = 1 + 0 + 1 + 3).",
          archetype="Points-table reconstruction"),
-    dict(topic="Logical Reasoning", subtopic="LR - Routes & Networks", code="ROUTES_NETWORK", format="TITA", difficulty="Medium",
-         question="What was the total one-way distance, in km, that Dogs travelled for its three away matches?",
-         options=[], answer=str(dogs_travel),
-         solution=f"Dogs is alphabetically last, so it played all three matches away (at A, B and C). Shortest routes: D->A = min(120, D-B-A 110, D-C-B-A 120, D-C-A 130) "
-                  f"= {dist[('D', 'A')]}; D->B = min(70, D-C-B 80) = {dist[('D', 'B')]}; D->C = {dist[('D', 'C')]}. Total = {dogs_travel} km.",
-         archetype="Shortest paths on a small weighted graph"),
-    dict(topic="Logical Reasoning", subtopic="LR - Venn/Set-based", code="VENN_SETS", format="TITA", difficulty="Easy",
-         question="How many spectators at the Ants-Dogs match supported only Ants?", options=[], answer=str(only_ants),
-         solution=f"Ants supporters = 10 x 7 = 70 and Dogs supporters = 60. Both = 70 + 60 - 120 = 10. Only Ants = 70 - 10 = {only_ants}.",
-         archetype="Two-set inclusion-exclusion"),
+    dict(topic="Logical Reasoning", subtopic="LR - Games & Tournaments", code="GAMES_TOURN", format="MCQ", difficulty="Hard",
+         question="What was the result of the match between R and S?",
+         options=["R won", "S won", "The match was drawn", "Cannot be determined"], answer=s5_result("R", "S"),
+         solution=s5_work + f" R vs S: {s5_result('R', 'S').lower()}.",
+         archetype="Points-table reconstruction: a specific result"),
+    dict(topic="Logical Reasoning", subtopic="LR - Games & Tournaments", code="GAMES_TOURN", format="TITA", difficulty="Hard",
+         question="If clue 3 were not given, how many different result tables would satisfy all the other information?",
+         options=[], answer=str(len(s5_no3)),
+         solution="Of the six tables allowed by the points, clue 2 keeps only those in which T's draw was against P or Q. There are exactly "
+                  f"{len(s5_no3)} such tables (T drew with P in one and with Q in the other).",
+         archetype="Sufficiency: count of cases when a clue is removed"),
 ])
-check(dogs_travel == 230 and only_ants == 60, "S5 values")
 
 # VARC section, rationale attachment and output writers live in a companion file (same namespace)
 exec(compile((Path(__file__).parent / "bank_part2_varc_and_output.py").read_text(encoding="utf-8"), "bank_part2_varc_and_output.py", "exec"))
