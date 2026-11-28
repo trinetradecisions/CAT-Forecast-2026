@@ -108,6 +108,8 @@ export default function Paper({ path }) {
             <p className="mt-10 text-ink-soft">No questions match these filters.</p>
           ) : section === "VARC" ? (
             <VarcView secBp={secBp} qs={filtered} ctx={ctx} />
+          ) : section === "DILR" ? (
+            <DilrView secBp={secBp} qs={filtered} ctx={ctx} />
           ) : (
             <TopicView secBp={secBp} qs={filtered} ctx={ctx} />
           )}
@@ -270,6 +272,61 @@ function VarcView({ secBp, qs, ctx }) {
         </section>
       )}
       {vaQs.length > 0 && <TopicView secBp={{ topics: [va] }} qs={vaQs} ctx={ctx} />}
+    </div>
+  );
+}
+
+// Short names for the set types a DILR set combines (from set_architecture, e.g. "CHART_DI+CASELET_DI").
+const SET_TYPE = {
+  TABLE_DI: "Table", CHART_DI: "Chart", CASELET_DI: "Caselet", DISTRIBUTION: "Distribution / matching",
+  SCHEDULING: "Scheduling", ARRANGE: "Arrangement", NUMBER_PUZZLE: "Number grid", LOGICAL_DEDUCTION: "Logical deduction",
+  GAMES_TOURN: "Tournament", ROUTES_NETWORK: "Routes", VENN_SETS: "Venn / sets",
+};
+
+// As in the exam: each DILR set gives one shared setting, followed by its 3-6 questions.
+function DilrView({ secBp, qs, ctx }) {
+  const sets = [];
+  qs.forEach((q) => {
+    let s = sets.find((x) => x.set_id === q.set_id);
+    if (!s) sets.push((s = { set_id: q.set_id, topic: q.topic, arch: q.set_architecture || q.code, text: q.set_context, qs: [] }));
+    s.qs.push(q);
+  });
+  return (
+    <div className="space-y-16">
+      {secBp.topics.map((t) => {
+        const mine = sets.filter((s) => s.topic === t.topic);
+        if (!mine.length) return null;
+        return (
+          <section key={t.code} aria-labelledby={`t-${t.code}`}>
+            <TopicHeading id={`t-${t.code}`} title={t.topic} count={t.predicted} />
+            <div className="space-y-12">
+              {mine.map((s) => {
+                const nums = s.qs.map((q) => ctx.numbering[q.id]);
+                const type = s.arch.split("+").map((c) => SET_TYPE[c] || c).join(" · ");
+                return (
+                  <div key={s.set_id}>
+                    <h4 className="mb-3 font-sans text-[14px] font-semibold text-ink">
+                      Set {s.set_id.replace("S", "")} <span className="font-normal text-muted">· {type} · Questions {Math.min(...nums)}–{Math.max(...nums)}</span>
+                    </h4>
+                    <details className="group mb-4 rounded-xl border border-rule bg-card" open>
+                      <summary className="flex cursor-pointer items-center justify-between px-5 py-3.5 text-[15px] font-medium text-accent">
+                        Read the set: common information for the next {s.qs.length} questions
+                        <span aria-hidden className="transition-transform group-open:rotate-45">+</span>
+                      </summary>
+                      <div className="border-t border-rule px-5 py-6 text-[15.5px] leading-relaxed text-ink sm:px-8">
+                        <RichText text={s.text} />
+                      </div>
+                    </details>
+                    <div className="space-y-3">
+                      {s.qs.map((q) => <QuestionCard key={q.id} q={q} ctx={ctx} hideContext />)}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        );
+      })}
     </div>
   );
 }
