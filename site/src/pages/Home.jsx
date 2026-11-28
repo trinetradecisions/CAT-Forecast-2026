@@ -1,4 +1,5 @@
 import { useData } from "../lib/data.js";
+import Signup from "../components/Signup.jsx";
 import { Bar, CONTACT_EMAIL, Disclaimer, Loading, SectionTitle } from "../components/ui.jsx";
 
 // Short, factual descriptions of each DILR set type (from the project's DILR taxonomy).
@@ -124,6 +125,8 @@ export default function Home() {
           </Panel>
         </div>
       </section>
+
+      <Signup page="home" className="mt-16" />
 
       <section className="mt-16 grid gap-5 md:grid-cols-2">
         <LinkCard href="#/previous-papers" title="Previous papers" text={`Year- and slot-wise library of all ${s.historical_papers} papers used in the study.`} />
