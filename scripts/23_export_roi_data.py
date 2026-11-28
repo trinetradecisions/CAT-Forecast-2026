@@ -87,7 +87,7 @@ for r in rows:
         "average": avg, "average_info": fact(res, "final_placements.average_ctc"),
         "highest": num(r["highest_domestic_ctc_inr"]), "pct_placed": r["pct_placed"] or None,
         "audited": r["placements_audited"] or None, "placement_report": r["placement_report"] or None,
-        "nirf_median": num(r["nirf_median_salary_inr"]), "nirf_batch": r.get("nirf_batch") or None,
+        "nirf_median": num(r["nirf_median_salary_inr"]), "nirf_batch": r.get("nirf_batch") or None, "nirf_pct_placed": r.get("nirf_pct_placed") or None,
         "nirf_source": f"https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/{next(c for c in csv.DictReader(open(DIR / 'colleges_selected.csv', encoding='utf-8')) if c['college_id'] == r['college_id'])['nirf_id']}.pdf" if r["nirf_median_salary_inr"] else None,
         "stipend": num(r["sip_avg_stipend_total_inr"]), "stipend_basis": r["sip_avg_stipend_basis"] or None,
         "stipend_raw": num(r["sip_avg_stipend_inr"]), "stipend_info": fact(res, "summer_placements.average_stipend"),

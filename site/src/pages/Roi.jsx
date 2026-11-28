@@ -3,7 +3,7 @@ import { useData } from "../lib/data.js";
 import { computeRoi, money } from "../lib/roi.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
 
-const DEFAULTS = { salary: 8, raise: 8, every: 3, jump: 15, living: 1.5, horizon: 10, loanShare: 0, loanRate: 10, loanYears: 7 };
+const DEFAULTS = { salary: 8, raise: 8, every: 3, jump: 15, living: 1.5, oneTime: 0, horizon: 10, tax: true, discount: 0, loanShare: 0, loanRate: 10, loanYears: 7 };
 const CATS = [["All", "All colleges"], ["IIM", "IIMs"], ["Private", "Private"], ["Government", "Govt (non-IIM)"]];
 
 export default function Roi() {
@@ -14,7 +14,7 @@ export default function Roi() {
   const [open, setOpen] = useState(null);
 
   const n = (k) => Number(f[k]) || 0;
-  const inp = { salary: n("salary") * 1e5, raise: n("raise") / 100, every: n("every"), jump: n("jump") / 100, living: n("living") * 1e5,
+  const inp = { salary: n("salary") * 1e5, raise: n("raise") / 100, every: n("every"), jump: n("jump") / 100, living: n("living") * 1e5, oneTime: n("oneTime") * 1e5, tax: !!f.tax, discount: n("discount") / 100,
                 horizon: n("horizon") || 10, loanShare: n("loanShare"), loanRate: n("loanRate"), loanYears: n("loanYears") };
   const H = inp.horizon;
 
@@ -43,11 +43,15 @@ export default function Roi() {
           We compare two paths: you do the MBA, or you stay on your current career path. Both grow with yearly raises and job switches.
           Then we show which colleges leave you better off after {H} years, and which don't.
         </p>
+        <p className="mt-4 rounded-lg border border-warn/25 bg-warn-soft px-4 py-3 text-[14px] leading-relaxed text-ink">
+          <strong className="text-warn">This is only the money side.</strong> It isn't a recommendation of which college to choose. What you want
+          to learn, a career change, the network, the brand, the location and your chances of admission matter too, and aren't counted here.
+        </p>
       </header>
 
       <section aria-label="Your details" className="rounded-xl border border-rule bg-card p-5 sm:p-6">
         <div className="grid gap-x-5 gap-y-4 sm:grid-cols-2 lg:grid-cols-4">
-          <Field label="Your salary today (CTC)" unit="₹ lakh/yr" hint="0 if you're a fresher" value={f.salary} onChange={set("salary")} step="0.5" />
+          <Field label="Your salary today (CTC)" unit="₹ lakh/yr" hint="fresher? enter the job offer you'd take instead" value={f.salary} onChange={set("salary")} step="0.5" />
           <Field label="Normal yearly raise" unit="%/yr" hint="in years you don't switch" value={f.raise} onChange={set("raise")} step="1" />
           <label className="block">
             <span className="block text-[13px] font-medium text-ink">How often you switch company</span>
@@ -63,6 +67,18 @@ export default function Roi() {
           </label>
           <Field label="Pay rise when you switch" unit="%" hint="instead of the normal raise that year" value={f.jump} onChange={set("jump")} step="1" disabled={!Number(f.every)} />
           <Field label="Living costs during the MBA" unit="₹ lakh/yr" hint="mess, travel, personal (not in the fee)" value={f.living} onChange={set("living")} step="0.25" />
+          <Field label="One-time costs" unit="₹ lakh" hint="laptop, applications, moving" value={f.oneTime} onChange={set("oneTime")} step="0.25" />
+          <label className="block">
+            <span className="block text-[13px] font-medium text-ink">Count income tax</span>
+            <span className="mt-1 flex rounded-md border border-rule p-0.5">
+              {[[true, "After tax"], [false, "Before tax"]].map(([v, l]) => (
+                <button key={l} type="button" onClick={() => setF((s) => ({ ...s, tax: v }))} aria-pressed={f.tax === v}
+                        className={`flex-1 rounded px-2 py-1.5 text-[13.5px] ${f.tax === v ? "bg-accent-soft font-medium text-ink" : "text-ink-soft hover:text-ink"}`}>{l}</button>
+              ))}
+            </span>
+            <span className="mt-1 block text-[12px] text-muted">new tax regime, FY 2025-26 slabs</span>
+          </label>
+          <Field label="Value future money at" unit="%/yr" hint="0 = ignore; 6-7% ≈ inflation or what savings earn" value={f.discount} onChange={set("discount")} step="0.5" />
           <label className="block">
             <span className="block text-[13px] font-medium text-ink">Compare over</span>
             <select value={f.horizon} onChange={set("horizon")}
@@ -83,8 +99,8 @@ export default function Roi() {
 
       {anyRow && (
         <p className="mt-6 rounded-lg border border-rule bg-card px-5 py-4 text-[15px] leading-relaxed text-ink-soft">
-          Without an MBA you'd earn about <strong className="text-ink">{money(anyRow.r.earnNo)}</strong> over the next {H + 2} years,
-          reaching <strong className="text-ink">{money(anyRow.r.noEnd)}</strong> a year.{" "}
+          Without an MBA you'd earn about <strong className="text-ink">{money(anyRow.r.earnNo)}</strong> {f.tax ? "after tax " : ""}over the next {H + 2} years{n("discount") ? " (in today's money)" : ""},
+          reaching a CTC of <strong className="text-ink">{money(anyRow.r.noEnd)}</strong> a year.{" "}
           <strong className="text-good">{good.length}</strong> of the {good.length + bad.length} colleges below leave you better off than that;{" "}
           <strong className="text-warn">{bad.length}</strong> don't.
         </p>
@@ -101,13 +117,13 @@ export default function Roi() {
                className="min-w-0 flex-1 rounded-md border border-rule bg-paper px-3 py-1.5 text-[14px] text-ink placeholder:text-muted focus:border-accent focus:outline-none sm:max-w-[220px]" />
       </div>
 
-      <Group title="MBA worth it" tone="good" count={good.length}
+      <Group title="MBA worth it, financially" tone="good" count={good.length}
              note={`These colleges leave you ahead of your no-MBA path after ${H} years, after paying the fee and giving up 2 years of salary.`}>
-        {good.map((x) => <RowItem key={x.c.id} {...x} H={H} maxNet={maxNet} open={open} setOpen={setOpen} />)}
+        {good.map((x) => <RowItem key={x.c.id} {...x} H={H} f={f} maxNet={maxNet} open={open} setOpen={setOpen} />)}
       </Group>
-      <Group title="Not worth it on these numbers" tone="warn" count={bad.length}
+      <Group title="Not worth it, financially" tone="warn" count={bad.length}
              note={`After ${H} years you'd still be behind where you'd be without the MBA.`}>
-        {bad.map((x) => <RowItem key={x.c.id} {...x} H={H} maxNet={maxNet} open={open} setOpen={setOpen} />)}
+        {bad.map((x) => <RowItem key={x.c.id} {...x} H={H} f={f} maxNet={maxNet} open={open} setOpen={setOpen} />)}
       </Group>
 
       <section aria-labelledby="how-h" className="mt-12 rounded-xl border border-rule bg-card p-6 text-[14.5px] leading-relaxed text-ink-soft">
@@ -117,7 +133,10 @@ export default function Roi() {
           <li><strong className="text-ink">With the MBA:</strong> 2 years with no salary (the summer stipend counts where the college reports its period), then the college's post-MBA salary, growing by the same raise and switch rules for {H} years. From that we take off the fee, your living costs and any loan interest.</li>
           <li><strong className="text-ink">Net gain</strong> is the difference between the two paths. Positive means the MBA is worth it on these numbers.</li>
           <li><strong className="text-ink">Post-MBA salary</strong> is the college's final-placement median; if it doesn't publish one, its average; if neither, the median it reported to NIRF. <strong className="text-ink">Fees</strong> are official; where a college publishes only per-year figures we add them up ("fee calculated"); four colleges publish no total, so we use a figure from an education website ("unofficial fee").</li>
-          <li>Pre-tax, not adjusted for inflation; salaries are CTC as reported by colleges. Batch medians are not a promise of what you'll earn.</li>
+          <li><strong className="text-ink">Tax:</strong> with "After tax", each year's salary on both paths is reduced by income tax under the new regime (FY 2025-26 slabs, ₹75,000 standard deduction, no tax up to ₹12 lakh taxable income, surcharge and 4% cess). Higher post-MBA salaries are taxed more, which narrows the gain.</li>
+          <li><strong className="text-ink">Value of money:</strong> set a rate to count money later as worth less than money now (inflation, or what your savings could earn). 0% leaves amounts as they are.</li>
+          <li><strong className="text-ink">Timing:</strong> the fee is spread over the 2 years; one-time costs and the summer stipend fall in year 1; loan interest is spread over the repayment years.</li>
+          <li><strong className="text-ink">Not counted:</strong> the chance of not being placed (each college's NIRF placement rate is in its details), bonuses or ESOPs beyond the reported CTC, and scholarships. Salaries are CTC as reported by colleges; batch medians are not a promise of what you'll earn.</li>
         </ul>
         <p className="mt-4 text-[13.5px] text-muted">
           A planning aid, not financial advice. Found a wrong or newer number?{" "}
@@ -147,7 +166,7 @@ function Group({ title, tone, count, note, children }) {
   );
 }
 
-function RowItem({ c, r, H, maxNet, open, setOpen }) {
+function RowItem({ c, r, H, f, maxNet, open, setOpen }) {
   const isOpen = open === c.id;
   return (
     <li className={`rounded-xl border bg-card ${isOpen ? "border-accent/50" : "border-rule"}`}>
@@ -172,7 +191,7 @@ function RowItem({ c, r, H, maxNet, open, setOpen }) {
           </span>
         </span>
       </button>
-      {isOpen && <Details c={c} r={r} H={H} />}
+      {isOpen && <Details c={c} r={r} H={H} f={f} />}
     </li>
   );
 }
@@ -205,7 +224,7 @@ function Src({ href }) {
   return href ? <a href={href} target="_blank" rel="noopener noreferrer" className="whitespace-nowrap text-[12.5px]">source ↗</a> : null;
 }
 
-function Details({ c, r, H }) {
+function Details({ c, r, H, f }) {
   const acc = [c.aacsb && "AACSB", c.equis && "EQUIS", c.amba && "AMBA"].filter(Boolean);
   return (
     <div className="grid gap-6 border-t border-rule px-4 py-5 text-[14px] leading-relaxed lg:grid-cols-2">
@@ -216,7 +235,10 @@ function Details({ c, r, H }) {
           <Row k="With MBA: total earnings after costs" v={money(r.earnMba)} />
           <Row k={r.net >= 0 ? "MBA leaves you ahead by" : "MBA leaves you behind by"} v={money(Math.abs(r.net))} bold tone={r.net >= 0 ? "text-good" : "text-warn"} />
         </dl>
-        <p className="mt-2 text-[12.5px] text-muted">Salary {H} years after the MBA: {money(r.mbaEnd)} with it vs {money(r.noEnd)} without.</p>
+        <p className="mt-2 text-[12.5px] text-muted">
+          Salary (CTC) {H} years after the MBA: {money(r.mbaEnd)} with it vs {money(r.noEnd)} without.
+          {f.tax && ` First year after the MBA, take-home: ${money(r.postTakeHome)} vs ${money(r.noTakeHome3)} without.`}
+        </p>
 
         <h3 className="mb-2 mt-5 text-[12px] font-semibold uppercase tracking-wide text-muted">What the MBA costs you</h3>
         <dl className="space-y-1.5">
@@ -226,11 +248,12 @@ function Details({ c, r, H }) {
             {c.fee_basis === "calculated_official" && <strong className="text-ink-soft">Calculated from official figures: </strong>}
             {[c.fee_info?.period, c.fee_info?.note].filter(Boolean).join(" · ")}
           </p>
-          <Row k="Living costs (2 yrs)" v={money(r.living)} />
-          {r.interest > 0 && <Row k="Loan interest" v={money(r.interest)} />}
-          <Row k="Salary you give up (2 yrs)" v={money(r.forgone)} />
+          <Row k="Fee + living + one-time costs + loan interest" v={money(r.spend)} />
+          {r.interest > 0 && <p className="text-[12.5px] text-muted">includes loan interest of {money(r.interest)}, spread over the repayment years</p>}
+          <Row k={`Salary you give up (2 yrs${f.tax ? ", after tax" : ""})`} v={money(r.forgone)} />
           <Row k="Summer stipend" v={r.stipend ? `− ${money(r.stipend)}` : "not counted"} extra={<Src href={c.stipend_info?.source} />} />
           <Row k="Total opportunity cost" v={money(r.totalCost)} bold />
+          {Number(f.discount) > 0 && <p className="text-[12.5px] text-muted">All amounts in today's money at {f.discount}% a year.</p>}
         </dl>
       </div>
       <div>
@@ -242,6 +265,7 @@ function Details({ c, r, H }) {
             c.nirf_median && `NIRF median ${money(c.nirf_median)} (${c.nirf_batch})`].filter(Boolean).join(" · ")}
         </p>
         {c.audited && <p className="text-[12.5px] text-muted">Audit: {c.audited}</p>}
+        {c.nirf_pct_placed && <p className="mt-1 text-[12.5px] text-muted">Placed (NIRF, graduated {c.nirf_batch}): {c.nirf_pct_placed}% of graduating students. The calculation assumes you're placed at the median.</p>}
         {c.sectors && <p className="mt-3 text-[13px] text-ink-soft"><span className="text-muted">Where the batch went: </span>{c.sectors}</p>}
         {c.recruiters && <p className="mt-1 text-[13px] text-ink-soft"><span className="text-muted">Recruiters: </span>{c.recruiters}</p>}
         <div className="mt-4 flex flex-wrap gap-1.5">
