@@ -10,8 +10,7 @@ site/dist/
 # Local tool settings
 .claude/
 
-# Past CAT papers are a third-party compilation: not distributed in this repo.
-# Copy them into site/public/papers/ locally (scripts/11_export_site_data.py does this).
-site/public/papers/*.pdf
+# Past CAT paper PDFs in site/public/papers/ are committed so the live site can serve
+# them for viewing and download (scripts/11_export_site_data.py copies them there).
 data/raw_text/
 data/page_images/
