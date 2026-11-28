@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useState } from "react";
 import { Analytics } from "@vercel/analytics/react";
 import { loadJSON } from "./lib/data.js";
 import { Loading, CONTACT_EMAIL } from "./components/ui.jsx";
+import Signup from "./components/Signup.jsx";
 
 // Pages are code-split: each one downloads only when first visited.
 const Home = lazy(() => import("./pages/Home.jsx"));
@@ -84,6 +85,8 @@ export default function App() {
       </header>
 
       <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-5 pb-20 pt-10 sm:px-8 sm:pt-14">
+        {/* "Get notified" sign-up for the MBA ROI calculator, at the top of every page */}
+        <Signup page={route.path === "/" ? "home" : route.path.slice(1)} className="mb-10 sm:mb-12" />
         <Suspense fallback={<Loading />}>
           <route.Component path={path} />
         </Suspense>

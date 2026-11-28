@@ -1,5 +1,4 @@
 import { useData } from "../lib/data.js";
-import Signup from "../components/Signup.jsx";
 import { Loading, PageHeader } from "../components/ui.jsx";
 
 export default function Archive() {
@@ -75,7 +74,6 @@ export default function Archive() {
       <p className="mt-6 text-[13.5px] leading-relaxed text-muted">
         Question counts for papers before 2017 come from our parser and may differ slightly from the printed papers, which mixed formats such as data sufficiency.
       </p>
-      <Signup page="previous-papers" className="mt-12" />
     </div>
   );
 }
