@@ -1,0 +1,360 @@
+{
+ "college_id": "S33",
+ "short_name": "IMI Kolkata",
+ "programme": {
+  "name": {
+   "value": "PGDM",
+   "raw": "Placement Report for the PGDM Batch of 2024-26",
+   "unit": "text",
+   "period": "2024-26",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1794315430989_file.pdf",
+   "source_title": "IMI Kolkata Placement Report 2025-26 (PGDM Batch of 2024-26)",
+   "location": "p.1-2",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "PGDM",
+   "raw": "AICTE-approved PGDM programme equivalent to an MBA (AIU)",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1794315430989_file.pdf",
+   "source_title": "IMI Kolkata Placement Report 2025-26 (PGDM Batch of 2024-26)",
+   "location": "About IMI Kolkata",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Programme Fee Details for PGDM 2026-28",
+   "unit": "count",
+   "period": "2026-28",
+   "source_url": "https://imik.edu.in/pgdm-admission",
+   "source_title": "IMI Kolkata PGDM Admission - Fee Structure",
+   "location": "fee section",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Batch size not found in 2024-26 report text"
+  }
+ },
+ "legal_status": {
+  "value": "AICTE-approved autonomous PGDM institute (RP-Sanjiv Goenka Group)",
+  "raw": "IMI Kolkata offers an AICTE-approved PGDM programme equivalent to an MBA (AIU)",
+  "unit": "text",
+  "period": "2025-26",
+  "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1794315430989_file.pdf",
+  "source_title": "IMI Kolkata Placement Report 2025-26 (PGDM Batch of 2024-26)",
+  "location": "About IMI Kolkata",
+  "source_type": "official_claim",
+  "note": ""
+ },
+ "approvals": {
+  "aicte": {
+   "value": true,
+   "raw": "AICTE-approved PGDM programme",
+   "unit": "text",
+   "period": "2025-26",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1794315430989_file.pdf",
+   "source_title": "IMI Kolkata Placement Report 2025-26 (PGDM Batch of 2024-26)",
+   "location": "About",
+   "source_type": "official_claim",
+   "note": ""
+  },
+  "aiu_mba_equivalence": {
+   "value": true,
+   "raw": "equivalent to an MBA (AIU)",
+   "unit": "text",
+   "period": "2025-26",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1794315430989_file.pdf",
+   "source_title": "IMI Kolkata Placement Report 2025-26 (PGDM Batch of 2024-26)",
+   "location": "About",
+   "source_type": "official_claim",
+   "note": ""
+  },
+  "nba": {
+   "value": true,
+   "raw": "accredited by the National Board of Accreditation (NBA) with effect from 2016",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1794316010432_file.pdf",
+   "source_title": "IMI Kolkata Placement Brochure PGDM Batch 2025-27",
+   "location": "Director message",
+   "source_type": "official_claim",
+   "note": "Not checked on NBA site"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "not listed (only International Management Institute Delhi)",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited",
+   "source_title": "AACSB accredited schools",
+   "location": "listing page \"i\"",
+   "source_type": "accreditor",
+   "note": "Brochure says 'active member of EFMD and AACSB' (membership, not accreditation)"
+  },
+  "equis": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EQUIS accredited schools",
+   "location": "INDIA",
+   "source_type": "accreditor",
+   "note": "EQUIS list (checked 2026-11-28) India section: IIMA, IIMB, IIMC, IIMI, IIMK, IIML, IIM Shillong, ISB, MDI, NMIMS SBM, SPJIMR, XLRI only."
+  },
+  "amba": {
+   "value": true,
+   "raw": "International Management Institute New Delhi (additional campuses in Bhubaneswar and Kolkata)",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA accredited schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": "Covered under IMI New Delhi entry. AMBA accredited-schools page (checked 2026-11-28) INDIA (15): GIM, Great Lakes Chennai, IIM C/Indore/K/L/Ranchi/Rohtak/Trichy, ISB, IMI New Delhi (additional campuses Bhubaneswar and Kolkata), MDI, SPJIMR, TAPMI, XLRI."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 1498000,
+   "raw": "Total | 2,78,836 | 2,43,834 x5 | 14,98,000",
+   "unit": "INR total",
+   "period": "Batch 2026-28 (Self Sponsored)",
+   "source_url": "https://imik.edu.in/pgdm-admission",
+   "source_title": "IMI Kolkata PGDM Admission - Fee Structure",
+   "location": "Programme Fee Details for PGDM 2026-28 (Self Sponsored)",
+   "source_type": "official",
+   "note": "Tuition 1,208,000; learning materials 105,000; student activities 43,000; library 75,000; IT 32,000; alumni 20,000; security deposit 15,000 (refundable). Company-sponsored: 16,94,000."
+  },
+  "includes": {
+   "value": "Tuition, learning materials, student activities & welfare, library, IT, alumni life membership, refundable security deposit",
+   "raw": "Fee Component",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://imik.edu.in/pgdm-admission",
+   "source_title": "IMI Kolkata PGDM Admission - Fee Structure",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "Excludes hostel & mess"
+  },
+  "hostel_mess": {
+   "value": 225000,
+   "raw": "Twin sharing (AC) | 1,40,000 | 85,000 | 2,25,000",
+   "unit": "INR/yr",
+   "period": "2026-27 (same printed for 2nd year)",
+   "source_url": "https://imik.edu.in/pgdm-admission",
+   "source_title": "IMI Kolkata PGDM Admission - Fee Structure",
+   "location": "hostel table",
+   "source_type": "official",
+   "note": "Options 1,85,000 to 3,10,000 per year; 'indicative and subject to change'"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1794315430989_file.pdf",
+   "raw": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1794315430989_file.pdf",
+   "unit": "text",
+   "period": "Final placements PGDM 2024-26 batch",
+   "source_url": "https://imik.edu.in/placement-report",
+   "source_title": "IMI Kolkata Placement Report",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "No auditor stated"
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated"
+  },
+  "median_ctc": {
+   "value": 1254000,
+   "raw": "The median CTC was 12.54 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM 2024-26 batch",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1794315430989_file.pdf",
+   "source_title": "IMI Kolkata Placement Report 2025-26 (PGDM Batch of 2024-26)",
+   "location": "Batch of 2024-26 summary",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_ctc": {
+   "value": 1369000,
+   "raw": "The overall average CTC stood at 13.69 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM 2024-26 batch",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1794315430989_file.pdf",
+   "source_title": "IMI Kolkata Placement Report 2025-26 (PGDM Batch of 2024-26)",
+   "location": "Batch of 2024-26 summary",
+   "source_type": "official",
+   "note": "Top 10% avg 23.68 LPA; top 25% avg 19.12 LPA"
+  },
+  "highest_domestic_ctc": {
+   "value": 4136000,
+   "raw": "the highest CTC achieved was 41.36 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM 2024-26 batch",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1794315430989_file.pdf",
+   "source_title": "IMI Kolkata Placement Report 2025-26 (PGDM Batch of 2024-26)",
+   "location": "summary",
+   "source_type": "official",
+   "note": "Domestic/international not stated"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "BFSI",
+     "share_pct": 50
+    },
+    {
+     "sector": "Consulting & Professional Services",
+     "share_pct": 21.77
+    },
+    {
+     "sector": "Technology",
+     "share_pct": 20.9
+    },
+    {
+     "sector": "FMCG/Retail/E-commerce",
+     "share_pct": 7.26
+    }
+   ],
+   "raw": "BFSI emerged as the largest recruiter with 50% of offers, followed by Consulting & Professional Services (21.77%), Technology (20.90%) and FMCG/Retail/E-commerce (7.26%)",
+   "unit": "% of offers",
+   "period": "Final placements PGDM 2024-26 batch",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1794315430989_file.pdf",
+   "source_title": "IMI Kolkata Placement Report 2025-26 (PGDM Batch of 2024-26)",
+   "location": "summary",
+   "source_type": "official",
+   "note": "Shares as printed (sum 99.93%). Function: Sales Management 62.10% of offers. Text has a copy error ('IMI Bhubaneswar talent')."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "'SELECT RECRUITERS' page is logos only"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "No summer placement report found on imik.edu.in placement-report page (only final reports and 2025-27 placement brochure)"
+  },
+  "average_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found"
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found"
+  },
+  "highest_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "Admission to the programme is through the Common Admission Test (CAT) – 2026",
+  "unit": "text",
+  "period": "Admission 2027-29",
+  "source_url": "https://imik.edu.in/pgdm-admission",
+  "source_title": "IMI Kolkata PGDM Admission - Fee Structure",
+  "location": "Admissions Test",
+  "source_type": "official",
+  "note": "XAT/GMAT not checked on this page"
+ },
+ "searched_but_missing": [
+  "Summer stipends: no SIP report on imik.edu.in",
+  "Batch size, % placed: not in 2024-26 report",
+  "Recruiter names: images only",
+  "imik.edu.in/placements (old URL) returns 404"
+ ]
+}

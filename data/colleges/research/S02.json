@@ -1,0 +1,412 @@
+{
+ "college_id": "S02",
+ "short_name": "IIM Bangalore",
+ "programme": {
+  "name": {
+   "value": "PGP (MBA)",
+   "raw": "Final Placements - PGP + PGPBA 2024-26",
+   "unit": "text",
+   "period": "Final placements PGP + PGPBA 2024-26",
+   "source_url": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "source_title": "IIM Bangalore CDS Placement Report 2026",
+   "location": "Final placements page",
+   "source_type": "official",
+   "note": "All placement figures combine PGP with PGPBA (MBA Business Analytics)."
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "Programme Expenses 2025-27 ... for MBA and MBA (Business Analytics)",
+   "unit": "text",
+   "period": "2025-27",
+   "source_url": null,
+   "source_title": "",
+   "location": "",
+   "source_type": "official_claim",
+   "note": "The MBA name appears in an IIMB fee notice quoted in search results (hosted on a government site). That notice was not downloaded."
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Fees* for 2 years Rs. 26,00,000",
+   "unit": "years",
+   "period": "PGP 2026-28",
+   "source_url": "https://www.iimb.ac.in/programmes/pgp/financial-aid-scholarships",
+   "source_title": "IIMB PGP - Financial Aid and Scholarships",
+   "location": "Programme Expenses",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 605,
+   "raw": "No. of Students 605",
+   "unit": "count",
+   "period": "Final placements PGP + PGPBA 2024-26",
+   "source_url": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "source_title": "IIM Bangalore CDS Placement Report 2026",
+   "location": "Final placements table",
+   "source_type": "official",
+   "note": "PGP + PGPBA combined. The 20 Mar 2026 press release says 596 students appeared for placements."
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act 2017 (awards MBA degree)",
+  "raw": "Indian Institutes of Management Act, 2017",
+  "unit": "text",
+  "period": "Act of 2017",
+  "source_url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Indian%20Institutes%20of%20Management%20Act,%202017.pdf",
+  "source_title": "Indian Institutes of Management Act, 2017 (copy on thc.nic.in)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "The saved Act PDF is a scan with no text layer, so the Schedule entry for this institute was not text-verified. "
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited",
+   "source_title": "AACSB - Find an Accredited School",
+   "location": "Alphabetical listing pages 30-34",
+   "source_type": "accreditor",
+   "note": "Not found: the 'Indian Institute of Management ...' entries in AACSB's alphabetical listing are only Calcutta, Indore, Lucknow, Shillong and Udaipur, and guessed school-page URLs returned 404. Directory checked 2026-11-28. The listing is long and dynamic, so re-check by hand before treating this as definitive."
+  },
+  "equis": {
+   "value": true,
+   "raw": "Indian Institute of Management Bangalore (IIMB) (5 years)",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD - EQUIS accredited schools list",
+   "location": "India section",
+   "source_type": "accreditor",
+   "note": "Listed with a 5 years accreditation term. Directory checked 2026-11-28. Institution-level accreditation."
+  },
+  "amba": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA - Accredited schools directory",
+   "location": "India entries",
+   "source_type": "accreditor",
+   "note": "Not among the IIMs listed (Calcutta, Indore, Kozhikode, Lucknow, Ranchi, Rohtak, Tiruchirappalli). Directory checked 2026-11-28."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2600000,
+   "raw": "Fees* for 2 years Rs. 26,00,000",
+   "unit": "INR total",
+   "period": "PGP 2026-28 (Domestic)",
+   "source_url": "https://www.iimb.ac.in/programmes/pgp/financial-aid-scholarships",
+   "source_title": "IIMB PGP - Financial Aid and Scholarships",
+   "location": "Programme Expenses",
+   "source_type": "official",
+   "note": "Excludes the one-time caution deposit (Rs 30,000) and taxes."
+  },
+  "includes": {
+   "value": "Tuition, Library, Internet, Case Permission Royalty, Course Material, Hostel Room Rent and Service Charge, Medical Insurance, Personal Accident Insurance and Alumni Activity",
+   "raw": "* Fees covers Tuition, Library, Internet, Case Permission Royalty, Course Material, Hostel Room Rent and Service Charge, Medical Insurance, Personal Accident Insurance and Alumni Activity.",
+   "unit": "text",
+   "period": "PGP 2026-28",
+   "source_url": "https://www.iimb.ac.in/programmes/pgp/financial-aid-scholarships",
+   "source_title": "IIMB PGP - Financial Aid and Scholarships",
+   "location": "Programme Expenses",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": "Hostel rent included; mess advance Rs 30,000 per term extra",
+   "raw": "students will have to pay mess advance of Rs. 30,000 each term",
+   "unit": "text",
+   "period": "PGP 2026-28",
+   "source_url": "https://www.iimb.ac.in/programmes/pgp/financial-aid-scholarships",
+   "source_title": "IIMB PGP - Financial Aid and Scholarships",
+   "location": "Programme Expenses",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "raw": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "unit": "text",
+   "period": "Final placements PGP + PGPBA 2024-26",
+   "source_url": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "source_title": "IIM Bangalore CDS Placement Report 2026",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGP + PGPBA 2024-26",
+   "source_url": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "source_title": "IIM Bangalore CDS Placement Report 2026",
+   "location": "",
+   "source_type": "official",
+   "note": "The report has no audit statement or IPRS reference. Aggregators call it 'audited', but this is unverified."
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "count",
+   "period": "Final placements PGP + PGPBA 2024-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not reported."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "%",
+   "period": "Final placements PGP + PGPBA 2024-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "No placed count or % given. Report: 605 students, 665 offers made, 177 companies. The 'Overseas offers / Opting out of Placements' rows print the values 7 and 9 without a clear match to labels. The 20 Mar 2026 press release says 596 students appeared and got 664 offers."
+  },
+  "median_ctc": {
+   "value": 3475000,
+   "raw": "Median Salary 34.75 (in lakhs) per annum",
+   "unit": "INR/yr",
+   "period": "Final placements PGP + PGPBA 2024-26",
+   "source_url": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "source_title": "IIM Bangalore CDS Placement Report 2026",
+   "location": "Compensation Details PGP + PGPBA 2024-26",
+   "source_type": "official",
+   "note": "PGP + PGPBA combined. Domestic or international not stated."
+  },
+  "average_ctc": {
+   "value": 3535000,
+   "raw": "Average Salary 35.35 (in lakhs) per annum",
+   "unit": "INR/yr",
+   "period": "Final placements PGP + PGPBA 2024-26",
+   "source_url": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "source_title": "IIM Bangalore CDS Placement Report 2026",
+   "location": "Compensation Details PGP + PGPBA 2024-26",
+   "source_type": "official",
+   "note": "PGP + PGPBA combined."
+  },
+  "highest_domestic_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/yr",
+   "period": "Final placements PGP + PGPBA 2024-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not published in the placement report or press release."
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting",
+     "share_pct": 45
+    },
+    {
+     "sector": "IT Software/Analytics/Product Management",
+     "share_pct": 14
+    },
+    {
+     "sector": "Finance/Banking/Investments",
+     "share_pct": 11
+    },
+    {
+     "sector": "Ecommerce/Payments/Telecom/Logistics",
+     "share_pct": 10
+    },
+    {
+     "sector": "Manufacturing/ Construction/ Energy/ Infrastructure",
+     "share_pct": 6
+    },
+    {
+     "sector": "FMCG/Retail",
+     "share_pct": 6
+    },
+    {
+     "sector": "Conglomerates",
+     "share_pct": 5
+    },
+    {
+     "sector": "Healthcare/Education",
+     "share_pct": 3
+    }
+   ],
+   "raw": "Final Placements - Sector-wise breakup (%)",
+   "unit": "%",
+   "period": "Final placements PGP + PGPBA 2024-26",
+   "source_url": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "source_title": "IIM Bangalore CDS Placement Report 2026",
+   "location": "Sector-wise breakup",
+   "source_type": "official",
+   "note": ""
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture Strategy",
+    "Boston Consulting Group",
+    "Bain & Company",
+    "EY-Parthenon India",
+    "American Express",
+    "Kearney",
+    "Tata Consultancy Services",
+    "Deloitte",
+    "Fujitsu Consulting",
+    "Amazon",
+    "McKinsey & Company",
+    "Essar",
+    "Lodha Group",
+    "Goldman Sachs",
+    "PwC India",
+    "Alvarez & Marsal",
+    "Accenture Technology Consulting",
+    "Oliver Wyman",
+    "Shadowfax",
+    "Tekion"
+   ],
+   "raw": "Accenture Strategy 94; BCG 27; Bain 23; EY-Parthenon India 22; American Express 15; Kearney 13; TCS 11; Deloitte 10; Fujitsu Consulting 10; Amazon 9; McKinsey 9; Essar 8; Lodha Group 8; Goldman Sachs 7; PwC India 7; Alvarez & Marsal 7; Accenture Technology Consulting 7; Oliver Wyman 6; Shadowfax 6; Tekion 6",
+   "unit": "text",
+   "period": "Final placements PGP + PGPBA 2024-26",
+   "source_url": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "source_title": "IIM Bangalore CDS Placement Report 2026",
+   "location": "Top Recruiters for Final Placements",
+   "source_type": "official",
+   "note": "Final-placement offer counts. PPOs are listed separately (Accenture Strategy 59, BCG 16, ...)."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "raw": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "unit": "text",
+   "period": "Summer placements PGP + PGPBA 2025-27",
+   "source_url": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "source_title": "IIM Bangalore CDS Placement Report 2026",
+   "location": "Summer Placements section",
+   "source_type": "official",
+   "note": "605 students, 601 offers, 4 opted out, 137 companies."
+  },
+  "average_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/month",
+   "period": "Summers 2025-27",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not in the IIMB placement report 2026 or the IIMB summer press release (iimb.ac.in/iimb-summer-placements-2026)."
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/month",
+   "period": "Summers 2025-27",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not in official IIMB documents found. A Careers360 headline cites a Rs 2 lakh median for the next cycle; not used."
+  },
+  "highest_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/month",
+   "period": "Summers 2025-27",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not in official IIMB documents found."
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture Strategy",
+    "Boston Consulting Group",
+    "Bain & Company",
+    "Tata Consultancy Services",
+    "American Express",
+    "McKinsey & Company",
+    "Kearney",
+    "EY-Parthenon India",
+    "Amazon",
+    "Alvarez & Marsal",
+    "Goldman Sachs",
+    "Hindustan Unilever",
+    "Deloitte",
+    "HSBC"
+   ],
+   "raw": "Accenture Strategy 132; BCG 24; Bain 18; TCS 15; American Express 14; McKinsey 13; Kearney 12; EY-Parthenon India 11; Amazon 11; Alvarez & Marsal 10; Goldman Sachs 10; HUL 10; Deloitte 7; HSBC 7",
+   "unit": "text",
+   "period": "Summers PGP + PGPBA 2025-27",
+   "source_url": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
+   "source_title": "IIM Bangalore CDS Placement Report 2026",
+   "location": "Top Recruiters for Summer Placements",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "admissions-process-PGP-2026",
+  "unit": "text",
+  "period": "PGP 2026 admissions",
+  "source_url": "https://www.iimb.ac.in/sites/default/files/inline-files/admissions-process-PGP-2026.pdf",
+  "source_title": "IIMB PGP admissions process 2026",
+  "location": "",
+  "source_type": "official_claim",
+  "note": "CAT-based admission is standard. The PDF was found in search but not downloaded or read."
+ },
+ "searched_but_missing": [
+  "Highest CTC (placement report 2026, press release 20 Mar 2026)",
+  "Summer stipends (placement report 2026, summer press release Oct 2025)",
+  "PGP-only salary figures (all figures combine PGP + PGPBA)",
+  "AICTE/AIU/NBA status (not researched)"
+ ]
+}

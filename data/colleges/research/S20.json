@@ -1,0 +1,363 @@
+{
+ "college_id": "S20",
+ "short_name": "IIM Sirmaur",
+ "programme": {
+  "name": {
+   "value": "MBA",
+   "raw": "MBA cohort of 2023-2025",
+   "unit": "text",
+   "period": "MBA 2023-25",
+   "source_url": "https://www.iimsirmaur.ac.in/sites/default/files/inline-files/Final%20Placement%20Report%20AY%202024-25_0.pdf",
+   "source_title": "Final Placement Report AY 2024-25",
+   "location": "p.4 Batch Profile",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "MBA",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+   "source_title": "IIM Act 2017",
+   "location": "",
+   "source_type": "government",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Year I (2026-27), Year II (2027-28), Terms I-VI",
+   "unit": "text",
+   "period": "MBA 2026-28",
+   "source_url": "https://admissions.iimsirmaur.ac.in/mba-brief-2026",
+   "source_title": "IIM Sirmaur MBA brief 2026 (fee structure)",
+   "location": "fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 295,
+   "raw": "The MBA cohort of 2023-2025 at IIM Sirmaur comprised 295 students",
+   "unit": "count",
+   "period": "MBA 2023-25",
+   "source_url": "https://www.iimsirmaur.ac.in/sites/default/files/inline-files/Final%20Placement%20Report%20AY%202024-25_0.pdf",
+   "source_title": "Final Placement Report AY 2024-25",
+   "location": "p.4 Batch Profile",
+   "source_type": "official",
+   "note": "Stream table in the same report totals 294"
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act, 2017 (institution of national importance; awards MBA degree)",
+  "raw": "Indian Institute of Management, Sirmaur (listed in the Schedule)",
+  "unit": "text",
+  "period": "Act No. 33 of 2017",
+  "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+  "source_title": "The Indian Institutes of Management Act, 2017 (India Code)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "Schedule entry confirmed via search snippet of the Act text; serial number not verified"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable as reported: IIMs are statutory degree-granting institutions under the IIM Act 2017; no AICTE approval document searched"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: programme awards an MBA degree under the IIM Act 2017, not a PGDM needing AIU equivalence"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched (time budget)"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB accredited schools directory, filter India (32 results)",
+   "location": "India results pages 1-4",
+   "source_type": "accreditor",
+   "note": "IIM Sirmaur not among the 32 India entries"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIM Sirmaur not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "IIM Sirmaur not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2100000,
+   "raw": "Grand Total (A+B) 21,00,000 (Total Fee A 11,02,500 + Total Fee B 9,97,500)",
+   "unit": "INR total",
+   "period": "MBA batch 2026-28",
+   "source_url": "https://admissions.iimsirmaur.ac.in/mba-brief-2026",
+   "source_title": "IIM Sirmaur admissions - MBA brief 2026, fee structure",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "2025-27 batch (iimsirmaur.ac.in/mba-fee-structure): Grand Total 20,00,000, table shared by MBA, MBA (TM), MBA (TTHM)"
+  },
+  "includes": {
+   "value": "Admission fee (Term I), tuition, hostel charges, alumni membership, mediclaim",
+   "raw": "Admission; Tuition; Hostel; Alumni Membership; Mediclaim",
+   "unit": "text",
+   "period": "MBA 2026-28",
+   "source_url": "https://admissions.iimsirmaur.ac.in/mba-brief-2026",
+   "source_title": "MBA brief 2026 fee table",
+   "location": "column heads",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "Refundable security deposit / caution money Rs. 30,000 (extra); mess not in table",
+   "unit": "INR/yr",
+   "period": "MBA 2026-28",
+   "source_url": "https://admissions.iimsirmaur.ac.in/mba-brief-2026",
+   "source_title": "MBA brief 2026 fee table",
+   "location": "notes",
+   "source_type": "official",
+   "note": "Hostel (40,000/term) is inside the total; mess charges are not listed in the 2026-28 table (2025-27 page says mess fee payable 'as applicable' in addition)"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.iimsirmaur.ac.in/sites/default/files/inline-files/Final%20Placement%20Report%20AY%202024-25_0.pdf",
+   "raw": "Final Placement Report, Academic year 2024-25",
+   "unit": "text",
+   "period": "Final placements MBA 2023-25",
+   "source_url": "https://iimsirmaur.ac.in/final-placement-2",
+   "source_title": "IIM Sirmaur final placement page",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "committed to releasing a final verified report post-probation",
+   "unit": "text",
+   "period": "MBA 2023-25",
+   "source_url": "https://www.iimsirmaur.ac.in/sites/default/files/inline-files/Final%20Placement%20Report%20AY%202024-25_0.pdf",
+   "source_title": "Final Placement Report AY 2024-25",
+   "location": "p.2 Foreword",
+   "source_type": "official",
+   "note": "No auditor named; institute says placements continue and a verified post-probation report is planned"
+  },
+  "students_in_process": {
+   "value": 295,
+   "raw": "comprised 295 students",
+   "unit": "count",
+   "period": "MBA 2023-25",
+   "source_url": "https://www.iimsirmaur.ac.in/sites/default/files/inline-files/Final%20Placement%20Report%20AY%202024-25_0.pdf",
+   "source_title": "Final Placement Report AY 2024-25",
+   "location": "p.4",
+   "source_type": "official",
+   "note": "Batch size; 28 students (~10%) took verified off-campus offers"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "MBA 2023-25",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated; report says placement process still running for some students at time of writing"
+  },
+  "median_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "MBA 2023-25",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not published in AY 2024-25 final report (only 'median annual CTC growth of 91% (CAGR) over pre-MBA compensation')"
+  },
+  "average_ctc": {
+   "value": 1330000,
+   "raw": "Combined 13.30 (Average CTC (INR LPA))",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2023-25",
+   "source_url": "https://www.iimsirmaur.ac.in/sites/default/files/inline-files/Final%20Placement%20Report%20AY%202024-25_0.pdf",
+   "source_title": "Final Placement Report AY 2024-25",
+   "location": "p.5 table",
+   "source_type": "official",
+   "note": "Report text says 'for female students across all programs' - may include MBA (Tourism) students; Female 12.40, Male 13.70"
+  },
+  "highest_domestic_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "MBA 2023-25",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated in AY 2024-25 final report"
+  },
+  "sector_split": {
+   "value": null,
+   "raw": "sectors such as BFSI, Consulting, IT/ITES, EdTech, FMCG, and Manufacturing",
+   "unit": "text",
+   "period": "MBA 2023-25",
+   "source_url": "https://www.iimsirmaur.ac.in/sites/default/files/inline-files/Final%20Placement%20Report%20AY%202024-25_0.pdf",
+   "source_title": "Final Placement Report AY 2024-25",
+   "location": "p.5",
+   "source_type": "official",
+   "note": "Sector names only, no shares"
+  },
+  "top_recruiters": {
+   "value": [
+    "ICICI Bank",
+    "Axis Bank",
+    "Accenture",
+    "Cognizant",
+    "HDFC Life",
+    "Digit Insurance",
+    "IDBI Bank",
+    "PhonePe",
+    "United Breweries Limited",
+    "PwC",
+    "Ernst & Young",
+    "Tata Asset Management",
+    "DE Shaw & Co"
+   ],
+   "raw": "established names such as: ICICI Bank, Axis Bank, ...",
+   "unit": "text",
+   "period": "MBA 2023-25",
+   "source_url": "https://www.iimsirmaur.ac.in/sites/default/files/inline-files/Final%20Placement%20Report%20AY%202024-25_0.pdf",
+   "source_title": "Final Placement Report AY 2024-25",
+   "location": "p.5 Insights from the data",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://iimsirmaur.ac.in/sites/default/files/inline-files/Summer%20Placement%20Report%20%28AY%202024-25%29_0.pdf",
+   "raw": "Summer Placement Report AY 2024-25 (batch of 2024-2026)",
+   "unit": "text",
+   "period": "Summer placements batch 2024-26",
+   "source_url": "https://www.iimsirmaur.ac.in/announcement",
+   "source_title": "IIM Sirmaur announcements",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 54950,
+   "raw": "Mean Stipend over 2 month duration - Entire Batch 2025: 54,950",
+   "unit": "INR total (2 months)",
+   "period": "Summer placements 2025 (batch 2024-26)",
+   "source_url": "https://iimsirmaur.ac.in/sites/default/files/inline-files/Summer%20Placement%20Report%20%28AY%202024-25%29_0.pdf",
+   "source_title": "Summer Placement Report AY 2024-25",
+   "location": "p.13 Table 2",
+   "source_type": "official",
+   "note": "Report covers ~250 MBA + ~50 Tourism Management students; not stated whether table is MBA-only"
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summer 2025",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not published in the official summer report"
+  },
+  "highest_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summer 2025",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not published in the official summer report (top-10% mean 168,235 only)"
+  },
+  "top_recruiters": {
+   "value": [
+    "ICICI Bank",
+    "EY",
+    "Accenture",
+    "Apollo Hospitals",
+    "KokilaBen Hospitals",
+    "KIMS Hospitals"
+   ],
+   "raw": "top recruiters like ICICI Bank, EY, Accenture; Apollo Hospitals, KokilaBen Hospitals, and KIMS Hospitals",
+   "unit": "text",
+   "period": "Summer 2025",
+   "source_url": "https://iimsirmaur.ac.in/sites/default/files/inline-files/Summer%20Placement%20Report%20%28AY%202024-25%29_0.pdf",
+   "source_title": "Summer Placement Report AY 2024-25",
+   "location": "pp.12-13",
+   "source_type": "official",
+   "note": "Only names mentioned in text; no recruiter list"
+  }
+ },
+ "admission_tests": {
+  "value": null,
+  "raw": "",
+  "unit": "text",
+  "period": "",
+  "source_url": "",
+  "source_title": "",
+  "location": "",
+  "source_type": "official",
+  "note": "CAT not confirmed on an official IIM Sirmaur page within the time budget (admissions brief page text did not mention it)"
+ },
+ "searched_but_missing": [
+  "Median CTC, % placed and highest CTC for MBA 2023-25 - not in Final Placement Report AY 2024-25",
+  "2024-26 final placement report - not found on iimsirmaur.ac.in",
+  "Median/highest stipend for summer 2025 - not in official summer report",
+  "Mess fee amount - not in 2026-28 fee table",
+  "Admission test confirmation on official site"
+ ]
+}

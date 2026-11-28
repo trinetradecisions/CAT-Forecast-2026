@@ -1,0 +1,395 @@
+{
+ "college_id": "S15",
+ "short_name": "IIM Nagpur",
+ "programme": {
+  "name": {
+   "value": "MBA",
+   "raw": "Master in Business Administration - MBA 2026-28",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2025/12/scan_20251218074517.pdf",
+   "source_title": "IIM Nagpur Master in Business Administration - MBA 2026-28 fee structure (dated 17 Dec 2025)",
+   "location": "title",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "Master in Business Administration",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2025/12/scan_20251218074517.pdf",
+   "source_title": "IIM Nagpur Master in Business Administration - MBA 2026-28 fee structure (dated 17 Dec 2025)",
+   "location": "title",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Academic Year - 1 (2026-27) ... Academic Year - 2 (2027-28)",
+   "unit": "count",
+   "period": "2026-28",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2025/12/scan_20251218074517.pdf",
+   "source_title": "IIM Nagpur Master in Business Administration - MBA 2026-28 fee structure (dated 17 Dec 2025)",
+   "location": "fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 356,
+   "raw": "BATCH STRENGTH 356",
+   "unit": "count",
+   "period": "Final placements MBA 2024-26 batch (10th batch)",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Final-Placement-Report_.pdf",
+   "source_title": "IIM Nagpur Placement Report MBA 2024-2026",
+   "location": "p.1 Key Statistics",
+   "source_type": "official",
+   "note": "2025-27 batch: 328 students participated in summer placements"
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act, 2017 (institution of national importance; awards MBA degree)",
+  "raw": "Indian Institute of Management, Nagpur (listed in the Schedule)",
+  "unit": "text",
+  "period": "Act No. 33 of 2017",
+  "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+  "source_title": "The Indian Institutes of Management Act, 2017 (India Code)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "Schedule entry not re-read line by line in this pass; all 20 IIMs including this one are in the Act's Schedule"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable as reported: IIMs are statutory degree-granting institutions under the IIM Act 2017; no AICTE approval document searched"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: programme awards an MBA degree under the IIM Act 2017, not a PGDM needing AIU equivalence"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched (time budget)"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?searchTerm=indian",
+   "source_title": "AACSB accredited schools directory (searchTerm=indian, also searched by city name)",
+   "location": "search results",
+   "source_type": "accreditor",
+   "note": "IIM Nagpur not returned for searchTerm 'indian' (IIM Calcutta, Indore, Lucknow, Shillong, Udaipur returned) nor for its city name"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIM Nagpur not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "IIM Nagpur not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2100000,
+   "raw": "The fee for MBA 2026-28 is ₹ 21,00,000 excluding the refundable caution deposit of ₹ 50,000",
+   "unit": "INR total",
+   "period": "MBA 2026-28 batch",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2025/12/scan_20251218074517.pdf",
+   "source_title": "IIM Nagpur Master in Business Administration - MBA 2026-28 fee structure (dated 17 Dec 2025)",
+   "location": "header line",
+   "source_type": "official",
+   "note": "Total incl. caution deposit printed as ₹ 21,50,000"
+  },
+  "includes": {
+   "value": "Tuition fee (incl. admission offer acceptance fee 1,00,000) and welfare & alumni fee 15,000/yr",
+   "raw": "Tuition Fee** / Admission Offer Acceptance Fee (Part of Tution Fee) / Welfare & Alumni Fee",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2025/12/scan_20251218074517.pdf",
+   "source_title": "IIM Nagpur Master in Business Administration - MBA 2026-28 fee structure (dated 17 Dec 2025)",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "** Does not include mess/food charges"
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "** Does not include mess/food charges",
+   "unit": "INR total",
+   "period": "2026-28",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2025/12/scan_20251218074517.pdf",
+   "source_title": "IIM Nagpur Master in Business Administration - MBA 2026-28 fee structure (dated 17 Dec 2025)",
+   "location": "footnote",
+   "source_type": "official",
+   "note": "Mess/food extra; amount not stated"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Final-Placement-Report_.pdf",
+   "raw": "Final Placement Report 2024-26",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26 batch (10th batch)",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Final-Placement-Report_.pdf",
+   "source_title": "IIM Nagpur Placement Report MBA 2024-2026",
+   "location": "cover",
+   "source_type": "official",
+   "note": "Audited report for 2023-25: https://www.iimnagpur.ac.in/wp-content/uploads/2026/08/Audited-Final-Placement-Report-2023-25.pdf (IPRS; median MEP 17,03,700, average 18,00,076, highest 69,57,000; 246 placed of 264 graduates)"
+  },
+  "audited": {
+   "value": "Not stated (provisional)",
+   "raw": "*Statistics reflect final placements as of the current date & are subject to upgrade",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26 batch (10th batch)",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Final-Placement-Report_.pdf",
+   "source_title": "IIM Nagpur Placement Report MBA 2024-2026",
+   "location": "p.1",
+   "source_type": "official",
+   "note": "Report states statistics are 'as of the current date & subject to upgrade upon completion of the placement process'; no audit statement"
+  },
+  "students_in_process": {
+   "value": 356,
+   "raw": "TOTAL STUDENTS 356",
+   "unit": "count",
+   "period": "Final placements MBA 2024-26 batch (10th batch)",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Final-Placement-Report_.pdf",
+   "source_title": "IIM Nagpur Placement Report MBA 2024-2026",
+   "location": "p.1",
+   "source_type": "official",
+   "note": "Total batch; number seeking placement not printed"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "%",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not printed in 2024-26 report"
+  },
+  "median_ctc": {
+   "value": 1631600,
+   "raw": "Median CTC 16,31,600/-",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26 batch (10th batch)",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Final-Placement-Report_.pdf",
+   "source_title": "IIM Nagpur Placement Report MBA 2024-2026",
+   "location": "p.1 Key Statistics",
+   "source_type": "official",
+   "note": "Report states statistics are 'as of the current date & subject to upgrade upon completion of the placement process'; no audit statement"
+  },
+  "average_ctc": {
+   "value": 1808352,
+   "raw": "Average CTC 18,08,352/-",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26 batch (10th batch)",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Final-Placement-Report_.pdf",
+   "source_title": "IIM Nagpur Placement Report MBA 2024-2026",
+   "location": "p.1",
+   "source_type": "official",
+   "note": "Report states statistics are 'as of the current date & subject to upgrade upon completion of the placement process'; no audit statement; top 10% avg 37,49,551, top 25% avg 26,56,323, top 50% avg 21,67,857"
+  },
+  "highest_domestic_ctc": {
+   "value": 7317628,
+   "raw": "Highest CTC 73,17,628/-",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26 batch (10th batch)",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Final-Placement-Report_.pdf",
+   "source_title": "IIM Nagpur Placement Report MBA 2024-2026",
+   "location": "p.1",
+   "source_type": "official",
+   "note": "Domestic/international not stated"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "IT/ITES",
+     "share_pct": 30.6
+    },
+    {
+     "sector": "BFSI",
+     "share_pct": 28.4
+    },
+    {
+     "sector": "Manufacturing",
+     "share_pct": 16.9
+    },
+    {
+     "sector": "Consulting",
+     "share_pct": 10.1
+    },
+    {
+     "sector": "FMCG & FMCD",
+     "share_pct": 6.8
+    },
+    {
+     "sector": "Pharmaceutical, Marketing & Real Estate",
+     "share_pct": 4.0
+    },
+    {
+     "sector": "E-Commerce & Logistics",
+     "share_pct": 1.8
+    },
+    {
+     "sector": "Conglomerate",
+     "share_pct": 1.4
+    }
+   ],
+   "raw": "SECTOR WISE SPLIT",
+   "unit": "%",
+   "period": "Final placements MBA 2024-26 batch (10th batch)",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Final-Placement-Report_.pdf",
+   "source_title": "IIM Nagpur Placement Report MBA 2024-2026",
+   "location": "p.3",
+   "source_type": "official",
+   "note": "Label/value pairing read from text layout; verify against PDF"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Prominent recruiters page is logos only (text layer shows only 'Suzuki R&D Center India Pvt. Ltd.')"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Summer-Placement-Report-2025-27.pdf",
+   "raw": "Summer Placement Report 2025-27",
+   "unit": "text",
+   "period": "Summer placements MBA 2025-27 batch (11th batch)",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Summer-Placement-Report-2025-27.pdf",
+   "source_title": "IIM Nagpur Summer Placement Report 2025-27",
+   "location": "cover",
+   "source_type": "official",
+   "note": "No audit statement found"
+  },
+  "average_stipend": {
+   "value": 92470,
+   "raw": "the overall average stipend climbed to 92,470/-",
+   "unit": "INR total",
+   "period": "Summer placements MBA 2025-27 batch (11th batch)",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Summer-Placement-Report-2025-27.pdf",
+   "source_title": "IIM Nagpur Summer Placement Report 2025-27",
+   "location": "p.1",
+   "source_type": "official",
+   "note": "Internship period not stated in extracted text"
+  },
+  "median_stipend": {
+   "value": 80500,
+   "raw": "The median stipend rose to 80,500",
+   "unit": "INR total",
+   "period": "Summer placements MBA 2025-27 batch (11th batch)",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Summer-Placement-Report-2025-27.pdf",
+   "source_title": "IIM Nagpur Summer Placement Report 2025-27",
+   "location": "p.1",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_stipend": {
+   "value": 312500,
+   "raw": "the highest stipend touched a new high of 3,12,500/-",
+   "unit": "INR total",
+   "period": "Summer placements MBA 2025-27 batch (11th batch)",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Summer-Placement-Report-2025-27.pdf",
+   "source_title": "IIM Nagpur Summer Placement Report 2025-27",
+   "location": "p.1",
+   "source_type": "official",
+   "note": ""
+  },
+  "top_recruiters": {
+   "value": [
+    "Flipkart",
+    "Tata Sons",
+    "ICICI Bank",
+    "BNY",
+    "EY",
+    "Capgemini",
+    "Maruti Suzuki",
+    "L&T",
+    "Aditya Birla Capital",
+    "Amul",
+    "Piramal Pharma",
+    "Suzuki R&D",
+    "Bank of Baroda",
+    "Morris Garages",
+    "Trident",
+    "Vadilal",
+    "Just Dial",
+    "VE Commercial"
+   ],
+   "raw": "The placement season drew participation from a marquee set of recruiters, including ...",
+   "unit": "text",
+   "period": "Summer placements MBA 2025-27 batch (11th batch)",
+   "source_url": "https://www.iimnagpur.ac.in/wp-content/uploads/2026/10/Summer-Placement-Report-2025-27.pdf",
+   "source_title": "IIM Nagpur Summer Placement Report 2025-27",
+   "location": "p.1",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "CAT",
+  "unit": "text",
+  "period": "MBA 2026-28 admissions",
+  "source_url": "https://www.iimnagpur.ac.in/admissions/mba/fees-financial-aid-scholarship/",
+  "source_title": "IIM Nagpur MBA Fees, Financial Aid & Scholarship page",
+  "location": "scholarships",
+  "source_type": "official",
+  "note": "Page references CAT percentile for scholarships; CAT is the IIM common admission test"
+ },
+ "searched_but_missing": [
+  "2024-26 final report not audited/provisional; % placed not printed",
+  "Final recruiter names logo-only",
+  "Mess charges amount",
+  "NBA not searched"
+ ]
+}

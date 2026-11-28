@@ -1,0 +1,399 @@
+{
+ "college_id": "S07",
+ "short_name": "IIM Mumbai",
+ "programme": {
+  "name": {
+   "value": "MBA",
+   "raw": "IIM Mumbai offers full-time, residential MBA programs in General Management, Operations & Supply Chain Management, and Sustainability Management.",
+   "unit": "text",
+   "period": "Final placements, batch of 2024-26 (MBA + MBA-OSCM + MBA-SM)",
+   "source_url": "https://iimmumbai.ac.in/placement/storage/files/Placement_Report_Batch_of_2026.pdf",
+   "source_title": "IIM Mumbai Final Placements Report - Batch of 2024-26",
+   "location": "About IIM Mumbai, p.4",
+   "source_type": "official",
+   "note": "The flagship programme is the MBA (General Management). Placement figures combine MBA (299), MBA-OSCM (178) and MBA-SM (28)."
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "Master of Business Administration (MBA)",
+   "unit": "text",
+   "period": "Admissions",
+   "source_url": "https://iimmumbai.ac.in/admissions",
+   "source_title": "IIM Mumbai Admissions",
+   "location": "MBA tab",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "The gross fee applicable per student for two years programmes",
+   "unit": "years",
+   "period": "Admissions",
+   "source_url": "https://iimmumbai.ac.in/admissions",
+   "source_title": "IIM Mumbai Admissions",
+   "location": "MBA Fee Structure",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 299,
+   "raw": "299 MBA ... 178 MBA OSCM ... 28 MBA SM ... 505 Students",
+   "unit": "count",
+   "period": "Final placements, batch of 2024-26 (MBA + MBA-OSCM + MBA-SM)",
+   "source_url": "https://iimmumbai.ac.in/placement/storage/files/Placement_Report_Batch_of_2026.pdf",
+   "source_title": "IIM Mumbai Final Placements Report - Batch of 2024-26",
+   "location": "Batch Profile, p.5",
+   "source_type": "official",
+   "note": "MBA (General Management) only. All three MBA programmes total 505."
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act 2017 (awards MBA degree)",
+  "raw": "Indian Institutes of Management Act, 2017",
+  "unit": "text",
+  "period": "Act of 2017",
+  "source_url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Indian%20Institutes%20of%20Management%20Act,%202017.pdf",
+  "source_title": "Indian Institutes of Management Act, 2017 (copy on thc.nic.in)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "The saved Act PDF is a scan with no text layer, so the Schedule entry for this institute was not text-verified. Formerly NITIE. Brought under the IIM Act by the IIM (Amendment) Act 2023 (per PRS Legislative Research; the gazette was not downloaded)."
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited",
+   "source_title": "AACSB - Find an Accredited School",
+   "location": "Alphabetical listing pages 30-34",
+   "source_type": "accreditor",
+   "note": "Not found: the 'Indian Institute of Management ...' entries in AACSB's alphabetical listing are only Calcutta, Indore, Lucknow, Shillong and Udaipur, and guessed school-page URLs returned 404. Directory checked 2026-11-28. The listing is long and dynamic, so re-check by hand before treating this as definitive."
+  },
+  "equis": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD - EQUIS accredited schools list",
+   "location": "India section",
+   "source_type": "accreditor",
+   "note": "Not in the EQUIS list's India section (12 Indian schools listed). Directory checked 2026-11-28."
+  },
+  "amba": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA - Accredited schools directory",
+   "location": "India entries",
+   "source_type": "accreditor",
+   "note": "Not among the IIMs listed (Calcutta, Indore, Kozhikode, Lucknow, Ranchi, Rohtak, Tiruchirappalli). Directory checked 2026-11-28."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2100000,
+   "raw": "The gross fee applicable per student for two years programmes will be ₹ 21.00 Lakhs (inclusive of Tuition fee ₹14.00 Lakhs and Caution Money Deposit ₹50,000/-)",
+   "unit": "INR total",
+   "period": "Shown under the 'Admission 2025' tab (CAT-2024 applicants, i.e. likely batch 2025-27)",
+   "source_url": "https://iimmumbai.ac.in/admissions",
+   "source_title": "IIM Mumbai Admissions",
+   "location": "MBA Fee Structure modal",
+   "source_type": "official",
+   "note": "The batch is not stated in the text. The same Rs 21.00 lakh applies to MBA-OSCM and MBA-SM. No 2026-28 fee text found on the page."
+  },
+  "includes": {
+   "value": "Tuition 14.00 lakh + other charges + caution money 50,000",
+   "raw": "inclusive of Tuition fee ₹14.00 Lakhs and Caution Money Deposit ₹50,000/-",
+   "unit": "text",
+   "period": "Admission 2025 tab",
+   "source_url": "https://iimmumbai.ac.in/admissions",
+   "source_title": "IIM Mumbai Admissions",
+   "location": "MBA Fee Structure modal",
+   "source_type": "official",
+   "note": "The remaining Rs 6.5 lakh is not itemised."
+  },
+  "hostel_mess": {
+   "value": "Mess charges and mess deposit paid separately",
+   "raw": "The Mess charges and Mess deposits will be paid by the students separately.",
+   "unit": "text",
+   "period": "Admission 2025 tab",
+   "source_url": "https://iimmumbai.ac.in/admissions",
+   "source_title": "IIM Mumbai Admissions",
+   "location": "MBA Fee Structure modal",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://iimmumbai.ac.in/placement/storage/files/Placement_Report_Batch_of_2026.pdf",
+   "raw": "https://iimmumbai.ac.in/placement/storage/files/Placement_Report_Batch_of_2026.pdf",
+   "unit": "text",
+   "period": "Final placements, batch of 2024-26 (MBA + MBA-OSCM + MBA-SM)",
+   "source_url": "https://iimmumbai.ac.in/placement/storage/files/Placement_Report_Batch_of_2026.pdf",
+   "source_title": "IIM Mumbai Final Placements Report - Batch of 2024-26",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements, batch of 2024-26 (MBA + MBA-OSCM + MBA-SM)",
+   "source_url": "https://iimmumbai.ac.in/placement/storage/files/Placement_Report_Batch_of_2026.pdf",
+   "source_title": "IIM Mumbai Final Placements Report - Batch of 2024-26",
+   "location": "",
+   "source_type": "official",
+   "note": "No audit or IPRS statement in the report text."
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "count",
+   "period": "Final placements, batch of 2024-26 (MBA + MBA-OSCM + MBA-SM)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not reported."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "%",
+   "period": "Final placements, batch of 2024-26 (MBA + MBA-OSCM + MBA-SM)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not stated in the report."
+  },
+  "median_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/yr",
+   "period": "Final placements, batch of 2024-26 (MBA + MBA-OSCM + MBA-SM)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "The report gives no median for this batch. It prints only 'INR 33.0 LPA Average Median of Past 3 Years', a 3-year average, so it is not used here."
+  },
+  "average_ctc": {
+   "value": 3140000,
+   "raw": "31.4 LPA Average CTC",
+   "unit": "INR/yr",
+   "period": "Final placements, batch of 2024-26 (MBA + MBA-OSCM + MBA-SM)",
+   "source_url": "https://iimmumbai.ac.in/placement/storage/files/Placement_Report_Batch_of_2026.pdf",
+   "source_title": "IIM Mumbai Final Placements Report - Batch of 2024-26",
+   "location": "Placement Highlights, p.5",
+   "source_type": "official",
+   "note": "All three MBA programmes combined. Mean of top 10% is 47.5 LPA; top 20% is 41.4 LPA."
+  },
+  "highest_domestic_ctc": {
+   "value": 7140000,
+   "raw": "71.4 LPA Highest CTC",
+   "unit": "INR/yr",
+   "period": "Final placements, batch of 2024-26 (MBA + MBA-OSCM + MBA-SM)",
+   "source_url": "https://iimmumbai.ac.in/placement/storage/files/Placement_Report_Batch_of_2026.pdf",
+   "source_title": "IIM Mumbai Final Placements Report - Batch of 2024-26",
+   "location": "Placement Highlights, p.5",
+   "source_type": "official",
+   "note": "Domestic or international not stated."
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Banking, Financial Services, & Insurance",
+     "share_pct": 13
+    },
+    {
+     "sector": "Consulting",
+     "share_pct": 25
+    },
+    {
+     "sector": "E-Commerce & Retail",
+     "share_pct": 7
+    },
+    {
+     "sector": "FMCG",
+     "share_pct": 12
+    },
+    {
+     "sector": "IT & Analytics",
+     "share_pct": 10
+    },
+    {
+     "sector": "Manufacturing / Process",
+     "share_pct": 16
+    },
+    {
+     "sector": "Pharma",
+     "share_pct": 6
+    },
+    {
+     "sector": "Others",
+     "share_pct": null,
+     "raw": "1011%%"
+    }
+   ],
+   "raw": "SECTOR-WISE HIGHLIGHTS",
+   "unit": "%",
+   "period": "Final placements, batch of 2024-26 (MBA + MBA-OSCM + MBA-SM)",
+   "source_url": "https://iimmumbai.ac.in/placement/storage/files/Placement_Report_Batch_of_2026.pdf",
+   "source_title": "IIM Mumbai Final Placements Report - Batch of 2024-26",
+   "location": "pp.6-7",
+   "source_type": "official",
+   "note": "The 'Others' value is garbled in the PDF text ('1011%%') and is left null. Role-based shares are also printed (p.7) but their label-to-value mapping is unclear."
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture Operations",
+    "Accenture Strategy & Consulting",
+    "Accenture Technology Consulting",
+    "Accordion",
+    "Alvarez & Marsal",
+    "Bain Capability Network",
+    "Cognizant",
+    "Deloitte India",
+    "Deloitte USI",
+    "EY GDS",
+    "EY India",
+    "Infosys Consulting",
+    "Kearney",
+    "KPMG",
+    "PwC India",
+    "PwC US Advisory",
+    "ZS Associates",
+    "Goldman Sachs",
+    "JP Morgan Chase & Co.",
+    "Hindustan Unilever Limited"
+   ],
+   "raw": "Consulting 25%: Accenture Operations, Accenture Strategy & Consulting, ...",
+   "unit": "text",
+   "period": "Final placements, batch of 2024-26 (MBA + MBA-OSCM + MBA-SM)",
+   "source_url": "https://iimmumbai.ac.in/placement/storage/files/Placement_Report_Batch_of_2026.pdf",
+   "source_title": "IIM Mumbai Final Placements Report - Batch of 2024-26",
+   "location": "Sector-wise highlights, p.6",
+   "source_type": "official",
+   "note": "Recruiters listed by sector, with no offer counts. Truncated at 20. 208 recruiting companies; 179 PPOs."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://iimmumbai.ac.in/placement/storage/files/SIP_Report_Batch_of_2027.pdf",
+   "raw": "https://iimmumbai.ac.in/placement/storage/files/SIP_Report_Batch_of_2027.pdf",
+   "unit": "text",
+   "period": "Summer internships, batch of 2025-27",
+   "source_url": "https://iimmumbai.ac.in/placement/storage/files/SIP_Report_Batch_of_2027.pdf",
+   "source_title": "IIM Mumbai Summer Internship Report - Batch of 2025-27",
+   "location": "",
+   "source_type": "official",
+   "note": "529 students; 174 recruiting companies; 47 new."
+  },
+  "average_stipend": {
+   "value": 250000,
+   "raw": "2.50 Lakhs Average Stipend",
+   "unit": "INR (period not stated)",
+   "period": "Summer internships, batch of 2025-27",
+   "source_url": "https://iimmumbai.ac.in/placement/storage/files/SIP_Report_Batch_of_2027.pdf",
+   "source_title": "IIM Mumbai Summer Internship Report - Batch of 2025-27",
+   "location": "Placement Highlights, p.6",
+   "source_type": "official",
+   "note": "Period not stated (per month or whole internship). All three MBA programmes combined."
+  },
+  "median_stipend": {
+   "value": 250000,
+   "raw": "2.50 Lakhs Median Stipend",
+   "unit": "INR (period not stated)",
+   "period": "Summer internships, batch of 2025-27",
+   "source_url": "https://iimmumbai.ac.in/placement/storage/files/SIP_Report_Batch_of_2027.pdf",
+   "source_title": "IIM Mumbai Summer Internship Report - Batch of 2025-27",
+   "location": "Placement Highlights, p.6",
+   "source_type": "official",
+   "note": "Period not stated."
+  },
+  "highest_stipend": {
+   "value": 500000,
+   "raw": "5.00 Lakhs Highest Stipend",
+   "unit": "INR (period not stated)",
+   "period": "Summer internships, batch of 2025-27",
+   "source_url": "https://iimmumbai.ac.in/placement/storage/files/SIP_Report_Batch_of_2027.pdf",
+   "source_title": "IIM Mumbai Summer Internship Report - Batch of 2025-27",
+   "location": "Placement Highlights, p.6",
+   "source_type": "official",
+   "note": "Period not stated."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summer internships, batch of 2025-27",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not extracted (time). Recruiter pages of the SIP report not read."
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "Applicants should take the Common Admission Test (CAT-2024) conducted by the Indian Institutes of Management (IIMs)",
+  "unit": "text",
+  "period": "Admission 2025 tab",
+  "source_url": "https://iimmumbai.ac.in/admissions",
+  "source_title": "IIM Mumbai Admissions",
+  "location": "MBA / MBA-OSCM eligibility",
+  "source_type": "official",
+  "note": "A GMAT route exists for international applicants (separate tab, not checked)."
+ },
+ "searched_but_missing": [
+  "Single-batch median CTC (only a 3-year average median is printed)",
+  "2026-28 fee (admissions page shows Rs 21.00 lakh under Admission 2025)",
+  "Summer top recruiters (not extracted)",
+  "Programme-wise (MBA-only) salary figures",
+  "AICTE/AIU/NBA status (not researched)"
+ ]
+}

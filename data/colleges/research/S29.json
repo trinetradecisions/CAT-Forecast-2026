@@ -1,0 +1,400 @@
+{
+ "college_id": "S29",
+ "short_name": "Great Lakes Chennai",
+ "programme": {
+  "name": {
+   "value": "Post Graduate Diploma in Management (PGDM), 2-year",
+   "raw": "The PGDM at Great Lakes, Chennai is a two-year full-time residential program.",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm",
+   "source_title": "Great Lakes Chennai PGDM programme page",
+   "location": "FAQ",
+   "source_type": "official",
+   "note": "Excludes the 1-year PGPM."
+  },
+  "degree_type": {
+   "value": "PGDM",
+   "raw": "PGDM",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm",
+   "source_title": "Great Lakes Chennai PGDM programme page",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "two-year full-time residential program",
+   "unit": "count",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm",
+   "source_title": "Great Lakes Chennai PGDM programme page",
+   "location": "FAQ",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Batch size / intake not published on PGDM, admissions, fees or placement pages."
+  }
+ },
+ "legal_status": {
+  "value": "AICTE-approved autonomous PGDM institute",
+  "raw": "The program is duly approved by AICTE",
+  "unit": "text",
+  "period": "2026-28",
+  "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/fees",
+  "source_title": "Great Lakes Chennai PGDM Fee Structure 2026-28",
+  "location": "Fee notes",
+  "source_type": "official",
+  "note": ""
+ },
+ "approvals": {
+  "aicte": {
+   "value": true,
+   "raw": "The program is duly approved by AICTE",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/fees",
+   "source_title": "Great Lakes Chennai PGDM Fee Structure 2026-28",
+   "location": "Fee notes",
+   "source_type": "official_claim",
+   "note": ""
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found on PGDM pages."
+  },
+  "nba": {
+   "value": true,
+   "raw": "NBA (listed among accreditations on PGDM page)",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm",
+   "source_title": "Great Lakes Chennai PGDM programme page",
+   "location": "accreditation logos/labels",
+   "source_type": "official_claim",
+   "note": "Only the label 'NBA' appears; scope not verified."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "Great Lakes Institute of Management, Chennai",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB Accredited School Search (country filter India, 32 schools, pages 1-4)",
+   "location": "India listing",
+   "source_type": "accreditor",
+   "note": ""
+  },
+  "equis": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS Accredited Schools",
+   "location": "India section (12 schools)",
+   "source_type": "accreditor",
+   "note": "Not among the 12 India entries on the EQUIS list."
+  },
+  "amba": {
+   "value": true,
+   "raw": "Great Lakes Institute of Management, Chennai",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA Accredited Business Schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": ""
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2250000,
+   "raw": "The total fee for the PGDM Class of 2026–28 is Rs 22.50 lakhs. ... Total Fees 22,50,000",
+   "unit": "INR total",
+   "period": "PGDM 2026-28",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/fees",
+   "source_title": "Great Lakes Chennai PGDM Fee Structure 2026-28",
+   "location": "PGDM Fee Structure 2026-28",
+   "source_type": "official",
+   "note": "Includes refundable caution deposit 10,000."
+  },
+  "includes": {
+   "value": "Tuition 10,25,000 + Program fee 5,78,000 (academic 16,03,000); Accommodation (Twin AC) 6,32,000; Caution deposit 10,000; Alumni 5,000. Covers reading material, vegetarian meals, twin-sharing AC hostel.",
+   "raw": "Tuition fee is inclusive of reading material ... All meals (vegeterian) are included in the above fees",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/fees",
+   "source_title": "Great Lakes Chennai PGDM Fee Structure 2026-28",
+   "location": "Fee table and notes",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": "Included: accommodation 6,32,000 (twin AC) and vegetarian meals",
+   "raw": "Accommodation Charges (Twin AC) 6,32,000",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/fees",
+   "source_title": "Great Lakes Chennai PGDM Fee Structure 2026-28",
+   "location": "Others",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.greatlakes.edu.in/chennai/pgdm/placement-report",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/placement-report",
+   "source_title": "Great Lakes Chennai PGDM Placement Report 2026 (PGDM 2024-26)",
+   "location": "",
+   "source_type": "official",
+   "note": "Web page report; charts (salary bracket, classification) are graphics."
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/placement-report",
+   "source_title": "Great Lakes Chennai PGDM Placement Report 2026 (PGDM 2024-26)",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/placement-report",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/placement-report",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated."
+  },
+  "median_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/placement-report",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Median CTC not reported for class of 2026."
+  },
+  "average_ctc": {
+   "value": 1500000,
+   "raw": "Average CTC offered to the class of 2026 was 15 lakhs per annum",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/placement-report",
+   "source_title": "Great Lakes Chennai PGDM Placement Report 2026 (PGDM 2024-26)",
+   "location": "Key Highlights",
+   "source_type": "official",
+   "note": "Average; round figure as printed"
+  },
+  "highest_domestic_ctc": {
+   "value": 4000000,
+   "raw": "Highest CTC offered was 40 lakhs per annum by a multinational BFSI firm",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/placement-report",
+   "source_title": "Great Lakes Chennai PGDM Placement Report 2026 (PGDM 2024-26)",
+   "location": "Key Highlights",
+   "source_type": "official",
+   "note": "Domestic/international not specified"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "BFSI",
+     "share_pct": 37
+    },
+    {
+     "sector": "Business Consulting",
+     "share_pct": 17
+    },
+    {
+     "sector": "Technology & Product",
+     "share_pct": 12
+    }
+   ],
+   "raw": "BFSI emerged as the largest recruiting industry with 37% of offers, followed by Business Consulting at 17% and Technology & Product at 12%.",
+   "unit": "%",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/placement-report",
+   "source_title": "Great Lakes Chennai PGDM Placement Report 2026 (PGDM 2024-26)",
+   "location": "Overview",
+   "source_type": "official",
+   "note": "% of offers; remaining sectors listed without percentages"
+  },
+  "top_recruiters": {
+   "value": [
+    "Deloitte",
+    "J.P. Morgan Chase & Co.",
+    "ICICI Bank",
+    "PwC",
+    "Accenture Strategy",
+    "Bain",
+    "BNY Mellon",
+    "Cisco",
+    "EY",
+    "Dell",
+    "Standard Chartered",
+    "ITC",
+    "Mahindra & Mahindra",
+    "MakeMyTrip",
+    "Mastercard",
+    "Swiggy",
+    "Wells Fargo",
+    "Infosys Consulting",
+    "Citi",
+    "Moody's Analytics"
+   ],
+   "raw": "Deloitte, J.P. Morgan Chase & Co., ICICI Bank and PwC made the highest number of offers",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/placement-report",
+   "source_title": "Great Lakes Chennai PGDM Placement Report 2026 (PGDM 2024-26)",
+   "location": "Key Highlights; participating companies",
+   "source_type": "official",
+   "note": "First four made the most offers; rest from named marquee/participating list (partial)."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.greatlakes.edu.in/chennai/pgdm/summer-internship-report",
+   "raw": "",
+   "unit": "text",
+   "period": "Summer internships PGDM 2025-27",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/summer-internship-report",
+   "source_title": "Great Lakes Chennai PGDM Summer Internship Report 2025-27",
+   "location": "",
+   "source_type": "official",
+   "note": "Page heading says 2025-27 but body text says 'PGDM Class of 2026' (inconsistent labelling)."
+  },
+  "average_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/summer-internship-report",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Average stipend not stated (only highest)."
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/summer-internship-report",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Median stipend not stated."
+  },
+  "highest_stipend": {
+   "value": 100000,
+   "raw": "Highest monthly stipend offered was 1,00,000",
+   "unit": "INR/month",
+   "period": "Summer internships PGDM 2025-27",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/summer-internship-report",
+   "source_title": "Great Lakes Chennai PGDM Summer Internship Report 2025-27",
+   "location": "Key Highlights",
+   "source_type": "official",
+   "note": "Per month"
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture Operations",
+    "Bajaj Consumer Care",
+    "BigBasket",
+    "BNY Mellon",
+    "CaratLane by TATA",
+    "Deloitte USI",
+    "EPAM",
+    "Ford",
+    "Gartner",
+    "Godrej Properties",
+    "Hero MotoCorp",
+    "ICICI Bank",
+    "ITC",
+    "J.P. Morgan Chase & Co.",
+    "JSW MG Motor India Pvt Ltd.",
+    "MakeMyTrip",
+    "Mastercard",
+    "Myntra",
+    "PwC",
+    "Schneider Electric"
+   ],
+   "raw": "PGDM 2025-27 Participating Companies* (*partial)",
+   "unit": "text",
+   "period": "Summer 2025-27",
+   "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/summer-internship-report",
+   "source_title": "Great Lakes Chennai PGDM Summer Internship Report 2025-27",
+   "location": "Participating companies",
+   "source_type": "official",
+   "note": "Alphabetical partial list, not ranked"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT",
+   "XAT",
+   "GMAT"
+  ],
+  "raw": "All applicants are required to appear for GMAT, CAT* or XAT+ before applying",
+  "unit": "text",
+  "period": "PGDM 2027 intake",
+  "source_url": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
+  "source_title": "Great Lakes Chennai PGDM admissions (2027 intake)",
+  "location": "Eligibility",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "Median CTC, students in process, % placed (not in 2026 report)",
+  "Average/median stipend (only highest given)",
+  "Batch size / intake",
+  "AIU equivalence"
+ ]
+}

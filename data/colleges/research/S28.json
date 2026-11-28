@@ -1,0 +1,369 @@
+{
+ "college_id": "S28",
+ "short_name": "MICA Ahmedabad",
+ "programme": {
+  "name": {
+   "value": "Post Graduate Diploma in Management - Communications (PGDM-C)",
+   "raw": "Post Graduate Diploma in Management-Communications (PGDM-C)",
+   "unit": "text",
+   "period": "Admissions 2027",
+   "source_url": "https://www.mica.ac.in/admissions/pgdm-c/",
+   "source_title": "MICA PGDM-C Admissions 2027",
+   "location": "Admissions Snapshot",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "PGDM",
+   "raw": "PGDM-C",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.mica.ac.in/admissions/pgdm-c/",
+   "source_title": "MICA PGDM-C Admissions 2027",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Duration 2 Years",
+   "unit": "count",
+   "period": "Admissions 2027",
+   "source_url": "https://www.mica.ac.in/admissions/pgdm-c/",
+   "source_title": "MICA PGDM-C Admissions 2027",
+   "location": "Admissions Snapshot",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 180,
+   "raw": "Intake 180 seats",
+   "unit": "count",
+   "period": "Admissions 2027",
+   "source_url": "https://www.mica.ac.in/admissions/pgdm-c/",
+   "source_title": "MICA PGDM-C Admissions 2027",
+   "location": "Admissions Snapshot",
+   "source_type": "official",
+   "note": "PGDM-C only; MICA also runs a separate PGDM."
+  }
+ },
+ "legal_status": {
+  "value": "AICTE-approved autonomous PGDM institute",
+  "raw": "AICTE approvals for our programmes",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://www.mica.ac.in/about-mica/",
+  "source_title": "About MICA (approvals/accreditation document list)",
+  "location": "document list",
+  "source_type": "official_claim",
+  "note": "Approval documents listed, not opened."
+ },
+ "approvals": {
+  "aicte": {
+   "value": true,
+   "raw": "AICTE approvals for our programmes",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.mica.ac.in/about-mica/",
+   "source_title": "About MICA (approvals/accreditation document list)",
+   "location": "document list",
+   "source_type": "official_claim",
+   "note": "Document not opened."
+  },
+  "aiu_mba_equivalence": {
+   "value": true,
+   "raw": "AIU (Association of Indian Universities) Letter of Equivalence for - PGDMC",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.mica.ac.in/about-mica/",
+   "source_title": "About MICA (approvals/accreditation document list)",
+   "location": "document list",
+   "source_type": "official_claim",
+   "note": "Letter not opened; separate listed letter is 'Equivalence to MBA for - PGDM'."
+  },
+  "nba": {
+   "value": null,
+   "raw": "Letter of Approval from NBA (National Board of Accreditation) for – PGDM",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.mica.ac.in/about-mica/",
+   "source_title": "About MICA (approvals/accreditation document list)",
+   "location": "document list",
+   "source_type": "official_claim",
+   "note": "NBA letter listed for PGDM only; none listed for PGDM-C."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "AACSB Membership certificate 2026-2027",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB Accredited School Search (India, 32 schools)",
+   "location": "India listing",
+   "source_type": "accreditor",
+   "note": "Not in AACSB accredited list; MICA holds AACSB membership only (membership is not accreditation)."
+  },
+  "equis": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS Accredited Schools",
+   "location": "India section (12 schools)",
+   "source_type": "accreditor",
+   "note": "Not among the 12 India entries on the EQUIS list."
+  },
+  "amba": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA Accredited Business Schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": "Not among the 15 India entries on the AMBA accredited-schools page."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2950000,
+   "raw": "Fees ₹29.50* Lakhs",
+   "unit": "INR total",
+   "period": "Admissions 2027 (batch 2027-29)",
+   "source_url": "https://www.mica.ac.in/admissions/pgdm-c/",
+   "source_title": "MICA PGDM-C Admissions 2027",
+   "location": "Admissions Snapshot",
+   "source_type": "official",
+   "note": "'Fees marked with (*) are indicative and subject to revision.' Assumed to be the full two-year programme fee as presented in the snapshot (not labelled per annum)."
+  },
+  "includes": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.mica.ac.in/admissions/pgdm-c/",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Page does not state what the fee covers; format listed as 'Full-Time Residential (On-Campus Accommodation)'."
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.mica.ac.in/admissions/pgdm-c/",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated separately."
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.mica.ac.in/wp-content/uploads/2026/07/MICA-FINAL-Placements-Report-24-25.pdf",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-25 (batch 2023-25)",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/MICA-FINAL-Placements-Report-24-25.pdf",
+   "source_title": "MICA Final Placement Report 2024-25",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-25 (batch 2023-25)",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/MICA-FINAL-Placements-Report-24-25.pdf",
+   "source_title": "MICA Final Placement Report 2024-25",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": 195,
+   "raw": "195 STUDENTS APPEARED",
+   "unit": "count",
+   "period": "Final placements 2024-25 (batch 2023-25)",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/MICA-FINAL-Placements-Report-24-25.pdf",
+   "source_title": "MICA Final Placement Report 2024-25",
+   "location": "Highlights",
+   "source_type": "official",
+   "note": "Report does not state programme coverage; MICA's PGP comprises PGDM-C and PGDM, likely combined."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/MICA-FINAL-Placements-Report-24-25.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated in final report (195 appeared; sector offers sum to 195)."
+  },
+  "median_ctc": {
+   "value": 1800000,
+   "raw": "INR 18,00,000 MEDIAN CTC",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-25 (batch 2023-25)",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/MICA-FINAL-Placements-Report-24-25.pdf",
+   "source_title": "MICA Final Placement Report 2024-25",
+   "location": "Highlights",
+   "source_type": "official",
+   "note": "Report does not state programme coverage; MICA's PGP comprises PGDM-C and PGDM, likely combined. Median."
+  },
+  "average_ctc": {
+   "value": 1922807,
+   "raw": "INR 19,22,807 AVERAGE CTC",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-25 (batch 2023-25)",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/MICA-FINAL-Placements-Report-24-25.pdf",
+   "source_title": "MICA Final Placement Report 2024-25",
+   "location": "Highlights",
+   "source_type": "official",
+   "note": "Report does not state programme coverage; MICA's PGP comprises PGDM-C and PGDM, likely combined. Average."
+  },
+  "highest_domestic_ctc": {
+   "value": 4091500,
+   "raw": "INR 40,91,500 HIGHEST CTC",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-25 (batch 2023-25)",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/MICA-FINAL-Placements-Report-24-25.pdf",
+   "source_title": "MICA Final Placement Report 2024-25",
+   "location": "Highlights",
+   "source_type": "official",
+   "note": "Domestic/international not specified"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "FMCG, FMCD, E-Commerce & Quick Commerce",
+     "offers": 71
+    },
+    {
+     "sector": "Media, OTT & Sports",
+     "offers": 27
+    },
+    {
+     "sector": "BFSI & Fintech",
+     "offers": 22
+    },
+    {
+     "sector": "Consulting & Tech",
+     "offers": 21
+    },
+    {
+     "sector": "Consumer Tech",
+     "offers": 14
+    },
+    {
+     "sector": "Others",
+     "offers": 40
+    }
+   ],
+   "raw": "SECTOR OVERVIEW (offers)",
+   "unit": "count",
+   "period": "Final placements 2024-25 (batch 2023-25)",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/MICA-FINAL-Placements-Report-24-25.pdf",
+   "source_title": "MICA Final Placement Report 2024-25",
+   "location": "Sector Overview",
+   "source_type": "official",
+   "note": "Sector/offer pairing read from layout; totals 195."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/MICA-FINAL-Placements-Report-24-25.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Recruiter section is logos only. MICA admissions page names Google, Amazon, Deloitte, L'Oreal, Samsung, ITC, Titan as top recruiters (marketing claim, no year)."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.mica.ac.in/wp-content/uploads/2026/07/SummerPlacement-25-26.pdf",
+   "raw": "",
+   "unit": "text",
+   "period": "Summer placements 2025-27 batch",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/SummerPlacement-25-26.pdf",
+   "source_title": "MICA Summer Placement Report 2025-2026 (2025-27 batch)",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 177262,
+   "raw": "Average stipend * 1,77,262 (* For 2 months)",
+   "unit": "INR total (2 months)",
+   "period": "Summer 2025-27",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/SummerPlacement-25-26.pdf",
+   "source_title": "MICA Summer Placement Report 2025-2026 (2025-27 batch)",
+   "location": "p.2",
+   "source_type": "official",
+   "note": "229 students, PGDM-C + PGDM combined"
+  },
+  "median_stipend": {
+   "value": 140000,
+   "raw": "Median stipend * 1,40,000 (* For 2 months)",
+   "unit": "INR total (2 months)",
+   "period": "Summer 2025-27",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/SummerPlacement-25-26.pdf",
+   "source_title": "MICA Summer Placement Report 2025-2026 (2025-27 batch)",
+   "location": "p.2",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_stipend": {
+   "value": 576000,
+   "raw": "Highest stipend * 5,76,000 (* For 2 months)",
+   "unit": "INR total (2 months)",
+   "period": "Summer 2025-27",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/SummerPlacement-25-26.pdf",
+   "source_title": "MICA Summer Placement Report 2025-2026 (2025-27 batch)",
+   "location": "p.2",
+   "source_type": "official",
+   "note": ""
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.mica.ac.in/wp-content/uploads/2026/07/SummerPlacement-25-26.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Recruiters list is logos only."
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "MICAT",
+   "CAT/XAT/GMAT (any one mandatory)"
+  ],
+  "raw": "Each candidate must have taken at least one of the three exams ( MANDATORY ): CAT/ XAT/GMAT ... All candidates are assessed on MICAT",
+  "unit": "text",
+  "period": "Admissions 2027",
+  "source_url": "https://www.mica.ac.in/admissions/pgdm-c/",
+  "source_title": "MICA PGDM-C Admissions 2027",
+  "location": "Admission Process",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "Final placements for batch 2024-26: latest final report on site is 2024-25",
+  "PGDM-C-only placement figures (report appears to combine PGP programmes)",
+  "Fee inclusions/hostel",
+  "Recruiter names (logos)"
+ ]
+}

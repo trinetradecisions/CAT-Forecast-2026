@@ -1,0 +1,412 @@
+{
+ "college_id": "S13",
+ "short_name": "IIM Udaipur",
+ "programme": {
+  "name": {
+   "value": "MBA (Two Year MBA Program)",
+   "raw": "Two Year Master of Business Administration Program (MBA)",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26 batch",
+   "source_url": "https://placements.iimu.ac.in/wp-content/uploads/2026/10/IIM-Udaipur-MBA-Final-Placement-Audit-Report-2024-26_3rd-draft.pdf",
+   "source_title": "IIM Udaipur Two Year MBA Final Placement Audit Report, Batch 2024-26 (file named '3rd draft')",
+   "location": "p.2 audit letter",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "Master of Business Administration",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://placements.iimu.ac.in/wp-content/uploads/2026/10/IIM-Udaipur-MBA-Final-Placement-Audit-Report-2024-26_3rd-draft.pdf",
+   "source_title": "IIM Udaipur Two Year MBA Final Placement Audit Report, Batch 2024-26 (file named '3rd draft')",
+   "location": "p.2",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Two Year Master of Business Administration Program",
+   "unit": "count",
+   "period": "",
+   "source_url": "https://placements.iimu.ac.in/wp-content/uploads/2026/10/IIM-Udaipur-MBA-Final-Placement-Audit-Report-2024-26_3rd-draft.pdf",
+   "source_title": "IIM Udaipur Two Year MBA Final Placement Audit Report, Batch 2024-26 (file named '3rd draft')",
+   "location": "p.2",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 365,
+   "raw": "1. Total batch strength 365",
+   "unit": "count",
+   "period": "MBA 2025-27 batch",
+   "source_url": "https://placements.iimu.ac.in/wp-content/uploads/2026/09/IIMU-Summer-Placement-Audit-Report-2025-26_Final-draft_23-09-26.pdf",
+   "source_title": "IIM Udaipur Summer Placement Audit Report, MBA Batch 2025-27",
+   "location": "Batch-wise Classification",
+   "source_type": "official",
+   "note": "2024-26 graduating batch: Total Graduates 345"
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act, 2017 (institution of national importance; awards MBA degree)",
+  "raw": "Indian Institute of Management, Udaipur (listed in the Schedule)",
+  "unit": "text",
+  "period": "Act No. 33 of 2017",
+  "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+  "source_title": "The Indian Institutes of Management Act, 2017 (India Code)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "Schedule entry not re-read line by line in this pass; all 20 IIMs including this one are in the Act's Schedule"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable as reported: IIMs are statutory degree-granting institutions under the IIM Act 2017; no AICTE approval document searched"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: programme awards an MBA degree under the IIM Act 2017, not a PGDM needing AIU equivalence"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched (time budget)"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "Listed: /accredited/i/indian-institute-of-management-udaipur",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?searchTerm=indian",
+   "source_title": "AACSB accredited schools directory (searchTerm=indian, also searched by city name)",
+   "location": "search results",
+   "source_type": "accreditor",
+   "note": ""
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIM Udaipur not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "IIM Udaipur not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 1920700,
+   "raw": "Fee paid at the time of accepting the offer 1,00,000; Tuition Fee 2,60,700@ / 3,30,000 / 3,30,000 / 3,00,000 / 3,00,000 / 3,00,000",
+   "unit": "INR total",
+   "period": "MBA 2026-28 batch",
+   "source_url": "https://mba.iimu.ac.in/fees-financing/",
+   "source_title": "IIM Udaipur MBA Fees and Financing page (MBA 2026-28 batch fee structure, regular & international)",
+   "location": "MBA 2026-28 table",
+   "source_type": "official",
+   "note": "No grand total printed. Value = sum of printed acceptance fee + six tuition instalments (@ = after adjusting commitment fee). Sum of all printed term totals incl. hostel, mess, caution deposit (20,000) and alumni fee (5,000) plus acceptance fee = 22,51,258"
+  },
+  "includes": {
+   "value": "Tuition only (value above); term totals additionally include hostel, mess, caution deposit, alumni fee",
+   "raw": "Tuition Fee / Hostel Charges / Mess Charges / Caution Deposit (Refundable) / Alumni Fee",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://mba.iimu.ac.in/fees-financing/",
+   "source_title": "IIM Udaipur MBA Fees and Financing page (MBA 2026-28 batch fee structure, regular & international)",
+   "location": "MBA 2026-28 table",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "Hostel Charges 25,000 x3 (Yr1), 26,250 x3 (Yr2); Mess Charges 24,255 / 28,298 / 24,255 / 25,000 / 25,000 / 25,000",
+   "unit": "INR total",
+   "period": "2026-28",
+   "source_url": "https://mba.iimu.ac.in/fees-financing/",
+   "source_title": "IIM Udaipur MBA Fees and Financing page (MBA 2026-28 batch fee structure, regular & international)",
+   "location": "MBA 2026-28 table",
+   "source_type": "official",
+   "note": "Page note also says 'Mess charges (not included above) are payable by the students directly to the vendor based on actual consumption' - contradicts mess rows in the table"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://placements.iimu.ac.in/wp-content/uploads/2026/10/IIM-Udaipur-MBA-Final-Placement-Audit-Report-2024-26_3rd-draft.pdf",
+   "raw": "Placement Audit Report ... MBA Batch 2024-26",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26 batch",
+   "source_url": "https://placements.iimu.ac.in/wp-content/uploads/2026/10/IIM-Udaipur-MBA-Final-Placement-Audit-Report-2024-26_3rd-draft.pdf",
+   "source_title": "IIM Udaipur Two Year MBA Final Placement Audit Report, Batch 2024-26 (file named '3rd draft')",
+   "location": "p.2",
+   "source_type": "official",
+   "note": "File name says '3rd draft' though audit letter is signed"
+  },
+  "audited": {
+   "value": "Audited by Sorab S. Engineer & Co. (IPRS 2.2)",
+   "raw": "the Report's conformance with the Indian Placement Reporting Standards 2.2 (IPRS) ... In our opinion, the Report complies with the IPRS",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26 batch",
+   "source_url": "https://placements.iimu.ac.in/wp-content/uploads/2026/10/IIM-Udaipur-MBA-Final-Placement-Audit-Report-2024-26_3rd-draft.pdf",
+   "source_title": "IIM Udaipur Two Year MBA Final Placement Audit Report, Batch 2024-26 (file named '3rd draft')",
+   "location": "p.2 audit letter, 15 Oct 2026",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": 325,
+   "raw": "Total Students opted for Placement 325",
+   "unit": "count",
+   "period": "Final placements MBA 2024-26 batch",
+   "source_url": "https://placements.iimu.ac.in/wp-content/uploads/2026/10/IIM-Udaipur-MBA-Final-Placement-Audit-Report-2024-26_3rd-draft.pdf",
+   "source_title": "IIM Udaipur Two Year MBA Final Placement Audit Report, Batch 2024-26 (file named '3rd draft')",
+   "location": "Table 1",
+   "source_type": "official",
+   "note": "317 sought placement through institute (placed), 8 sought placement but joining details not available; 15 did not seek; 5 continuing placement services; total graduates 345"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "%",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "No percentage printed"
+  },
+  "median_ctc": {
+   "value": 1801861,
+   "raw": "Rs. 18,01,861 Median maximum earning potential",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26 batch",
+   "source_url": "https://placements.iimu.ac.in/wp-content/uploads/2026/10/IIM-Udaipur-MBA-Final-Placement-Audit-Report-2024-26_3rd-draft.pdf",
+   "source_title": "IIM Udaipur Two Year MBA Final Placement Audit Report, Batch 2024-26 (file named '3rd draft')",
+   "location": "p.3 highlights",
+   "source_type": "official",
+   "note": "Median Maximum Earning Potential, domestic + international combined. Domestic-only MEP median 18,00,012 (n=314); domestic Total Guaranteed Cash median 14,01,626; fixed yearly median 13,54,400"
+  },
+  "average_ctc": {
+   "value": 1876868,
+   "raw": "Rs. 18,76,868 Average maximum earning potential",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26 batch",
+   "source_url": "https://placements.iimu.ac.in/wp-content/uploads/2026/10/IIM-Udaipur-MBA-Final-Placement-Audit-Report-2024-26_3rd-draft.pdf",
+   "source_title": "IIM Udaipur Two Year MBA Final Placement Audit Report, Batch 2024-26 (file named '3rd draft')",
+   "location": "p.3 highlights",
+   "source_type": "official",
+   "note": "Combined MEP mean; domestic-only MEP mean 18,60,442"
+  },
+  "highest_domestic_ctc": {
+   "value": 4165900,
+   "raw": "Maximum Earning Potentials ... Max 41,65,900 (Domestic Offers INR)",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26 batch",
+   "source_url": "https://placements.iimu.ac.in/wp-content/uploads/2026/10/IIM-Udaipur-MBA-Final-Placement-Audit-Report-2024-26_3rd-draft.pdf",
+   "source_title": "IIM Udaipur Two Year MBA Final Placement Audit Report, Batch 2024-26 (file named '3rd draft')",
+   "location": "Table 5.1",
+   "source_type": "official",
+   "note": "Domestic MEP max; 3 international offers reported separately in USD"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Banking, Financial Services, and Insurance (BFSI)",
+     "offers": 88
+    },
+    {
+     "sector": "IT Services, Digital Transformation & SaaS",
+     "offers": 72
+    },
+    {
+     "sector": "Strategy & Management Consulting",
+     "offers": 41
+    },
+    {
+     "sector": "Manufacturing, Automotive & Engineering",
+     "offers": 39
+    },
+    {
+     "sector": "Energy, Logistics & Supply Chain",
+     "offers": 23
+    },
+    {
+     "sector": "FMCG/FMCD/Retail",
+     "offers": 23
+    },
+    {
+     "sector": "Infrastructure & Others",
+     "offers": 11
+    },
+    {
+     "sector": "Global Capability Centres (GCC) & Operations",
+     "offers": 9
+    },
+    {
+     "sector": "Analytics & Artificial Intelligence",
+     "offers": 3
+    },
+    {
+     "sector": "Industrial, Financial & Specialty Services",
+     "offers": 3
+    },
+    {
+     "sector": "Pharma/Healthcare",
+     "offers": 3
+    },
+    {
+     "sector": "Information Technology (IT) Services & Consulting",
+     "offers": 2
+    }
+   ],
+   "raw": "Total 317",
+   "unit": "count",
+   "period": "Final placements MBA 2024-26 batch",
+   "source_url": "https://placements.iimu.ac.in/wp-content/uploads/2026/10/IIM-Udaipur-MBA-Final-Placement-Audit-Report-2024-26_3rd-draft.pdf",
+   "source_title": "IIM Udaipur Two Year MBA Final Placement Audit Report, Batch 2024-26 (file named '3rd draft')",
+   "location": "Table 2 Classification based on Sectors",
+   "source_type": "official",
+   "note": ""
+  },
+  "top_recruiters": {
+   "value": [
+    "Mahindra & Mahindra Ltd.",
+    "Maruti Suzuki",
+    "InterGlobe Aviation Limited",
+    "Wells Fargo",
+    "IDFC First Bank",
+    "ICICI Bank",
+    "ICICI Lombard",
+    "BNYM",
+    "Goldman Sachs",
+    "JP Morgan Chase & Co.",
+    "Aditya Birla Capital",
+    "UltraTech Cement Limited",
+    "KPMG",
+    "PwC India",
+    "Accenture Strategy & Consulting",
+    "Deloitte USI",
+    "Amazon",
+    "Amul",
+    "Infosys",
+    "Vedanta"
+   ],
+   "raw": "Our recruiters returning to campus include: ...",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26 batch",
+   "source_url": "https://placements.iimu.ac.in/wp-content/uploads/2026/10/IIM-Udaipur-MBA-Final-Placement-Audit-Report-2024-26_3rd-draft.pdf",
+   "source_title": "IIM Udaipur Two Year MBA Final Placement Audit Report, Batch 2024-26 (file named '3rd draft')",
+   "location": "p.3 highlights",
+   "source_type": "official",
+   "note": "Highlights section is not audited (audit letter point 8)"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://placements.iimu.ac.in/wp-content/uploads/2026/09/IIMU-Summer-Placement-Audit-Report-2025-26_Final-draft_23-09-26.pdf",
+   "raw": "Summer Placement Audit Report MBA Batch 2025-27",
+   "unit": "text",
+   "period": "Summer internships MBA 2025-27 batch",
+   "source_url": "https://placements.iimu.ac.in/wp-content/uploads/2026/09/IIMU-Summer-Placement-Audit-Report-2025-26_Final-draft_23-09-26.pdf",
+   "source_title": "IIM Udaipur Summer Placement Audit Report, MBA Batch 2025-27",
+   "location": "cover",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Audited summer reports 2025-27 and 2024-26 print no stipend statistics (only counts: 296 seeking internship via institute, all with stipend)"
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not printed"
+  },
+  "highest_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not printed"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not printed"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "CAT",
+  "unit": "text",
+  "period": "MBA 2026-28 admissions",
+  "source_url": "https://iimcat.ac.in/",
+  "source_title": "CAT official website (conducted by the IIMs)",
+  "location": "home",
+  "source_type": "official",
+  "note": "CAT is the common admission test used by all IIMs for the flagship MBA; institute-specific admission policy not re-read"
+ },
+ "searched_but_missing": [
+  "Stipend figures absent from IIMU summer audit reports 2024-26 and 2025-27 (placements.iimu.ac.in/placement-reports/)",
+  "% placed not printed",
+  "NBA not searched"
+ ]
+}

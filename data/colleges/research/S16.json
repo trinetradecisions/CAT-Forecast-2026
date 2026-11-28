@@ -1,0 +1,342 @@
+{
+ "college_id": "S16",
+ "short_name": "IIM Visakhapatnam",
+ "programme": {
+  "name": {
+   "value": "PGP (MBA)",
+   "raw": "Fee Structure for PGP 2026-28 Batch",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://www.iimv.ac.in/programs/pgp/pgp-prgm-fee",
+   "source_title": "IIM Visakhapatnam - Fee Structure for PGP 2026-28 Batch",
+   "location": "title",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "PGP",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.iimv.ac.in/programs/pgp/pgp-prgm-fee",
+   "source_title": "IIM Visakhapatnam - Fee Structure for PGP 2026-28 Batch",
+   "location": "title",
+   "source_type": "official",
+   "note": "IIMV is an Institution of National Importance under the IIM Act 2017 (site footer); degree naming not re-verified"
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "1st Year / 2nd Year, Instalment 1-6 (Term 1-6)",
+   "unit": "count",
+   "period": "2026-28",
+   "source_url": "https://www.iimv.ac.in/programs/pgp/pgp-prgm-fee",
+   "source_title": "IIM Visakhapatnam - Fee Structure for PGP 2026-28 Batch",
+   "location": "fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": null,
+   "raw": "",
+   "unit": "count",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found (placement reports not extractable)"
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act, 2017 (institution of national importance; awards MBA degree)",
+  "raw": "Indian Institute of Management Visakhapatnam is an Institution of National Importance under the IIM Act 2017.",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://www.iimv.ac.in/programs/pgp/pgp-prgm-fee",
+  "source_title": "IIMV website footer",
+  "location": "footer",
+  "source_type": "official",
+  "note": ""
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable as reported: IIMs are statutory degree-granting institutions under the IIM Act 2017; no AICTE approval document searched"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: programme awards an MBA degree under the IIM Act 2017, not a PGDM needing AIU equivalence"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched (time budget)"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?searchTerm=indian",
+   "source_title": "AACSB accredited schools directory (searchTerm=indian, also searched by city name)",
+   "location": "search results",
+   "source_type": "accreditor",
+   "note": "IIM Visakhapatnam not returned for searchTerm 'indian' (IIM Calcutta, Indore, Lucknow, Shillong, Udaipur returned) nor for its city name"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIM Visakhapatnam not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "IIM Visakhapatnam not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2358590,
+   "raw": "Grand Total (in Rs.) 11,79,295 (1st Year) | 11,79,295 (2nd Year)",
+   "unit": "INR total",
+   "period": "PGP 2026-28 batch",
+   "source_url": "https://www.iimv.ac.in/programs/pgp/pgp-prgm-fee",
+   "source_title": "IIM Visakhapatnam - Fee Structure for PGP 2026-28 Batch",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "No two-year total printed; value = sum of the two printed year totals. Tuition 3,79,765 per term x6 + student welfare fee 40,000 in terms 1 and 4"
+  },
+  "includes": {
+   "value": "Tuition fee and student welfare fee (insurance, convocation, alumni, student activities)",
+   "raw": "# Student welfare fees include insurance, convocation expenses, alumni activities, student activities and other facilities.",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://www.iimv.ac.in/programs/pgp/pgp-prgm-fee",
+   "source_title": "IIM Visakhapatnam - Fee Structure for PGP 2026-28 Batch",
+   "location": "footnote",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "An advance amount of Rs 25,000/- (for Mess, AC charges, printing and photocopy charges) will have to be paid in addition to the fee mentioned above along with each term fee",
+   "unit": "INR total",
+   "period": "2026-28",
+   "source_url": "https://www.iimv.ac.in/programs/pgp/pgp-prgm-fee",
+   "source_title": "IIM Visakhapatnam - Fee Structure for PGP 2026-28 Batch",
+   "location": "note",
+   "source_type": "official",
+   "note": "Rs 25,000 advance per term, adjusted on actuals; caution deposit Rs 40,000 refundable"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.iimv.ac.in/placement/placement-reports",
+   "raw": "Final Placement Report PGP 2024-26",
+   "unit": "text",
+   "period": "Final placements PGP 2024-26",
+   "source_url": "https://www.iimv.ac.in/placement/placement-reports",
+   "source_title": "IIMV Placement Reports page",
+   "location": "Final Placement Reports list",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page."
+  },
+  "audited": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page."
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "count",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "%",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page."
+  },
+  "median_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/yr",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page. Aggregators quote figures but they are not used per brief."
+  },
+  "average_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/yr",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page."
+  },
+  "highest_domestic_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/yr",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page."
+  },
+  "sector_split": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.iimv.ac.in/placement/placement-reports",
+   "raw": "Summer Placement Report PGP 2025-27",
+   "unit": "text",
+   "period": "Summer placements PGP 2025-27",
+   "source_url": "https://www.iimv.ac.in/placement/placement-reports",
+   "source_title": "IIMV Placement Reports page",
+   "location": "Summer Placement Reports list",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page."
+  },
+  "average_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page."
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page."
+  },
+  "highest_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "IIMV publishes Final Placement Reports PGP 2024-26 / 2023-25 and Summer reports up to 2025-27 only through an in-page image viewer with expiring signed image links and copy/download blocking; no downloadable PDF, so figures could not be extracted. Old /uploads/*.pdf URLs now redirect to the home page."
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "CAT",
+  "unit": "text",
+  "period": "MBA 2026-28 admissions",
+  "source_url": "https://iimcat.ac.in/",
+  "source_title": "CAT official website (conducted by the IIMs)",
+  "location": "home",
+  "source_type": "official",
+  "note": "CAT is the common admission test used by all IIMs for the flagship MBA; institute-specific admission policy not re-read"
+ },
+ "searched_but_missing": [
+  "All placement figures: IIMV reports are view-only images (no PDF); tried iimv.ac.in/placement/placement-reports and old /uploads/ PDF URLs (redirect to home)",
+  "Batch size",
+  "NBA not searched"
+ ]
+}

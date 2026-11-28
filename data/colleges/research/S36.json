@@ -1,0 +1,399 @@
+{
+ "college_id": "S36",
+ "short_name": "Great Lakes Gurgaon",
+ "programme": {
+  "name": {
+   "value": "PGDM",
+   "raw": "PGDM",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/financials",
+   "source_title": "Great Lakes Gurgaon PGDM Financials (Fee Structure 2026-28)",
+   "location": "title",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "PGDM",
+   "raw": "Post Graduate Diploma in Management",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/faq",
+   "source_title": "Great Lakes Gurgaon PGDM FAQ",
+   "location": "",
+   "source_type": "official",
+   "note": "2-year residential"
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "hostel accommodation is mandatory for both the academic years",
+   "unit": "count",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/faq",
+   "source_title": "Great Lakes Gurgaon PGDM FAQ",
+   "location": "Hostel FAQ",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Batch size not stated on careers, fee or FAQ pages"
+  }
+ },
+ "legal_status": {
+  "value": "AICTE-approved autonomous PGDM institute",
+  "raw": "Yes. The PGDM program is approved by AICTE.",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/faq",
+  "source_title": "Great Lakes Gurgaon PGDM FAQ",
+  "location": "Approvals FAQ",
+  "source_type": "official",
+  "note": ""
+ },
+ "approvals": {
+  "aicte": {
+   "value": true,
+   "raw": "Yes. The PGDM program is approved by AICTE.",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/faq",
+   "source_title": "Great Lakes Gurgaon PGDM FAQ",
+   "location": "FAQ",
+   "source_type": "official",
+   "note": ""
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not mentioned on FAQ page; not found"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not mentioned on FAQ page; not found"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "Great Lakes Institute of Management, Gurgaon | Accreditation | Business",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited/g/great-lakes-institute-of-management-gurgaon",
+   "source_title": "AACSB: Great Lakes Institute of Management, Gurgaon",
+   "location": "school page",
+   "source_type": "accreditor",
+   "note": "Separate AACSB entry for Gurgaon campus (Chennai also separately listed)"
+  },
+  "equis": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EQUIS accredited schools",
+   "location": "INDIA",
+   "source_type": "accreditor",
+   "note": "EQUIS list (checked 2026-11-28) India section: IIMA, IIMB, IIMC, IIMI, IIMK, IIML, IIM Shillong, ISB, MDI, NMIMS SBM, SPJIMR, XLRI only."
+  },
+  "amba": {
+   "value": false,
+   "raw": "only 'Great Lakes Institute of Management, Chennai' listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA accredited schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": "AMBA accredited-schools page (checked 2026-11-28) INDIA (15): GIM, Great Lakes Chennai, IIM C/Indore/K/L/Ranchi/Rohtak/Trichy, ISB, IMI New Delhi (additional campuses Bhubaneswar and Kolkata), MDI, SPJIMR, TAPMI, XLRI. Gurgaon campus not listed (AMBA logo appears on Gurgaon site header)."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 1982000,
+   "raw": "Total 19,82,000",
+   "unit": "INR total",
+   "period": "Batch 2026-28",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/financials",
+   "source_title": "Great Lakes Gurgaon PGDM Financials (Fee Structure 2026-28)",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "Tuition 8,30,000 + Program fee 5,05,000 = academic 13,35,000; accommodation 6,32,000; caution deposit 10,000 (refundable); alumni 5,000. Read via WebFetch summary of page."
+  },
+  "includes": {
+   "value": "Tuition (incl. reading material, case studies, textbooks, online resources), program fee, twin-sharing AC accommodation, vegetarian meals, alumni subscription, refundable caution deposit",
+   "raw": "FAQ on fee page",
+   "unit": "text",
+   "period": "Batch 2026-28",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/financials",
+   "source_title": "Great Lakes Gurgaon PGDM Financials (Fee Structure 2026-28)",
+   "location": "FAQ",
+   "source_type": "official",
+   "note": "Excludes laptop, non-veg food, personal travel"
+  },
+  "hostel_mess": {
+   "value": 632000,
+   "raw": "Accommodation (twin-sharing AC) 6,32,000",
+   "unit": "INR total",
+   "period": "Batch 2026-28",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/financials",
+   "source_title": "Great Lakes Gurgaon PGDM Financials (Fee Structure 2026-28)",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "Included in total; mandatory residential; vegetarian meals included"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.greatlakes.edu.in/gurgaon/pgdm/careers",
+   "raw": "https://www.greatlakes.edu.in/gurgaon/pgdm/careers",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/careers",
+   "source_title": "PGDM Placement Report 2026 - Great Lakes Gurgaon",
+   "location": "",
+   "source_type": "official",
+   "note": "HTML page; charts are images"
+  },
+  "audited": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "No auditor stated"
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated ('highest ever placement outcomes')"
+  },
+  "median_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Median not stated on official page"
+  },
+  "average_ctc": {
+   "value": 1210000,
+   "raw": "average CTC increased to 12.1 lakhs",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/careers",
+   "source_title": "PGDM Placement Report 2026 - Great Lakes Gurgaon",
+   "location": "intro text",
+   "source_type": "official",
+   "note": "average"
+  },
+  "highest_domestic_ctc": {
+   "value": 2330000,
+   "raw": "highest CTC increased to 23.3 lakhs",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/careers",
+   "source_title": "PGDM Placement Report 2026 - Great Lakes Gurgaon",
+   "location": "intro text",
+   "source_type": "official",
+   "note": "Offered by 'a major Indian multinational mining company'; domestic/international not stated"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "IT/ITES",
+     "share_pct": 28
+    },
+    {
+     "sector": "BFSI & Fintech",
+     "share_pct": 23
+    },
+    {
+     "sector": "Business Consulting",
+     "share_pct": 17
+    }
+   ],
+   "raw": "IT/ITES (28%), BFSI & Fintech (23%) and Business Consulting (17%)",
+   "unit": "%",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/careers",
+   "source_title": "PGDM Placement Report 2026 - Great Lakes Gurgaon",
+   "location": "industry text",
+   "source_type": "official",
+   "note": "Only top three printed in text; full chart is an image"
+  },
+  "top_recruiters": {
+   "value": [
+    "Deloitte",
+    "EY",
+    "Bank of America",
+    "KPMG",
+    "Airtel Africa",
+    "HDFC Bank",
+    "Arcesium",
+    "Infosys Consulting",
+    "Naukri.com",
+    "Royal Enfield",
+    "Vedanta",
+    "JPMorgan Chase",
+    "Citicorp Services",
+    "Capgemini",
+    "Delhivery",
+    "Times OOH",
+    "ICICI Bank",
+    "TVS Motor Company",
+    "Mahindra Finance",
+    "Wipro"
+   ],
+   "raw": "marquee and new recruiters text",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2026 (2024-26)",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/careers",
+   "source_title": "PGDM Placement Report 2026 - Great Lakes Gurgaon",
+   "location": "recruiters text",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.greatlakes.edu.in/gurgaon/pgdm/summer-internship-report",
+   "raw": "https://www.greatlakes.edu.in/gurgaon/pgdm/summer-internship-report",
+   "unit": "text",
+   "period": "Summer internship PGDM 2025-27",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/summer-internship-report",
+   "source_title": "PGDM Summer Internship Report - Great Lakes Gurgaon",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "PGDM 2025-27",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not published; page gives only highest monthly stipend"
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "PGDM 2025-27",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not published"
+  },
+  "highest_stipend": {
+   "value": 62000,
+   "raw": "Highest monthly stipend: 62,000",
+   "unit": "INR/month",
+   "period": "Summer internship PGDM 2025-27",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/summer-internship-report",
+   "source_title": "PGDM Summer Internship Report - Great Lakes Gurgaon",
+   "location": "stats",
+   "source_type": "official",
+   "note": "Monthly figure, not total"
+  },
+  "top_recruiters": {
+   "value": [
+    "Automovill Technologies",
+    "Bajaj Finance",
+    "Berkadia",
+    "Blue Star",
+    "Cambridge University Press & Assessment",
+    "CredResolve",
+    "Dentsu Creative",
+    "EazyDiner",
+    "EY India",
+    "First Citizens India",
+    "First Partners",
+    "Gartner",
+    "GrayQuest",
+    "Hafele",
+    "Indian Hotels Company (Taj Hotels)",
+    "Inbrew Beverages",
+    "Kotak Mahindra Bank",
+    "KPMG India",
+    "McCann",
+    "Metro Brands"
+   ],
+   "raw": "PGDM 2025-27 Internship Participating Companies*",
+   "unit": "text",
+   "period": "PGDM 2025-27",
+   "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/summer-internship-report",
+   "source_title": "PGDM Summer Internship Report - Great Lakes Gurgaon",
+   "location": "list",
+   "source_type": "official",
+   "note": "Alphabetical partial list as printed (first 20)"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT",
+   "XAT",
+   "GMAT"
+  ],
+  "raw": "CAT 2024/2025, XAT 2025/2026 and GMAT Scores taken after Jan 1st, 2023",
+  "unit": "text",
+  "period": "Admission 2026-28",
+  "source_url": "https://www.greatlakes.edu.in/gurgaon/pgdm/faq",
+  "source_title": "Great Lakes Gurgaon PGDM FAQ",
+  "location": "Admission FAQ",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "Median CTC, batch size, students placed %: not on official careers page",
+  "Average/median stipend: not published (only highest monthly)",
+  "AIU equivalence / NBA: not found on FAQ"
+ ]
+}

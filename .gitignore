@@ -14,3 +14,6 @@ site/dist/
 # them for viewing and download (scripts/11_export_site_data.py copies them there).
 data/raw_text/
 data/page_images/
+
+# College research downloads (third-party documents; sources are cited in data/colleges/sources.csv)
+data/colleges/raw/

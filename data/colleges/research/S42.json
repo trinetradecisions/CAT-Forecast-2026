@@ -1,0 +1,409 @@
+{
+ "college_id": "S42",
+ "short_name": "IIT Kharagpur VGSoM",
+ "programme": {
+  "name": {
+   "value": "MBA",
+   "raw": "FEE STRUCTURE FOR MBA COURSE (2026-2028)",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://som.iitkgp.ac.in/MBA/files/MBA_Fee_2026-28.pdf",
+   "source_title": "IIT Kharagpur Fee Structure for MBA Course (2026-2028)",
+   "location": "title",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "MBA",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://som.iitkgp.ac.in/MBA/files/MBA_Fee_2026-28.pdf",
+   "source_title": "IIT Kharagpur Fee Structure for MBA Course (2026-2028)",
+   "location": "title",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Semester-1 ... Semester-4",
+   "unit": "count",
+   "period": "2026-28",
+   "source_url": "https://som.iitkgp.ac.in/MBA/files/MBA_Fee_2026-28.pdf",
+   "source_title": "IIT Kharagpur Fee Structure for MBA Course (2026-2028)",
+   "location": "fee table columns",
+   "source_type": "official",
+   "note": "Four semesters"
+  },
+  "batch_size": {
+   "value": 165,
+   "raw": "165 Batch Strength",
+   "unit": "count",
+   "period": "Batch 2024-26 (summer report)",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Summer_Placement_Report_2024-26.pdf",
+   "source_title": "VGSoM Summer Placement Report 2024-2026",
+   "location": "p.4 Batch Statistics",
+   "source_type": "official",
+   "note": "2023-25 final report: 142 total students. FAQ: 'The maximum seat intake at VGSoM is 200' (2026-28)."
+  }
+ },
+ "legal_status": {
+  "value": "Academic unit (school) of IIT Kharagpur; IIT awards the MBA",
+  "raw": "INDIAN INSTITUTE OF TECHNOLOGY KHARAGPUR FEE STRUCTURE FOR MBA COURSE",
+  "unit": "text",
+  "period": "2026-28",
+  "source_url": "https://som.iitkgp.ac.in/MBA/files/MBA_Fee_2026-28.pdf",
+  "source_title": "IIT Kharagpur Fee Structure for MBA Course (2026-2028)",
+  "location": "header",
+  "source_type": "official",
+  "note": "IIT is an Institute of National Importance; statute not read in this pass"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched; IIT degree programmes do not require AICTE approval (not verified in a document)"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: university-type degree (MBA) awarded by IIT"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited",
+   "source_title": "AACSB accredited schools",
+   "location": "listing pages \"i\" and \"v\"",
+   "source_type": "accreditor",
+   "note": "No IIT Kharagpur / Vinod Gupta entry in AACSB listing; slugs probed returned 404"
+  },
+  "equis": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EQUIS accredited schools",
+   "location": "INDIA",
+   "source_type": "accreditor",
+   "note": "EQUIS list (checked 2026-11-28) India section: IIMA, IIMB, IIMC, IIMI, IIMK, IIML, IIM Shillong, ISB, MDI, NMIMS SBM, SPJIMR, XLRI only."
+  },
+  "amba": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA accredited schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": "AMBA accredited-schools page (checked 2026-11-28) INDIA (15): GIM, Great Lakes Chennai, IIM C/Indore/K/L/Ranchi/Rohtak/Trichy, ISB, IMI New Delhi (additional campuses Bhubaneswar and Kolkata), MDI, SPJIMR, TAPMI, XLRI."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 1303924,
+   "raw": "GRAND TOTAL for GE/PB/PD (A+B+C+D+E+F): 412981 | 296081 | 298781 | 296081",
+   "unit": "INR total",
+   "period": "Batch 2026-28",
+   "source_url": "https://som.iitkgp.ac.in/MBA/files/MBA_Fee_2026-28.pdf",
+   "source_title": "IIT Kharagpur Fee Structure for MBA Course (2026-2028)",
+   "location": "Grand total row",
+   "source_type": "official",
+   "note": "Sum of the four printed semester grand totals. 2025-27 sheet: 410660+293760+296460+293760 = 12,94,640. Tuition waived for SC/ST/PwD. Subject to revision."
+  },
+  "includes": {
+   "value": "Caution deposits (6,000), one-time fees incl. International Immersion Program 1,00,000 (+GST, refundable if not availed), semester fees incl. tuition 2,50,000/semester, hostel charges (mess advance, hall establishment, overhead), brotherhood fund, insurance",
+   "raw": "see table",
+   "unit": "text",
+   "period": "Batch 2026-28",
+   "source_url": "https://som.iitkgp.ac.in/MBA/files/MBA_Fee_2026-28.pdf",
+   "source_title": "IIT Kharagpur Fee Structure for MBA Course (2026-2028)",
+   "location": "sections A-F",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": 40031,
+   "raw": "TOTAL OF (D) 40031 (per semester)",
+   "unit": "INR/semester",
+   "period": "Batch 2026-28",
+   "source_url": "https://som.iitkgp.ac.in/MBA/files/MBA_Fee_2026-28.pdf",
+   "source_title": "IIT Kharagpur Fee Structure for MBA Course (2026-2028)",
+   "location": "D) HOSTEL CHARGES",
+   "source_type": "official",
+   "note": "Included in the grand total; mess advance 14,500/semester"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://som.iitkgp.ac.in/pdf/VGSoM_Final_Placement_Report_2023-25.pdf",
+   "raw": "https://som.iitkgp.ac.in/pdf/VGSoM_Final_Placement_Report_2023-25.pdf",
+   "unit": "text",
+   "period": "Final placements 2023-25 batch",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Final_Placement_Report_2023-25.pdf",
+   "source_title": "VGSoM Final Placement Report 2023-2025",
+   "location": "",
+   "source_type": "official",
+   "note": "No 2024-26 final report on som.iitkgp.ac.in at time of check (URL with 2024-26 returned non-PDF)"
+  },
+  "audited": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2023-25 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "No auditor stated in report"
+  },
+  "students_in_process": {
+   "value": 139,
+   "raw": "139 Total No. of Students Participated",
+   "unit": "count",
+   "period": "Final placements 2023-25 batch",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Final_Placement_Report_2023-25.pdf",
+   "source_title": "VGSoM Final Placement Report 2023-2025",
+   "location": "p.4 Batch Statistics",
+   "source_type": "official",
+   "note": "142 total students"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "139 Total Students Placed",
+   "unit": "%",
+   "period": "Final placements 2023-25 batch",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Final_Placement_Report_2023-25.pdf",
+   "source_title": "VGSoM Final Placement Report 2023-2025",
+   "location": "p.4",
+   "source_type": "official",
+   "note": "No percentage printed; 139 placed of 139 participating"
+  },
+  "median_ctc": {
+   "value": 2215000,
+   "raw": "` 22.15 LPA Median CTC",
+   "unit": "INR/yr",
+   "period": "Final placements 2023-25 batch",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Final_Placement_Report_2023-25.pdf",
+   "source_title": "VGSoM Final Placement Report 2023-2025",
+   "location": "p.5 Placement Statistics",
+   "source_type": "official",
+   "note": "median, overall"
+  },
+  "average_ctc": {
+   "value": 2275000,
+   "raw": "` 22.75 LPA Average CTC",
+   "unit": "INR/yr",
+   "period": "Final placements 2023-25 batch",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Final_Placement_Report_2023-25.pdf",
+   "source_title": "VGSoM Final Placement Report 2023-2025",
+   "location": "p.5",
+   "source_type": "official",
+   "note": "average; top 10/25/50% averages 34.29/30.33/26.03 LPA"
+  },
+  "highest_domestic_ctc": {
+   "value": 3763000,
+   "raw": "` 37.63 LPA Highest CTC",
+   "unit": "INR/yr",
+   "period": "Final placements 2023-25 batch",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Final_Placement_Report_2023-25.pdf",
+   "source_title": "VGSoM Final Placement Report 2023-2025",
+   "location": "p.5",
+   "source_type": "official",
+   "note": "Report does not say domestic/international"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting & Strategy",
+     "share_pct": 45
+    },
+    {
+     "sector": "Operations",
+     "share_pct": 20
+    },
+    {
+     "sector": "Analytics",
+     "share_pct": 15
+    },
+    {
+     "sector": "BFSI",
+     "share_pct": 11
+    },
+    {
+     "sector": "Sales & Marketing",
+     "share_pct": 7
+    },
+    {
+     "sector": "Others",
+     "share_pct": 2
+    }
+   ],
+   "raw": "45% Consulting Strategy & / 20% Operations / 15% Analytics / 11% BFSI / 7% Marketing Sales & / 2% Others",
+   "unit": "%",
+   "period": "Final placements 2023-25 batch",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Final_Placement_Report_2023-25.pdf",
+   "source_title": "VGSoM Final Placement Report 2023-2025",
+   "location": "p.5 Domain Distribution",
+   "source_type": "official",
+   "note": "Domain (function) split"
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture Strategy & Consulting",
+    "Deloitte",
+    "Infosys Consulting",
+    "EY",
+    "PwC",
+    "Diageo",
+    "GSK",
+    "Sun Pharmaceutical",
+    "Godrej",
+    "Bristlecone",
+    "P&G",
+    "ITC",
+    "Titan",
+    "Accenture AI",
+    "Axtria",
+    "Cognizant",
+    "Mphasis",
+    "Oxane Partners",
+    "Wipro",
+    "ICICI Bank"
+   ],
+   "raw": "names in Sector-Wise Distribution text",
+   "unit": "text",
+   "period": "Final placements 2023-25 batch",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Final_Placement_Report_2023-25.pdf",
+   "source_title": "VGSoM Final Placement Report 2023-2025",
+   "location": "p.7",
+   "source_type": "official",
+   "note": "Recruiter logos page (p.6) is image-only; names taken from sector narrative; also Morgan Stanley, Wells Fargo, Berger Paints, Havells"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://som.iitkgp.ac.in/pdf/VGSoM_Summer_Placement_Report_2024-26.pdf",
+   "raw": "https://som.iitkgp.ac.in/pdf/VGSoM_Summer_Placement_Report_2024-26.pdf",
+   "unit": "text",
+   "period": "Summer placements 2024-26 batch",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Summer_Placement_Report_2024-26.pdf",
+   "source_title": "VGSoM Summer Placement Report 2024-2026",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 179000,
+   "raw": "1.79 L Average Stipend",
+   "unit": "INR total",
+   "period": "Summer 2025 (batch 2024-26)",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Summer_Placement_Report_2024-26.pdf",
+   "source_title": "VGSoM Summer Placement Report 2024-2026",
+   "location": "p.5",
+   "source_type": "official",
+   "note": "Period not stated (total internship). Average printed lower than median, as in report."
+  },
+  "median_stipend": {
+   "value": 220000,
+   "raw": "2.20 L Median Stipend",
+   "unit": "INR total",
+   "period": "Summer 2025 (batch 2024-26)",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Summer_Placement_Report_2024-26.pdf",
+   "source_title": "VGSoM Summer Placement Report 2024-2026",
+   "location": "p.5",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_stipend": {
+   "value": 474000,
+   "raw": "4.74 L Highest Stipend",
+   "unit": "INR total",
+   "period": "Summer 2025 (batch 2024-26)",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Summer_Placement_Report_2024-26.pdf",
+   "source_title": "VGSoM Summer Placement Report 2024-2026",
+   "location": "p.5",
+   "source_type": "official",
+   "note": "Top 10/25/50%: 3.57/3.18/2.85 L; 47 recruiters"
+  },
+  "top_recruiters": {
+   "value": [
+    "ACT Fibernet",
+    "Godrej",
+    "Flipkart",
+    "Sun Pharmaceutical",
+    "GSK",
+    "Centuary Mattress",
+    "Titan",
+    "PwC",
+    "IDGC",
+    "Wipro",
+    "Axtria",
+    "Amazon",
+    "Berger Paints",
+    "Halma",
+    "ICICI Bank",
+    "DE Shaw (DESRI)",
+    "Morgan Stanley",
+    "Oxane Partners",
+    "Wells Fargo",
+    "Accenture"
+   ],
+   "raw": "names in Sector wise Distribution text",
+   "unit": "text",
+   "period": "Summer 2024-26",
+   "source_url": "https://som.iitkgp.ac.in/pdf/VGSoM_Summer_Placement_Report_2024-26.pdf",
+   "source_title": "VGSoM Summer Placement Report 2024-2026",
+   "location": "p.7",
+   "source_type": "official",
+   "note": "Also IBM"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "Copy of your CAT 2025 scorecard",
+  "unit": "text",
+  "period": "Admission 2026-28",
+  "source_url": "https://som.iitkgp.ac.in/MBA/faq.php",
+  "source_title": "VGSoM MBA FAQ",
+  "location": "Q&A on application",
+  "source_type": "official",
+  "note": "Other tests not checked"
+ },
+ "searched_but_missing": [
+  "Final placement report for 2024-26 batch: not on som.iitkgp.ac.in placement page list (latest listed is 2023-25)",
+  "Students placed %, auditor: not stated",
+  "Domestic vs international split of highest CTC: not stated"
+ ]
+}

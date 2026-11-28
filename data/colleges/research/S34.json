@@ -1,0 +1,392 @@
+{
+ "college_id": "S34",
+ "short_name": "GIM Goa",
+ "programme": {
+  "name": {
+   "value": "PGDM (flagship)",
+   "raw": "PGDM | GIM's Flagship Program | (Full time)",
+   "unit": "text",
+   "period": "2027-29",
+   "source_url": "https://gim.ac.in/admission/fees-and-financial-aid",
+   "source_title": "GIM Fees & Financial Aid",
+   "location": "Academic Fee Structure",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "PGDM",
+   "raw": "PGDM",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://gim.ac.in/admission/fees-and-financial-aid",
+   "source_title": "GIM Fees & Financial Aid",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Academic fee installment schedule for batch 2027-29",
+   "unit": "count",
+   "period": "2027-29",
+   "source_url": "https://gim.ac.in/admission/fees-and-financial-aid",
+   "source_title": "GIM Fees & Financial Aid",
+   "location": "fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 284,
+   "raw": "284 Batch Strength",
+   "unit": "count",
+   "period": "Batch 2024-26",
+   "source_url": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "source_title": "GIM PGDM Flagship Placement Report 2025-26 (Batch of 2024-2026)",
+   "location": "Placement season highlights",
+   "source_type": "official",
+   "note": "Batch 2025-27 strength 300 (summer section); 2023-25: 301"
+  }
+ },
+ "legal_status": {
+  "value": null,
+  "raw": "",
+  "unit": "text",
+  "period": "",
+  "source_url": "",
+  "source_title": "",
+  "location": "",
+  "source_type": "official",
+  "note": "AICTE-approved autonomous PGDM institute expected; approval letter not read this pass"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not verified in a document this pass"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not verified"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not verified"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited",
+   "source_title": "AACSB accredited schools",
+   "location": "listing page \"g\" (between Ghent University and Goethe University)",
+   "source_type": "accreditor",
+   "note": "No Goa Institute of Management entry; slug probes 404"
+  },
+  "equis": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EQUIS accredited schools",
+   "location": "INDIA",
+   "source_type": "accreditor",
+   "note": "EQUIS list (checked 2026-11-28) India section: IIMA, IIMB, IIMC, IIMI, IIMK, IIML, IIM Shillong, ISB, MDI, NMIMS SBM, SPJIMR, XLRI only."
+  },
+  "amba": {
+   "value": true,
+   "raw": "Goa Institute of Management",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA accredited schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": "AMBA accredited-schools page (checked 2026-11-28) INDIA (15): GIM, Great Lakes Chennai, IIM C/Indore/K/L/Ranchi/Rohtak/Trichy, ISB, IMI New Delhi (additional campuses Bhubaneswar and Kolkata), MDI, SPJIMR, TAPMI, XLRI."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2200000,
+   "raw": "Total (Acad. Fee) ₹ 22,00,000",
+   "unit": "INR total",
+   "period": "Batch 2027-29",
+   "source_url": "https://gim.ac.in/admission/fees-and-financial-aid",
+   "source_title": "GIM Fees & Financial Aid",
+   "location": "PGDM (Full Time) installment schedule",
+   "source_type": "official",
+   "note": "Installments 50,000 + 5,00,000 + 5,50,000 + 11,00,000. Only 2027-29 schedule published now; 2026-28 figure not found on official site."
+  },
+  "includes": {
+   "value": "Academic fee only",
+   "raw": "Total (Acad. Fee)",
+   "unit": "text",
+   "period": "Batch 2027-29",
+   "source_url": "https://gim.ac.in/admission/fees-and-financial-aid",
+   "source_title": "GIM Fees & Financial Aid",
+   "location": "",
+   "source_type": "official",
+   "note": "Hostel is a separate tab"
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "2027-29",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Hostel tab on fee page is JS-rendered; amount not readable"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "raw": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "unit": "text",
+   "period": "Final placements PGDM batch of 2024-2026",
+   "source_url": "https://gim.ac.in/placements/placement-reports",
+   "source_title": "GIM Placement Reports",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM batch of 2024-2026",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "No auditor named in 2026 report. GIM has a separate 'Audited Placement Reports' page (IPRS scans exist for BIFS/HCM 2023-24); flagship 2024-26 audit not checked."
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM batch of 2024-2026",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Only batch strength (284) printed"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM batch of 2024-2026",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated"
+  },
+  "median_ctc": {
+   "value": 1500000,
+   "raw": "15 LPA MEDIAN CTC",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM batch of 2024-2026",
+   "source_url": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "source_title": "GIM PGDM Flagship Placement Report 2025-26 (Batch of 2024-2026)",
+   "location": "Placement season highlights",
+   "source_type": "official",
+   "note": "Also on GIM blog"
+  },
+  "average_ctc": {
+   "value": 1627000,
+   "raw": "16.27 LPA AVERAGE CTC",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM batch of 2024-2026",
+   "source_url": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "source_title": "GIM PGDM Flagship Placement Report 2025-26 (Batch of 2024-2026)",
+   "location": "Placement season highlights",
+   "source_type": "official",
+   "note": "Top 10/20/50 averages 33.8/31.96/24.59 LPA; top 100 avg 20.68 LPA"
+  },
+  "highest_domestic_ctc": {
+   "value": 3500000,
+   "raw": "35 LPA HIGHEST CTC",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM batch of 2024-2026",
+   "source_url": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "source_title": "GIM PGDM Flagship Placement Report 2025-26 (Batch of 2024-2026)",
+   "location": "Placement season highlights",
+   "source_type": "official",
+   "note": "Domestic/international not stated"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Financial Services",
+     "share_pct": 25.38
+    },
+    {
+     "sector": "Information Technology",
+     "share_pct": 15.91
+    },
+    {
+     "sector": "Banking",
+     "share_pct": 12.88
+    },
+    {
+     "sector": "Consulting",
+     "share_pct": 12.5
+    },
+    {
+     "sector": "FMCD/FMCG",
+     "share_pct": 12.5
+    },
+    {
+     "sector": "Healthcare",
+     "share_pct": 4.55
+    },
+    {
+     "sector": "Manufacturing",
+     "share_pct": 3.79
+    },
+    {
+     "sector": "Insurance",
+     "share_pct": 2.65
+    },
+    {
+     "sector": "Retail",
+     "share_pct": 2.65
+    },
+    {
+     "sector": "Others",
+     "share_pct": 7.2
+    }
+   ],
+   "raw": "MAJOR RECRUITING SECTORS 25.38% FINANCIAL SERVICES ... 7.20% OTHERS",
+   "unit": "%",
+   "period": "Final placements PGDM batch of 2024-2026",
+   "source_url": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "source_title": "GIM PGDM Flagship Placement Report 2025-26 (Batch of 2024-2026)",
+   "location": "Major recruiting sectors",
+   "source_type": "official",
+   "note": "Basis (offers vs students) not stated"
+  },
+  "top_recruiters": {
+   "value": [
+    "SAP",
+    "JP Morgan Chase",
+    "Goldman Sachs",
+    "Morgan Stanley",
+    "Wells Fargo",
+    "Deloitte",
+    "Johnson & Johnson",
+    "Aditya Birla Capital"
+   ],
+   "raw": "(SAP, JP Morgan Chase, Goldman Sachs, Morgan Stanley, Wells Fargo, Deloitte, Johnson & Johnson, Aditya Birla Capital, amongst many others)",
+   "unit": "text",
+   "period": "Final placements PGDM batch of 2024-2026",
+   "source_url": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "source_title": "GIM PGDM Flagship Placement Report 2025-26 (Batch of 2024-2026)",
+   "location": "Placement chair message",
+   "source_type": "official",
+   "note": "Recruiter logo pages are images; 110+ recruiters; 50 PPOs"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "raw": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "unit": "text",
+   "period": "Summer internship PGDM batch 2025-2027",
+   "source_url": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "source_title": "GIM PGDM Flagship Placement Report 2025-26 (Batch of 2024-2026)",
+   "location": "Summer internship highlights",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 106307,
+   "raw": "1,06,307 AVERAGE STIPEND",
+   "unit": "INR total",
+   "period": "Summer internship PGDM batch 2025-2027",
+   "source_url": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "source_title": "GIM PGDM Flagship Placement Report 2025-26 (Batch of 2024-2026)",
+   "location": "Summer internship highlights",
+   "source_type": "official",
+   "note": "*All values in INR and Stipend for 2 Months"
+  },
+  "median_stipend": {
+   "value": 100000,
+   "raw": "1,00,000 MEDIAN STIPEND",
+   "unit": "INR total",
+   "period": "Summer internship PGDM batch 2025-2027",
+   "source_url": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "source_title": "GIM PGDM Flagship Placement Report 2025-26 (Batch of 2024-2026)",
+   "location": "Summer internship highlights",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_stipend": {
+   "value": 300000,
+   "raw": "3,00,000 HIGHEST STIPEND",
+   "unit": "INR total",
+   "period": "Summer internship PGDM batch 2025-2027",
+   "source_url": "https://gim.ac.in/sites/default/files/inline-files/PGDM%20Placement%20Report_2026.pdf",
+   "source_title": "GIM PGDM Flagship Placement Report 2025-26 (Batch of 2024-2026)",
+   "location": "Summer internship highlights",
+   "source_type": "official",
+   "note": "Top 10/20/50: 2,57,000/2,28,500/1,83,200; 47 recruiters"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summer internship PGDM batch 2025-2027",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Logos only"
+  }
+ },
+ "admission_tests": {
+  "value": null,
+  "raw": "",
+  "unit": "text",
+  "period": "",
+  "source_url": "",
+  "source_title": "",
+  "location": "",
+  "source_type": "official",
+  "note": "Admission process page not reachable (404) this pass"
+ },
+ "searched_but_missing": [
+  "2023-25 flagship report (R25) values are vector-graphic, not extractable; used 2024-26 report instead",
+  "Hostel/mess fee: JS tab not readable",
+  "2026-28 fee: only 2027-29 published",
+  "AICTE/AIU/NBA documents not read",
+  "Admission tests page 404"
+ ]
+}

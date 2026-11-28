@@ -1,0 +1,405 @@
+{
+ "college_id": "S06",
+ "short_name": "IIM Indore",
+ "programme": {
+  "name": {
+   "value": "PGP (MBA)",
+   "raw": "Post Graduate Programme in Management leading to award of MBA",
+   "unit": "text",
+   "period": "PGP 2026-28",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/01/Fee-Structure-for-PGP-Batch-2026-28-including-NRI-candidates-9-January-2026.pdf",
+   "source_title": "IIM Indore Fees Structure for PGP Batch 2026-28 (updated 09 January 2026)",
+   "location": "Header",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "Post Graduate Programme in Management leading to award of MBA",
+   "unit": "text",
+   "period": "PGP 2026-28",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/01/Fee-Structure-for-PGP-Batch-2026-28-including-NRI-candidates-9-January-2026.pdf",
+   "source_title": "IIM Indore Fees Structure for PGP Batch 2026-28 (updated 09 January 2026)",
+   "location": "Header",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Fees Structure for PGP Batch 2026-28 (Academic Year 2026-27 & 2027-28)",
+   "unit": "years",
+   "period": "PGP 2026-28",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/01/Fee-Structure-for-PGP-Batch-2026-28-including-NRI-candidates-9-January-2026.pdf",
+   "source_title": "IIM Indore Fees Structure for PGP Batch 2026-28 (updated 09 January 2026)",
+   "location": "Header",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 586,
+   "raw": "586 Batch Size; 492 MBA CANDIDATES; 94 DUAL DEGREE CANDIDATES",
+   "unit": "count",
+   "period": "Final placements 2024-26 (class of 2026)",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "source_title": "IIM Indore Consolidated Placement Report (Summer 2025-27 and Final 2024-26)",
+   "location": "Batch of 2024-26, p.12",
+   "source_type": "official",
+   "note": "Includes 94 dual-degree (IPM) students. The PGP (MBA) candidates alone number 492."
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act 2017 (awards MBA degree)",
+  "raw": "Indian Institutes of Management Act, 2017",
+  "unit": "text",
+  "period": "Act of 2017",
+  "source_url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Indian%20Institutes%20of%20Management%20Act,%202017.pdf",
+  "source_title": "Indian Institutes of Management Act, 2017 (copy on thc.nic.in)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "The saved Act PDF is a scan with no text layer, so the Schedule entry for this institute was not text-verified. "
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "Indian Institute of Management Indore | AACSB Accredited; Accreditation: Business",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited/i/indian-institute-of-management-indore",
+   "source_title": "AACSB - Indian Institute of Management Indore",
+   "location": "School page",
+   "source_type": "accreditor",
+   "note": "Business accreditation shown on AACSB's school page. Directory checked 2026-11-28."
+  },
+  "equis": {
+   "value": true,
+   "raw": "Indian Institute of Management Indore (IIMI) (5 years)",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD - EQUIS accredited schools list",
+   "location": "India section",
+   "source_type": "accreditor",
+   "note": "Listed with a 5 years accreditation term. Directory checked 2026-11-28. Institution-level accreditation."
+  },
+  "amba": {
+   "value": true,
+   "raw": "Indian Institute of Management Indore",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA - Accredited schools directory",
+   "location": "India entries",
+   "source_type": "accreditor",
+   "note": "The school is listed. AMBA accredits specific programmes, and which programmes (for example the 2-year PGP/MBA) the listing covers was not checked. Directory checked 2026-11-28."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2515800,
+   "raw": "Grand Total 1,304,000 [AY 2026-27] ... 1,211,800 [AY 2027-28]",
+   "unit": "INR total",
+   "period": "PGP batch 2026-28 (Indian students through CAT)",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/01/Fee-Structure-for-PGP-Batch-2026-28-including-NRI-candidates-9-January-2026.pdf",
+   "source_title": "IIM Indore Fees Structure for PGP Batch 2026-28 (updated 09 January 2026)",
+   "location": "Table 'For Indian Students through CAT'",
+   "source_type": "official",
+   "note": "Sum of the two printed annual grand totals. Course fee alone is 12,00,000 x 2 = 24,00,000. The total includes a refundable caution deposit of 50,000 and a mess deposit of 54,000."
+  },
+  "includes": {
+   "value": "Course fee, alumni fee + GST, refundable caution deposit, mess deposit",
+   "raw": "1 Course Fee 1,200,000 ... 2 Alumni Fee ... GST @ 18% ... 3 Refundable Caution Deposit 50,000 ... 4 Mess Deposit 54,000",
+   "unit": "text",
+   "period": "PGP 2026-28",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/01/Fee-Structure-for-PGP-Batch-2026-28-including-NRI-candidates-9-January-2026.pdf",
+   "source_title": "IIM Indore Fees Structure for PGP Batch 2026-28 (updated 09 January 2026)",
+   "location": "Table",
+   "source_type": "official",
+   "note": "Course fee excludes textbooks. Mediclaim premium is deducted from the caution deposit."
+  },
+  "hostel_mess": {
+   "value": "Mess deposit 54,000 (first year, adjusted against actual bill); hostel not itemised separately",
+   "raw": "Mess Deposit ** 54,000 ... ** Mess deposit will be paid the SAC and will be adjusted against actual mess bill.",
+   "unit": "text",
+   "period": "PGP 2026-28",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/01/Fee-Structure-for-PGP-Batch-2026-28-including-NRI-candidates-9-January-2026.pdf",
+   "source_title": "IIM Indore Fees Structure for PGP Batch 2026-28 (updated 09 January 2026)",
+   "location": "Table + notes",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "raw": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "unit": "text",
+   "period": "Final placements 2024-26 (class of 2026)",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "source_title": "IIM Indore Consolidated Placement Report (Summer 2025-27 and Final 2024-26)",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26 (class of 2026)",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "source_title": "IIM Indore Consolidated Placement Report (Summer 2025-27 and Final 2024-26)",
+   "location": "",
+   "source_type": "official",
+   "note": "No audit or IPRS statement in the report text."
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "count",
+   "period": "Final placements 2024-26 (class of 2026)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not reported."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "%",
+   "period": "Final placements 2024-26 (class of 2026)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not stated for final placements (the 100% claim in the report is for summers)."
+  },
+  "median_ctc": {
+   "value": 2500000,
+   "raw": "Average and median packages stood strong at 27.27 Lakhs and 25.00 Lakhs, respectively.",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 (class of 2026)",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "source_title": "IIM Indore Consolidated Placement Report (Summer 2025-27 and Final 2024-26)",
+   "location": "Final Placement Report 2024-26 Summary, p.11; '25 LPA CTC Median' p.13",
+   "source_type": "official",
+   "note": "The batch includes 94 dual-degree (IPM) students, so the figure likely mixes PGP and IPM. Domestic or international not stated."
+  },
+  "average_ctc": {
+   "value": 2727000,
+   "raw": "Average ... packages stood strong at 27.27 Lakhs",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 (class of 2026)",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "source_title": "IIM Indore Consolidated Placement Report (Summer 2025-27 and Final 2024-26)",
+   "location": "Summary, p.11",
+   "source_type": "official",
+   "note": "Printed as 'CTC Average 27.3 LPA' on p.13. Likely mixes PGP and IPM (see median)."
+  },
+  "highest_domestic_ctc": {
+   "value": 8254000,
+   "raw": "the highest package reaching 82.54 Lakhs per annum",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 (class of 2026)",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "source_title": "IIM Indore Consolidated Placement Report (Summer 2025-27 and Final 2024-26)",
+   "location": "Summary, p.11",
+   "source_type": "official",
+   "note": "Domestic or international not stated. Printed as '82.5 LPA' on p.13."
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting",
+     "share_pct": 41
+    },
+    {
+     "sector": "Finance",
+     "share_pct": 20
+    },
+    {
+     "sector": "GenMan, Ops & HR",
+     "share_pct": 15
+    },
+    {
+     "sector": "Sales & Marketing",
+     "share_pct": 13
+    },
+    {
+     "sector": "Prod & IT/Analytics",
+     "share_pct": 11
+    }
+   ],
+   "raw": "DOMAINS 41% Consulting 20% Finance 15% GenMan, Ops & HR 13% Sales & Marketing 11% Prod & IT/Analytics",
+   "unit": "%",
+   "period": "Final placements 2024-26 (class of 2026)",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "source_title": "IIM Indore Consolidated Placement Report (Summer 2025-27 and Final 2024-26)",
+   "location": "Placement Statistics, p.13; confirmed in Domain Overview text",
+   "source_type": "official",
+   "note": "Share of offers by domain."
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture Strategy & Consulting",
+    "Bain Capability Network",
+    "Boston Consulting Group",
+    "Deloitte India",
+    "Deloitte USI",
+    "EY",
+    "Infosys Consulting",
+    "KPMG",
+    "PwC India",
+    "PwC US",
+    "Synergy Consulting",
+    "Vector Consulting",
+    "Aditya Birla Capital",
+    "Bank of America",
+    "Barclays",
+    "BNY",
+    "The D. E. Shaw Group",
+    "Deutsche Bank",
+    "Goldman Sachs",
+    "HSBC"
+   ],
+   "raw": "participation from leading consulting firms including Accenture Strategy & Consulting, Bain Capability Network, ...",
+   "unit": "text",
+   "period": "Final placements 2024-26 (class of 2026)",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "source_title": "IIM Indore Consolidated Placement Report (Summer 2025-27 and Final 2024-26)",
+   "location": "Domain Overview, p.14",
+   "source_type": "official",
+   "note": "Named in the Consulting and Finance write-ups, with no offer counts. Truncated at 20."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "raw": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "unit": "text",
+   "period": "Summer placements 2025-27 batch",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "source_title": "IIM Indore Consolidated Placement Report (Summer 2025-27 and Final 2024-26)",
+   "location": "Summer Placement Report 2025-27 section",
+   "source_type": "official",
+   "note": "561 participants; 230+ recruiters; reported as 100% complete."
+  },
+  "average_stipend": {
+   "value": 263000,
+   "raw": "average and median stipends reaching 2.63 Lakhs and 2.50 Lakhs",
+   "unit": "INR (period not stated)",
+   "period": "Summer placements 2025-27 batch",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "source_title": "IIM Indore Consolidated Placement Report (Summer 2025-27 and Final 2024-26)",
+   "location": "Summary, p.4",
+   "source_type": "official",
+   "note": "The report does not say whether this is per month or for the whole internship. Not normalised. The batch includes 85 dual-degree (IPM) students."
+  },
+  "median_stipend": {
+   "value": 250000,
+   "raw": "median stipends reaching ... 2.50 Lakhs",
+   "unit": "INR (period not stated)",
+   "period": "Summer placements 2025-27 batch",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "source_title": "IIM Indore Consolidated Placement Report (Summer 2025-27 and Final 2024-26)",
+   "location": "Summary, p.4",
+   "source_type": "official",
+   "note": "Period not stated (see average_stipend)."
+  },
+  "highest_stipend": {
+   "value": 792000,
+   "raw": "The highest stipend peaked at an impressive 7.92 Lakhs.",
+   "unit": "INR (period not stated)",
+   "period": "Summer placements 2025-27 batch",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "source_title": "IIM Indore Consolidated Placement Report (Summer 2025-27 and Final 2024-26)",
+   "location": "Summary, p.4",
+   "source_type": "official",
+   "note": "Period not stated."
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture",
+    "Boston Consulting Group (BCG)",
+    "Capgemini",
+    "Deloitte USI",
+    "Monitor Deloitte",
+    "PwC US",
+    "Synergy Consulting",
+    "Vector Consulting",
+    "American Express",
+    "Barclays",
+    "DE Shaw",
+    "DESRI",
+    "Deutsche Bank",
+    "Goldman Sachs",
+    "JPMorgan Chase & Co. (JPMC)",
+    "Mastercard",
+    "Morgan Stanley",
+    "Nomura",
+    "AB InBev",
+    "Hindustan Unilever"
+   ],
+   "raw": "Top-tier strategy and management advisory firms, including Accenture, Boston Consulting Group (BCG), Capgemini, ...",
+   "unit": "text",
+   "period": "Summer placements 2025-27 batch",
+   "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/08/Final-Placement-Report-2026.pdf",
+   "source_title": "IIM Indore Consolidated Placement Report (Summer 2025-27 and Final 2024-26)",
+   "location": "Domain Overview, pp.7-9",
+   "source_type": "official",
+   "note": "Named in the domain write-ups, with no counts. Truncated at 20. 'Hindustan Unilever' is printed as 'HUL' in the report."
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "For Indian Students through CAT ... For NRI/Foreign National students through GMAT/SAT",
+  "unit": "text",
+  "period": "PGP 2026-28",
+  "source_url": "https://iimidr.ac.in/wp-content/uploads/2026/01/Fee-Structure-for-PGP-Batch-2026-28-including-NRI-candidates-9-January-2026.pdf",
+  "source_title": "IIM Indore Fees Structure for PGP Batch 2026-28 (updated 09 January 2026)",
+  "location": "Table headings",
+  "source_type": "official",
+  "note": "NRI and foreign nationals are admitted through GMAT/SAT."
+ },
+ "searched_but_missing": [
+  "PGP-only (excluding IPM dual degree) salary figures",
+  "Stipend period (per month vs total)",
+  "AICTE/AIU/NBA status (not researched)"
+ ]
+}

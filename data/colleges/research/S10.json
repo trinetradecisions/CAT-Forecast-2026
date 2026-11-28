@@ -1,0 +1,397 @@
+{
+ "college_id": "S10",
+ "short_name": "IIM Ranchi",
+ "programme": {
+  "name": {
+   "value": "MBA",
+   "raw": "MBA",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26 batch (AY 2025-26)",
+   "source_url": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
+   "source_title": "IIM Ranchi Audited Final Placement Report, Academic Year 2025-26, Batch 2024-26",
+   "location": "p.5 'RANCHI MBA'",
+   "source_type": "official",
+   "note": "Flagship MBA; MBA-HRM and MBA-BA reported separately and excluded"
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "MBA",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
+   "source_title": "IIM Ranchi Audited Final Placement Report, Academic Year 2025-26, Batch 2024-26",
+   "location": "p.5",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Batch 2024-26",
+   "unit": "count",
+   "period": "Final placements MBA 2024-26 batch (AY 2025-26)",
+   "source_url": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
+   "source_title": "IIM Ranchi Audited Final Placement Report, Academic Year 2025-26, Batch 2024-26",
+   "location": "cover",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": null,
+   "raw": "",
+   "unit": "count",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Final report prints no student counts; not found"
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act, 2017 (institution of national importance; awards MBA degree)",
+  "raw": "Indian Institute of Management, Ranchi (listed in the Schedule)",
+  "unit": "text",
+  "period": "Act No. 33 of 2017",
+  "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+  "source_title": "The Indian Institutes of Management Act, 2017 (India Code)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "Schedule entry not re-read line by line in this pass; all 20 IIMs including this one are in the Act's Schedule"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable as reported: IIMs are statutory degree-granting institutions under the IIM Act 2017; no AICTE approval document searched"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: programme awards an MBA degree under the IIM Act 2017, not a PGDM needing AIU equivalence"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched (time budget)"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?searchTerm=indian",
+   "source_title": "AACSB accredited schools directory (searchTerm=indian, also searched by city name)",
+   "location": "search results",
+   "source_type": "accreditor",
+   "note": "IIM Ranchi not returned for searchTerm 'indian' (IIM Calcutta, Indore, Lucknow, Shillong, Udaipur returned) nor for its city name"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIM Ranchi not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": true,
+   "raw": "Listed: Indian Institute of Management Ranchi",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": ""
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 1920000,
+   "raw": "Does the total fee of Rs. 19.20 lakhs include hostel and mess charges ... It includes hostel charges but mess fee needs to be paid separately",
+   "unit": "INR total",
+   "period": "MBA 2026-28 admissions",
+   "source_url": "https://iimranchi.ac.in/media/2026/05/Admissions-Related-FAQs.pdf",
+   "source_title": "IIM Ranchi Admissions Related FAQs (May 2026)",
+   "location": "Fee related FAQ",
+   "source_type": "official",
+   "note": "Total stated in FAQ; the linked term-wise fee structure PDF was not downloaded/read. Not stated whether caution deposit is included"
+  },
+  "includes": {
+   "value": "Includes hostel charges; mess separate",
+   "raw": "It includes hostel charges but mess fee needs to be paid separately",
+   "unit": "text",
+   "period": "MBA 2026-28",
+   "source_url": "https://iimranchi.ac.in/media/2026/05/Admissions-Related-FAQs.pdf",
+   "source_title": "IIM Ranchi Admissions Related FAQs (May 2026)",
+   "location": "Fee related FAQ",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "mess fee needs to be paid separately",
+   "unit": "INR total",
+   "period": "MBA 2026-28",
+   "source_url": "https://iimranchi.ac.in/media/2026/05/Admissions-Related-FAQs.pdf",
+   "source_title": "IIM Ranchi Admissions Related FAQs (May 2026)",
+   "location": "Fee related FAQ",
+   "source_type": "official",
+   "note": "Mess amount not given in FAQ"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
+   "raw": "Final Placement Report Academic Year 2025-26 Batch 2024-26",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26 batch (AY 2025-26)",
+   "source_url": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
+   "source_title": "IIM Ranchi Audited Final Placement Report, Academic Year 2025-26, Batch 2024-26",
+   "location": "cover",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "Audited by B.C. Dutta & Co., Chartered Accountants (IPRS conformance)",
+   "raw": "to express an opinion on its conformance with Indian Placement Reporting Standards (IPRS)",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26 batch (AY 2025-26)",
+   "source_url": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
+   "source_title": "IIM Ranchi Audited Final Placement Report, Academic Year 2025-26, Batch 2024-26",
+   "location": "pp.2-3 audit letter dated 03/06/2026",
+   "source_type": "official",
+   "note": "Audit covers MBA, MBA-HRM, MBA-BA"
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "count",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not printed"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "%",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not printed"
+  },
+  "median_ctc": {
+   "value": 1800000,
+   "raw": "Median 18.00 (*per annum figures in INR Lakhs)",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26 batch (AY 2025-26)",
+   "source_url": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
+   "source_title": "IIM Ranchi Audited Final Placement Report, Academic Year 2025-26, Batch 2024-26",
+   "location": "p.5 MBA",
+   "source_type": "official",
+   "note": "Report is a scanned infographic; values read from its OCR text layer"
+  },
+  "average_ctc": {
+   "value": 1926000,
+   "raw": "Average 19.26 (*per annum figures in INR Lakhs)",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26 batch (AY 2025-26)",
+   "source_url": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
+   "source_title": "IIM Ranchi Audited Final Placement Report, Academic Year 2025-26, Batch 2024-26",
+   "location": "p.5 MBA",
+   "source_type": "official",
+   "note": "Report is a scanned infographic; values read from its OCR text layer; top 25% avg 24.90, top 80% avg 20.40, avg PPO 19.28 LPA"
+  },
+  "highest_domestic_ctc": {
+   "value": 5250000,
+   "raw": "Highest 52.50",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26 batch (AY 2025-26)",
+   "source_url": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
+   "source_title": "IIM Ranchi Audited Final Placement Report, Academic Year 2025-26, Batch 2024-26",
+   "location": "p.5 MBA",
+   "source_type": "official",
+   "note": "Report is a scanned infographic; values read from its OCR text layer; not labelled domestic/international. Institute also announced a Rs 1.2 Cr offer, which was EMBA, not MBA"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "BFSI & Fintech",
+     "share_pct": 32.07
+    },
+    {
+     "sector": "Manufacturing",
+     "share_pct": 17.93
+    },
+    {
+     "sector": "IT & ITES",
+     "share_pct": 15.22
+    },
+    {
+     "sector": "Others",
+     "share_pct": 11.42
+    },
+    {
+     "sector": "FMCG",
+     "share_pct": 7.61
+    },
+    {
+     "sector": "E-commerce & Tech",
+     "share_pct": 5.43
+    },
+    {
+     "sector": "Automobile",
+     "share_pct": 5.43
+    },
+    {
+     "sector": "Consulting & Professional Services",
+     "share_pct": 4.89
+    }
+   ],
+   "raw": "BFSI & Fintech - 32.07% ... Consulting & Professional Services - 4.89%",
+   "unit": "%",
+   "period": "Final placements MBA 2024-26 batch (AY 2025-26)",
+   "source_url": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
+   "source_title": "IIM Ranchi Audited Final Placement Report, Academic Year 2025-26, Batch 2024-26",
+   "location": "p.5 MBA",
+   "source_type": "official",
+   "note": "Report is a scanned infographic; values read from its OCR text layer"
+  },
+  "top_recruiters": {
+   "value": [
+    "ABInBev",
+    "Accenture",
+    "Accenture Strategy",
+    "Aditya Birla Capital",
+    "AkzoNobel",
+    "Asian Paints",
+    "Axis Bank",
+    "Bharat Petroleum",
+    "Capgemini",
+    "Cognizant",
+    "Deloitte",
+    "GAIL (India) Limited",
+    "HDFC Ergo",
+    "Havells",
+    "JP Morgan Chase",
+    "L&T Finance",
+    "Maruti Suzuki",
+    "Samsung Research",
+    "SBI Caps",
+    "Tata Capital"
+   ],
+   "raw": "Prominent Associations",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26 batch (AY 2025-26)",
+   "source_url": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
+   "source_title": "IIM Ranchi Audited Final Placement Report, Academic Year 2025-26, Batch 2024-26",
+   "location": "p.13",
+   "source_type": "official",
+   "note": "Names read from logo page OCR; list covers all three MBA programmes"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://iimranchi.ac.in/media/2026/06/IIM-Ranchi-Summer-Internship-Placement-Report-2025-2026.pdf",
+   "raw": "Summer Internship Placement Report AY 2025-26 Batch 2025-27",
+   "unit": "text",
+   "period": "Summer internships MBA 2025-27 batch (AY 2025-26)",
+   "source_url": "https://iimranchi.ac.in/media/2026/06/IIM-Ranchi-Summer-Internship-Placement-Report-2025-2026.pdf",
+   "source_title": "IIM Ranchi Summer Internship Placement Report, AY 2025-26, Batch 2025-27",
+   "location": "cover",
+   "source_type": "official",
+   "note": "Audited by B.C. Dutta & Co. (IPRS), 13/06/2026"
+  },
+  "average_stipend": {
+   "value": 151000,
+   "raw": "Highest 3.69 Average 1.51 ... *figures are stipend in INR Lakhs for a two month period",
+   "unit": "INR total",
+   "period": "Summer internships MBA 2025-27 batch (AY 2025-26)",
+   "source_url": "https://iimranchi.ac.in/media/2026/06/IIM-Ranchi-Summer-Internship-Placement-Report-2025-2026.pdf",
+   "source_title": "IIM Ranchi Summer Internship Placement Report, AY 2025-26, Batch 2025-27",
+   "location": "MBA page",
+   "source_type": "official",
+   "note": "Report is a scanned infographic; values read from its OCR text layer; two-month stipend"
+  },
+  "median_stipend": {
+   "value": 130000,
+   "raw": "Median 1.30",
+   "unit": "INR total",
+   "period": "Summer internships MBA 2025-27 batch (AY 2025-26)",
+   "source_url": "https://iimranchi.ac.in/media/2026/06/IIM-Ranchi-Summer-Internship-Placement-Report-2025-2026.pdf",
+   "source_title": "IIM Ranchi Summer Internship Placement Report, AY 2025-26, Batch 2025-27",
+   "location": "MBA page",
+   "source_type": "official",
+   "note": "Report is a scanned infographic; values read from its OCR text layer; two-month stipend"
+  },
+  "highest_stipend": {
+   "value": 369000,
+   "raw": "Highest 3.69",
+   "unit": "INR total",
+   "period": "Summer internships MBA 2025-27 batch (AY 2025-26)",
+   "source_url": "https://iimranchi.ac.in/media/2026/06/IIM-Ranchi-Summer-Internship-Placement-Report-2025-2026.pdf",
+   "source_title": "IIM Ranchi Summer Internship Placement Report, AY 2025-26, Batch 2025-27",
+   "location": "MBA page",
+   "source_type": "official",
+   "note": "Report is a scanned infographic; values read from its OCR text layer; two-month stipend"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not extracted; MBA SIP total recruiters printed as 58"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "CAT",
+  "unit": "text",
+  "period": "MBA 2026-28 admissions",
+  "source_url": "https://iimranchi.ac.in/media/2026/05/Admissions-Related-FAQs.pdf",
+  "source_title": "IIM Ranchi Admissions Related FAQs (May 2026)",
+  "location": "Scholarship FAQ",
+  "source_type": "official",
+  "note": "FAQ refers to CAT marks for merit scholarship; CAT is the IIM common admission test"
+ },
+ "searched_but_missing": [
+  "Student counts / % placed not printed in 2024-26 final report",
+  "Batch size not found",
+  "Term-wise fee structure PDF not read (total taken from official FAQ)",
+  "NBA not searched"
+ ]
+}

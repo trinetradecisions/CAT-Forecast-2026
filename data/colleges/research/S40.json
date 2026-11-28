@@ -1,0 +1,404 @@
+{
+ "college_id": "S40",
+ "short_name": "IIT Bombay SJMSOM",
+ "programme": {
+  "name": {
+   "value": "MBA",
+   "raw": "MBA Programme",
+   "unit": "text",
+   "period": "Brochure 2026",
+   "source_url": "https://www.som.iitb.ac.in/admissions/MBA_Brochure_2026.pdf",
+   "source_title": "SJMSOM MBA Programme Brochure 2026",
+   "location": "Contents",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "MBA",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.som.iitb.ac.in/admissions/MBA_Brochure_2026.pdf",
+   "source_title": "SJMSOM MBA Programme Brochure 2026",
+   "location": "",
+   "source_type": "official",
+   "note": "Degree awarded by IIT Bombay"
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "final placement process for the MBA batch of 2024-26",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Final-Placement-Report-2024-26.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "Foreword",
+   "source_type": "official",
+   "note": "Duration inferred from batch label 2024-26; not stated as a number"
+  },
+  "batch_size": {
+   "value": 126,
+   "raw": "126 Batch Size",
+   "unit": "count",
+   "period": "MBA 2024-26",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Final-Placement-Report-2024-26.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "p.2 Batch highlights",
+   "source_type": "official",
+   "note": "Class of 2025-27: 113"
+  }
+ },
+ "legal_status": {
+  "value": "Academic unit of IIT Bombay (Institute of National Importance under the Institutes of Technology Act, 1961)",
+  "raw": "Shailesh J. Mehta School of Management, IIT Bombay",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://www.som.iitb.ac.in/admissions/MBA_Brochure_2026.pdf",
+  "source_title": "SJMSOM MBA Brochure 2026",
+  "location": "cover",
+  "source_type": "official_claim",
+  "note": "Act citation not checked against a government source"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched; IIT department"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: IIT degree"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB accredited schools directory, filter India (32 results)",
+   "location": "India results pages 1-4",
+   "source_type": "accreditor",
+   "note": "IIT Bombay / SJMSOM not among the 32 India entries"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIT Bombay / SJMSOM not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "IIT Bombay / SJMSOM not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found on som.iitb.ac.in (MBA Brochure 2026 has no fee section); IIT Bombay Academic Section fee circular seen only on an aggregator mirror - not used"
+  },
+  "includes": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "See total_programme_fee"
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Final-Placement-Report-2024-26.pdf",
+   "raw": "FINAL PLACEMENT REPORT 2024-26",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://www.som.iitb.ac.in/placement-reports/",
+   "source_title": "SJMSOM placement reports page",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Final-Placement-Report-2024-26.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": 126,
+   "raw": "126 Batch Size",
+   "unit": "count",
+   "period": "MBA 2024-26",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Final-Placement-Report-2024-26.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "p.2",
+   "source_type": "official",
+   "note": ""
+  },
+  "pct_placed": {
+   "value": 100,
+   "raw": "has been successfully completed with 100% placements",
+   "unit": "%",
+   "period": "MBA 2024-26",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Final-Placement-Report-2024-26.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "Foreword (Head of School)",
+   "source_type": "official",
+   "note": ""
+  },
+  "median_ctc": {
+   "value": 2600000,
+   "raw": "26 LPA Median CTC",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Final-Placement-Report-2024-26.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "p.3 Key highlights",
+   "source_type": "official",
+   "note": "Top 25%ile 33.36 L, top 50%ile 32.00 L, top 75%ile 30.95 L (median CTC split)"
+  },
+  "average_ctc": {
+   "value": 2816000,
+   "raw": "28.16 LPA Average CTC",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Final-Placement-Report-2024-26.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "p.3",
+   "source_type": "official",
+   "note": "PPO rate 35.7%"
+  },
+  "highest_domestic_ctc": {
+   "value": 5380000,
+   "raw": "53.80 LPA Highest CTC",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Final-Placement-Report-2024-26.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "p.3",
+   "source_type": "official",
+   "note": "Domestic/international not stated"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting",
+     "share_pct": 26
+    },
+    {
+     "sector": "E-Comm & IT",
+     "share_pct": 26
+    },
+    {
+     "sector": "BFSI & Conglomerates",
+     "share_pct": 21
+    },
+    {
+     "sector": "Pharma & Others",
+     "share_pct": 16
+    },
+    {
+     "sector": "FMCG/FMCD",
+     "share_pct": 11
+    }
+   ],
+   "raw": "STUDENT SPLIT: 26% Consulting; 16% Pharma & Others; 11% FMCG/FMCD; 21% BFSI & Conglomerates; 26% E-Comm & IT",
+   "unit": "%",
+   "period": "MBA 2024-26",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Final-Placement-Report-2024-26.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "p.3 Student split",
+   "source_type": "official",
+   "note": "Share of students by sector. A separate 'Company split' (20/20/18/23/19%) could not be paired with labels"
+  },
+  "top_recruiters": {
+   "value": [
+    "Aditya Birla Capital",
+    "Axis Bank",
+    "ICICI Bank",
+    "JPMorgan Chase & Co.",
+    "Nomura",
+    "Yes Bank",
+    "Godrej",
+    "Reliance",
+    "TAS",
+    "Accenture Strategy",
+    "Alvarez & Marsal",
+    "Capgemini",
+    "Deloitte USI",
+    "EY",
+    "Kearney",
+    "PwC",
+    "Amazon",
+    "Flipkart",
+    "Zepto",
+    "Mastercard"
+   ],
+   "raw": "This placement season saw renowned BFSI companies such as ...",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Final-Placement-Report-2024-26.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "pp.4-5 Sector highlights",
+   "source_type": "official",
+   "note": "Names from sector paragraphs, not ranked"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Summer-Placement-Class-of-2027.pdf",
+   "raw": "SUMMER PLACEMENT REPORT 2025-2026 (batch of 2025-27)",
+   "unit": "text",
+   "period": "Summer MBA 2025-27",
+   "source_url": "https://www.som.iitb.ac.in/placement-reports/",
+   "source_title": "SJMSOM placement reports page",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 321000,
+   "raw": "3.21 L Average Stipend",
+   "unit": "INR (as reported)",
+   "period": "Summer MBA 2025-27",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Summer-Placement-Class-of-2027.pdf",
+   "source_title": "Summer Placement Class of 2027",
+   "location": "p.3 Key highlights",
+   "source_type": "official",
+   "note": "Period not stated"
+  },
+  "median_stipend": {
+   "value": 305000,
+   "raw": "3.05 L Median Stipend",
+   "unit": "INR (as reported)",
+   "period": "Summer MBA 2025-27",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Summer-Placement-Class-of-2027.pdf",
+   "source_title": "Summer Placement Class of 2027",
+   "location": "p.3",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_stipend": {
+   "value": 500000,
+   "raw": "5 L Highest Stipend",
+   "unit": "INR (as reported)",
+   "period": "Summer MBA 2025-27",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Summer-Placement-Class-of-2027.pdf",
+   "source_title": "Summer Placement Class of 2027",
+   "location": "p.3",
+   "source_type": "official",
+   "note": ""
+  },
+  "top_recruiters": {
+   "value": [
+    "Barclays",
+    "Citi",
+    "DESRI",
+    "HDFC Ergo",
+    "JPMorgan Chase & Co.",
+    "Godrej",
+    "Reliance",
+    "TAS",
+    "Accenture Strategy",
+    "Deloitte USI",
+    "Kearney",
+    "Marsh McLennan",
+    "Miebach Consulting",
+    "PwC US",
+    "Valorant Consulting",
+    "Amazon",
+    "eBay",
+    "Mastercard",
+    "Cipla",
+    "Dr. Reddy's Laboratories"
+   ],
+   "raw": "prominent BFSI companies such as Barclays, Citi, ...",
+   "unit": "text",
+   "period": "Summer MBA 2025-27",
+   "source_url": "https://www.som.iitb.ac.in/wp-content/uploads/2016/07/Summer-Placement-Class-of-2027.pdf",
+   "source_title": "Summer Placement Class of 2027",
+   "location": "pp.4-5",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "shortlisted for Personal Interview (PI) based on their performance in CAT 2024",
+  "unit": "text",
+  "period": "Brochure 2026 (2025-27 cycle)",
+  "source_url": "https://www.som.iitb.ac.in/admissions/MBA_Brochure_2026.pdf",
+  "source_title": "SJMSOM MBA Brochure 2026",
+  "location": "Admissions section",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "MBA fee (total, inclusions, hostel) - som.iitb.ac.in and MBA Brochure 2026; not found on an official IITB-hosted page",
+  "Company-wise sector split labels - ambiguous in PDF text"
+ ]
+}

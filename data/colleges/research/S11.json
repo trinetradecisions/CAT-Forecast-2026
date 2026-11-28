@@ -1,0 +1,395 @@
+{
+ "college_id": "S11",
+ "short_name": "IIM Raipur",
+ "programme": {
+  "name": {
+   "value": "PGP (MBA)",
+   "raw": "PGP",
+   "unit": "text",
+   "period": "2025-27",
+   "source_url": "https://iimraipur.ac.in/wp-content/uploads/2025/01/Fee-Structure_PGP-2025-27-1.pdf",
+   "source_title": "IIM Raipur Fee Structure for PGP 2025-27 Batch",
+   "location": "title",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "PGP",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://iimraipur.ac.in/wp-content/uploads/2025/01/Fee-Structure_PGP-2025-27-1.pdf",
+   "source_title": "IIM Raipur Fee Structure for PGP 2025-27 Batch",
+   "location": "title",
+   "source_type": "official",
+   "note": "IIM Act 2017 institute; PGP leads to MBA degree (degree naming not re-verified on an official page in this pass)"
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "1st Year Fees ... 2nd Year Fees (6 terms)",
+   "unit": "count",
+   "period": "2025-27",
+   "source_url": "https://iimraipur.ac.in/wp-content/uploads/2025/01/Fee-Structure_PGP-2025-27-1.pdf",
+   "source_title": "IIM Raipur Fee Structure for PGP 2025-27 Batch",
+   "location": "fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 347,
+   "raw": "Out of 347 students registered and eligible for placement",
+   "unit": "count",
+   "period": "Final placements PGP 2023-25 batch",
+   "source_url": "https://alumni.iimraipur.edu.in/IIMRaipurAnualReport/FP_Report_2023-25.pdf",
+   "source_title": "IIM Raipur Final Placement Report PGP 2023-25",
+   "location": "p.1 Foreword",
+   "source_type": "official",
+   "note": "Students registered and eligible for final placement, not intake"
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act, 2017 (institution of national importance; awards MBA degree)",
+  "raw": "Indian Institute of Management, Raipur (listed in the Schedule)",
+  "unit": "text",
+  "period": "Act No. 33 of 2017",
+  "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+  "source_title": "The Indian Institutes of Management Act, 2017 (India Code)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "Schedule entry not re-read line by line in this pass; all 20 IIMs including this one are in the Act's Schedule"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable as reported: IIMs are statutory degree-granting institutions under the IIM Act 2017; no AICTE approval document searched"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: programme awards an MBA degree under the IIM Act 2017, not a PGDM needing AIU equivalence"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched (time budget)"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?searchTerm=indian",
+   "source_title": "AACSB accredited schools directory (searchTerm=indian, also searched by city name)",
+   "location": "search results",
+   "source_type": "accreditor",
+   "note": "IIM Raipur not returned for searchTerm 'indian' (IIM Calcutta, Indore, Lucknow, Shillong, Udaipur returned) nor for its city name"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIM Raipur not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "IIM Raipur not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2000000,
+   "raw": "Total Fees (excluding caution deposit, boarding charges and medical insurance charges) 20,00,000.00",
+   "unit": "INR total",
+   "period": "PGP 2025-27 batch",
+   "source_url": "https://iimraipur.ac.in/wp-content/uploads/2025/01/Fee-Structure_PGP-2025-27-1.pdf",
+   "source_title": "IIM Raipur Fee Structure for PGP 2025-27 Batch",
+   "location": "fee table bottom",
+   "source_type": "official",
+   "note": "Includes academic fees (9,41,000 + 9,00,000), lodging charges (70,500 per year), student association (7,000) and alumni charges (11,000). A 2026-28 fee document was not found on iimraipur.ac.in/fee-structure/ (page still shows 2024-26: Rs 18,00,000)"
+  },
+  "includes": {
+   "value": "Academic fees, lodging (twin sharing), student association and alumni activities charges",
+   "raw": "Academic Fees / Lodging Charges / Student Association charges / Alumni Activities Charges",
+   "unit": "text",
+   "period": "PGP 2025-27",
+   "source_url": "https://iimraipur.ac.in/wp-content/uploads/2025/01/Fee-Structure_PGP-2025-27-1.pdf",
+   "source_title": "IIM Raipur Fee Structure for PGP 2025-27 Batch",
+   "location": "fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "Boarding (mess) charges (15,000/- to 22,000/- per Trimester) to be paid separately",
+   "unit": "INR total",
+   "period": "PGP 2025-27",
+   "source_url": "https://iimraipur.ac.in/wp-content/uploads/2025/01/Fee-Structure_PGP-2025-27-1.pdf",
+   "source_title": "IIM Raipur Fee Structure for PGP 2025-27 Batch",
+   "location": "Important Notes 2",
+   "source_type": "official",
+   "note": "Lodging included in total; mess extra at Rs 15,000-22,000 per trimester; caution deposit Rs 30,000; medical insurance Rs 1,500-3,000/yr extra"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://alumni.iimraipur.edu.in/IIMRaipurAnualReport/FP_Report_2023-25.pdf",
+   "raw": "Final Placement Report PGP 2023 - 25",
+   "unit": "text",
+   "period": "Final placements PGP 2023-25 batch",
+   "source_url": "https://alumni.iimraipur.edu.in/IIMRaipurAnualReport/FP_Report_2023-25.pdf",
+   "source_title": "IIM Raipur Final Placement Report PGP 2023-25",
+   "location": "cover",
+   "source_type": "official",
+   "note": "Linked from https://iimraipur.ac.in/final-placement-report/ ; 2024-26 report not yet posted there"
+  },
+  "audited": {
+   "value": "None stated",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGP 2023-25 batch",
+   "source_url": "https://alumni.iimraipur.edu.in/IIMRaipurAnualReport/FP_Report_2023-25.pdf",
+   "source_title": "IIM Raipur Final Placement Report PGP 2023-25",
+   "location": "whole report",
+   "source_type": "official",
+   "note": "No auditor or IPRS statement found in the report"
+  },
+  "students_in_process": {
+   "value": 347,
+   "raw": "Out of 347 students registered and eligible for placement, 328 accepted the offers",
+   "unit": "count",
+   "period": "Final placements PGP 2023-25 batch",
+   "source_url": "https://alumni.iimraipur.edu.in/IIMRaipurAnualReport/FP_Report_2023-25.pdf",
+   "source_title": "IIM Raipur Final Placement Report PGP 2023-25",
+   "location": "p.1 Foreword",
+   "source_type": "official",
+   "note": ""
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "328 accepted the offers, while the remaining students were offered placements but are exploring other opportunities",
+   "unit": "%",
+   "period": "Final placements PGP 2023-25 batch",
+   "source_url": "https://alumni.iimraipur.edu.in/IIMRaipurAnualReport/FP_Report_2023-25.pdf",
+   "source_title": "IIM Raipur Final Placement Report PGP 2023-25",
+   "location": "p.1",
+   "source_type": "official",
+   "note": "No percentage printed; 328 of 347 accepted offers (not computed here)"
+  },
+  "median_ctc": {
+   "value": 1840000,
+   "raw": "median CTC at INR 18.40 lakhs",
+   "unit": "INR/yr",
+   "period": "Final placements PGP 2023-25 batch",
+   "source_url": "https://alumni.iimraipur.edu.in/IIMRaipurAnualReport/FP_Report_2023-25.pdf",
+   "source_title": "IIM Raipur Final Placement Report PGP 2023-25",
+   "location": "p.1 Foreword",
+   "source_type": "official",
+   "note": "Figures for those who accepted the offer"
+  },
+  "average_ctc": {
+   "value": 1883000,
+   "raw": "The average CTC stood at INR 18.83 lakhs",
+   "unit": "INR/yr",
+   "period": "Final placements PGP 2023-25 batch",
+   "source_url": "https://alumni.iimraipur.edu.in/IIMRaipurAnualReport/FP_Report_2023-25.pdf",
+   "source_title": "IIM Raipur Final Placement Report PGP 2023-25",
+   "location": "p.1",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_domestic_ctc": {
+   "value": 3312000,
+   "raw": "highest CTC reached INR 33.12 lakhs",
+   "unit": "INR/yr",
+   "period": "Final placements PGP 2023-25 batch",
+   "source_url": "https://alumni.iimraipur.edu.in/IIMRaipurAnualReport/FP_Report_2023-25.pdf",
+   "source_title": "IIM Raipur Final Placement Report PGP 2023-25",
+   "location": "p.1",
+   "source_type": "official",
+   "note": "Not labelled domestic/international"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "BFSI",
+     "offers": 76,
+     "share_pct": 23
+    },
+    {
+     "sector": "FMCG/FMCD",
+     "offers": 40,
+     "share_pct": 12
+    },
+    {
+     "sector": "IT/ITES",
+     "offers": 107,
+     "share_pct": 33
+    },
+    {
+     "sector": "Manufacturing",
+     "offers": 55,
+     "share_pct": 17
+    },
+    {
+     "sector": "Strategy & Consulting",
+     "offers": 27,
+     "share_pct": 8
+    },
+    {
+     "sector": "Others (Media, Ed Tech, etc.)",
+     "offers": 23,
+     "share_pct": 7
+    }
+   ],
+   "raw": "Sector | Number of Students | Percentage of Students ... Total 328 100",
+   "unit": "count",
+   "period": "Final placements PGP 2023-25 batch",
+   "source_url": "https://alumni.iimraipur.edu.in/IIMRaipurAnualReport/FP_Report_2023-25.pdf",
+   "source_title": "IIM Raipur Final Placement Report PGP 2023-25",
+   "location": "p.2 Placement at a Glance",
+   "source_type": "official",
+   "note": "'offers' = number of students"
+  },
+  "top_recruiters": {
+   "value": [
+    "Aditya Birla Capital",
+    "Morgan Stanley",
+    "DE Shaw",
+    "Wells Fargo",
+    "Bank of America",
+    "Axis Bank",
+    "Standard Chartered",
+    "ICICI",
+    "Kotak Group",
+    "ABInBev",
+    "Berger Paints",
+    "Vivo",
+    "Titan",
+    "Reliance",
+    "Accenture Technology",
+    "Capgemini",
+    "Cognizant",
+    "IBM",
+    "KPMG",
+    "Deloitte USI"
+   ],
+   "raw": "Prominent Recruiters",
+   "unit": "text",
+   "period": "Final placements PGP 2023-25 batch",
+   "source_url": "https://alumni.iimraipur.edu.in/IIMRaipurAnualReport/FP_Report_2023-25.pdf",
+   "source_title": "IIM Raipur Final Placement Report PGP 2023-25",
+   "location": "p.2 table",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://iimraipur.ac.in/wp-content/uploads/2023/11/IIM-RAIPUR-SUMMER-INTERNSHIP-PGP-2023-25.pdf",
+   "raw": "SIP REPORT FOR PGP BATCH 2022-24",
+   "unit": "text",
+   "period": "Summer internships of PGP 2022-24 batch (held 2023)",
+   "source_url": "https://iimraipur.ac.in/wp-content/uploads/2023/11/IIM-RAIPUR-SUMMER-INTERNSHIP-PGP-2023-25.pdf",
+   "source_title": "IIM Raipur Summer Internship Brochure PGP 2023-25 (contains SIP report for PGP batch 2022-24)",
+   "location": "p.24",
+   "source_type": "official",
+   "note": "Latest official SIP figures found; 2023-25 and 2024-26 SIP reports not found on iimraipur.ac.in"
+  },
+  "average_stipend": {
+   "value": 139466,
+   "raw": "AVERAGE STIPEND I139,466",
+   "unit": "INR total",
+   "period": "Summer internships of PGP 2022-24 batch (held 2023)",
+   "source_url": "https://iimraipur.ac.in/wp-content/uploads/2023/11/IIM-RAIPUR-SUMMER-INTERNSHIP-PGP-2023-25.pdf",
+   "source_title": "IIM Raipur Summer Internship Brochure PGP 2023-25 (contains SIP report for PGP batch 2022-24)",
+   "location": "p.24",
+   "source_type": "official",
+   "note": "Stipend for the internship (period length not stated; typically 2 months). Old batch"
+  },
+  "median_stipend": {
+   "value": 150000,
+   "raw": "MEDIAN STIPEND I150,000",
+   "unit": "INR total",
+   "period": "Summer internships of PGP 2022-24 batch (held 2023)",
+   "source_url": "https://iimraipur.ac.in/wp-content/uploads/2023/11/IIM-RAIPUR-SUMMER-INTERNSHIP-PGP-2023-25.pdf",
+   "source_title": "IIM Raipur Summer Internship Brochure PGP 2023-25 (contains SIP report for PGP batch 2022-24)",
+   "location": "p.24",
+   "source_type": "official",
+   "note": "As printed (median above average)"
+  },
+  "highest_stipend": {
+   "value": 350000,
+   "raw": "HIGHEST STIPEND I350,000",
+   "unit": "INR total",
+   "period": "Summer internships of PGP 2022-24 batch (held 2023)",
+   "source_url": "https://iimraipur.ac.in/wp-content/uploads/2023/11/IIM-RAIPUR-SUMMER-INTERNSHIP-PGP-2023-25.pdf",
+   "source_title": "IIM Raipur Summer Internship Brochure PGP 2023-25 (contains SIP report for PGP batch 2022-24)",
+   "location": "p.24",
+   "source_type": "official",
+   "note": ""
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not extracted (brochure lists corporate partners, not SIP-specific recruiters)"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "CAT",
+  "unit": "text",
+  "period": "MBA 2026-28 admissions",
+  "source_url": "https://iimcat.ac.in/",
+  "source_title": "CAT official website (conducted by the IIMs)",
+  "location": "home",
+  "source_type": "official",
+  "note": "CAT is the common admission test used by all IIMs for the flagship MBA; institute-specific admission policy not re-read"
+ },
+ "searched_but_missing": [
+  "Final report 2024-26 and SIP reports for 2023-25/2024-26/2025-27 not found on iimraipur.ac.in (final-placement-report page, site search, summer report URLs 404)",
+  "2026-28 fee structure not found (fee page shows 2024-26)",
+  "Audit status: none stated",
+  "NBA not searched"
+ ]
+}

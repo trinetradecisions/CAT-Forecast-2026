@@ -1,0 +1,369 @@
+{
+ "college_id": "S37",
+ "short_name": "FMS Delhi",
+ "programme": {
+  "name": {
+   "value": "MBA (Full-Time)",
+   "raw": "MBA FULL-TIME (2027-2029)",
+   "unit": "text",
+   "period": "Bulletin 2027-29",
+   "source_url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+   "source_title": "FMS Information Bulletin MBA Full-Time (2027-2029) & Doctoral Programme",
+   "location": "page headers",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "MBA (Full-Time) Programme",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+   "source_title": "FMS Information Bulletin 2027-29",
+   "location": "p.3",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "MBA Full Time Programme (2027-2029); semester fee ... per each semester",
+   "unit": "text",
+   "period": "2027-29",
+   "source_url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+   "source_title": "FMS Information Bulletin 2027-29",
+   "location": "pp.5-6",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 307,
+   "raw": "Number of students in the Batch - 307",
+   "unit": "count",
+   "period": "MBA batch 2024-26",
+   "source_url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf",
+   "source_title": "FMS Final Placement Report Batch of 2024-2026",
+   "location": "p.2 Placement Statistics",
+   "source_type": "official",
+   "note": "Sanctioned seats for 2027-29: 251 plus supernumerary seats (PWD 12, CW 12, FS 25, WT 6, WNT 6, OQ 2)"
+  }
+ },
+ "legal_status": {
+  "value": "University department (Faculty of Management Studies, University of Delhi)",
+  "raw": "established in 1954 under the aegis of the University of Delhi",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+  "source_title": "FMS Information Bulletin 2027-29",
+  "location": "p.3",
+  "source_type": "official",
+  "note": "Degree awarded by University of Delhi"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched; university department"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: university MBA degree"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB accredited schools directory, filter India (32 results)",
+   "location": "India results pages 1-4",
+   "source_type": "accreditor",
+   "note": "FMS Delhi not among the 32 India entries"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "FMS Delhi not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "FMS Delhi not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 260300,
+   "raw": "The semester fee is currently approximately Rs. 65,075/- for MBA programme, per each semester",
+   "unit": "INR total",
+   "period": "MBA 2027-29 bulletin",
+   "source_url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+   "source_title": "FMS Information Bulletin 2027-29",
+   "location": "p.6 'Fee Structure'",
+   "source_type": "official",
+   "note": "COMPUTED: 4 semesters x 65,075 (no total printed; figure is 'approximately' and revisable by University of Delhi). fms.edu MBA page separately says 'current semester fee ... ₹70,000 (Approx.)'. Excludes hostel"
+  },
+  "includes": {
+   "value": "All academic expenses including tuition and access to campus facilities",
+   "raw": "This fee covers all academic expenses, including tuition and access to various campus facilities.",
+   "unit": "text",
+   "period": "current",
+   "source_url": "https://www.fms.edu/programmes/mba-full-time",
+   "source_title": "FMS MBA (Full Time) page",
+   "location": "Fees tab",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Hostel is via University of Delhi halls; charges not found on fms.edu (see fee.du.ac.in, login required)"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf",
+   "raw": "Final Placement Report, Batch of 2024-2026",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://www.fms.edu/corporate-relations/placement-reports",
+   "source_title": "FMS placement reports page",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": 304,
+   "raw": "Number of students appearing for placements - 304",
+   "unit": "count",
+   "period": "MBA 2024-26",
+   "source_url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "p.2",
+   "source_type": "official",
+   "note": "Batch 307; 3 took placement holiday; 287 placed"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "Number of students appearing for placements - 304; Number of students placed - 287",
+   "unit": "%",
+   "period": "MBA 2024-26",
+   "source_url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "p.2",
+   "source_type": "official",
+   "note": "Percentage not printed; counts given (287 of 304 appearing)"
+  },
+  "median_ctc": {
+   "value": 2959000,
+   "raw": "MEDIAN CTC 29.59 L",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "p.6 Compensation highlights",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_ctc": {
+   "value": 3227000,
+   "raw": "AVERAGE CTC 32.27 L",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "p.6",
+   "source_type": "official",
+   "note": "Top 100 average 45.19 L"
+  },
+  "highest_domestic_ctc": {
+   "value": 11000000,
+   "raw": "Highest CTC: 1.1 CR",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "p.6",
+   "source_type": "official",
+   "note": "Domestic/international not stated"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting & GenMan",
+     "share_pct": 36.5
+    }
+   ],
+   "raw": "Consulting & GenMan: 36.5% of the batch",
+   "unit": "%",
+   "period": "MBA 2024-26",
+   "source_url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "p.7",
+   "source_type": "official",
+   "note": "Only this share is printed as text; domain chart (Consulting, Prod/IT/Analytics, Marketing, Finance, Gen Man) gives PPO/offer counts not cleanly extractable. 74.9% of batch had offers above 25 LPA"
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture Strategy",
+    "Alvarez and Marsal",
+    "Bain & Company",
+    "BCG",
+    "Kearney",
+    "McKinsey & Co.",
+    "EY Parthenon",
+    "Deloitte",
+    "Goldman Sachs",
+    "Citi Bank",
+    "HSBC",
+    "Standard Chartered",
+    "Amazon",
+    "Microsoft",
+    "American Express",
+    "ITC",
+    "PepsiCo",
+    "Marico",
+    "L'Oreal",
+    "Reckitt"
+   ],
+   "raw": "recruiter lists by domain",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "pp.4-5",
+   "source_type": "official",
+   "note": "Selection of 20 names from the printed domain-wise lists (not ranked by the report)"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://fms-images.b-cdn.net/placement-reports/summer-placement-report-2025-2027-516b96d9-2749-44db-8aee-31e35eb0f12d.pdf",
+   "raw": "Summer Placement Report Batch of 2025-2027",
+   "unit": "text",
+   "period": "Summer placements MBA 2025-27",
+   "source_url": "https://www.fms.edu/corporate-relations/placement-reports",
+   "source_title": "FMS placement reports page",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 342000,
+   "raw": "Average Stipend 3.42 Lakhs",
+   "unit": "INR (as reported)",
+   "period": "Summer placements MBA 2025-27",
+   "source_url": "https://fms-images.b-cdn.net/placement-reports/summer-placement-report-2025-2027-516b96d9-2749-44db-8aee-31e35eb0f12d.pdf",
+   "source_title": "Summer Placement Report 2025-27",
+   "location": "p.6",
+   "source_type": "official",
+   "note": "Stipend period not stated in extracted text"
+  },
+  "median_stipend": {
+   "value": 350000,
+   "raw": "Median Stipend 3.50 Lakhs",
+   "unit": "INR (as reported)",
+   "period": "Summer placements MBA 2025-27",
+   "source_url": "https://fms-images.b-cdn.net/placement-reports/summer-placement-report-2025-2027-516b96d9-2749-44db-8aee-31e35eb0f12d.pdf",
+   "source_title": "Summer Placement Report 2025-27",
+   "location": "p.6",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summer MBA 2025-27",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found in extracted text of the official summer report (news reports Rs 5 lakh, not used)"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summer MBA 2025-27",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Recruiter logos only (not extractable as text)"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "Candidates who have not taken CAT 2026 will not be considered for admission.",
+  "unit": "text",
+  "period": "MBA 2027-29",
+  "source_url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+  "source_title": "FMS Information Bulletin 2027-29",
+  "location": "selection criteria",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "Printed total programme fee (only per-semester approx. figure) - fms.edu bulletin and MBA page",
+  "Hostel/mess charges - not on fms.edu",
+  "Highest stipend and summer recruiter names in text form - official summer report",
+  "Full domain/sector percentages - chart not text-extractable"
+ ]
+}

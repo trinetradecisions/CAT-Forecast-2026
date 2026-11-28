@@ -1,0 +1,375 @@
+{
+ "college_id": "S43",
+ "short_name": "IIT Madras DoMS",
+ "programme": {
+  "name": {
+   "value": "MBA",
+   "raw": "MBA 24-26",
+   "unit": "text",
+   "period": "2024-26",
+   "source_url": "https://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_Final_Placement_Report_2026.pdf",
+   "source_title": "DoMS IIT Madras Final Placement Report 2025-2026 (MBA 24-26)",
+   "location": "Batch Profile",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "Fee Structure for M.B.A. Programme",
+   "unit": "text",
+   "period": "2026-27 admission",
+   "source_url": "https://fees.iitm.ac.in/assets/circular/fees_structure_2026_admission_ug_pg.pdf",
+   "source_title": "IIT Madras fee structure 2026 admission UG/PG",
+   "location": "MBA section",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "MBA 24-26",
+   "unit": "count",
+   "period": "2024-26",
+   "source_url": "https://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_Final_Placement_Report_2026.pdf",
+   "source_title": "DoMS IIT Madras Final Placement Report 2025-2026 (MBA 24-26)",
+   "location": "Batch Profile",
+   "source_type": "official",
+   "note": "Batch labels span two years"
+  },
+  "batch_size": {
+   "value": 86,
+   "raw": "86 Batch",
+   "unit": "count",
+   "period": "MBA 24-26",
+   "source_url": "https://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_Final_Placement_Report_2026.pdf",
+   "source_title": "DoMS IIT Madras Final Placement Report 2025-2026 (MBA 24-26)",
+   "location": "Stats At A Glance",
+   "source_type": "official",
+   "note": "MBA 25-27 batch: 79 (summer report)"
+  }
+ },
+ "legal_status": {
+  "value": "Department of IIT Madras; IIT awards the MBA",
+  "raw": "Fee Structure for M.B.A. Programme to be admitted in the academic year 2026-27",
+  "unit": "text",
+  "period": "2026-27",
+  "source_url": "https://fees.iitm.ac.in/assets/circular/fees_structure_2026_admission_ug_pg.pdf",
+  "source_title": "IIT Madras fee structure 2026 admission UG/PG",
+  "location": "MBA section",
+  "source_type": "official",
+  "note": "IIT is an Institute of National Importance; statute not read"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched; IIT programmes do not require AICTE approval (not verified)"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: MBA degree awarded by IIT"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited",
+   "source_title": "AACSB accredited schools",
+   "location": "listing pages \"i\" and \"d\"",
+   "source_type": "accreditor",
+   "note": "No IIT Madras entry among 'indian-institute-of-*' listings"
+  },
+  "equis": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EQUIS accredited schools",
+   "location": "INDIA",
+   "source_type": "accreditor",
+   "note": "EQUIS list (checked 2026-11-28) India section: IIMA, IIMB, IIMC, IIMI, IIMK, IIML, IIM Shillong, ISB, MDI, NMIMS SBM, SPJIMR, XLRI only."
+  },
+  "amba": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA accredited schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": "AMBA accredited-schools page (checked 2026-11-28) INDIA (15): GIM, Great Lakes Chennai, IIM C/Indore/K/L/Ranchi/Rohtak/Trichy, ISB, IMI New Delhi (additional campuses Bhubaneswar and Kolkata), MDI, SPJIMR, TAPMI, XLRI."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": null,
+   "raw": "Total Fees Payable (A+B+C) GE/OBC/EWS 341402; Total B (Semester Fees) 295402",
+   "unit": "INR total",
+   "period": "Admission 2026-27",
+   "source_url": "https://fees.iitm.ac.in/assets/circular/fees_structure_2026_admission_ug_pg.pdf",
+   "source_title": "IIT Madras fee structure 2026 admission UG/PG",
+   "location": "MBA table",
+   "source_type": "official",
+   "note": "No 2-year total printed. Printed: one-time fees 41,000; semester fees 2,95,402 (tuition 2,50,000/semester; includes seat rent 7,500 and annual insurance 2,402); refundable caution deposit 5,000; first-semester payable 3,41,402. Sponsored candidates pay +1,00,000 tuition/semester. SC/ST/PwD exempt from tuition."
+  },
+  "includes": {
+   "value": "Tuition, enrolment, medical, seat rent, MBA teaching materials & industry interaction fee (30,000/sem), extra-curricular, wellness, insurance; one-time admission, welfare, career pathway, alumni, MBA infra & placement fee",
+   "raw": "see table",
+   "unit": "text",
+   "period": "Admission 2026-27",
+   "source_url": "https://fees.iitm.ac.in/assets/circular/fees_structure_2026_admission_ug_pg.pdf",
+   "source_title": "IIT Madras fee structure 2026 admission UG/PG",
+   "location": "MBA table",
+   "source_type": "official",
+   "note": "Column alignment in extracted text partially garbled"
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/yr",
+   "period": "",
+   "source_url": "https://fees.iitm.ac.in/assets/circular/fees_structure_2026_admission_ug_pg.pdf",
+   "source_title": "IIT Madras fee structure 2026 admission UG/PG",
+   "location": "",
+   "source_type": "official",
+   "note": "Mess charges not in this circular; seat rent 7,500/semester included in semester fees"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_Final_Placement_Report_2026.pdf",
+   "raw": "https://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_Final_Placement_Report_2026.pdf",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch (season 2026)",
+   "source_url": "https://doms.iitm.ac.in/index.php/home/placement-2/placements-reports/",
+   "source_title": "Placement Reports | DoMS IIT Madras",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch (season 2026)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "No auditor stated"
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "86 Batch",
+   "unit": "count",
+   "period": "Final placements 2024-26 batch (season 2026)",
+   "source_url": "https://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_Final_Placement_Report_2026.pdf",
+   "source_title": "DoMS IIT Madras Final Placement Report 2025-2026 (MBA 24-26)",
+   "location": "",
+   "source_type": "official",
+   "note": "Only batch size (86) printed; number in process not stated"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch (season 2026)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated in report or page"
+  },
+  "median_ctc": {
+   "value": 1800000,
+   "raw": "Batch Median 18 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 batch (season 2026)",
+   "source_url": "https://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_Final_Placement_Report_2026.pdf",
+   "source_title": "DoMS IIT Madras Final Placement Report 2025-2026 (MBA 24-26)",
+   "location": "Stats At A Glance",
+   "source_type": "official",
+   "note": "Placements page prints '₹18.0 LPA'"
+  },
+  "average_ctc": {
+   "value": 1830000,
+   "raw": "Batch Average 18.3 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 batch (season 2026)",
+   "source_url": "https://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_Final_Placement_Report_2026.pdf",
+   "source_title": "DoMS IIT Madras Final Placement Report 2025-2026 (MBA 24-26)",
+   "location": "Stats At A Glance",
+   "source_type": "official",
+   "note": "Top 10% avg 31.2 LPA, top 25% avg 25.8 LPA"
+  },
+  "highest_domestic_ctc": {
+   "value": 4000000,
+   "raw": "Highest CTC 40 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 batch (season 2026)",
+   "source_url": "https://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_Final_Placement_Report_2026.pdf",
+   "source_title": "DoMS IIT Madras Final Placement Report 2025-2026 (MBA 24-26)",
+   "location": "Stats At A Glance",
+   "source_type": "official",
+   "note": "Domestic/international not stated"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting",
+     "share_pct": 30
+    },
+    {
+     "sector": "Analytics/IT",
+     "share_pct": 17
+    },
+    {
+     "sector": "Marketing & Sales",
+     "share_pct": 15
+    },
+    {
+     "sector": "General Management",
+     "share_pct": 13
+    },
+    {
+     "sector": "Finance",
+     "share_pct": 9
+    },
+    {
+     "sector": "Product Management",
+     "share_pct": 8
+    },
+    {
+     "sector": "Operations",
+     "share_pct": 7
+    },
+    {
+     "sector": "HR",
+     "share_pct": 1
+    }
+   ],
+   "raw": "Domain-wise Split of Final Placements 2026",
+   "unit": "%",
+   "period": "Final placements 2024-26 batch (season 2026)",
+   "source_url": "https://doms.iitm.ac.in/index.php/home/placement-2/placements-reports/",
+   "source_title": "Placement Reports | DoMS IIT Madras",
+   "location": "Final placements section",
+   "source_type": "official",
+   "note": "Domain split as on placements page"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch (season 2026)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Recruiter logos are images in the PDF; no names in text. 65+ companies."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "http://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_IITM_Summer_Report_2026.pdf",
+   "raw": "http://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_IITM_Summer_Report_2026.pdf",
+   "unit": "text",
+   "period": "Summer 2026 (MBA 25-27)",
+   "source_url": "https://doms.iitm.ac.in/index.php/home/placement-2/placements-reports/",
+   "source_title": "Placement Reports | DoMS IIT Madras",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 118443,
+   "raw": "Average Stipend 1,18,443",
+   "unit": "INR total",
+   "period": "Summer 2026 (batch 2025-27)",
+   "source_url": "http://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_IITM_Summer_Report_2026.pdf",
+   "source_title": "DoMS IIT Madras Summer Internship Report 2026 (MBA 25-27)",
+   "location": "Summer Internship",
+   "source_type": "official",
+   "note": "*For Entire Internship Period (2 months per page)"
+  },
+  "median_stipend": {
+   "value": 80000,
+   "raw": "Median Stipend 80,000",
+   "unit": "INR total",
+   "period": "Summer 2026 (batch 2025-27)",
+   "source_url": "http://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_IITM_Summer_Report_2026.pdf",
+   "source_title": "DoMS IIT Madras Summer Internship Report 2026 (MBA 25-27)",
+   "location": "Summer Internship",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_stipend": {
+   "value": 300000,
+   "raw": "Highest Stipend 3,00,000",
+   "unit": "INR total",
+   "period": "Summer 2026 (batch 2025-27)",
+   "source_url": "http://doms.iitm.ac.in/wp-content/uploads/Placement/DoMS_IITM_Summer_Report_2026.pdf",
+   "source_title": "DoMS IIT Madras Summer Internship Report 2026 (MBA 25-27)",
+   "location": "Summer Internship",
+   "source_type": "official",
+   "note": "Top 25% avg 2,09,166; top 50% avg 1,71,972"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summer 2026",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Logos only; no names in text"
+  }
+ },
+ "admission_tests": {
+  "value": null,
+  "raw": "",
+  "unit": "text",
+  "period": "",
+  "source_url": "",
+  "source_title": " ",
+  "location": "",
+  "source_type": "official",
+  "note": "DoMS admissions page fetched; no test name found in static HTML (CAT expected but not confirmed in a document this pass)"
+ },
+ "searched_but_missing": [
+  "Students in process / % placed: not in 2026 report",
+  "Recruiter names: image-only",
+  "Mess/hostel fee: not in IITM fee circular",
+  "Admission tests: not confirmed from official page text",
+  "2-year total fee not printed"
+ ]
+}

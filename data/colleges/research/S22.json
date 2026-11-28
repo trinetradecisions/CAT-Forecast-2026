@@ -1,0 +1,393 @@
+{
+ "college_id": "S22",
+ "short_name": "MDI Gurgaon",
+ "programme": {
+  "name": {
+   "value": "Post Graduate Diploma in Management (PGDM)",
+   "raw": "PGDM",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+   "source_title": "MDI Gurgaon PGDM admissions page",
+   "location": "page title",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "PGDM",
+   "raw": "PGDM",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+   "source_title": "MDI Gurgaon PGDM admissions page",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Fee schedule shows 1st Year / 2nd Year",
+   "unit": "count",
+   "period": "PGP 2027-29",
+   "source_url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+   "source_title": "MDI Gurgaon PGDM admissions page",
+   "location": "Fee Structure",
+   "source_type": "official",
+   "note": "Duration not stated in words; two-year fee schedule."
+  },
+  "batch_size": {
+   "value": 313,
+   "raw": "313 students from the PGDM program",
+   "unit": "count",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/2026_Placement_20260609145535.pdf",
+   "source_title": "MDI Gurgaon Final Placement Report, Batch of 2024-26",
+   "location": "p.1 Foreword",
+   "source_type": "official",
+   "note": "PGDM only; batch also had 124 PGDM-HRM, 31 PGDM-BN, 118 PGDM-IB. 2025-27 summer report lists 364 PGDM students."
+  }
+ },
+ "legal_status": {
+  "value": "AICTE-approved autonomous institute awarding PGDM",
+  "raw": "",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+  "source_title": "MDI Gurgaon PGDM admissions page",
+  "location": "",
+  "source_type": "official_claim",
+  "note": "Not stated explicitly on the PGDM page; standard status for MDI (society-run PGDM institute). Not independently verified."
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "AICTE approval letter not located; PGDM page only mentions AICTE in applicant eligibility."
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found on PGDM page."
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found on PGDM page."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "Management Development Institute, Gurgaon",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB Accredited School Search (country filter India, 32 schools, pages 1-4)",
+   "location": "India listing",
+   "source_type": "accreditor",
+   "note": ""
+  },
+  "equis": {
+   "value": true,
+   "raw": "Management Development Institute (MDI), Gurugram/Gurgaon (3 years)",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS Accredited Schools",
+   "location": "India section (12 schools)",
+   "source_type": "accreditor",
+   "note": ""
+  },
+  "amba": {
+   "value": true,
+   "raw": "MDI Management Development Institute Guargaon",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA Accredited Business Schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": ""
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2655310,
+   "raw": "Total 13,48,905 (1st yr) + 13,06,405 (2nd yr) = 26,55,310",
+   "unit": "INR total",
+   "period": "Batch PGP 2027-29 (CAT 2026 admissions)",
+   "source_url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+   "source_title": "MDI Gurgaon PGDM admissions page",
+   "location": "Fee Structure and Payment Schedule",
+   "source_type": "official",
+   "note": "Applies to PGDM, PGDM-HRM, PGDM-BA (Gurugram). 'Subject to revision'. Includes refundable security deposit Rs 27,500. 2026-28 fee table no longer shown. NRI fee USD 38,668."
+  },
+  "includes": {
+   "value": "Tuition 19,23,010; Boarding 2,08,400; Lodging 2,19,500; Learning material 1,24,000; Student activities 62,500; Library 75,400; Alumni 15,000; Security deposit 27,500",
+   "raw": "",
+   "unit": "text",
+   "period": "Batch 2027-29",
+   "source_url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+   "source_title": "MDI Gurgaon PGDM admissions page",
+   "location": "Fee Structure",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": "Included in total (Boarding 2,08,400 + Lodging 2,19,500 over 2 years)",
+   "raw": "Boarding Charges 1,04,200 / Lodging Charges 1,09,750 per year",
+   "unit": "text",
+   "period": "Batch 2027-29",
+   "source_url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+   "source_title": "MDI Gurgaon PGDM admissions page",
+   "location": "Fee Structure",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://mdi.ac.in/resources/admin_uploads/placements/2026_Placement_20260609145535.pdf",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/2026_Placement_20260609145535.pdf",
+   "source_title": "MDI Gurgaon Final Placement Report, Batch of 2024-26",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/2026_Placement_20260609145535.pdf",
+   "source_title": "MDI Gurgaon Final Placement Report, Batch of 2024-26",
+   "location": "",
+   "source_type": "official",
+   "note": "No auditor or IPRS compliance statement in the report."
+  },
+  "students_in_process": {
+   "value": 313,
+   "raw": "313 students from the PGDM program",
+   "unit": "count",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/2026_Placement_20260609145535.pdf",
+   "source_title": "MDI Gurgaon Final Placement Report, Batch of 2024-26",
+   "location": "p.1",
+   "source_type": "official",
+   "note": "Number of PGDM students in batch; number opting out not reported."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/2026_Placement_20260609145535.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Placement percentage not stated in the 2024-26 report."
+  },
+  "median_ctc": {
+   "value": 2900000,
+   "raw": "Entire Batch Median - 29.0 L",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/2026_Placement_20260609145535.pdf",
+   "source_title": "MDI Gurgaon Final Placement Report, Batch of 2024-26",
+   "location": "p.4 PGDM Highlights",
+   "source_type": "official",
+   "note": "PGDM only, median"
+  },
+  "average_ctc": {
+   "value": 2950000,
+   "raw": "Entire Batch Average - 29.5 L",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/2026_Placement_20260609145535.pdf",
+   "source_title": "MDI Gurgaon Final Placement Report, Batch of 2024-26",
+   "location": "p.4 PGDM Highlights",
+   "source_type": "official",
+   "note": "PGDM only, average"
+  },
+  "highest_domestic_ctc": {
+   "value": 9750000,
+   "raw": "Highest CTC 97.50 L",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/2026_Placement_20260609145535.pdf",
+   "source_title": "MDI Gurgaon Final Placement Report, Batch of 2024-26",
+   "location": "p.3 Placement Overview",
+   "source_type": "official",
+   "note": "Across all four programmes (BFSI). Highest international CTC 80.20 L separately. Not stated to be PGDM-specific."
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting",
+     "share_pct": 35.1
+    },
+    {
+     "sector": "BFSI",
+     "share_pct": 23.2
+    },
+    {
+     "sector": "Conglomerate, Auto, Energy & Logistics",
+     "share_pct": 14.2
+    },
+    {
+     "sector": "Technology, Telecom & Media",
+     "share_pct": 11.6
+    },
+    {
+     "sector": "FMCD/FMCG",
+     "share_pct": 10.3
+    },
+    {
+     "sector": "E-Commerce",
+     "share_pct": 3.3
+    },
+    {
+     "sector": "Pharmaceuticals & Healthcare",
+     "share_pct": 2.3
+    }
+   ],
+   "raw": "Sector Wise Offers (%) PGDM",
+   "unit": "%",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/2026_Placement_20260609145535.pdf",
+   "source_title": "MDI Gurgaon Final Placement Report, Batch of 2024-26",
+   "location": "p.4",
+   "source_type": "official",
+   "note": "PGDM only; % of offers"
+  },
+  "top_recruiters": {
+   "value": [
+    "Boston Consulting Group",
+    "McKinsey & Company",
+    "Accenture Strategy & Consulting",
+    "Deloitte India",
+    "EY",
+    "KPMG India",
+    "PwC US Advisory",
+    "Goldman Sachs",
+    "JPMorgan Chase & Co.",
+    "Morgan Stanley",
+    "Nomura",
+    "American Express",
+    "D.E. Shaw India Pvt. Ltd.",
+    "Amazon",
+    "Microsoft",
+    "Google",
+    "ITC Limited",
+    "AB InBev",
+    "Asian Paints",
+    "Reliance Industries Limited"
+   ],
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/2026_Placement_20260609145535.pdf",
+   "source_title": "MDI Gurgaon Final Placement Report, Batch of 2024-26",
+   "location": "pp.8-10 Function-Wise Highlights",
+   "source_type": "official",
+   "note": "Names as printed in function-wise text (first 20 picked across functions; report does not rank recruiters). Batch-wide, not PGDM-only."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://mdi.ac.in/resources/admin_uploads/placements/Summer_Placement_Report_2025-27.pdf",
+   "raw": "",
+   "unit": "text",
+   "period": "Summer placements 2025-27 batch",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/Summer_Placement_Report_2025-27.pdf",
+   "source_title": "MDI Gurgaon Summer Placement Report, Batch of 2025-27",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 281000,
+   "raw": "Entire Batch Average - 2.81 L",
+   "unit": "INR total (2 months)",
+   "period": "Summer 2025-27 batch",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/Summer_Placement_Report_2025-27.pdf",
+   "source_title": "MDI Gurgaon Summer Placement Report, Batch of 2025-27",
+   "location": "p.4 PGDM Highlights",
+   "source_type": "official",
+   "note": "PGDM only; 'quoted for two months of Internship'. All-programme average 2.71 L (p.3)."
+  },
+  "median_stipend": {
+   "value": 300000,
+   "raw": "Entire Batch Median - 3.00 L",
+   "unit": "INR total (2 months)",
+   "period": "Summer 2025-27 batch",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/Summer_Placement_Report_2025-27.pdf",
+   "source_title": "MDI Gurgaon Summer Placement Report, Batch of 2025-27",
+   "location": "p.4",
+   "source_type": "official",
+   "note": "PGDM only; two months"
+  },
+  "highest_stipend": {
+   "value": 500000,
+   "raw": "HIGHEST STIPEND 5.00 L",
+   "unit": "INR total (2 months)",
+   "period": "Summer 2025-27 batch",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/Summer_Placement_Report_2025-27.pdf",
+   "source_title": "MDI Gurgaon Summer Placement Report, Batch of 2025-27",
+   "location": "p.3 SIP Overview",
+   "source_type": "official",
+   "note": "All programmes"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://mdi.ac.in/resources/admin_uploads/placements/Summer_Placement_Report_2025-27.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Summer report lists recruiters by sector counts and a 'Corporate Wall of Fame' (logos, not extractable as text)."
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "Applicants must have a COMMON ADMISSION TEST (CAT 2026)",
+  "unit": "text",
+  "period": "Admissions 2027-29",
+  "source_url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+  "source_title": "MDI Gurgaon PGDM admissions page",
+  "location": "Eligibility",
+  "source_type": "official",
+  "note": "GMAT accepted only for PGDM-IB foreign/NRI applicants, not PGDM."
+ },
+ "searched_but_missing": [
+  "Placement % / students opting out: not in 2024-26 final report",
+  "AICTE/AIU/NBA approval documents: not on PGDM admissions page (did not crawl further)",
+  "PGDM-specific highest CTC: report gives only all-programme highest",
+  "2026-28 fee table: page now shows 2027-29 only"
+ ]
+}

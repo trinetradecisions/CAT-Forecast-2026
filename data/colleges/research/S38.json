@@ -1,0 +1,370 @@
+{
+ "college_id": "S38",
+ "short_name": "JBIMS Mumbai",
+ "programme": {
+  "name": {
+   "value": "Master of Management Studies (MMS)",
+   "raw": "Masters of Management Studies (M.M.S.) - The two-year flagship management course of JBIMS",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://jbims.edu/uploads/placementreport/Final_Placement_Report_2024-267.pdf",
+   "source_title": "JBIMS Final Placement Report 2024-2026",
+   "location": "MMS section intro",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MMS",
+   "raw": "Master of Management Studies",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.jbims.edu/courses-details/master-of-management-studies",
+   "source_title": "JBIMS MMS course page",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "a 2-year full-time management programme",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.jbims.edu/courses-details/master-of-management-studies",
+   "source_title": "JBIMS MMS course page",
+   "location": "Course Information",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 155,
+   "raw": "BATCH STRENGTH 155",
+   "unit": "count",
+   "period": "MMS 2024-26",
+   "source_url": "https://jbims.edu/uploads/placementreport/Final_Placement_Report_2024-267.pdf",
+   "source_title": "JBIMS Final Placement Report 2024-2026",
+   "location": "MMS batch profile",
+   "source_type": "official",
+   "note": "MMS page states intake 150-160 students"
+  }
+ },
+ "legal_status": {
+  "value": "Autonomous institute of the University of Mumbai (MMS degree awarded by University of Mumbai)",
+  "raw": "UNIVERSITY OF MUMBAI, Jamnalal Bajaj Institute of Management Studies (Autonomous)",
+  "unit": "text",
+  "period": "AY 2026-27",
+  "source_url": "https://www.jbims.edu/uploads/announcement/MMS_Institutional_(Counselling)_Round_for_Filling_Vacant_Seat_notice1.pdf",
+  "source_title": "JBIMS MMS Institutional (Counselling) Round notice 2026-27",
+  "location": "letterhead",
+  "source_type": "official",
+  "note": ""
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: university MMS degree"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB accredited schools directory, filter India (32 results)",
+   "location": "India results pages 1-4",
+   "source_type": "accreditor",
+   "note": "JBIMS not among the 32 India entries"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "JBIMS not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "JBIMS not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "No MMS fee schedule found on jbims.edu (courses, admissions, notices pages checked); fees are set via Maharashtra DTE/FRA and vary by candidature - aggregator figures not used"
+  },
+  "includes": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "See total_programme_fee"
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found on jbims.edu"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://jbims.edu/uploads/placementreport/Final_Placement_Report_2024-267.pdf",
+   "raw": "FINAL PLACEMENT REPORT BATCH OF 2024-2026",
+   "unit": "text",
+   "period": "Final placements MMS 2024-26",
+   "source_url": "https://www.jbims.edu/placement-reports",
+   "source_title": "JBIMS placement reports page",
+   "location": "",
+   "source_type": "official",
+   "note": "Report covers MMS, M.Sc. Finance and MHRD in separate sections; figures here are from the MMS section"
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "MMS 2024-26",
+   "source_url": "https://jbims.edu/uploads/placementreport/Final_Placement_Report_2024-267.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": 155,
+   "raw": "BATCH STRENGTH 155",
+   "unit": "count",
+   "period": "MMS 2024-26",
+   "source_url": "https://jbims.edu/uploads/placementreport/Final_Placement_Report_2024-267.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "MMS batch profile",
+   "source_type": "official",
+   "note": "Batch size; number in process not stated"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "MMS 2024-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated in MMS section"
+  },
+  "median_ctc": {
+   "value": 2615000,
+   "raw": "26.15 LPA Median CTC",
+   "unit": "INR/yr",
+   "period": "Final placements MMS 2024-26",
+   "source_url": "https://jbims.edu/uploads/placementreport/Final_Placement_Report_2024-267.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "MMS Placement overview",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_ctc": {
+   "value": 2667000,
+   "raw": "26.67 LPA Mean CTC",
+   "unit": "INR/yr",
+   "period": "Final placements MMS 2024-26",
+   "source_url": "https://jbims.edu/uploads/placementreport/Final_Placement_Report_2024-267.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "MMS Placement overview",
+   "source_type": "official",
+   "note": "Top 10: 38.25 LPA; Top 30: 33.37 LPA"
+  },
+  "highest_domestic_ctc": {
+   "value": 8000000,
+   "raw": "80.00 LPA Highest CTC",
+   "unit": "INR/yr",
+   "period": "Final placements MMS 2024-26",
+   "source_url": "https://jbims.edu/uploads/placementreport/Final_Placement_Report_2024-267.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "MMS Placement overview",
+   "source_type": "official",
+   "note": "Domestic/international not stated"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "BFSI & IB",
+     "share_pct": 42
+    },
+    {
+     "sector": "Tech & Ecommerce",
+     "share_pct": 18
+    },
+    {
+     "sector": "Consulting",
+     "share_pct": 16
+    },
+    {
+     "sector": "Manufacturing & Conglomerates",
+     "share_pct": 14
+    },
+    {
+     "sector": "Others",
+     "share_pct": 3
+    },
+    {
+     "sector": "FMCG & Pharma",
+     "share_pct": null
+    }
+   ],
+   "raw": "SECTOR HIGHLIGHTS: BFSI & IB 42%; Tech & Ecommerce 18%; 16% Consulting; 14% Manufacturing & Conglomerates; Others 3%; FMCG & Pharma [garbled '749%%']",
+   "unit": "%",
+   "period": "MMS 2024-26",
+   "source_url": "https://jbims.edu/uploads/placementreport/Final_Placement_Report_2024-267.pdf",
+   "source_title": "Final Placement Report 2024-26",
+   "location": "MMS Placement overview",
+   "source_type": "official",
+   "note": "FMCG & Pharma share garbled in PDF text; left null"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "MMS 2024-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Recruiters shown as logos only"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.jbims.edu/uploads/placementreport/Summer_Placement_Report_2024-2026.pdf",
+   "raw": "SUMMER PLACEMENT REPORT BATCH OF 2024-2026 (Master of Management Studies)",
+   "unit": "text",
+   "period": "Summer MMS 2024-26",
+   "source_url": "https://www.jbims.edu/placement-reports",
+   "source_title": "JBIMS placement reports page",
+   "location": "",
+   "source_type": "official",
+   "note": "Latest summer report on site; no 2025-27 report found"
+  },
+  "average_stipend": {
+   "value": 232000,
+   "raw": "2.32L Mean Stipend",
+   "unit": "INR (as reported)",
+   "period": "Summer MMS 2024-26",
+   "source_url": "https://www.jbims.edu/uploads/placementreport/Summer_Placement_Report_2024-2026.pdf",
+   "source_title": "Summer Placement Report 2024-2026",
+   "location": "Recruitment highlights",
+   "source_type": "official",
+   "note": "Stipend period not stated"
+  },
+  "median_stipend": {
+   "value": 220000,
+   "raw": "2.20L Median Stipend",
+   "unit": "INR (as reported)",
+   "period": "Summer MMS 2024-26",
+   "source_url": "https://www.jbims.edu/uploads/placementreport/Summer_Placement_Report_2024-2026.pdf",
+   "source_title": "Summer Placement Report 2024-2026",
+   "location": "Recruitment highlights",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_stipend": {
+   "value": 440000,
+   "raw": "4.40L Highest Stipend",
+   "unit": "INR (as reported)",
+   "period": "Summer MMS 2024-26",
+   "source_url": "https://www.jbims.edu/uploads/placementreport/Summer_Placement_Report_2024-2026.pdf",
+   "source_title": "Summer Placement Report 2024-2026",
+   "location": "Recruitment highlights",
+   "source_type": "official",
+   "note": ""
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summer MMS 2024-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Logos only"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "MAH-MBA/MMS CET",
+   "CMAT",
+   "CAT"
+  ],
+  "raw": "MAHCET, CMAT, CAT are the qualifying examinations for JBIMS admission",
+  "unit": "text",
+  "period": "current",
+  "source_url": "https://www.jbims.edu/admissions",
+  "source_title": "JBIMS Admissions page",
+  "location": "",
+  "source_type": "official",
+  "note": "Admission via DTE Maharashtra CAP rounds; MMS course page mentions MAH-MBA CET only"
+ },
+ "searched_but_missing": [
+  "MMS fee (total, inclusions, hostel) - jbims.edu courses/admissions/notices; no official fee schedule found",
+  "% placed - MMS final report",
+  "Recruiter names in text form - final and summer reports use logos",
+  "2025-27 summer report - not on jbims.edu/placement-reports"
+ ]
+}

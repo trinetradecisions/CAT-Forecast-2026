@@ -1,0 +1,44 @@
+college_id,short_name,category,flagship_programme_guess,name,city,state,nirf_rank,nirf_score,nirf_id,list_basis,nirf_pdf_url
+S01,IIM Ahmedabad,IIM,PGP (MBA),Indian Institute of Management Ahmedabad,Ahmedabad,Gujarat,1,83.29,IR-M-S-8890,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8890.pdf
+S02,IIM Bangalore,IIM,PGP (MBA),Indian Institute of Management Bangalore,Bengaluru,Karnataka,2,81.56,IR-M-S-8903,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8903.pdf
+S03,IIM Calcutta,IIM,MBA,Indian Institute of Management Calcutta,Kolkata,West Bengal,7,77.34,IR-M-S-8972,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8972.pdf
+S04,IIM Lucknow,IIM,PGP (MBA),Indian Institute of Management Lucknow,Lucknow,Uttar Pradesh,5,77.97,IR-M-S-8959,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8959.pdf
+S05,IIM Kozhikode,IIM,PGP (MBA),Indian Institute of Management Kozhikode,Kozhikode,Kerala,3,79.85,IR-M-S-8909,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8909.pdf
+S06,IIM Indore,IIM,PGP (MBA),Indian Institute of Management Indore,Indore,Madhya Pradesh,8,75.68,IR-M-S-8918,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8918.pdf
+S07,IIM Mumbai,IIM,PGP (MBA),"Indian Institute of Management, Mumbai",Mumbai,Maharashtra,6,77.58,IR-M-S-8931,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8931.pdf
+S08,IIM Shillong,IIM,PGP (MBA),Indian Institute of Management Shillong,Shillong,Meghalaya,38,57.70,IR-M-S-8937,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8937.pdf
+S09,IIM Rohtak,IIM,PGP (MBA),Indian Institute of Management Rohtak,Rohtak,Haryana,19,62.60,IR-M-S-8895,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8895.pdf
+S10,IIM Ranchi,IIM,MBA,Indian Institute of Management Ranchi,Ranchi,Jharkhand,18,62.77,IR-M-S-8904,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8904.pdf
+S11,IIM Raipur,IIM,PGP (MBA),Indian Institute of Management Raipur,Raipur,Chhattisgarh,15,65.03,IR-M-S-8868,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8868.pdf
+S12,IIM Tiruchirappalli,IIM,PGP (MBA),Indian Institute of Management Tiruchirappalli,Tiruchirappalli,Tamil Nadu,16,64.95,IR-M-S-8948,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8948.pdf
+S13,IIM Udaipur,IIM,MBA,Indian Institute of Management Udaipur,Udaipur,Rajasthan,21,61.79,IR-M-S-8942,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8942.pdf
+S14,IIM Kashipur,IIM,MBA,Indian Institute of Management Kashipur,Kashipur,Uttarakhand,23,61.74,IR-M-S-8967,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8967.pdf
+S15,IIM Nagpur,IIM,MBA,Indian Institute of Management Nagpur,Nagpur,Maharashtra,25,60.88,IR-M-S-15962,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-15962.pdf
+S16,IIM Visakhapatnam,IIM,MBA,Indian Institute of Management Visakhapatnam,Visakhapatnam,Andhra Pradesh,29,59.95,IR-M-U-1007,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1007.pdf
+S17,IIM Bodh Gaya,IIM,MBA,Indian Institute of Management Bodh Gaya,Gaya,Bihar,31,59.65,IR-M-U-1006,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1006.pdf
+S18,IIM Amritsar,IIM,MBA,Indian Institute of Management Amritsar,Amritsar,Punjab,64,51.70,IR-M-S-16881,IIM outside NIRF top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-16881.pdf
+S19,IIM Sambalpur,IIM,MBA,Indian Institute of Management Sambalpur,Sambalpur,Odisha,34,58.59,IR-M-S-6,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-6.pdf
+S20,IIM Sirmaur,IIM,MBA,Indian Institute of Management Sirmaur,Sirmaur,Himachal Pradesh,51,54.03,IR-M-S-15911,IIM outside NIRF top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-15911.pdf
+S21,IIM Jammu,IIM,MBA,Indian Institute of Management Jammu,Jammu,Jammu and Kashmir,35,58.50,IR-M-U-1004,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1004.pdf
+S22,MDI Gurgaon,Private,PGDM,Management Development Institute,Gurugram,Haryana,9,71.96,IR-M-I-1170,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1170.pdf
+S23,XLRI Jamshedpur,Private,PGDM (BM),XLRI - Xavier School of Management,Jamshedpur,Jharkhand,10,70.63,IR-M-S-132,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-132.pdf
+S24,SIBM Pune,Private,MBA,Symbiosis Institute of Business Management,Pune,Maharashtra,11,67.90,IR-M-C-19343,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-C-19343.pdf
+S25,SPJIMR Mumbai,Private,PGDM,S. P. Jain Institute of Management and Research,Mumbai,Maharashtra,20,62.06,IR-M-I-1044,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1044.pdf
+S26,NMIMS Mumbai,Private,MBA,SVKM's Narsee Monjee Institute of Management Studies,Mumbai,Maharashtra,24,60.99,IR-M-N-10,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-N-10.pdf
+S27,IMT Ghaziabad,Private,PGDM,Institute of Management Technology,Ghaziabad,Uttar Pradesh,30,59.85,IR-M-S-394,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-394.pdf
+S28,MICA Ahmedabad,Private,PGDM-C,MICA,Ahmedabad,Gujarat,33,59.22,IR-M-S-14875,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-14875.pdf
+S29,Great Lakes Chennai,Private,PGDM,Great Lakes Institute of Management,Chennai,Tamil Nadu,37,58.05,IR-M-N-16,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-N-16.pdf
+S30,TAPMI Manipal,Private,PGDM,T. A. Pai Management Institute Manipal,Manipal,Karnataka,39,57.13,IR-M-S-156,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-156.pdf
+S31,IMI Delhi,Private,PGDM,IMI Delhi,New Delhi,Delhi,40,56.59,IR-M-I-1064,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1064.pdf
+S32,Jaipuria Noida,Private,PGDM,Jaipuria Institute of Management,Noida,Uttar Pradesh,41,56.46,IR-M-S-3283,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-3283.pdf
+S33,IMI Kolkata,Private,PGDM,IMI Kolkata,Kolkata,West Bengal,42,55.42,IR-M-I-1408,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1408.pdf
+S34,GIM Goa,Private,PGDM,Goa Institute of Management,Sanquelim,Goa,43,55.27,IR-M-S-87,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-87.pdf
+S35,XIM Bhubaneswar,Private,MBA (BM),XIM University,Bhubaneswar,Odisha,45,54.73,IR-M-U-0715,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0715.pdf
+S36,Great Lakes Gurgaon,Private,PGDM,Great Lakes Institute of Management,Gurgaon,Haryana,50,54.08,IR-M-S-17295,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-17295.pdf
+S37,FMS Delhi,Government,MBA,"Faculty of Management Studies, University of Delhi",New Delhi,Delhi,,,,not in NIRF 2025 Management list,
+S38,JBIMS Mumbai,Government,MMS (MBA),Jamnalal Bajaj Institute of Management Studies,Mumbai,Maharashtra,,,,not in NIRF 2025 Management list,
+S39,IIFT Delhi,Government,MBA (IB),Indian Institute of Foreign Trade,New Delhi,Delhi,17,62.93,IR-M-U-0102,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0102.pdf
+S40,IIT Bombay SJMSOM,Government,MBA,Indian Institute of Technology Bombay,Mumbai,Maharashtra,14,65.82,IR-M-U-0306,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0306.pdf
+S41,IIT Delhi DMS,Government,MBA,Indian Institute of Technology Delhi,New Delhi,Delhi,4,78.94,IR-M-I-1074,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1074.pdf
+S42,IIT Kharagpur VGSoM,Government,MBA,Indian Institute of Technology Kharagpur,Kharagpur,West Bengal,12,66.97,IR-M-U-0573,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0573.pdf
+S43,IIT Madras DoMS,Government,MBA,Indian Institute of Technology Madras,Chennai,Tamil Nadu,13,66.50,IR-M-U-0456,NIRF 2025 top 50,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0456.pdf

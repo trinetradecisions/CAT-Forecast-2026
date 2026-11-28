@@ -1,0 +1,412 @@
+{
+ "college_id": "S19",
+ "short_name": "IIM Sambalpur",
+ "programme": {
+  "name": {
+   "value": "MBA",
+   "raw": "Master of Business Administration",
+   "unit": "text",
+   "period": "Batch 2026-28",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/05/Fee-Structure-2026-28.pdf",
+   "source_title": "Fee Structure: Batch 2026-28",
+   "location": "p.1 header",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "Master of Business Administration",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+   "source_title": "IIM Act 2017",
+   "location": "",
+   "source_type": "government",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "PGP I (2026-27) / PGP II (2027-28), Terms I-VI",
+   "unit": "text",
+   "period": "Batch 2026-28",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/05/Fee-Structure-2026-28.pdf",
+   "source_title": "Fee Structure: Batch 2026-28",
+   "location": "p.1 table",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 314,
+   "raw": "current batch of 314 students",
+   "unit": "count",
+   "period": "MBA batch 2023-25",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Final-Placement-Report-2023-25.pdf",
+   "source_title": "IIM Sambalpur Final Placement Report MBA Batch (2023-2025)",
+   "location": "Foreword",
+   "source_type": "official",
+   "note": "Summer report gives 316 students for MBA 2024-26"
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act, 2017 (institution of national importance; awards MBA degree)",
+  "raw": "Indian Institute of Management, Sambalpur (listed in the Schedule)",
+  "unit": "text",
+  "period": "Act No. 33 of 2017",
+  "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+  "source_title": "The Indian Institutes of Management Act, 2017 (India Code)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "Schedule entry confirmed via search snippet of the Act text; serial number not verified"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable as reported: IIMs are statutory degree-granting institutions under the IIM Act 2017; no AICTE approval document searched"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: programme awards an MBA degree under the IIM Act 2017, not a PGDM needing AIU equivalence"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched (time budget)"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB accredited schools directory, filter India (32 results)",
+   "location": "India results pages 1-4",
+   "source_type": "accreditor",
+   "note": "IIM Sambalpur not among the 32 India entries"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIM Sambalpur not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "IIM Sambalpur not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2113000,
+   "raw": "Grand Total 1064000 (PGP I 2026-27) + 1049000 (PGP II 2027-28)",
+   "unit": "INR total",
+   "period": "MBA batch 2026-28 (Indian students)",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/05/Fee-Structure-2026-28.pdf",
+   "source_title": "IIM Sambalpur MBA Fee Structure Batch 2026-28",
+   "location": "p.1, Indian students table, 'Grand Total' row",
+   "source_type": "official",
+   "note": "Sum of two printed year totals (no 2-year total printed). Includes mess deposit (69000/yr) and refundable caution deposit (20000). Course fee alone = 925000 + 925000 = 1850000. NRI/foreign: 1489000 + 1474000"
+  },
+  "includes": {
+   "value": "Course Fee (925000/yr); Other Fees incl. Career Development, SAC Activity & Alumni Fee (50000 yr1, 55000 yr2); Mess Deposit (69000/yr); Refundable Caution Deposit (20000, yr1)",
+   "raw": "Course Fee 925000; Other Fees 50000/55000; Mess Deposit 69000; Refundable Caution Deposit 20000",
+   "unit": "text",
+   "period": "MBA batch 2026-28",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/05/Fee-Structure-2026-28.pdf",
+   "source_title": "Fee Structure Batch 2026-28",
+   "location": "p.1 rows 1-4",
+   "source_type": "official",
+   "note": "No separate hostel line; hostel/room rent not itemised"
+  },
+  "hostel_mess": {
+   "value": 69000,
+   "raw": "Mess Deposit* 69000 (per year)",
+   "unit": "INR/yr",
+   "period": "MBA batch 2026-28",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/05/Fee-Structure-2026-28.pdf",
+   "source_title": "Fee Structure Batch 2026-28",
+   "location": "p.1 row 3",
+   "source_type": "official",
+   "note": "Mess deposit included in grand total; 'subject to vary depending on the service provider's charges'"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Final-Placement-Report-2023-25.pdf",
+   "raw": "IIM Sambalpur Final Placement Report MBA Batch (2023-2025)",
+   "unit": "text",
+   "period": "Final placements MBA 2023-25",
+   "source_url": "https://iimsambalpur.ac.in/placement/final-placement",
+   "source_title": "IIM Sambalpur final placement page",
+   "location": "Documents & Downloads",
+   "source_type": "official",
+   "note": "Latest final report listed on the page (no 2024-26 report as of 2026-11-28)"
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "*The data presented is reported up to 31st March",
+   "unit": "text",
+   "period": "MBA 2023-25",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Final-Placement-Report-2023-25.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "Final placement statistics",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": 314,
+   "raw": "batch of 314 students",
+   "unit": "count",
+   "period": "MBA 2023-25",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Final-Placement-Report-2023-25.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "Foreword",
+   "source_type": "official",
+   "note": "Batch size; number in process not stated"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "MBA 2023-25",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated in the 2023-25 final report"
+  },
+  "median_ctc": {
+   "value": 1502692,
+   "raw": "Median CTC 15,02,692",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2023-25",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Final-Placement-Report-2023-25.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "Final placement statistics",
+   "source_type": "official",
+   "note": "Whole batch median"
+  },
+  "average_ctc": {
+   "value": 1565375,
+   "raw": "Average CTC 15,65,375",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2023-25",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Final-Placement-Report-2023-25.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "Final placement statistics",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_domestic_ctc": {
+   "value": 4860000,
+   "raw": "Highest Offered CTC 48,60,000; Highest Secured CTC 32,95,207",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2023-25",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Final-Placement-Report-2023-25.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "Final placement statistics",
+   "source_type": "official",
+   "note": "Domestic/international not stated. Highest secured (accepted) CTC = 3295207"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "General Management",
+     "share_pct": 28
+    },
+    {
+     "sector": "Finance",
+     "share_pct": 17
+    },
+    {
+     "sector": "Sales & Marketing",
+     "share_pct": 14
+    },
+    {
+     "sector": "Consulting",
+     "share_pct": 12
+    },
+    {
+     "sector": "Information Technology",
+     "share_pct": 11
+    },
+    {
+     "sector": "Product Management",
+     "share_pct": 9
+    },
+    {
+     "sector": "Human Resource",
+     "share_pct": 5
+    },
+    {
+     "sector": "Operations",
+     "share_pct": 4
+    }
+   ],
+   "raw": "Domain Wise Final Placement Details: 28% General Management, Finance 17%, 14% Sales & Marketing, Consulting 12%, 11% Information Technology, Product Management 9%, 5% Human Resource, Operations 4%",
+   "unit": "%",
+   "period": "Final placements MBA 2023-25",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Final-Placement-Report-2023-25.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "Domain Wise Final Placement Details",
+   "source_type": "official",
+   "note": "This is the DOMAIN split. A sector-wise chart also exists (values 40%, 25%, 19%, 8%, 3%, 3%, 2% over BFSI/NBFC, IT/ITeS, Consulting, Manufacturing/Auto/Logistics, FMCG, EdTech, Others) but label-value pairing is ambiguous in the extracted text"
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture Technology",
+    "Axis Bank",
+    "Bajaj Allianz Life Insurance Company",
+    "Bharat Forge Limited",
+    "Bigbasket",
+    "Bosch Limited",
+    "Capgemini",
+    "Cognizant",
+    "Dabur",
+    "Deloitte USI",
+    "Gartner",
+    "ICICI Bank",
+    "Infosys Consulting",
+    "Micron Technology",
+    "National Stock Exchange",
+    "SBI Capital Market",
+    "Skiify",
+    "TATA Capital",
+    "Vedanta"
+   ],
+   "raw": "The top recruiters included Accenture Technology, Axis Bank, ...",
+   "unit": "text",
+   "period": "MBA 2023-25",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Final-Placement-Report-2023-25.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "Foreword",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Summer-Placement-Report-2024-26.pdf",
+   "raw": "IIM Sambalpur Summer Placement Report MBA Batch (2024-2026)",
+   "unit": "text",
+   "period": "Summer placements MBA 2024-26",
+   "source_url": "https://iimsambalpur.ac.in/placement/summer-placement",
+   "source_title": "IIM Sambalpur summer placement page",
+   "location": "",
+   "source_type": "official",
+   "note": "Latest summer report listed; no 2025-27 report found"
+  },
+  "average_stipend": {
+   "value": 53719,
+   "raw": "Average Stipend 53,719",
+   "unit": "INR (as reported)",
+   "period": "Summer placements MBA 2024-26",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Summer-Placement-Report-2024-26.pdf",
+   "source_title": "Summer Placement Report 2024-26",
+   "location": "p.4 statistics",
+   "source_type": "official",
+   "note": "Stipend period (total vs per month) not stated"
+  },
+  "median_stipend": {
+   "value": 40000,
+   "raw": "Median Stipend 40,000",
+   "unit": "INR (as reported)",
+   "period": "Summer placements MBA 2024-26",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Summer-Placement-Report-2024-26.pdf",
+   "source_title": "Summer Placement Report 2024-26",
+   "location": "p.4 statistics",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_stipend": {
+   "value": 400000,
+   "raw": "Highest Offered Stipend 4,00,000; Highest Secured Stipend 2,00,000",
+   "unit": "INR (as reported)",
+   "period": "Summer placements MBA 2024-26",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Summer-Placement-Report-2024-26.pdf",
+   "source_title": "Summer Placement Report 2024-26",
+   "location": "p.4 statistics",
+   "source_type": "official",
+   "note": ""
+  },
+  "top_recruiters": {
+   "value": [
+    "Adani Group",
+    "ICICI Bank",
+    "Accenture",
+    "Gartner",
+    "Micron Technology",
+    "PwC India",
+    "Red Bull",
+    "SAP",
+    "EY",
+    "JSW",
+    "State Bank of India",
+    "Reserve Bank of India",
+    "Zomato",
+    "Amul",
+    "ADP"
+   ],
+   "raw": "Top recruiters include Adani Group, ICICI Bank, ...",
+   "unit": "text",
+   "period": "Summer placements MBA 2024-26",
+   "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2025/06/IIM-Sambalpur-Summer-Placement-Report-2024-26.pdf",
+   "source_title": "Summer Placement Report 2024-26",
+   "location": "Foreword",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "Stage - 1 (CAT 2025-based Shortlisting)",
+  "unit": "text",
+  "period": "MBA 2026-28 admissions",
+  "source_url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+  "source_title": "IIM Sambalpur MBA 2026-28 Admission Policy",
+  "location": "Stage 1",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "% placed for MBA 2023-25 - not in final report",
+  "2024-26 final placement report - not yet on iimsambalpur.ac.in/placement/final-placement (2026-11-28)",
+  "Hostel charge as a separate line - not in 2026-28 fee sheet",
+  "NBA status not searched"
+ ]
+}

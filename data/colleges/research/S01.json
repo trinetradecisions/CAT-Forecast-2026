@@ -1,0 +1,459 @@
+{
+ "college_id": "S01",
+ "short_name": "IIM Ahmedabad",
+ "programme": {
+  "name": {
+   "value": "MBA (PGP) - Post Graduate Programme in Management",
+   "raw": "Post Graduate Programme in Management (PGP)",
+   "unit": "text",
+   "period": "Final placements 2026 (PGP batch graduating 2026)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "source_title": "IIM Ahmedabad MBA Placement Report Finals 2026 (IPRS audited, B2K Analytics)",
+   "location": "Audit letter p.1",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "MBA Placement Report",
+   "unit": "text",
+   "period": "Final placements 2026 (PGP batch graduating 2026)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "source_title": "IIM Ahmedabad MBA Placement Report Finals 2026 (IPRS audited, B2K Analytics)",
+   "location": "Cover",
+   "source_type": "official",
+   "note": "The programme is branded MBA-PGP on iima.ac.in (academics/mba)."
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Summer Internship Placement ... for the batch 2025-27",
+   "unit": "years",
+   "period": "Batch 2025-27",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Summers_2025-26_Audited%20Report.pdf",
+   "source_title": "IIM Ahmedabad PGP Placement Report Summers 2026 (audited, batch 2025-27)",
+   "location": "Audit letter",
+   "source_type": "official",
+   "note": "Duration read from the batch label 2025-27."
+  },
+  "batch_size": {
+   "value": 394,
+   "raw": "1a. Students in PGP programme graduating in 2026 - 394",
+   "unit": "count",
+   "period": "Final placements 2026 (PGP batch graduating 2026)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "source_title": "IIM Ahmedabad MBA Placement Report Finals 2026 (IPRS audited, B2K Analytics)",
+   "location": "Table 1.2, p.10",
+   "source_type": "official",
+   "note": "408 students in total graduated in 2026, including dual-degree students. 414 was the total batch strength in summers 2025-27."
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act 2017 (awards MBA degree)",
+  "raw": "Indian Institutes of Management Act, 2017",
+  "unit": "text",
+  "period": "Act of 2017",
+  "source_url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Indian%20Institutes%20of%20Management%20Act,%202017.pdf",
+  "source_title": "Indian Institutes of Management Act, 2017 (copy on thc.nic.in)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "The saved Act PDF is a scan with no text layer, so the Schedule entry for this institute was not text-verified. "
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited",
+   "source_title": "AACSB - Find an Accredited School",
+   "location": "Alphabetical listing pages 30-34",
+   "source_type": "accreditor",
+   "note": "Not found: the 'Indian Institute of Management ...' entries in AACSB's alphabetical listing are only Calcutta, Indore, Lucknow, Shillong and Udaipur, and guessed school-page URLs returned 404. Directory checked 2026-11-28. The listing is long and dynamic, so re-check by hand before treating this as definitive."
+  },
+  "equis": {
+   "value": true,
+   "raw": "Indian Institute of Management Ahmedabad (IIMA) (5 years)",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD - EQUIS accredited schools list",
+   "location": "India section",
+   "source_type": "accreditor",
+   "note": "Listed with a 5 years accreditation term. Directory checked 2026-11-28. Institution-level accreditation."
+  },
+  "amba": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA - Accredited schools directory",
+   "location": "India entries",
+   "source_type": "accreditor",
+   "note": "Not among the IIMs listed (Calcutta, Indore, Kozhikode, Lucknow, Ranchi, Rohtak, Tiruchirappalli). Directory checked 2026-11-28."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "PGP 2026-28",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "No PGP fee page or notice found on iima.ac.in. Checked: the MBA admissions page, AdmissionProcedure_PGP_1109_2026.pdf (2027-29 cycle, no fee figure) and the 2026-10 fee annexure, which covers PGPX, not PGP. Aggregators quote INR 27.50 lakh for 2025-27, but no official document was found, so it is not used."
+  },
+  "includes": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not found (see total_programme_fee)."
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not found."
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "raw": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "unit": "text",
+   "period": "Final placements 2026 (PGP batch graduating 2026)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "source_title": "IIM Ahmedabad MBA Placement Report Finals 2026 (IPRS audited, B2K Analytics)",
+   "location": "",
+   "source_type": "official",
+   "note": "Image-only PDF, read from the page images. Copy saved in raw/docs/S01."
+  },
+  "audited": {
+   "value": "IPRS Revision 2.2; audited by B2K Analytics Pvt Ltd (formerly Brickworks Analytics), letter dated 27 Aug 2026",
+   "raw": "...comment on the conformance of those with the Indian Placement Reporting Standards (IPRS) Revision 2.2",
+   "unit": "text",
+   "period": "Final placements 2026 (PGP batch graduating 2026)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "source_title": "IIM Ahmedabad MBA Placement Report Finals 2026 (IPRS audited, B2K Analytics)",
+   "location": "Audit letter p.1",
+   "source_type": "official",
+   "note": "The audit covers remuneration, function and location only, not the overview section."
+  },
+  "students_in_process": {
+   "value": 0,
+   "raw": "Students still in process 0",
+   "unit": "count",
+   "period": "Final placements 2026 (PGP batch graduating 2026)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "source_title": "IIM Ahmedabad MBA Placement Report Finals 2026 (IPRS audited, B2K Analytics)",
+   "location": "Table 1.1, p.9",
+   "source_type": "official",
+   "note": ""
+  },
+  "pct_placed": {
+   "value": 100.0,
+   "raw": "Total who sought placement through the Institute 392; Total offers accepted 392",
+   "unit": "%",
+   "period": "Final placements 2026 (PGP batch graduating 2026)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "source_title": "IIM Ahmedabad MBA Placement Report Finals 2026 (IPRS audited, B2K Analytics)",
+   "location": "Tables 1.1-1.2, pp.9-10",
+   "source_type": "official",
+   "note": "Calculated as 392/392. The report prints the counts, not a percentage. 402 students were eligible and 10 did not seek placement."
+  },
+  "median_ctc": {
+   "value": 3700000,
+   "raw": "Maximum Earning Potential - Median 37,00,000",
+   "unit": "INR/yr",
+   "period": "Final placements 2026 (PGP batch graduating 2026)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "source_title": "IIM Ahmedabad MBA Placement Report Finals 2026 (IPRS audited, B2K Analytics)",
+   "location": "Table 5.1, p.12",
+   "source_type": "official",
+   "note": "Domestic median, Maximum Earning Potential (MEP) head, n=386. Other domestic medians: Fixed Yearly Cash 28,81,369; Total Guaranteed Cash 32,50,000."
+  },
+  "average_ctc": {
+   "value": 3698764,
+   "raw": "Maximum Earning Potential - Mean 36,98,764",
+   "unit": "INR/yr",
+   "period": "Final placements 2026 (PGP batch graduating 2026)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "source_title": "IIM Ahmedabad MBA Placement Report Finals 2026 (IPRS audited, B2K Analytics)",
+   "location": "Table 5.1, p.12",
+   "source_type": "official",
+   "note": "Domestic mean, MEP head. Other domestic means: Fixed Yearly Cash 28,82,958; Total Guaranteed Cash 31,83,792."
+  },
+  "highest_domestic_ctc": {
+   "value": 8160000,
+   "raw": "Maximum Earning Potential - Max 81,60,000",
+   "unit": "INR/yr",
+   "period": "Final placements 2026 (PGP batch graduating 2026)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "source_title": "IIM Ahmedabad MBA Placement Report Finals 2026 (IPRS audited, B2K Analytics)",
+   "location": "Table 5.1, p.12",
+   "source_type": "official",
+   "note": "Domestic MEP maximum. 6 international offers are reported separately in USD (MEP max 2,43,000 USD)."
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Automotive",
+     "offers": 1
+    },
+    {
+     "sector": "Banking, Financial Services And Insurance (BFSI)",
+     "offers": 82
+    },
+    {
+     "sector": "Conglomerate",
+     "offers": 34
+    },
+    {
+     "sector": "Consulting",
+     "offers": 155
+    },
+    {
+     "sector": "Consumer Durables",
+     "offers": 2
+    },
+    {
+     "sector": "Consumer Goods (FMCG)",
+     "offers": 12
+    },
+    {
+     "sector": "Consumer Services",
+     "offers": 15
+    },
+    {
+     "sector": "Engineering/Industrial",
+     "offers": 3
+    },
+    {
+     "sector": "Engineering/Technology",
+     "offers": 14
+    },
+    {
+     "sector": "Environment & Energy",
+     "offers": 3
+    },
+    {
+     "sector": "Information Technology (IT)",
+     "offers": 34
+    },
+    {
+     "sector": "IT Consulting",
+     "offers": 1
+    },
+    {
+     "sector": "Logistics",
+     "offers": 3
+    },
+    {
+     "sector": "Manufacturing",
+     "offers": 4
+    },
+    {
+     "sector": "Media/Communications",
+     "offers": 3
+    },
+    {
+     "sector": "Others (Fintech)",
+     "offers": 1
+    },
+    {
+     "sector": "Pharmaceutical/Healthcare",
+     "offers": 13
+    },
+    {
+     "sector": "Real Estate",
+     "offers": 2
+    },
+    {
+     "sector": "Retail",
+     "offers": 5
+    },
+    {
+     "sector": "Social Enterprises & NGOs",
+     "offers": 2
+    },
+    {
+     "sector": "Telecommunication",
+     "offers": 3
+    }
+   ],
+   "raw": "Table 2.1 Classification of offers based on sector (Total 392)",
+   "unit": "count",
+   "period": "Final placements 2026 (PGP batch graduating 2026)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "source_title": "IIM Ahmedabad MBA Placement Report Finals 2026 (IPRS audited, B2K Analytics)",
+   "location": "Table 2.1, pp.10-11",
+   "source_type": "official",
+   "note": "Offer counts (domestic plus international). By function: Consulting 154, General Management 67, Finance 66."
+  },
+  "top_recruiters": {
+   "value": [
+    "Boston Consulting Group",
+    "McKinsey & Company",
+    "Bain & Co",
+    "FinIQ Consulting",
+    "NTT Data",
+    "American Express",
+    "Navi Finserv Limited",
+    "EY Parthenon",
+    "Accenture Strategy",
+    "Deloitte Consulting",
+    "Kearney",
+    "Essar"
+   ],
+   "raw": "firms that made the most offers on campus included Boston Consulting Group, McKinsey & Company, Bain & Co, FinIQ Consulting, NTT Data, American Express, Navi Finserv Limited, EY Parthenon, Accenture Strategy, Deloitte Consulting, Kearney, and Essar",
+   "unit": "text",
+   "period": "Final placements 2026 (PGP batch graduating 2026)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Audit_Report_Finals_2026.pdf",
+   "source_title": "IIM Ahmedabad MBA Placement Report Finals 2026 (IPRS audited, B2K Analytics)",
+   "location": "Overview 'Top recruiters', p.6",
+   "source_type": "official",
+   "note": "The list continues on p.7, which was not read."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Summers_2025-26_Audited%20Report.pdf",
+   "raw": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Summers_2025-26_Audited%20Report.pdf",
+   "unit": "text",
+   "period": "Summers 2025-26 (batch 2025-27)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Summers_2025-26_Audited%20Report.pdf",
+   "source_title": "IIM Ahmedabad PGP Placement Report Summers 2026 (audited, batch 2025-27)",
+   "location": "",
+   "source_type": "official",
+   "note": "Audited by B2K Analytics (IPRS Rev 2.2) for location, function and stipend. 410 of 410 students seeking internships accepted offers."
+  },
+  "average_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/month",
+   "period": "Summers 2025-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "The audited summer report has no stipend statistics (only stipend status: 410 with stipend). The IIMA consolidated media release (Summer Placements 2025-26, iima.ac.in) has no stipend figures either."
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/month",
+   "period": "Summers 2025-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Same as average_stipend: not published in either document."
+  },
+  "highest_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/month",
+   "period": "Summers 2025-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Same as average_stipend: not published in either document."
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture",
+    "Boston Consulting Group",
+    "McKinsey & Company",
+    "FinIQ Consulting",
+    "Bain & Company",
+    "Kearney",
+    "Tata Consultancy Services",
+    "Goldman Sachs",
+    "Mahindra",
+    "P&G",
+    "Amazon",
+    "ITC",
+    "TAS",
+    "Aditya Birla Group",
+    "HUL",
+    "Neo Group",
+    "Tata Steel",
+    "Hero MotoCorp"
+   ],
+   "raw": "Accenture 40; BCG 24; McKinsey 17; FinIQ 17; Bain & Company and Kearney 15 each; TCS 13; Goldman Sachs 11; Mahindra 10; P&G 8; Amazon 8; ITC 6; TAS 6; ABG 5; HUL 5; Neo Group 4; Tata Steel 3; Hero MotoCorp 3",
+   "unit": "text",
+   "period": "Summers 2025-26 (batch 2025-27)",
+   "source_url": "https://www01.iima.ac.in/iprs/gallery/2026/PGP_Summers_2025-26_Audited%20Report.pdf",
+   "source_title": "IIM Ahmedabad PGP Placement Report Summers 2026 (audited, batch 2025-27)",
+   "location": "Overview 'Top recruiters', pp.4-5",
+   "source_type": "official",
+   "note": "Highest offer-makers named in each cohort."
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "CAT 2026 Information Bulletin (linked from MBA admissions page)",
+  "unit": "text",
+  "period": "Admissions 2027-29",
+  "source_url": "https://www.iima.ac.in/academics/mba/admissions",
+  "source_title": "IIMA MBA Admissions",
+  "location": "Page links",
+  "source_type": "official",
+  "note": "Separate procedures exist for overseas (OIC) and supernumerary candidates. Their test requirements were not checked."
+ },
+ "searched_but_missing": [
+  "PGP programme fee (iima.ac.in MBA admissions page, admission-procedure PDFs, fee annexures)",
+  "Summer stipend figures (audited summer report and consolidated media release, 2025-26)",
+  "AICTE/AIU/NBA status (not researched)"
+ ]
+}

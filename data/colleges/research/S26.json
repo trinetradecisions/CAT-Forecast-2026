@@ -1,0 +1,369 @@
+{
+ "college_id": "S26",
+ "short_name": "NMIMS Mumbai",
+ "programme": {
+  "name": {
+   "value": "MBA (Core), Mumbai campus",
+   "raw": "FLAGSHIP MBA CORE",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "SBM NMIMS Mumbai Final Placement Report 2025-26, Flagship MBA Core & MBA HR",
+   "location": "cover",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "MBA",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://nmat.nmims.edu/docs/Handout_Admission_NMAT_2026_compressed.pdf",
+   "source_title": "NMIMS Admission Handout, Management Programs (NMAT 2026)",
+   "location": "Fees table",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "mba core 2024-26",
+   "unit": "count",
+   "period": "",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "SBM NMIMS Mumbai Final Placement Report 2025-26, Flagship MBA Core & MBA HR",
+   "location": "p.2 batch profile",
+   "source_type": "official",
+   "note": "Inferred from batch label 2024-26; duration not stated in words."
+  },
+  "batch_size": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "MBA Core batch size not printed in final or summer report (batch profile gives % only)."
+  }
+ },
+ "legal_status": {
+  "value": "School of Business Management of SVKM's NMIMS (Deemed-to-be University); awards MBA",
+  "raw": "School of Business Management, SVKM's NMIMS University",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://www.aacsb.edu/accredited?countries=india",
+  "source_title": "AACSB directory listing",
+  "location": "",
+  "source_type": "accreditor",
+  "note": "Deemed-university status per name; UGC notification not checked."
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://nmat.nmims.edu/docs/Handout_Admission_NMAT_2026_compressed.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "University MBA; AICTE approval not checked."
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://nmat.nmims.edu/docs/Handout_Admission_NMAT_2026_compressed.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable (university degree)."
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://nmat.nmims.edu/docs/Handout_Admission_NMAT_2026_compressed.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not checked."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "School of Business Management, SVKM's NMIMS University",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB Accredited School Search (country filter India, 32 schools, pages 1-4)",
+   "location": "India listing",
+   "source_type": "accreditor",
+   "note": ""
+  },
+  "equis": {
+   "value": true,
+   "raw": "School of Business Management, SVKM's NMIMS University (3 years)",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS Accredited Schools",
+   "location": "India section (12 schools)",
+   "source_type": "accreditor",
+   "note": ""
+  },
+  "amba": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA Accredited Business Schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": "Not among the 15 India entries on the AMBA accredited-schools page."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": null,
+   "raw": "Fees for academic year (2026-2028) for information only. MBA Rs. 13,50,000/- (Per annum). The Fees for the academic year 2027-2028 will be intimated at the time of admission in the offer letter.",
+   "unit": "INR total",
+   "period": "Batch 2026-28",
+   "source_url": "https://nmat.nmims.edu/docs/Handout_Admission_NMAT_2026_compressed.pdf",
+   "source_title": "NMIMS Admission Handout, Management Programs (NMAT 2026)",
+   "location": "Section 5 FEES",
+   "source_type": "official",
+   "note": "Only per-annum fee (INR 13,50,000) published; second-year fee to be set in offer letter, so total left null. Handout is for the 2027 batch but quotes 2026-28 fees."
+  },
+  "includes": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://nmat.nmims.edu/docs/Handout_Admission_NMAT_2026_compressed.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Handout does not say what the fee covers."
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://nmat.nmims.edu/docs/Handout_Admission_NMAT_2026_compressed.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not in admission handout."
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements MBA Core 2024-26 (report 2025-26)",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "SBM NMIMS Mumbai Final Placement Report 2025-26, Flagship MBA Core & MBA HR",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements MBA Core 2024-26 (report 2025-26)",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "SBM NMIMS Mumbai Final Placement Report 2025-26, Flagship MBA Core & MBA HR",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated. 28% of batch placed through PPOs."
+  },
+  "median_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "MBA Core median not reported (only average and top-10/20/30/40% averages)."
+  },
+  "average_ctc": {
+   "value": 2460000,
+   "raw": "24.6 Average lAkhS CTC",
+   "unit": "INR/yr",
+   "period": "Final placements MBA Core 2024-26 (report 2025-26)",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "SBM NMIMS Mumbai Final Placement Report 2025-26, Flagship MBA Core & MBA HR",
+   "location": "p.5 Placement Highlights",
+   "source_type": "official",
+   "note": "MBA Core only (MBA HR average 19.08 L)"
+  },
+  "highest_domestic_ctc": {
+   "value": 4128000,
+   "raw": "highest ctc 41.28lakhs",
+   "unit": "INR/yr",
+   "period": "Final placements MBA Core 2024-26 (report 2025-26)",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "SBM NMIMS Mumbai Final Placement Report 2025-26, Flagship MBA Core & MBA HR",
+   "location": "p.5",
+   "source_type": "official",
+   "note": "MBA Core, General Management; domestic/international not specified"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Banking, Financial Services, and Insurance",
+     "share_pct": 38
+    },
+    {
+     "sector": "IT/Analytics, Pharmaceuticals, media & telecom, Real Estate",
+     "share_pct": 20
+    },
+    {
+     "sector": "Conglomerate, manufacturing, power, oil & gas, Aviation",
+     "share_pct": 13
+    },
+    {
+     "sector": "FMCG, FMCD & Retail",
+     "share_pct": 12
+    },
+    {
+     "sector": "Consulting",
+     "share_pct": 11
+    },
+    {
+     "sector": "Startup, Logistics & E-commerce",
+     "share_pct": 6
+    }
+   ],
+   "raw": "MBA FACETS mba core 2024-26",
+   "unit": "%",
+   "period": "Final placements MBA Core 2024-26 (report 2025-26)",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "SBM NMIMS Mumbai Final Placement Report 2025-26, Flagship MBA Core & MBA HR",
+   "location": "p.6",
+   "source_type": "official",
+   "note": "MBA Core; % of batch placed per sector (BFSI text says 'giving offers to 38% of the MBA Core batch'). Sector/percent pairing read from layout."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Finals-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Recruiter names appear as logos only."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://sbm.nmims.edu/docs/2026/Summers-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "raw": "",
+   "unit": "text",
+   "period": "Summer placements MBA Core 2025-27",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Summers-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "SBM NMIMS Mumbai Summer Placement Report 2025-26",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 174000,
+   "raw": "1.74 Average lAkhS STIPEND",
+   "unit": "INR total (period not stated)",
+   "period": "Summer MBA Core 2025-27",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Summers-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "SBM NMIMS Mumbai Summer Placement Report 2025-26",
+   "location": "p.4",
+   "source_type": "official",
+   "note": "MBA Core; report does not state whether per month or total"
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Summers-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Median stipend not reported."
+  },
+  "highest_stipend": {
+   "value": 541000,
+   "raw": "highest STIPEND 5.41 lakhs",
+   "unit": "INR total (period not stated)",
+   "period": "Summer MBA Core 2025-27",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Summers-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "SBM NMIMS Mumbai Summer Placement Report 2025-26",
+   "location": "p.4",
+   "source_type": "official",
+   "note": "MBA Core, General Management"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sbm.nmims.edu/docs/2026/Summers-SBM-NMIMS-Mumbai-2025-26.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Logos only."
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "NMAT by GMAC"
+  ],
+  "raw": "The NMATbyGMAC application scores will be considered for further selection processes",
+  "unit": "text",
+  "period": "Batch 2027",
+  "source_url": "https://nmat.nmims.edu/docs/Handout_Admission_NMAT_2026_compressed.pdf",
+  "source_title": "NMIMS Admission Handout, Management Programs (NMAT 2026)",
+  "location": "Step 1-2",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "MBA Core median CTC: not in final report",
+  "Batch size / students in process / % placed",
+  "Two-year total fee, inclusions, hostel",
+  "Recruiter names (logos only)",
+  "Stipend period (monthly vs total) not stated"
+ ]
+}

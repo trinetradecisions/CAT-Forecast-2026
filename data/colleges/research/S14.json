@@ -1,0 +1,381 @@
+{
+ "college_id": "S14",
+ "short_name": "IIM Kashipur",
+ "programme": {
+  "name": {
+   "value": "MBA",
+   "raw": "Master of Business Administration (MBA)",
+   "unit": "text",
+   "period": "Final placements MBA + MBA(Analytics) 2023-25 batch",
+   "source_url": "https://iimkashipur.ac.in/uploads/report/176597088439.pdf",
+   "source_title": "IIM Kashipur Audited Final Placement Report 2023-25 (MBA and MBA Analytics)",
+   "location": "Chairperson's note",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "Master of Business Administration",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://iimkashipur.ac.in/uploads/report/176597088439.pdf",
+   "source_title": "IIM Kashipur Audited Final Placement Report 2023-25 (MBA and MBA Analytics)",
+   "location": "Chairperson's note",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Term-I ... Term-VI (2026-28)",
+   "unit": "count",
+   "period": "2026-28",
+   "source_url": "https://www.iimkashipur.ac.in/academics/mba",
+   "source_title": "IIM Kashipur MBA programme page - Fee structure of MBA Programme 2026-28",
+   "location": "fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": null,
+   "raw": "",
+   "unit": "count",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Pool table in report is a vector graphic without extractable text; not read"
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act, 2017 (institution of national importance; awards MBA degree)",
+  "raw": "Indian Institute of Management, Kashipur (listed in the Schedule)",
+  "unit": "text",
+  "period": "Act No. 33 of 2017",
+  "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+  "source_title": "The Indian Institutes of Management Act, 2017 (India Code)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "Schedule entry not re-read line by line in this pass; all 20 IIMs including this one are in the Act's Schedule"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable as reported: IIMs are statutory degree-granting institutions under the IIM Act 2017; no AICTE approval document searched"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: programme awards an MBA degree under the IIM Act 2017, not a PGDM needing AIU equivalence"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched (time budget)"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?searchTerm=indian",
+   "source_title": "AACSB accredited schools directory (searchTerm=indian, also searched by city name)",
+   "location": "search results",
+   "source_type": "accreditor",
+   "note": "IIM Kashipur not returned for searchTerm 'indian' (IIM Calcutta, Indore, Lucknow, Shillong, Udaipur returned) nor for its city name"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIM Kashipur not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "IIM Kashipur not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2080000,
+   "raw": "Total ... Grand Total ₹ 20,80,000",
+   "unit": "INR total",
+   "period": "MBA 2026-28 batch",
+   "source_url": "https://www.iimkashipur.ac.in/academics/mba",
+   "source_title": "IIM Kashipur MBA programme page - Fee structure of MBA Programme 2026-28",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "Includes admission 25,000, course fee 20,46,000 and caution deposit 9,000 (refundable). Course fee alone 20,46,000"
+  },
+  "includes": {
+   "value": "Admission fee, course fee, caution deposit",
+   "raw": "Admission / Course Fee / Caution Deposit",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://www.iimkashipur.ac.in/academics/mba",
+   "source_title": "IIM Kashipur MBA programme page - Fee structure of MBA Programme 2026-28",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "Page does not say whether hostel is inside the course fee"
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Hostel/mess charges not stated on the MBA fee table"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://iimkashipur.ac.in/uploads/report/176597088439.pdf",
+   "raw": "AUDITED FINAL PLACEMENT REPORT 2023-25",
+   "unit": "text",
+   "period": "Final placements MBA + MBA(Analytics) 2023-25 batch",
+   "source_url": "https://iimkashipur.ac.in/uploads/report/176597088439.pdf",
+   "source_title": "IIM Kashipur Audited Final Placement Report 2023-25 (MBA and MBA Analytics)",
+   "location": "cover",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "Audited by Infomerics Analytics & Research Pvt Ltd",
+   "raw": "We have audited the data related to remuneration, function, sector and location as presented in the Placement Report",
+   "unit": "text",
+   "period": "Final placements MBA + MBA(Analytics) 2023-25 batch",
+   "source_url": "https://iimkashipur.ac.in/uploads/report/176597088439.pdf",
+   "source_title": "IIM Kashipur Audited Final Placement Report 2023-25 (MBA and MBA Analytics)",
+   "location": "auditor letter dated 16 Dec 2025",
+   "source_type": "official",
+   "note": "IPRS not named in the letter"
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "count",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Pool table is a non-text graphic; not read"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "%",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not readable"
+  },
+  "median_ctc": {
+   "value": 1446000,
+   "raw": "INR 14.46 LPA ... Median",
+   "unit": "INR/yr",
+   "period": "Final placements MBA + MBA(Analytics) 2023-25 batch",
+   "source_url": "https://iimkashipur.ac.in/uploads/report/176597088439.pdf",
+   "source_title": "IIM Kashipur Audited Final Placement Report 2023-25 (MBA and MBA Analytics)",
+   "location": "p.4 Placement Highlights (Cost to Company)",
+   "source_type": "official",
+   "note": "Figures combine MBA and MBA (Analytics) - the report does not separate them in its text layer. Label-to-value mapping read from text layer order: Highest 33.12 / Average 14.95 / Median 14.46 / Top 25% 20.92"
+  },
+  "average_ctc": {
+   "value": 1495000,
+   "raw": "INR 14.95 LPA ... Average",
+   "unit": "INR/yr",
+   "period": "Final placements MBA + MBA(Analytics) 2023-25 batch",
+   "source_url": "https://iimkashipur.ac.in/uploads/report/176597088439.pdf",
+   "source_title": "IIM Kashipur Audited Final Placement Report 2023-25 (MBA and MBA Analytics)",
+   "location": "p.4",
+   "source_type": "official",
+   "note": "Figures combine MBA and MBA (Analytics) - the report does not separate them in its text layer"
+  },
+  "highest_domestic_ctc": {
+   "value": 3312000,
+   "raw": "INR 33.12 LPA Highest",
+   "unit": "INR/yr",
+   "period": "Final placements MBA + MBA(Analytics) 2023-25 batch",
+   "source_url": "https://iimkashipur.ac.in/uploads/report/176597088439.pdf",
+   "source_title": "IIM Kashipur Audited Final Placement Report 2023-25 (MBA and MBA Analytics)",
+   "location": "p.4",
+   "source_type": "official",
+   "note": "Figures combine MBA and MBA (Analytics) - the report does not separate them in its text layer; domestic/international not stated"
+  },
+  "sector_split": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Sector table is a graphic without text layer; not read"
+  },
+  "top_recruiters": {
+   "value": [
+    "ABinBev",
+    "Accenture ATCI",
+    "Accenture Strategy",
+    "Axis Bank",
+    "Bank of America",
+    "Capgemini",
+    "Cognizant",
+    "Deloitte",
+    "Digit Insurance",
+    "Reliance Retail",
+    "Tata Capital",
+    "Tiger Analytics",
+    "ICICI",
+    "IDBI Bank",
+    "Infosys",
+    "Mahindra and Mahindra",
+    "NatWest",
+    "Aditya Birla Capital",
+    "PwC India",
+    "ZS Associates"
+   ],
+   "raw": "PROMINENT LEGACY RECRUITERS / PROMINENT FIRST TIME RECRUITERS",
+   "unit": "text",
+   "period": "Final placements MBA + MBA(Analytics) 2023-25 batch",
+   "source_url": "https://iimkashipur.ac.in/uploads/report/176597088439.pdf",
+   "source_title": "IIM Kashipur Audited Final Placement Report 2023-25 (MBA and MBA Analytics)",
+   "location": "p.3",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://iimkashipur.ac.in/uploads/report/177148162497.pdf",
+   "raw": "AUDITED SUMMER PLACEMENT REPORT 2024-26",
+   "unit": "text",
+   "period": "Summer internships 2024-26 batch",
+   "source_url": "https://iimkashipur.ac.in/uploads/report/177148162497.pdf",
+   "source_title": "IIM Kashipur Audited Summer Placement Report 2024-26",
+   "location": "cover",
+   "source_type": "official",
+   "note": "Audited by Infomerics (location, function, stipend)"
+  },
+  "average_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Stipend figures appear only in graphics without a text layer; not read"
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not readable"
+  },
+  "highest_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not readable"
+  },
+  "top_recruiters": {
+   "value": [
+    "AB InBev",
+    "Accenture ATCI",
+    "Accenture S&C",
+    "Gartner",
+    "GSK",
+    "ICICI",
+    "Amazon",
+    "BNP Paribas",
+    "Panasonic",
+    "Ultratech",
+    "Tata Starbucks",
+    "VECV",
+    "EY",
+    "Tata Motors",
+    "Puma"
+   ],
+   "raw": "PROMINENT LEGACY RECRUITERS / PROMINENT FIRST TIME RECRUITERS",
+   "unit": "text",
+   "period": "Summer internships 2024-26 batch",
+   "source_url": "https://iimkashipur.ac.in/uploads/report/177148162497.pdf",
+   "source_title": "IIM Kashipur Audited Summer Placement Report 2024-26",
+   "location": "p.3",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "CAT",
+  "unit": "text",
+  "period": "MBA 2026-28 admissions",
+  "source_url": "https://www.iimkashipur.ac.in/academics/mba",
+  "source_title": "IIM Kashipur MBA programme page",
+  "location": "Eligibility",
+  "source_type": "official",
+  "note": "Page refers to CAT for eligibility/test details"
+ },
+ "searched_but_missing": [
+  "Pool, sector, salary tables and SIP stipends in IIM Kashipur reports are vector graphics without text; no PDF renderer available to read them",
+  "MBA vs MBA(Analytics) split not available",
+  "2024-26 final report not found",
+  "Hostel/mess charges not on fee page",
+  "NBA not searched"
+ ]
+}

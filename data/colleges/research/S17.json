@@ -1,0 +1,436 @@
+{
+ "college_id": "S17",
+ "short_name": "IIM Bodh Gaya",
+ "programme": {
+  "name": {
+   "value": "MBA",
+   "raw": "Post Graduate Program in Management / MBA Admission 2026-28, 12th Batch",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/05/Fee_MBA.pdf",
+   "source_title": "IIM Bodh Gaya MBA Admission 2026-28 fee structure (dated 08 May 2026)",
+   "location": "p.1 header",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "MBA",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/05/Fee_MBA.pdf",
+   "source_title": "IIM Bodh Gaya MBA Admission 2026-28 fee structure (dated 08 May 2026)",
+   "location": "p.1 header",
+   "source_type": "official",
+   "note": "Degree under IIM Act 2017"
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Year 1 / Year 2, Terms I-VI",
+   "unit": "count",
+   "period": "2026-28",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/05/Fee_MBA.pdf",
+   "source_title": "IIM Bodh Gaya MBA Admission 2026-28 fee structure (dated 08 May 2026)",
+   "location": "fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 295,
+   "raw": "Total Graduates 295",
+   "unit": "count",
+   "period": "Final placements MBA 2023-25 batch (MBA'09)",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/04/Finals_Audited-Report-PGP-2023-25.pdf",
+   "source_title": "IIM Bodh Gaya Final Placement Audited Report, MBA Batch 09 (2023-2025)",
+   "location": "p.12, 1.1 Classification of the entire placement pool",
+   "source_type": "official",
+   "note": "Graduating MBA cohort (flagship only). Overview page 5 shows a different figure (MBA'09 total graduates 285, placed 268) - reported as printed; intake for current batches not found"
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act, 2017 (institution of national importance; awards MBA degree)",
+  "raw": "Indian Institute of Management, Bodh Gaya (listed in the Schedule)",
+  "unit": "text",
+  "period": "Act No. 33 of 2017",
+  "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+  "source_title": "The Indian Institutes of Management Act, 2017 (India Code)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "Schedule entry not re-read line by line in this pass; all 20 IIMs including this one are in the Act's Schedule"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable as reported: IIMs are statutory degree-granting institutions under the IIM Act 2017; no AICTE approval document searched"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: programme awards an MBA degree under the IIM Act 2017, not a PGDM needing AIU equivalence"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched (time budget)"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?searchTerm=indian",
+   "source_title": "AACSB accredited schools directory (searchTerm=indian, also searched by city name)",
+   "location": "search results",
+   "source_type": "accreditor",
+   "note": "IIM Bodh Gaya not returned for searchTerm 'indian' (IIM Calcutta, Indore, Lucknow, Shillong, Udaipur returned) nor for its city name"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIM Bodh Gaya not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "IIM Bodh Gaya not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 1796000,
+   "raw": "Course Total 17,96,000",
+   "unit": "INR total",
+   "period": "MBA 2026-28 batch",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/05/Fee_MBA.pdf",
+   "source_title": "IIM Bodh Gaya MBA Admission 2026-28 fee structure (dated 08 May 2026)",
+   "location": "fee table, Course Total row",
+   "source_type": "official",
+   "note": "Excludes caution deposit Rs 25,000 (refundable) and mess & laundry deposits"
+  },
+  "includes": {
+   "value": "Tuition (1,60,000/term), hostel rent (41,000/term), academic charges (80,000/term), admission fee, registration, student activity, career development, alumni and convocation fees",
+   "raw": "Tuition Fee / Hostel Rent / Academic Charges^ / Admission Fee / Annual Registration Fee / Student Activity Fee / Career Development Fee / Alumni Activity Fee / Convocation Fee",
+   "unit": "text",
+   "period": "MBA 2026-28",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/05/Fee_MBA.pdf",
+   "source_title": "IIM Bodh Gaya MBA Admission 2026-28 fee structure (dated 08 May 2026)",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "Medical insurance provided by the Institute"
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "Mess and Laundry Deposit^^^ 26000 21000 21000 21000 21000 21000",
+   "unit": "INR total",
+   "period": "MBA 2026-28",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/05/Fee_MBA.pdf",
+   "source_title": "IIM Bodh Gaya MBA Admission 2026-28 fee structure (dated 08 May 2026)",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "Hostel rent is included in the course total; mess & laundry is a deposit per term (Rs 26,000 term I, Rs 21,000 terms II-VI) that may vary with vendor charges, adjusted/refunded at end - no fixed total given"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://iimbg.ac.in/wp-content/uploads/2026/04/Finals_Audited-Report-PGP-2023-25.pdf",
+   "raw": "Final Placement Audited Report MBA Batch 09 (2023-2025)",
+   "unit": "text",
+   "period": "Final placements MBA 2023-25 batch (MBA'09)",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/04/Finals_Audited-Report-PGP-2023-25.pdf",
+   "source_title": "IIM Bodh Gaya Final Placement Audited Report, MBA Batch 09 (2023-2025)",
+   "location": "cover",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "Audited by B2K Analytics Pvt Ltd (IPRS revision 2.2)",
+   "raw": "Audit of Final Placement Report for the batch 2023-25 ... B2K Analytics ... Indian Placement Reporting Standards (IPRS) Revision 2.2",
+   "unit": "text",
+   "period": "Final placements MBA 2023-25 batch (MBA'09)",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/04/Finals_Audited-Report-PGP-2023-25.pdf",
+   "source_title": "IIM Bodh Gaya Final Placement Audited Report, MBA Batch 09 (2023-2025)",
+   "location": "pp.2-3 audit letter dated 20 Nov 2025",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "Total Graduates 295; Total who did not seek employment through the institute 24",
+   "unit": "count",
+   "period": "Final placements MBA 2023-25 batch (MBA'09)",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/04/Finals_Audited-Report-PGP-2023-25.pdf",
+   "source_title": "IIM Bodh Gaya Final Placement Audited Report, MBA Batch 09 (2023-2025)",
+   "location": "p.12 table 1.1",
+   "source_type": "official",
+   "note": "Report does not print a 'sought placement' total; 1a 'Sought placement through institute (MBA 2023-25)' = 265 is the placed count from the batch"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "%",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Report states no placement percentage; not computed"
+  },
+  "median_ctc": {
+   "value": 1200000,
+   "raw": "Maximum Earning Potential ... Median 1200000",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2023-25 batch (MBA'09)",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/04/Finals_Audited-Report-PGP-2023-25.pdf",
+   "source_title": "IIM Bodh Gaya Final Placement Audited Report, MBA Batch 09 (2023-2025)",
+   "location": "p.15, 2.2.1 Combined (INR)",
+   "source_type": "official",
+   "note": "Median Maximum Earning Potential (MEP), n=271 placed (incl. 6 previous-year students placed in 2025). Median Total Guaranteed Cash = 11,00,000; median fixed yearly = 10,24,047. All offers domestic."
+  },
+  "average_ctc": {
+   "value": 1307586,
+   "raw": "Maximum Earning Potential ... Mean 1307586",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2023-25 batch (MBA'09)",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/04/Finals_Audited-Report-PGP-2023-25.pdf",
+   "source_title": "IIM Bodh Gaya Final Placement Audited Report, MBA Batch 09 (2023-2025)",
+   "location": "p.15, 2.2.1",
+   "source_type": "official",
+   "note": "Mean MEP, n=271. Mean Total Guaranteed Cash = 11,56,464"
+  },
+  "highest_domestic_ctc": {
+   "value": 2200000,
+   "raw": "Maximum Earning Potential ... Max 2200000",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2023-25 batch (MBA'09)",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/04/Finals_Audited-Report-PGP-2023-25.pdf",
+   "source_title": "IIM Bodh Gaya Final Placement Audited Report, MBA Batch 09 (2023-2025)",
+   "location": "p.15, 2.2.2 Domestic (INR)",
+   "source_type": "official",
+   "note": "Max MEP, domestic"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "BFSI",
+     "offers": 110
+    },
+    {
+     "sector": "IT/ITES",
+     "offers": 52
+    },
+    {
+     "sector": "Manufacturing",
+     "offers": 27
+    },
+    {
+     "sector": "Consulting",
+     "offers": 23
+    },
+    {
+     "sector": "FMCG",
+     "offers": 17
+    },
+    {
+     "sector": "FMCD",
+     "offers": 6
+    },
+    {
+     "sector": "Ed Tech",
+     "offers": 5
+    },
+    {
+     "sector": "Energy",
+     "offers": 5
+    },
+    {
+     "sector": "Automotive",
+     "offers": 4
+    },
+    {
+     "sector": "Conglomerate",
+     "offers": 4
+    },
+    {
+     "sector": "Media & Communication",
+     "offers": 4
+    },
+    {
+     "sector": "Ecommerce",
+     "offers": 3
+    },
+    {
+     "sector": "Pharmaceuticals",
+     "offers": 3
+    },
+    {
+     "sector": "Logistics",
+     "offers": 2
+    },
+    {
+     "sector": "Others (Retail)",
+     "offers": 2
+    },
+    {
+     "sector": "Telecommunications",
+     "offers": 2
+    },
+    {
+     "sector": "Non-Profit/Social",
+     "offers": 1
+    },
+    {
+     "sector": "Travel & Hospitality",
+     "offers": 1
+    }
+   ],
+   "raw": "Grand Total (Placed through Institute) 271",
+   "unit": "count",
+   "period": "Final placements MBA 2023-25 batch (MBA'09)",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/04/Finals_Audited-Report-PGP-2023-25.pdf",
+   "source_title": "IIM Bodh Gaya Final Placement Audited Report, MBA Batch 09 (2023-2025)",
+   "location": "p.12, 1.2 Classification based on Sectors",
+   "source_type": "official",
+   "note": ""
+  },
+  "top_recruiters": {
+   "value": [
+    "Axis Bank",
+    "Bandhan Bank",
+    "BNP Paribas",
+    "BNY Mellon",
+    "HSBC",
+    "ICICI Prudential",
+    "Kotak AMC",
+    "PhonePe",
+    "Deloitte",
+    "EY",
+    "PwC",
+    "Ozone Pharma",
+    "Accenture",
+    "Cognizant",
+    "Infosys",
+    "Mercedes Benz",
+    "Volvo Eicher",
+    "Bharat Forge",
+    "Haldirams",
+    "Physics Wallah"
+   ],
+   "raw": "Placement Overview - sector-wise recruiter list",
+   "unit": "text",
+   "period": "Final placements MBA 2023-25 batch (MBA'09)",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/04/Finals_Audited-Report-PGP-2023-25.pdf",
+   "source_title": "IIM Bodh Gaya Final Placement Audited Report, MBA Batch 09 (2023-2025)",
+   "location": "p.7 Placement Overview",
+   "source_type": "official",
+   "note": "Selection of names as printed on the list (list covers MBA, MBA-DBM and MBA-HHM)"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://iimbg.ac.in/wp-content/uploads/2026/04/SIP_-Audited-Report-PGP-2024-26.pdf",
+   "raw": "SIP Audited Report PGP 2024-26",
+   "unit": "text",
+   "period": "Summer internships 2024-26 batch",
+   "source_url": "https://iimbg.ac.in/wp-content/uploads/2026/04/SIP_-Audited-Report-PGP-2024-26.pdf",
+   "source_title": "IIM Bodh Gaya Summer Internship Audited Report 2024-26",
+   "location": "cover",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Audited SIP report 2024-26 contains only pool, sector, function and location counts (MBA: 231 internships, 30 without stipend); no stipend statistics printed"
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not printed in SIP report 2024-26"
+  },
+  "highest_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not printed in SIP report 2024-26"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "SIP report lists no recruiter names"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "CAT",
+  "unit": "text",
+  "period": "MBA 2026-28 admissions",
+  "source_url": "https://iimbg.ac.in/admissions/",
+  "source_title": "IIM Bodh Gaya Admissions page",
+  "location": "Admission Policy links",
+  "source_type": "official",
+  "note": "Admission policy for MBA via CAT ('Domestic through CAT')"
+ },
+ "searched_but_missing": [
+  "Stipend statistics: SIP audited report 2024-26 (iimbg.ac.in) has none",
+  "Placement percentage not stated",
+  "NBA status not searched"
+ ]
+}

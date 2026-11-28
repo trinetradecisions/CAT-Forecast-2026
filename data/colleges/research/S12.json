@@ -1,0 +1,364 @@
+{
+ "college_id": "S12",
+ "short_name": "IIM Tiruchirappalli",
+ "programme": {
+  "name": {
+   "value": "PGPM (MBA)",
+   "raw": "PGPM/MBA",
+   "unit": "text",
+   "period": "Final placements PGPM 2024-26 batch, interim as on 20 April 2026",
+   "source_url": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Interim%20Placement%20Report%20-Batch-2024-26_0.pdf",
+   "source_title": "IIM Tiruchirappalli Interim Placement Update for the Batch of 2024-26 (Unaudited)",
+   "location": "Table 1",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "PGPM/ MBA",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Interim%20Placement%20Report%20-Batch-2024-26_0.pdf",
+   "source_title": "IIM Tiruchirappalli Interim Placement Update for the Batch of 2024-26 (Unaudited)",
+   "location": "Table 3",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Term - I ... Term - VI",
+   "unit": "count",
+   "period": "2026-28",
+   "source_url": "https://www.iimtrichy.ac.in/fees_pgpm-hr",
+   "source_title": "IIM Tiruchirappalli Fee Structure page (PGPM & PGPM-HR)",
+   "location": "fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 407,
+   "raw": "a. Academic Year 2025-26 | 407 (PGPM/MBA)",
+   "unit": "count",
+   "period": "Final placements PGPM 2024-26 batch, interim as on 20 April 2026",
+   "source_url": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Interim%20Placement%20Report%20-Batch-2024-26_0.pdf",
+   "source_title": "IIM Tiruchirappalli Interim Placement Update for the Batch of 2024-26 (Unaudited)",
+   "location": "Part A",
+   "source_type": "official",
+   "note": "PGPM only; PGPM-HR has 48"
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act, 2017 (institution of national importance; awards MBA degree)",
+  "raw": "Indian Institute of Management, Tiruchirappalli (listed in the Schedule)",
+  "unit": "text",
+  "period": "Act No. 33 of 2017",
+  "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+  "source_title": "The Indian Institutes of Management Act, 2017 (India Code)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "Schedule entry not re-read line by line in this pass; all 20 IIMs including this one are in the Act's Schedule"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable as reported: IIMs are statutory degree-granting institutions under the IIM Act 2017; no AICTE approval document searched"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: programme awards an MBA degree under the IIM Act 2017, not a PGDM needing AIU equivalence"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched (time budget)"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?searchTerm=indian",
+   "source_title": "AACSB accredited schools directory (searchTerm=indian, also searched by city name)",
+   "location": "search results",
+   "source_type": "accreditor",
+   "note": "IIM Tiruchirappalli not returned for searchTerm 'indian' (IIM Calcutta, Indore, Lucknow, Shillong, Udaipur returned) nor for its city name"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIM Tiruchirappalli not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": true,
+   "raw": "Listed: Indian Institute of Management Tiruchirappalli",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": ""
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 1950000,
+   "raw": "The fee for the PGPM & PGPM-HR Programme of the 2026-28 batch will be Rs. 19.5 Lakh (excluding Caution Deposit and Mess Advance)",
+   "unit": "INR total",
+   "period": "PGPM 2026-28 batch",
+   "source_url": "https://www.iimtrichy.ac.in/fees_pgpm-hr",
+   "source_title": "IIM Tiruchirappalli Fee Structure page (PGPM & PGPM-HR)",
+   "location": "fee text",
+   "source_type": "official",
+   "note": "Acceptance fee 1,00,000 + tuition 2,25,000 (term I) + 3,25,000 x 5 terms"
+  },
+  "includes": {
+   "value": "Acceptance fee and tuition fee; excludes caution deposit and mess advance",
+   "raw": "Acceptance Fee / Tuition Fee",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://www.iimtrichy.ac.in/fees_pgpm-hr",
+   "source_title": "IIM Tiruchirappalli Fee Structure page (PGPM & PGPM-HR)",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "Hostel not separately listed"
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "Mess Advance 24,000 (each term); Caution Deposit 30,000",
+   "unit": "INR total",
+   "period": "2026-28",
+   "source_url": "https://www.iimtrichy.ac.in/fees_pgpm-hr",
+   "source_title": "IIM Tiruchirappalli Fee Structure page (PGPM & PGPM-HR)",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "Mess advance Rs 24,000 per term, subject to revision; caution deposit Rs 30,000 refundable"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Interim%20Placement%20Report%20-Batch-2024-26_0.pdf",
+   "raw": "Interim Placement Update for the Batch of 2024-26",
+   "unit": "text",
+   "period": "Final placements PGPM 2024-26 batch, interim as on 20 April 2026",
+   "source_url": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Interim%20Placement%20Report%20-Batch-2024-26_0.pdf",
+   "source_title": "IIM Tiruchirappalli Interim Placement Update for the Batch of 2024-26 (Unaudited)",
+   "location": "title",
+   "source_type": "official",
+   "note": "Audited report for 2023-25 batch: https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Placement%20Report%202024-25.pdf"
+  },
+  "audited": {
+   "value": "Unaudited (interim)",
+   "raw": "Unaudited Data ... subject to revision upon completion of the formal audit process",
+   "unit": "text",
+   "period": "Final placements PGPM 2024-26 batch, interim as on 20 April 2026",
+   "source_url": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Interim%20Placement%20Report%20-Batch-2024-26_0.pdf",
+   "source_title": "IIM Tiruchirappalli Interim Placement Update for the Batch of 2024-26 (Unaudited)",
+   "location": "p.1",
+   "source_type": "official",
+   "note": "2023-25 report was audited by S. Chenthilkumar & Co (first externally audited report)"
+  },
+  "students_in_process": {
+   "value": 398,
+   "raw": "d. Registered for Placements (d=a-b-c) 398",
+   "unit": "count",
+   "period": "Final placements PGPM 2024-26 batch, interim as on 20 April 2026",
+   "source_url": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Interim%20Placement%20Report%20-Batch-2024-26_0.pdf",
+   "source_title": "IIM Tiruchirappalli Interim Placement Update for the Batch of 2024-26 (Unaudited)",
+   "location": "Part A",
+   "source_type": "official",
+   "note": "PGPM; 9 opted out, 0 debarred; 357 placed, 41 still in process at 20 Apr 2026"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "e. Numbers of Students Placed 357",
+   "unit": "%",
+   "period": "Final placements PGPM 2024-26 batch, interim as on 20 April 2026",
+   "source_url": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Interim%20Placement%20Report%20-Batch-2024-26_0.pdf",
+   "source_title": "IIM Tiruchirappalli Interim Placement Update for the Batch of 2024-26 (Unaudited)",
+   "location": "Part A",
+   "source_type": "official",
+   "note": "No percentage printed; 357 of 398 placed, 41 in process"
+  },
+  "median_ctc": {
+   "value": 1675000,
+   "raw": "PGPM/ MBA ... Median 16,75,000",
+   "unit": "INR/yr",
+   "period": "Final placements PGPM 2024-26 batch, interim as on 20 April 2026",
+   "source_url": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Interim%20Placement%20Report%20-Batch-2024-26_0.pdf",
+   "source_title": "IIM Tiruchirappalli Interim Placement Update for the Batch of 2024-26 (Unaudited)",
+   "location": "Table 3 CTC Details",
+   "source_type": "official",
+   "note": "UNAUDITED interim data; audited final report due Sept/Oct 2026 (not found on placement-report page as of check). Same median including or excluding ESOPs (23 of 357 offers had ESOPs). For audited 2023-25 batch, median is shown only in charts, not as a number"
+  },
+  "average_ctc": {
+   "value": 1749784,
+   "raw": "CTC excluding ESOPs ... Mean 17,49,784",
+   "unit": "INR/yr",
+   "period": "Final placements PGPM 2024-26 batch, interim as on 20 April 2026",
+   "source_url": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Interim%20Placement%20Report%20-Batch-2024-26_0.pdf",
+   "source_title": "IIM Tiruchirappalli Interim Placement Update for the Batch of 2024-26 (Unaudited)",
+   "location": "Table 3",
+   "source_type": "official",
+   "note": "UNAUDITED interim data; audited final report due Sept/Oct 2026 (not found on placement-report page as of check). Mean incl. ESOPs 18,00,374. Audited 2023-25 PGPM average: 'average CTC of 19.27 LPA' (https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Placement%20Report%202024-25.pdf p.9)"
+  },
+  "highest_domestic_ctc": {
+   "value": 4498040,
+   "raw": "CTC including ESOPs ... Maximum 44,98,040",
+   "unit": "INR/yr",
+   "period": "Final placements PGPM 2024-26 batch, interim as on 20 April 2026",
+   "source_url": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Interim%20Placement%20Report%20-Batch-2024-26_0.pdf",
+   "source_title": "IIM Tiruchirappalli Interim Placement Update for the Batch of 2024-26 (Unaudited)",
+   "location": "Table 3",
+   "source_type": "official",
+   "note": "UNAUDITED interim data; audited final report due Sept/Oct 2026 (not found on placement-report page as of check). Max excluding ESOPs 33,12,000; domestic/international not stated"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Banking/Financial Services/Insurance",
+     "offers": 96
+    },
+    {
+     "sector": "Consulting/Media Service",
+     "offers": 64
+    },
+    {
+     "sector": "FMCG/FMCD/E-Commerce/Retail",
+     "offers": 33
+    },
+    {
+     "sector": "IT/IT Analytics",
+     "offers": 102
+    },
+    {
+     "sector": "Manufacturing/Pharma/Hospitality/Logistics",
+     "offers": 78
+    }
+   ],
+   "raw": "Sector-wise Classification ... PGPM Total 373",
+   "unit": "count",
+   "period": "Final placements PGPM 2024-26 batch, interim as on 20 April 2026",
+   "source_url": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Interim%20Placement%20Report%20-Batch-2024-26_0.pdf",
+   "source_title": "IIM Tiruchirappalli Interim Placement Update for the Batch of 2024-26 (Unaudited)",
+   "location": "Table 2",
+   "source_type": "official",
+   "note": "PGPM offers incl. PPOs, revoked (6) and second offers (10); table text layout partly garbled, values read from PGPM 'Total Offers' column"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Interim report lists no names; audited 2024-25 report shows recruiters only as logos"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Placement%20Report%202024-25.pdf",
+   "raw": "SUMMER PLACEMENTS (2024-25 season)",
+   "unit": "text",
+   "period": "Summer internships 2024-26 batch",
+   "source_url": "https://www.iimtrichy.ac.in/sites/default/files/reports/pdf/Placement%20Report%202024-25.pdf",
+   "source_title": "IIM Tiruchirappalli Placement Report 2024-25 (audited, Class of 2025)",
+   "location": "pp.5-6",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Shown only as sector bar charts, no numeric overall average"
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Overall median shown only in bar chart (stipends in lakhs for 2 months); no number printed"
+  },
+  "highest_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR total",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Bar chart only"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Logos only"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "CAT",
+  "unit": "text",
+  "period": "MBA 2026-28 admissions",
+  "source_url": "https://iimcat.ac.in/",
+  "source_title": "CAT official website (conducted by the IIMs)",
+  "location": "home",
+  "source_type": "official",
+  "note": "CAT is the common admission test used by all IIMs for the flagship MBA; institute-specific admission policy not re-read"
+ },
+ "searched_but_missing": [
+  "Audited 2024-26 final report not yet published (interim says Sept/Oct 2026)",
+  "Numeric median/stipends in audited 2024-25 report are charts only (text layer has none)",
+  "Recruiter names only as logos",
+  "NBA not searched"
+ ]
+}

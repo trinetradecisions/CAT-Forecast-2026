@@ -1,0 +1,389 @@
+{
+ "college_id": "S04",
+ "short_name": "IIM Lucknow",
+ "programme": {
+  "name": {
+   "value": "PGP (MBA)",
+   "raw": "Post Graduate Programme (PGP)",
+   "unit": "text",
+   "period": "Final placements 2025-26, batch of 2026 (PGP 40th + PGP-ABM 21st)",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-07/Final%20Placement%20Report%202024-26.pdf",
+   "source_title": "IIM Lucknow Final Placement Report - Batch of 2026",
+   "location": "Overview, p.3",
+   "source_type": "official",
+   "note": "Placement figures combine PGP and PGP-ABM."
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "Master Business Administration (MBA) [site menu: /programme/master-business-administration-mba/]",
+   "unit": "text",
+   "period": "2026",
+   "source_url": "https://www.iiml.ac.in/programme/master-business-administration-mba/mba-abm",
+   "source_title": "IIM Lucknow programme pages",
+   "location": "Site navigation",
+   "source_type": "official",
+   "note": "Read from the site's URL and menu structure. The PGP-specific page URL was not found (404)."
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "PGP- I (2026-2027) ... PGP- II (2027-2028)",
+   "unit": "years",
+   "period": "Batch 2026-28",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-05/Fee%20Structure_2026-28.pdf",
+   "source_title": "IIM Lucknow Fee Structure - PGP-I & II for Batch 2026-2028 (signed 29/04/2026)",
+   "location": "Table header",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 559,
+   "raw": "559 Overall Batch Size",
+   "unit": "count",
+   "period": "Final placements 2025-26, batch of 2026 (PGP 40th + PGP-ABM 21st)",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-07/Final%20Placement%20Report%202024-26.pdf",
+   "source_title": "IIM Lucknow Final Placement Report - Batch of 2026",
+   "location": "Batch Profile, p.4",
+   "source_type": "official",
+   "note": "PGP + PGP-ABM combined."
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act 2017 (awards MBA degree)",
+  "raw": "Indian Institutes of Management Act, 2017",
+  "unit": "text",
+  "period": "Act of 2017",
+  "source_url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Indian%20Institutes%20of%20Management%20Act,%202017.pdf",
+  "source_title": "Indian Institutes of Management Act, 2017 (copy on thc.nic.in)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "The saved Act PDF is a scan with no text layer, so the Schedule entry for this institute was not text-verified. "
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "Indian Institute of Management Lucknow | AACSB Accredited; Accreditation: Business",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited/i/indian-institute-of-management-lucknow",
+   "source_title": "AACSB - Indian Institute of Management Lucknow",
+   "location": "School page",
+   "source_type": "accreditor",
+   "note": "Business accreditation shown on AACSB's school page. Directory checked 2026-11-28."
+  },
+  "equis": {
+   "value": true,
+   "raw": "Indian Institute of Management Lucknow (IIML) (3 years)",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD - EQUIS accredited schools list",
+   "location": "India section",
+   "source_type": "accreditor",
+   "note": "Listed with a 3 years accreditation term. Directory checked 2026-11-28. Institution-level accreditation."
+  },
+  "amba": {
+   "value": true,
+   "raw": "Indian Institute of Management Lucknow",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA - Accredited schools directory",
+   "location": "India entries",
+   "source_type": "accreditor",
+   "note": "The school is listed. AMBA accredits specific programmes, and which programmes (for example the 2-year PGP/MBA) the listing covers was not checked. Directory checked 2026-11-28."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2075000,
+   "raw": "Total Fee (A + B) 1095000 [PGP-I] ... 980000 [PGP-II]",
+   "unit": "INR total",
+   "period": "PGP batch 2026-28",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-05/Fee%20Structure_2026-28.pdf",
+   "source_title": "IIM Lucknow Fee Structure - PGP-I & II for Batch 2026-2028 (signed 29/04/2026)",
+   "location": "Fee table",
+   "source_type": "official",
+   "note": "Sum of the two printed year totals (10,95,000 + 9,80,000). Includes a 20,000 refundable deposit and 5,000 alumni fee. Tuition 12,60,000; infrastructure 6,90,000; admission 1,00,000."
+  },
+  "includes": {
+   "value": "Admission fee, tuition, infrastructure fee (computer/network, digital infrastructure, library resources, books and instructional material, hostel maintenance, student welfare, overheads), refundable deposits (library/computer/mess), alumni membership",
+   "raw": "*Infrastructure Fee : This includes Computer and Network Maintenance Fee, Digital Infrastrucure Maintenance, Library Resources ... Books and Instructional Material, Hostel Maintenance Fee, Student Welfare Activity, Overheads, etc.",
+   "unit": "text",
+   "period": "PGP 2026-28",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-05/Fee%20Structure_2026-28.pdf",
+   "source_title": "IIM Lucknow Fee Structure - PGP-I & II for Batch 2026-2028 (signed 29/04/2026)",
+   "location": "Notes",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": "Hostel maintenance inside infrastructure fee; mess charged on actuals each term",
+   "raw": "Mess Charges will be payable on actual basis by the students in every term.",
+   "unit": "text",
+   "period": "PGP 2026-28",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-05/Fee%20Structure_2026-28.pdf",
+   "source_title": "IIM Lucknow Fee Structure - PGP-I & II for Batch 2026-2028 (signed 29/04/2026)",
+   "location": "Notes",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.iiml.ac.in/sites/default/files/2026-07/Final%20Placement%20Report%202024-26.pdf",
+   "raw": "https://www.iiml.ac.in/sites/default/files/2026-07/Final%20Placement%20Report%202024-26.pdf",
+   "unit": "text",
+   "period": "Final placements 2025-26, batch of 2026 (PGP 40th + PGP-ABM 21st)",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-07/Final%20Placement%20Report%202024-26.pdf",
+   "source_title": "IIM Lucknow Final Placement Report - Batch of 2026",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2025-26, batch of 2026 (PGP 40th + PGP-ABM 21st)",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-07/Final%20Placement%20Report%202024-26.pdf",
+   "source_title": "IIM Lucknow Final Placement Report - Batch of 2026",
+   "location": "",
+   "source_type": "official",
+   "note": "No audit or IPRS statement in the report text."
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "count",
+   "period": "Final placements 2025-26, batch of 2026 (PGP 40th + PGP-ABM 21st)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not reported."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "%",
+   "period": "Final placements 2025-26, batch of 2026 (PGP 40th + PGP-ABM 21st)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not stated. The report says 'more than 580 offers for 559 students'."
+  },
+  "median_ctc": {
+   "value": 3290000,
+   "raw": "median salary of ... 32.9 lakhs per annum",
+   "unit": "INR/yr",
+   "period": "Final placements 2025-26, batch of 2026 (PGP 40th + PGP-ABM 21st)",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-07/Final%20Placement%20Report%202024-26.pdf",
+   "source_title": "IIM Lucknow Final Placement Report - Batch of 2026",
+   "location": "Overview p.3; Key Placement Statistics p.5",
+   "source_type": "official",
+   "note": "PGP + PGP-ABM combined. Domestic or international not stated."
+  },
+  "average_ctc": {
+   "value": 3320000,
+   "raw": "average ... salary of 33.2 lakhs per annum",
+   "unit": "INR/yr",
+   "period": "Final placements 2025-26, batch of 2026 (PGP 40th + PGP-ABM 21st)",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-07/Final%20Placement%20Report%202024-26.pdf",
+   "source_title": "IIM Lucknow Final Placement Report - Batch of 2026",
+   "location": "Overview p.3",
+   "source_type": "official",
+   "note": "PGP + PGP-ABM combined."
+  },
+  "highest_domestic_ctc": {
+   "value": 10000000,
+   "raw": "highest domestic and international packages stood at 1 crore per annum and 65 lakhs per annum",
+   "unit": "INR/yr",
+   "period": "Final placements 2025-26, batch of 2026 (PGP 40th + PGP-ABM 21st)",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-07/Final%20Placement%20Report%202024-26.pdf",
+   "source_title": "IIM Lucknow Final Placement Report - Batch of 2026",
+   "location": "Overview p.3 (INR 100 LPA Highest (Domestic), p.5)",
+   "source_type": "official",
+   "note": ""
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting",
+     "share_pct": 39
+    },
+    {
+     "sector": "General Management",
+     "share_pct": 20
+    },
+    {
+     "sector": "Finance",
+     "share_pct": 17
+    },
+    {
+     "sector": "IT (Tech, Analytics, Product)",
+     "share_pct": 13
+    },
+    {
+     "sector": "Sales & Marketing",
+     "share_pct": 8
+    },
+    {
+     "sector": "Operations",
+     "share_pct": 3
+    }
+   ],
+   "raw": "PLACEMENT DISTRIBUTION",
+   "unit": "%",
+   "period": "Final placements 2025-26, batch of 2026 (PGP 40th + PGP-ABM 21st)",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-07/Final%20Placement%20Report%202024-26.pdf",
+   "source_title": "IIM Lucknow Final Placement Report - Batch of 2026",
+   "location": "Key Placement Statistics, p.5",
+   "source_type": "official",
+   "note": "Split by domain. Labels were matched to percentages from the PDF's text layout. The six values sum to 100."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2025-26, batch of 2026 (PGP 40th + PGP-ABM 21st)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Top recruiters (p.5) and recruiter lists (pp.10-13) are logos only, with no text to copy."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.iiml.ac.in/sites/default/files/2026-03/IIML%20_Summer%20Placement%20Report.pdf",
+   "raw": "https://www.iiml.ac.in/sites/default/files/2026-03/IIML%20_Summer%20Placement%20Report.pdf",
+   "unit": "text",
+   "period": "Summer placements 2025-26, batch of 2027 (PGP 41st + PGP-ABM 22nd)",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-03/IIML%20_Summer%20Placement%20Report.pdf",
+   "source_title": "IIM Lucknow Summer Placement Report 2025-26 (batch of 2027)",
+   "location": "",
+   "source_type": "official",
+   "note": "572 offers. PGP + PGP-ABM combined."
+  },
+  "average_stipend": {
+   "value": 167000,
+   "raw": "average and median stipends of ₹1.67 lakhs per month and ₹1.72 lakhs per month",
+   "unit": "INR/month",
+   "period": "Summer placements 2025-26, batch of 2027 (PGP 41st + PGP-ABM 22nd)",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-03/IIML%20_Summer%20Placement%20Report.pdf",
+   "source_title": "IIM Lucknow Summer Placement Report 2025-26 (batch of 2027)",
+   "location": "Overview p.3; Key Placement Statistics p.5",
+   "source_type": "official",
+   "note": ""
+  },
+  "median_stipend": {
+   "value": 172000,
+   "raw": "median stipends of ... ₹1.72 lakhs per month",
+   "unit": "INR/month",
+   "period": "Summer placements 2025-26, batch of 2027 (PGP 41st + PGP-ABM 22nd)",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-03/IIML%20_Summer%20Placement%20Report.pdf",
+   "source_title": "IIM Lucknow Summer Placement Report 2025-26 (batch of 2027)",
+   "location": "Overview p.3",
+   "source_type": "official",
+   "note": "The median is printed higher than the average."
+  },
+  "highest_stipend": {
+   "value": 395000,
+   "raw": "the maximum stipend reaching ₹3.95 lakhs per month",
+   "unit": "INR/month",
+   "period": "Summer placements 2025-26, batch of 2027 (PGP 41st + PGP-ABM 22nd)",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-03/IIML%20_Summer%20Placement%20Report.pdf",
+   "source_title": "IIM Lucknow Summer Placement Report 2025-26 (batch of 2027)",
+   "location": "Overview p.3",
+   "source_type": "official",
+   "note": ""
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture",
+    "Aditya Birla Group",
+    "Adobe",
+    "Alvarez & Marsal",
+    "Amazon",
+    "American Express",
+    "Avendus",
+    "Bain & Company",
+    "Bernstein",
+    "Boston Consulting Group",
+    "Citi Group",
+    "Colgate-Palmolive",
+    "Deloitte",
+    "Deutsche Bank",
+    "EY Parthenon",
+    "Godrej",
+    "Goldman Sachs",
+    "HUL",
+    "ITC",
+    "J.P. Morgan Chase"
+   ],
+   "raw": "Our cycle also saw the participation of legacy recruiters such as Accenture, Aditya Birla Group, Adobe, ...",
+   "unit": "text",
+   "period": "Summer placements 2025-26, batch of 2027 (PGP 41st + PGP-ABM 22nd)",
+   "source_url": "https://www.iiml.ac.in/sites/default/files/2026-03/IIML%20_Summer%20Placement%20Report.pdf",
+   "source_title": "IIM Lucknow Summer Placement Report 2025-26 (batch of 2027)",
+   "location": "Overview p.3",
+   "source_type": "official",
+   "note": "Firms that participated, not ranked by offers. The company-wise offer chart (p.5) is logos only. Truncated at 20."
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "IIML Admission Policy Batch 2026-2028",
+  "unit": "text",
+  "period": "Batch 2026-28",
+  "source_url": "https://www.iiml.ac.in/sites/default/files/2025-07/IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
+  "source_title": "IIML Admission Policy Batch 2026-2028",
+  "location": "",
+  "source_type": "official_claim",
+  "note": "Policy PDF found but not downloaded or read. CAT is the standard route."
+ },
+ "searched_but_missing": [
+  "Final top recruiters as text (logos only)",
+  "PGP-only (excluding PGP-ABM) salary figures",
+  "AICTE/AIU/NBA status (not researched)",
+  "The 2026-04 'Final Placement Report - Class of 2026' PDF is for IPMX (1-year executive programme), so it was not used"
+ ]
+}

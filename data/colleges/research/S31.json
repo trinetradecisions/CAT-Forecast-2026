@@ -1,0 +1,365 @@
+{
+ "college_id": "S31",
+ "short_name": "IMI Delhi",
+ "programme": {
+  "name": {
+   "value": "PGDM",
+   "raw": "283 PGDM",
+   "unit": "text",
+   "period": "2024-26",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604435602_file.pdf",
+   "source_title": "IMI Delhi Final Placement Report 2024-26",
+   "location": "p.2 Batch Statistics",
+   "source_type": "official",
+   "note": "Flagship PGDM; separate PGDM (B&FS) 65 and PGDM (HRM) 66 students"
+  },
+  "degree_type": {
+   "value": "PGDM",
+   "raw": "PGDM",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604435602_file.pdf",
+   "source_title": "IMI Delhi Final Placement Report 2024-26",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "PGDM/PGDM (HRM)/PGDM (B&FS) Batch (2027-29)",
+   "unit": "count",
+   "period": "2027-29",
+   "source_url": "https://imi.edu/delhi/pgdm-admission",
+   "source_title": "IMI Delhi PGDM Admission - Fee Structure & On-Campus Hostel Information",
+   "location": "fee section",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 283,
+   "raw": "283 PGDM (TOTAL STRENGTH 414 STUDENTS)",
+   "unit": "count",
+   "period": "Batch 2024-26",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604435602_file.pdf",
+   "source_title": "IMI Delhi Final Placement Report 2024-26",
+   "location": "p.2",
+   "source_type": "official",
+   "note": "2025-27 batch: 301 PGDM of 427 total (SIP report)"
+  }
+ },
+ "legal_status": {
+  "value": "AICTE-approved autonomous PGDM institute (claimed)",
+  "raw": "AICTE/AIU Approval Letter (link on programme page)",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://imi.edu/delhi/pgdm-admission",
+  "source_title": "IMI Delhi PGDM Admission - Fee Structure & On-Campus Hostel Information",
+  "location": "footer links",
+  "source_type": "official_claim",
+  "note": "Approval letter not opened"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "AICTE/AIU Approval Letter",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://imi.edu/delhi/aicteaiu-approval-letter",
+   "source_title": "IMI Delhi AICTE/AIU Approval Letter",
+   "location": "link",
+   "source_type": "official_claim",
+   "note": "Linked but not read"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "AICTE/AIU Approval Letter",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://imi.edu/delhi/aicteaiu-approval-letter",
+   "source_title": "",
+   "location": "link",
+   "source_type": "official_claim",
+   "note": "Linked but not read"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not checked"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "International Management Institute Delhi | Main Campus | IMI Delhi | Accreditation | Business",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited/i/international-management-institute-delhi",
+   "source_title": "AACSB: International Management Institute Delhi",
+   "location": "school page",
+   "source_type": "accreditor",
+   "note": ""
+  },
+  "equis": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EQUIS accredited schools",
+   "location": "INDIA",
+   "source_type": "accreditor",
+   "note": "EQUIS list (checked 2026-11-28) India section: IIMA, IIMB, IIMC, IIMI, IIMK, IIML, IIM Shillong, ISB, MDI, NMIMS SBM, SPJIMR, XLRI only."
+  },
+  "amba": {
+   "value": true,
+   "raw": "International Management Institute New Delhi (additional campuses in Bhubaneswar and Kolkata)",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA accredited schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": "AMBA accredited-schools page (checked 2026-11-28) INDIA (15): GIM, Great Lakes Chennai, IIM C/Indore/K/L/Ranchi/Rohtak/Trichy, ISB, IMI New Delhi (additional campuses Bhubaneswar and Kolkata), MDI, SPJIMR, TAPMI, XLRI."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2403000,
+   "raw": "Total 2,403,000 (Delhi, 2027-29)",
+   "unit": "INR total",
+   "period": "Batch 2027-29 (Self Sponsored)",
+   "source_url": "https://imi.edu/delhi/pgdm-admission",
+   "source_title": "IMI Delhi PGDM Admission - Fee Structure & On-Campus Hostel Information",
+   "location": "PGDM/PGDM (HRM)/PGDM (B&FS) Batch (2027-29) (Self Sponsored)",
+   "source_type": "official",
+   "note": "Tuition 2,103,200; learning materials 106,990; student activities 43,800; library 76,410; IT 32,600; alumni 25,000; security deposit 15,000 (refundable). 2026-28 schedule no longer on page. Company-sponsored table: 36,97,160."
+  },
+  "includes": {
+   "value": "Tuition, learning materials, student activities & welfare, library, IT infrastructure, alumni life membership, refundable security deposit",
+   "raw": "Fee Components",
+   "unit": "text",
+   "period": "Batch 2027-29",
+   "source_url": "https://imi.edu/delhi/pgdm-admission",
+   "source_title": "IMI Delhi PGDM Admission - Fee Structure & On-Campus Hostel Information",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "Excludes hostel & mess"
+  },
+  "hostel_mess": {
+   "value": 410000,
+   "raw": "Category 1: Twin Sharing accommodation with attached bathroom | 297,500 | 112,500 | 410,000 (2027-28)",
+   "unit": "INR/yr",
+   "period": "2027-28",
+   "source_url": "https://imi.edu/delhi/pgdm-admission",
+   "source_title": "IMI Delhi PGDM Admission - Fee Structure & On-Campus Hostel Information",
+   "location": "hostel table",
+   "source_type": "official",
+   "note": "2028-29: 427,625. Category 2 (common bathrooms): 320,000 (2027-28), 334,025 (2028-29). Separate from programme fee."
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604435602_file.pdf",
+   "raw": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604435602_file.pdf",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://imi.edu/delhi/placement-report",
+   "source_title": "IMI Delhi Placement Statistics",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "No auditor stated"
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated; total strength 414 (283 PGDM)"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated in 2024-26 report"
+  },
+  "median_ctc": {
+   "value": 1738000,
+   "raw": "PGDM ... Median 17.38 (overall median 17.20 LPA)",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604435602_file.pdf",
+   "source_title": "IMI Delhi Final Placement Report 2024-26",
+   "location": "p.3 Programme-wise CTC",
+   "source_type": "official",
+   "note": "PGDM only. Read from chart text layer: PGDM row values 68.66 / 18.65 / 17.38 mapped to Highest/Average/Median by column order and consistency with overall figures (overall highest 68.66). Layout garbled; verify visually."
+  },
+  "average_ctc": {
+   "value": 1865000,
+   "raw": "PGDM ... Average 18.65 (overall average 18.08 LPA)",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604435602_file.pdf",
+   "source_title": "IMI Delhi Final Placement Report 2024-26",
+   "location": "p.3",
+   "source_type": "official",
+   "note": "PGDM only. Top 25% avg 25.16 LPA, top 50% 22.71 LPA. Read from chart text layer: PGDM row values 68.66 / 18.65 / 17.38 mapped to Highest/Average/Median by column order and consistency with overall figures (overall highest 68.66). Layout garbled; verify visually."
+  },
+  "highest_domestic_ctc": {
+   "value": 6866000,
+   "raw": "OVERALL HIGHEST 68.66 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604435602_file.pdf",
+   "source_title": "IMI Delhi Final Placement Report 2024-26",
+   "location": "p.3",
+   "source_type": "official",
+   "note": "Overall (all three programmes); domestic/international not stated"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Banking, Financial Services and Insurance",
+     "avg_ctc_lpa": 19.36
+    },
+    {
+     "sector": "Consulting / EdTech",
+     "avg_ctc_lpa": 16.94
+    },
+    {
+     "sector": "E-Commerce / FMCD / FMCG / Healthcare",
+     "avg_ctc_lpa": 18.74
+    },
+    {
+     "sector": "IT / ITES / Telecom",
+     "avg_ctc_lpa": 16.47
+    },
+    {
+     "sector": "Manufacturing / Conglomerate",
+     "avg_ctc_lpa": 21.13
+    }
+   ],
+   "raw": "AVERAGE CTC 19.36 / 16.94 / 18.74 / 16.47 / 21.13 LPA by sector",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604435602_file.pdf",
+   "source_title": "IMI Delhi Final Placement Report 2024-26",
+   "location": "p.5 Sector & Programme Wise",
+   "source_type": "official",
+   "note": "Sector average CTCs (all programmes). Programme-wise offer-share percentages (e.g. PGDM BFSI 39%) are in donut charts whose text is too garbled to assign reliably."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Recruiter pages are logo images; no names in text"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604370861_file.pdf",
+   "raw": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604370861_file.pdf",
+   "unit": "text",
+   "period": "Summer placements 2025-27 batch",
+   "source_url": "https://imi.edu/delhi/placement-report",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 83004,
+   "raw": "PGDM ... 83,004 (overall average 87,714)",
+   "unit": "INR total",
+   "period": "Summer placements 2025-27 batch",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604370861_file.pdf",
+   "source_title": "IMI Delhi Summer Placement Report 2025-27",
+   "location": "p.4 Programme-wise stipend",
+   "source_type": "official",
+   "note": "PGDM only; *All figures are in (INR) for two months. Column mapping from garbled chart text (PGDM: 2,60,000 / 83,004 / 70,000)."
+  },
+  "median_stipend": {
+   "value": 70000,
+   "raw": "PGDM ... 70,000 (overall median 72,500)",
+   "unit": "INR total",
+   "period": "Summer placements 2025-27 batch",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604370861_file.pdf",
+   "source_title": "IMI Delhi Summer Placement Report 2025-27",
+   "location": "p.4",
+   "source_type": "official",
+   "note": "PGDM only; 2 months; mapping as above"
+  },
+  "highest_stipend": {
+   "value": 350000,
+   "raw": "OVERALL HIGHEST 3,50,000",
+   "unit": "INR total",
+   "period": "Summer placements 2025-27 batch",
+   "source_url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604370861_file.pdf",
+   "source_title": "IMI Delhi Summer Placement Report 2025-27",
+   "location": "p.4",
+   "source_type": "official",
+   "note": "Overall; PGDM highest appears to be 2,60,000. Top 10% PGDM avg 1,99,629; top 25% 1,46,831"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summer placements 2025-27 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Logos only"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT",
+   "XAT"
+  ],
+  "raw": "Admission to the program is through the Common Admission Test (CAT) - 2026 ... also through the Xavier Aptitude Test XAT - 2027",
+  "unit": "text",
+  "period": "Admission 2027-29",
+  "source_url": "https://imi.edu/delhi/pgdm-admission",
+  "source_title": "IMI Delhi PGDM Admission - Fee Structure & On-Campus Hostel Information",
+  "location": "Admissions test",
+  "source_type": "official",
+  "note": "GMAT not checked"
+ },
+ "searched_but_missing": [
+  "Students placed / % placed for 2024-26: not stated",
+  "Recruiter names: images only",
+  "Fee for 2026-28 batch: page now shows 2027-29 only",
+  "Old imi.edu/delhi/UserFiles PDFs return 404 (site rebuilt)"
+ ]
+}

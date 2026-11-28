@@ -1,0 +1,341 @@
+{
+ "college_id": "S35",
+ "short_name": "XIM Bhubaneswar",
+ "programme": {
+  "name": {
+   "value": "MBA - Business Management (MBA-BM)",
+   "raw": "MBA-BM",
+   "unit": "text",
+   "period": "Fee structure 2026",
+   "source_url": "https://xim.edu.in/admission/fee-structure-master-programs/",
+   "source_title": "XIM University Fee Structure : Master Programs (FEE STRUCTURE 2026)",
+   "location": "Program Fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "MBA-BM",
+   "unit": "text",
+   "period": "2026",
+   "source_url": "https://xim.edu.in/admission/fee-structure-master-programs/",
+   "source_title": "XIM University Fee Structure : Master Programs (FEE STRUCTURE 2026)",
+   "location": "",
+   "source_type": "official",
+   "note": "Awarded by XIM University (state private university)"
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Course Fee First Year | Course Fee Second Year",
+   "unit": "count",
+   "period": "2026",
+   "source_url": "https://xim.edu.in/admission/fee-structure-master-programs/",
+   "source_title": "XIM University Fee Structure : Master Programs (FEE STRUCTURE 2026)",
+   "location": "Program Fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Batch profile is a blocked Google Drive file"
+  }
+ },
+ "legal_status": {
+  "value": "School of XIM University (private university, Odisha); awards MBA",
+  "raw": "XIM University ... Fee Structure : Master Programs",
+  "unit": "text",
+  "period": "2026",
+  "source_url": "https://xim.edu.in/admission/fee-structure-master-programs/",
+  "source_title": "XIM University Fee Structure : Master Programs (FEE STRUCTURE 2026)",
+  "location": "header",
+  "source_type": "official",
+  "note": "University Act not read"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not checked (university degree)"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: university MBA"
+  },
+  "nba": {
+   "value": true,
+   "raw": "NBA accredited programme link on XIMB homepage (nbaind.org/accreditationprogram)",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://ximb.xim.edu.in/",
+   "source_title": "XIMB homepage",
+   "location": "footer link",
+   "source_type": "official_claim",
+   "note": "NBA page not opened"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited",
+   "source_title": "AACSB accredited schools",
+   "location": "listing page \"x\" (only Xavier University (US), Xi'an Jiaotong, XJTLU, XLRI)",
+   "source_type": "accreditor",
+   "note": "No XIM University / XIMB entry found; slug probes 404. Not checked under other letters."
+  },
+  "equis": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EQUIS accredited schools",
+   "location": "INDIA",
+   "source_type": "accreditor",
+   "note": "EQUIS list (checked 2026-11-28) India section: IIMA, IIMB, IIMC, IIMI, IIMK, IIML, IIM Shillong, ISB, MDI, NMIMS SBM, SPJIMR, XLRI only."
+  },
+  "amba": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA accredited schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": "AMBA accredited-schools page (checked 2026-11-28) INDIA (15): GIM, Great Lakes Chennai, IIM C/Indore/K/L/Ranchi/Rohtak/Trichy, ISB, IMI New Delhi (additional campuses Bhubaneswar and Kolkata), MDI, SPJIMR, TAPMI, XLRI."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": null,
+   "raw": "Course Fee First Year 11,50,000 | Course Fee Second Year 11,50,000 | Development Fund 1,00,000 | Course Materials per year 40,000 | IT Expenses per year 20,000 | University Alumni Activities Fee 10,000 | Career Advisory Services 50,000 | Refundable Deposits 20,000",
+   "unit": "INR total",
+   "period": "FEE STRUCTURE 2026 (batch 2026-28)",
+   "source_url": "https://xim.edu.in/admission/fee-structure-master-programs/",
+   "source_title": "XIM University Fee Structure : Master Programs (FEE STRUCTURE 2026)",
+   "location": "MBA-BM column",
+   "source_type": "official",
+   "note": "No total printed; whether Development Fund is one-time is not stated, so total left null. Course fees alone: 11,50,000 x 2. 'All the above figures are only indicative ... confirmed with the admission offer letter.'"
+  },
+  "includes": {
+   "value": "Course fee, development fund, course materials, IT expenses, alumni activities, career advisory services, refundable deposits",
+   "raw": "see table",
+   "unit": "text",
+   "period": "2026",
+   "source_url": "https://xim.edu.in/admission/fee-structure-master-programs/",
+   "source_title": "XIM University Fee Structure : Master Programs (FEE STRUCTURE 2026)",
+   "location": "Program Fee / Other Fees",
+   "source_type": "official",
+   "note": "Hostel and board separate"
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "New campus room rent Rs. 60,000 to 85,000 per year; administration fee 20,000/yr; board about Rs. 5,000 per month",
+   "unit": "INR/yr",
+   "period": "2026",
+   "source_url": "https://xim.edu.in/admission/fee-structure-master-programs/",
+   "source_title": "XIM University Fee Structure : Master Programs (FEE STRUCTURE 2026)",
+   "location": "residential tables",
+   "source_type": "official",
+   "note": "Old campus room rent 60,000-1,40,000/yr, board ~8,000/month; tables do not name programme. Read via WebFetch summary."
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://drive.google.com/file/d/1OCVAjBQwie18Y7UK83m4e6BIhVzpYARX/view",
+   "raw": "Placement Reports (Xuberance2024-2026.pdf)",
+   "unit": "text",
+   "period": "Final placements MBA-BM 2024-26 batch",
+   "source_url": "https://ximb.xim.edu.in/placement/placement-highlights/",
+   "source_title": "XIMB Placement Highlights",
+   "location": "link",
+   "source_type": "official",
+   "note": "Official reports are Google Drive files linked from https://ximb.xim.edu.in/placement/placement-highlights/ (Placement Reports = 'Xuberance2024-2026.pdf', Infographics of Placement 2026, Final/Summer Placement Details last 3 years); Drive downloads blocked ('Can't download file') and viewer requires sign-in. Aggregators cite MBA-BM 2024-26 median 18.15 LPA, highest 36.5 LPA (not used)."
+  },
+  "audited": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements MBA-BM 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not readable. Official reports are Google Drive files linked from https://ximb.xim.edu.in/placement/placement-highlights/ (Placement Reports = 'Xuberance2024-2026.pdf', Infographics of Placement 2026, Final/Summer Placement Details last 3 years); Drive downloads blocked ('Can't download file') and viewer requires sign-in. Aggregators cite MBA-BM 2024-26 median 18.15 LPA, highest 36.5 LPA (not used)."
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements MBA-BM 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Official reports are Google Drive files linked from https://ximb.xim.edu.in/placement/placement-highlights/ (Placement Reports = 'Xuberance2024-2026.pdf', Infographics of Placement 2026, Final/Summer Placement Details last 3 years); Drive downloads blocked ('Can't download file') and viewer requires sign-in. Aggregators cite MBA-BM 2024-26 median 18.15 LPA, highest 36.5 LPA (not used)."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements MBA-BM 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Official reports are Google Drive files linked from https://ximb.xim.edu.in/placement/placement-highlights/ (Placement Reports = 'Xuberance2024-2026.pdf', Infographics of Placement 2026, Final/Summer Placement Details last 3 years); Drive downloads blocked ('Can't download file') and viewer requires sign-in. Aggregators cite MBA-BM 2024-26 median 18.15 LPA, highest 36.5 LPA (not used)."
+  },
+  "median_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements MBA-BM 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Official reports are Google Drive files linked from https://ximb.xim.edu.in/placement/placement-highlights/ (Placement Reports = 'Xuberance2024-2026.pdf', Infographics of Placement 2026, Final/Summer Placement Details last 3 years); Drive downloads blocked ('Can't download file') and viewer requires sign-in. Aggregators cite MBA-BM 2024-26 median 18.15 LPA, highest 36.5 LPA (not used)."
+  },
+  "average_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements MBA-BM 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Official reports are Google Drive files linked from https://ximb.xim.edu.in/placement/placement-highlights/ (Placement Reports = 'Xuberance2024-2026.pdf', Infographics of Placement 2026, Final/Summer Placement Details last 3 years); Drive downloads blocked ('Can't download file') and viewer requires sign-in. Aggregators cite MBA-BM 2024-26 median 18.15 LPA, highest 36.5 LPA (not used)."
+  },
+  "highest_domestic_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements MBA-BM 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Official reports are Google Drive files linked from https://ximb.xim.edu.in/placement/placement-highlights/ (Placement Reports = 'Xuberance2024-2026.pdf', Infographics of Placement 2026, Final/Summer Placement Details last 3 years); Drive downloads blocked ('Can't download file') and viewer requires sign-in. Aggregators cite MBA-BM 2024-26 median 18.15 LPA, highest 36.5 LPA (not used)."
+  },
+  "sector_split": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements MBA-BM 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Official reports are Google Drive files linked from https://ximb.xim.edu.in/placement/placement-highlights/ (Placement Reports = 'Xuberance2024-2026.pdf', Infographics of Placement 2026, Final/Summer Placement Details last 3 years); Drive downloads blocked ('Can't download file') and viewer requires sign-in. Aggregators cite MBA-BM 2024-26 median 18.15 LPA, highest 36.5 LPA (not used)."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements MBA-BM 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Recruiters image only (Prominent-Recruiters-scaled.jpg)"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://drive.google.com/file/d/141byq4258YsTWd2gXZD9qwBg-FagqAig/view",
+   "raw": "Summer Internship",
+   "unit": "text",
+   "period": "Summer 2026 (MBA-BM batch 2025-27)",
+   "source_url": "https://ximb.xim.edu.in/placement/placement-highlights/",
+   "source_title": "XIMB Placement Highlights",
+   "location": "link",
+   "source_type": "official",
+   "note": "Drive file blocked. XIMB news post 'Summer Internship 2026' (28 Apr 2026) states '100% Summer Placements' only."
+  },
+  "average_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Blocked Drive file"
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Blocked Drive file"
+  },
+  "highest_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Blocked Drive file"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not available"
+  }
+ },
+ "admission_tests": {
+  "value": null,
+  "raw": "",
+  "unit": "text",
+  "period": "",
+  "source_url": "",
+  "source_title": "",
+  "location": "",
+  "source_type": "official",
+  "note": "Not checked this pass"
+ },
+ "searched_but_missing": [
+  "All final and summer placement figures: official reports only on Google Drive (download blocked, sign-in wall); no HTML figures on ximb.xim.edu.in",
+  "Batch size",
+  "Admission tests",
+  "Total fee not printed"
+ ]
+}

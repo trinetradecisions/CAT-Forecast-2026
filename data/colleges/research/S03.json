@@ -1,0 +1,405 @@
+{
+ "college_id": "S03",
+ "short_name": "IIM Calcutta",
+ "programme": {
+  "name": {
+   "value": "MBA",
+   "raw": "Final Placement Report for the 61st batch of its flagship 2-Yr. MBA Program",
+   "unit": "text",
+   "period": "Final placements Feb 2026, MBA 61st batch (2024-26)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/MBA-Placement-Report-61st-Batch-Final_page-0004.jpg",
+   "source_title": "IIM Calcutta Final Placement Report - MBA 61st Batch (page images)",
+   "location": "Overview, p.3",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "flagship 2-Yr. MBA Program",
+   "unit": "text",
+   "period": "Final placements Feb 2026, MBA 61st batch (2024-26)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/MBA-Placement-Report-61st-Batch-Final_page-0004.jpg",
+   "source_title": "IIM Calcutta Final Placement Report - MBA 61st Batch (page images)",
+   "location": "Overview, p.3",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "flagship 2-Yr. MBA Program",
+   "unit": "years",
+   "period": "Final placements Feb 2026, MBA 61st batch (2024-26)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/MBA-Placement-Report-61st-Batch-Final_page-0004.jpg",
+   "source_title": "IIM Calcutta Final Placement Report - MBA 61st Batch (page images)",
+   "location": "Overview, p.3",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 458,
+   "raw": "Batch Size- 458",
+   "unit": "count",
+   "period": "Final placements Feb 2026, MBA 61st batch (2024-26)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/MBA-Placement-Report-61st-Batch-Final_page-0005.jpg",
+   "source_title": "IIM Calcutta Final Placement Report - MBA 61st Batch (page images)",
+   "location": "61st Batch at a glance, p.4",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act 2017 (awards MBA degree)",
+  "raw": "Indian Institutes of Management Act, 2017",
+  "unit": "text",
+  "period": "Act of 2017",
+  "source_url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Indian%20Institutes%20of%20Management%20Act,%202017.pdf",
+  "source_title": "Indian Institutes of Management Act, 2017 (copy on thc.nic.in)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "The saved Act PDF is a scan with no text layer, so the Schedule entry for this institute was not text-verified. "
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "Indian Institute of Management Calcutta | AACSB Accredited; Accreditation: Business",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited/i/indian-institute-of-management-calcutta",
+   "source_title": "AACSB - Indian Institute of Management Calcutta",
+   "location": "School page",
+   "source_type": "accreditor",
+   "note": "Business accreditation shown on AACSB's school page. Directory checked 2026-11-28."
+  },
+  "equis": {
+   "value": true,
+   "raw": "Indian Institute of Management Calcutta (IIMC) (3 years)",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD - EQUIS accredited schools list",
+   "location": "India section",
+   "source_type": "accreditor",
+   "note": "Listed with a 3 years accreditation term. Directory checked 2026-11-28. Institution-level accreditation."
+  },
+  "amba": {
+   "value": true,
+   "raw": "Indian Institute of Management Calcutta",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA - Accredited schools directory",
+   "location": "India entries",
+   "source_type": "accreditor",
+   "note": "The school is listed. AMBA accredits specific programmes, and which programmes (for example the 2-year PGP/MBA) the listing covers was not checked. Directory checked 2026-11-28."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2700000,
+   "raw": "In addition to the total fees of INR27,00,000/- (INR Twenty Seven Lakh only) for two years",
+   "unit": "INR total",
+   "period": "MBA batch 2024-26 (61st batch)",
+   "source_url": "https://www.iimcal.ac.in/sites/default/files/2024-09/Fee-Structure-for-the-Batch-2024-2026.pdf",
+   "source_title": "IIM Calcutta MBA Programme Fee Structure (61st Batch) 2024-2026",
+   "location": "Notes 1",
+   "source_type": "official",
+   "note": "This is the latest fee document linked from iimcal.ac.in/programs/mba. No 2025-27 or 2026-28 fee document was found on the site, so this batch is older than the brief's target."
+  },
+  "includes": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "The fee document gives only term-wise totals (540000/405000/...), with no list of what they cover."
+  },
+  "hostel_mess": {
+   "value": "Caution deposit INR 20,000 extra (refundable); hostel/mess not itemised",
+   "raw": "a student will have to pay a caution deposit of INR20,000/-",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "https://www.iimcal.ac.in/sites/default/files/2024-09/Fee-Structure-for-the-Batch-2024-2026.pdf",
+   "source_title": "IIM Calcutta MBA Programme Fee Structure (61st Batch) 2024-2026",
+   "location": "Notes 1",
+   "source_type": "official",
+   "note": "Whether hostel and mess are inside the INR 27 lakh is not stated."
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.iimcal.ac.in/recruiters/mba-placements/final-placement-report-mba-61st-batch",
+   "raw": "https://www.iimcal.ac.in/recruiters/mba-placements/final-placement-report-mba-61st-batch",
+   "unit": "text",
+   "period": "Final placements Feb 2026, MBA 61st batch (2024-26)",
+   "source_url": "https://www.iimcal.ac.in/recruiters/mba-placements/final-placement-report-mba-61st-batch",
+   "source_title": "IIM Calcutta Final Placement Report - MBA 61st Batch (page images)",
+   "location": "",
+   "source_type": "official",
+   "note": "The report is published only as 10 JPG page images. Copies saved in raw/docs/S03."
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements Feb 2026, MBA 61st batch (2024-26)",
+   "source_url": "https://www.iimcal.ac.in/recruiters/mba-placements/final-placement-report-mba-61st-batch",
+   "source_title": "IIM Calcutta Final Placement Report - MBA 61st Batch (page images)",
+   "location": "pages 1-7 read",
+   "source_type": "official",
+   "note": "No audit or IPRS statement on the pages read. Pages 8-10 (recruiters, team) were not read."
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "count",
+   "period": "Final placements Feb 2026, MBA 61st batch (2024-26)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not reported."
+  },
+  "pct_placed": {
+   "value": 100.0,
+   "raw": "The institute achieved 100% placements ... extending 542 offers to the batch of 458 students.",
+   "unit": "%",
+   "period": "Final placements Feb 2026, MBA 61st batch (2024-26)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/MBA-Placement-Report-61st-Batch-Final_page-0004.jpg",
+   "source_title": "IIM Calcutta Final Placement Report - MBA 61st Batch (page images)",
+   "location": "Overview, p.3",
+   "source_type": "official",
+   "note": ""
+  },
+  "median_ctc": {
+   "value": 3500000,
+   "raw": "Median Salary ₹ 35.00 L",
+   "unit": "INR/yr",
+   "period": "Final placements Feb 2026, MBA 61st batch (2024-26)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/MBA-Placement-Report-61st-Batch-Final_page-0007.jpg",
+   "source_title": "IIM Calcutta Final Placement Report - MBA 61st Batch (page images)",
+   "location": "Placement Statistics, p.6",
+   "source_type": "official",
+   "note": "Domestic or international not stated."
+  },
+  "average_ctc": {
+   "value": 3600000,
+   "raw": "Average Salary ₹ 36.00 L",
+   "unit": "INR/yr",
+   "period": "Final placements Feb 2026, MBA 61st batch (2024-26)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/MBA-Placement-Report-61st-Batch-Final_page-0007.jpg",
+   "source_title": "IIM Calcutta Final Placement Report - MBA 61st Batch (page images)",
+   "location": "Placement Statistics, p.6",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_domestic_ctc": {
+   "value": 14500000,
+   "raw": "Highest Domestic CTC ₹ 1.45 Cr",
+   "unit": "INR/yr",
+   "period": "Final placements Feb 2026, MBA 61st batch (2024-26)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/MBA-Placement-Report-61st-Batch-Final_page-0007.jpg",
+   "source_title": "IIM Calcutta Final Placement Report - MBA 61st Batch (page images)",
+   "location": "Placement Statistics, p.6",
+   "source_type": "official",
+   "note": "Highest international CTC is printed as ₹ 1.10 Cr."
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting",
+     "share_pct": 38
+    },
+    {
+     "sector": "General Management",
+     "share_pct": 21
+    },
+    {
+     "sector": "Finance",
+     "share_pct": 18.6
+    },
+    {
+     "sector": "IT & Product Management",
+     "share_pct": 13.3
+    },
+    {
+     "sector": "Sales & Marketing",
+     "share_pct": 9
+    }
+   ],
+   "raw": "Distribution Of Offers Across Domains",
+   "unit": "%",
+   "period": "Final placements Feb 2026, MBA 61st batch (2024-26)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/MBA-Placement-Report-61st-Batch-Final_page-0007.jpg",
+   "source_title": "IIM Calcutta Final Placement Report - MBA 61st Batch (page images)",
+   "location": "p.6",
+   "source_type": "official",
+   "note": "Split by domain (function), not industry."
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture",
+    "Alvarez & Marsal",
+    "Bain & Co.",
+    "BCG",
+    "EY-Parthenon",
+    "Infosys Global",
+    "Kearney",
+    "KPMG",
+    "McKinsey & Co.",
+    "Monitor Deloitte",
+    "Pricewaterhouse Coopers",
+    "TCS",
+    "Vector Consulting",
+    "Avendus",
+    "Bank of America",
+    "Citibank",
+    "DE Shaw",
+    "Goldman Sachs",
+    "HSBC",
+    "JP Morgan Chase"
+   ],
+   "raw": "The major recruiters being Accenture, Alvarez & Marsal, Bain & Co., BCG, EY-Parthenon, ...",
+   "unit": "text",
+   "period": "Final placements Feb 2026, MBA 61st batch (2024-26)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/MBA-Placement-Report-61st-Batch-Final_page-0006.jpg",
+   "source_title": "IIM Calcutta Final Placement Report - MBA 61st Batch (page images)",
+   "location": "Final Placements: A Summary, p.5",
+   "source_type": "official",
+   "note": "Named as 'major recruiters' in Cluster 1, with no offer counts. Truncated at 20."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.iimcal.ac.in/recruiters/mba-placements/summer-placement-report-mba-62nd-batch",
+   "raw": "https://www.iimcal.ac.in/recruiters/mba-placements/summer-placement-report-mba-62nd-batch",
+   "unit": "text",
+   "period": "Summer placements Oct 2025, MBA 62nd batch (2025-27)",
+   "source_url": "https://www.iimcal.ac.in/recruiters/mba-placements/summer-placement-report-mba-62nd-batch",
+   "source_title": "IIM Calcutta Summer Placement Report - MBA 62nd Batch (page images)",
+   "location": "",
+   "source_type": "official",
+   "note": "Published as 10 JPG page images. Pages 5-7 saved in raw/docs/S03."
+  },
+  "average_stipend": {
+   "value": 185000,
+   "raw": "Average Stipend ₹ 1.85 LPM",
+   "unit": "INR/month",
+   "period": "Summer placements Oct 2025, MBA 62nd batch (2025-27)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/Summer_Placement_Report_62nd_Batch_page-0007.jpg",
+   "source_title": "IIM Calcutta Summer Placement Report - MBA 62nd Batch (page images)",
+   "location": "Placement Statistics, p.6",
+   "source_type": "official",
+   "note": ""
+  },
+  "median_stipend": {
+   "value": 200000,
+   "raw": "Median Stipend ₹ 2 LPM",
+   "unit": "INR/month",
+   "period": "Summer placements Oct 2025, MBA 62nd batch (2025-27)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/Summer_Placement_Report_62nd_Batch_page-0007.jpg",
+   "source_title": "IIM Calcutta Summer Placement Report - MBA 62nd Batch (page images)",
+   "location": "Placement Statistics, p.6",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_stipend": {
+   "value": 450000,
+   "raw": "Highest Domestic Stipend ₹ 4.5 LPM",
+   "unit": "INR/month",
+   "period": "Summer placements Oct 2025, MBA 62nd batch (2025-27)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/Summer_Placement_Report_62nd_Batch_page-0007.jpg",
+   "source_title": "IIM Calcutta Summer Placement Report - MBA 62nd Batch (page images)",
+   "location": "Placement Statistics, p.6",
+   "source_type": "official",
+   "note": "Domestic. Highest international stipend is printed as ₹ 6 LPM."
+  },
+  "top_recruiters": {
+   "value": [
+    "McKinsey",
+    "BCG",
+    "Bain",
+    "Kearney",
+    "Roland Berger",
+    "Alvarez & Marsal",
+    "Accenture",
+    "YCP Auctus",
+    "EY-Parthenon",
+    "KPMG",
+    "PricewaterhouseCoopers",
+    "Vector Consulting",
+    "Deloite USI",
+    "Goldman Sachs",
+    "Bank of America",
+    "Citibank",
+    "Barclays",
+    "UBS",
+    "HSBC",
+    "Moelis"
+   ],
+   "raw": "The major recruiters being McKinsey, BCG, Bain, Kearney, Roland Berger, ...",
+   "unit": "text",
+   "period": "Summer placements Oct 2025, MBA 62nd batch (2025-27)",
+   "source_url": "https://www.iimcal.ac.in/cdpo/2026/Summer_Placement_Report_62nd_Batch_page-0006.jpg",
+   "source_title": "IIM Calcutta Summer Placement Report - MBA 62nd Batch (page images)",
+   "location": "Summer Placements: A Summary, p.5",
+   "source_type": "official",
+   "note": "Cluster 1 'major recruiters', with no counts. Truncated at 20. 'Deloite USI' is copied as printed."
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "CAT 2026 advertisement / CAT Website (MBA programme page)",
+  "unit": "text",
+  "period": "Admissions 2027-29",
+  "source_url": "https://www.iimcal.ac.in/programs/mba",
+  "source_title": "IIM Calcutta MBA programme page",
+  "location": "Admissions links",
+  "source_type": "official",
+  "note": "Overseas candidates have a separate procedure, not checked."
+ },
+ "searched_but_missing": [
+  "Fee for 2025-27 / 2026-28 batch (iimcal.ac.in/programs/mba links only the 2024-26 fee PDF)",
+  "Audit/IPRS statement (none on report pages 1-7)",
+  "AICTE/AIU/NBA status (not researched)"
+ ]
+}

@@ -1,0 +1,124 @@
+college_id,name,nirf_id,sanctioned_intake_latest,admission_year,intake,admitted,graduation_year,graduating,placed,median_salary_inr,higher_studies,pct_placed,source
+S01,IIM Ahmedabad,IR-M-S-8890,455,2020-21,439,441,2021-22,432,431,3000000,0,99.8,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8890.pdf
+S01,IIM Ahmedabad,IR-M-S-8890,455,2021-22,440,441,2022-23,435,423,3100000,12,97.2,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8890.pdf
+S01,IIM Ahmedabad,IR-M-S-8890,455,2022-23,444,444,2023-24,444,434,3100000,10,97.7,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8890.pdf
+S02,IIM Bangalore,IR-M-S-8903,598,2020-21,529,529,2021-22,518,518,3150000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8903.pdf
+S02,IIM Bangalore,IR-M-S-8903,598,2021-22,528,502,2022-23,502,502,3300000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8903.pdf
+S02,IIM Bangalore,IR-M-S-8903,598,2022-23,525,525,2023-24,517,517,3250000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8903.pdf
+S03,IIM Calcutta,IR-M-S-8972,545,2020-21,540,540,2021-22,540,540,3100000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8972.pdf
+S03,IIM Calcutta,IR-M-S-8972,545,2021-22,540,540,2022-23,521,521,3367000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8972.pdf
+S03,IIM Calcutta,IR-M-S-8972,545,2022-23,540,540,2023-24,528,528,3000000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8972.pdf
+S04,IIM Lucknow,IR-M-S-8959,621,2020-21,556,556,2021-22,515,515,2900000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8959.pdf
+S04,IIM Lucknow,IR-M-S-8959,621,2021-22,621,607,2022-23,591,591,3000000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8959.pdf
+S04,IIM Lucknow,IR-M-S-8959,621,2022-23,621,614,2023-24,614,614,3000000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8959.pdf
+S05,IIM Kozhikode,IR-M-S-8909,591,2020-21,575,548,2021-22,548,546,2650000,2,99.6,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8909.pdf
+S05,IIM Kozhikode,IR-M-S-8909,591,2021-22,597,562,2022-23,559,559,2700000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8909.pdf
+S05,IIM Kozhikode,IR-M-S-8909,591,2022-23,562,547,2023-24,547,547,2700000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8909.pdf
+S06,IIM Indore,IR-M-S-8918,633,2020-21,647,601,2021-22,565,565,2409000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8918.pdf
+S06,IIM Indore,IR-M-S-8918,633,2021-22,613,613,2022-23,613,606,2470000,7,98.9,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8918.pdf
+S06,IIM Indore,IR-M-S-8918,633,2022-23,635,635,2023-24,635,633,2550000,2,99.7,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8918.pdf
+S07,IIM Mumbai,IR-M-S-8931,476,2020-21,521,521,2021-22,521,521,3100000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8931.pdf
+S07,IIM Mumbai,IR-M-S-8931,476,2021-22,490,490,2022-23,490,490,3200000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8931.pdf
+S07,IIM Mumbai,IR-M-S-8931,476,2022-23,536,536,2023-24,536,536,3300000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8931.pdf
+S08,IIM Shillong,IR-M-S-8937,382,2020-21,247,247,2021-22,247,247,2228000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8937.pdf
+S08,IIM Shillong,IR-M-S-8937,382,2021-22,243,243,2022-23,243,243,2609000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8937.pdf
+S08,IIM Shillong,IR-M-S-8937,382,2022-23,281,281,2023-24,281,281,2567000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8937.pdf
+S09,IIM Rohtak,IR-M-S-8895,411,2020-21,251,250,2021-22,249,249,1606000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8895.pdf
+S09,IIM Rohtak,IR-M-S-8895,411,2021-22,237,264,2022-23,235,235,1873972,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8895.pdf
+S09,IIM Rohtak,IR-M-S-8895,411,2022-23,264,262,2023-24,227,227,1927000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8895.pdf
+S10,IIM Ranchi,IR-M-S-8904,380,2020-21,310,329,2021-22,326,326,1546000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8904.pdf
+S10,IIM Ranchi,IR-M-S-8904,380,2021-22,380,504,2022-23,499,499,1650000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8904.pdf
+S10,IIM Ranchi,IR-M-S-8904,380,2022-23,380,345,2023-24,340,340,1800000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8904.pdf
+S11,IIM Raipur,IR-M-S-8868,331,2020-21,262,262,2021-22,261,261,1695000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8868.pdf
+S11,IIM Raipur,IR-M-S-8868,331,2021-22,262,263,2022-23,249,249,2000000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8868.pdf
+S11,IIM Raipur,IR-M-S-8868,331,2022-23,331,330,2023-24,302,302,1750000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8868.pdf
+S12,IIM Tiruchirappalli,IR-M-S-8948,410,2020-21,276,261,2021-22,259,257,1600000,0,99.2,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8948.pdf
+S12,IIM Tiruchirappalli,IR-M-S-8948,410,2021-22,299,299,2022-23,268,268,1860000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8948.pdf
+S12,IIM Tiruchirappalli,IR-M-S-8948,410,2022-23,414,414,2023-24,386,383,1810000,3,99.2,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8948.pdf
+S13,IIM Udaipur,IR-M-S-8942,341,2020-21,326,322,2021-22,318,318,1650000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8942.pdf
+S13,IIM Udaipur,IR-M-S-8942,341,2021-22,326,334,2022-23,304,304,1853244,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8942.pdf
+S13,IIM Udaipur,IR-M-S-8942,341,2022-23,335,347,2023-24,315,315,1800000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8942.pdf
+S14,IIM Kashipur,IR-M-S-8967,480,2020-21,312,333,2021-22,327,327,1482000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8967.pdf
+S14,IIM Kashipur,IR-M-S-8967,480,2021-22,327,321,2022-23,318,318,1720000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8967.pdf
+S14,IIM Kashipur,IR-M-S-8967,480,2022-23,350,347,2023-24,318,308,1503084,0,96.9,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8967.pdf
+S15,IIM Nagpur,IR-M-S-15962,270,2020-21,222,222,2021-22,197,197,1542000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-15962.pdf
+S15,IIM Nagpur,IR-M-S-15962,270,2021-22,257,257,2022-23,238,231,1685000,7,97.1,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-15962.pdf
+S15,IIM Nagpur,IR-M-S-15962,270,2022-23,250,267,2023-24,259,255,1600000,4,98.5,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-15962.pdf
+S16,IIM Visakhapatnam,IR-M-U-1007,375,2020-21,140,153,2021-22,132,130,1546000,0,98.5,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1007.pdf
+S16,IIM Visakhapatnam,IR-M-U-1007,375,2021-22,196,196,2022-23,193,185,1600000,2,95.9,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1007.pdf
+S16,IIM Visakhapatnam,IR-M-U-1007,375,2022-23,289,289,2023-24,267,255,1550000,1,95.5,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1007.pdf
+S17,IIM Bodh Gaya,IR-M-U-1006,446,2020-21,191,191,2021-22,184,175,1160000,1,95.1,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1006.pdf
+S17,IIM Bodh Gaya,IR-M-U-1006,446,2021-22,211,211,2022-23,207,204,1550000,3,98.6,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1006.pdf
+S17,IIM Bodh Gaya,IR-M-U-1006,446,2022-23,267,267,2023-24,266,264,1300001,2,99.2,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1006.pdf
+S18,IIM Amritsar,IR-M-S-16881,320,2020-21,200,217,2021-22,212,212,1417000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-16881.pdf
+S18,IIM Amritsar,IR-M-S-16881,320,2021-22,270,258,2022-23,258,257,1594000,1,99.6,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-16881.pdf
+S18,IIM Amritsar,IR-M-S-16881,320,2022-23,300,279,2023-24,278,277,1560000,1,99.6,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-16881.pdf
+S19,IIM Sambalpur,IR-M-S-6,319,2020-21,180,165,2021-22,156,156,1242000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-6.pdf
+S19,IIM Sambalpur,IR-M-S-6,319,2021-22,180,172,2022-23,165,164,1600000,1,99.4,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-6.pdf
+S19,IIM Sambalpur,IR-M-S-6,319,2022-23,197,192,2023-24,192,173,1315000,19,90.1,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-6.pdf
+S20,IIM Sirmaur,IR-M-S-15911,320,2020-21,230,215,2021-22,215,211,1140000,4,98.1,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-15911.pdf
+S20,IIM Sirmaur,IR-M-S-15911,320,2021-22,300,291,2022-23,288,282,1261000,6,97.9,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-15911.pdf
+S20,IIM Sirmaur,IR-M-S-15911,320,2022-23,320,312,2023-24,297,295,1298000,2,99.3,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-15911.pdf
+S21,IIM Jammu,IR-M-U-1004,255,2020-21,220,217,2021-22,217,217,1275000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1004.pdf
+S21,IIM Jammu,IR-M-U-1004,255,2021-22,240,239,2022-23,239,239,1525000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1004.pdf
+S21,IIM Jammu,IR-M-U-1004,255,2022-23,250,244,2023-24,244,244,1500000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1004.pdf
+S22,MDI Gurgaon,IR-M-I-1170,570,2020-21,420,392,2021-22,392,391,2406079,1,99.7,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1170.pdf
+S22,MDI Gurgaon,IR-M-I-1170,570,2021-22,480,474,2022-23,470,469,2613000,0,99.8,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1170.pdf
+S22,MDI Gurgaon,IR-M-I-1170,570,2022-23,561,557,2023-24,556,547,2613000,0,98.4,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1170.pdf
+S23,XLRI Jamshedpur,IR-M-S-132,480,2020-21,360,356,2021-22,356,351,3000000,0,98.6,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-132.pdf
+S23,XLRI Jamshedpur,IR-M-S-132,480,2021-22,360,358,2022-23,358,357,3024000,0,99.7,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-132.pdf
+S23,XLRI Jamshedpur,IR-M-S-132,480,2022-23,480,385,2023-24,384,382,2800000,1,99.5,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-132.pdf
+S24,SIBM Pune,IR-M-C-19343,300,2020-21,180,180,2021-22,180,180,2080000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-C-19343.pdf
+S24,SIBM Pune,IR-M-C-19343,300,2021-22,180,180,2022-23,180,180,2400000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-C-19343.pdf
+S24,SIBM Pune,IR-M-C-19343,300,2022-23,240,247,2023-24,247,239,2500000,0,96.8,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-C-19343.pdf
+S25,SPJIMR Mumbai,IR-M-I-1044,360,2020-21,240,238,2021-22,238,238,3000000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1044.pdf
+S25,SPJIMR Mumbai,IR-M-I-1044,360,2021-22,240,238,2022-23,238,238,3200000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1044.pdf
+S25,SPJIMR Mumbai,IR-M-I-1044,360,2022-23,300,294,2023-24,292,292,3150000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1044.pdf
+S26,NMIMS Mumbai,IR-M-N-10,600,2020-21,600,600,2021-22,600,600,1920000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-N-10.pdf
+S26,NMIMS Mumbai,IR-M-N-10,600,2021-22,540,540,2022-23,540,540,2135000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-N-10.pdf
+S26,NMIMS Mumbai,IR-M-N-10,600,2022-23,600,600,2023-24,600,600,2000000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-N-10.pdf
+S27,IMT Ghaziabad,IR-M-S-394,660,2020-21,600,527,2021-22,525,525,1400000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-394.pdf
+S27,IMT Ghaziabad,IR-M-S-394,660,2021-22,600,518,2022-23,518,518,1600000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-394.pdf
+S27,IMT Ghaziabad,IR-M-S-394,660,2022-23,600,608,2023-24,608,585,1586000,1,96.2,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-394.pdf
+S28,MICA Ahmedabad,IR-M-S-14875,240,2020-21,240,214,2021-22,211,211,1710074,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-14875.pdf
+S28,MICA Ahmedabad,IR-M-S-14875,240,2021-22,240,185,2022-23,179,179,1900000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-14875.pdf
+S28,MICA Ahmedabad,IR-M-S-14875,240,2022-23,240,203,2023-24,200,200,1800000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-14875.pdf
+S29,Great Lakes Chennai,IR-M-N-16,360,2020-21,180,160,2021-22,160,151,1144000,1,94.4,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-N-16.pdf
+S29,Great Lakes Chennai,IR-M-N-16,360,2021-22,180,167,2022-23,167,103,1100000,0,61.7,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-N-16.pdf
+S29,Great Lakes Chennai,IR-M-N-16,360,2022-23,240,240,2023-24,240,181,1085000,0,75.4,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-N-16.pdf
+S30,TAPMI Manipal,IR-M-S-156,570,2020-21,480,454,2021-22,449,449,1168000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-156.pdf
+S30,TAPMI Manipal,IR-M-S-156,570,2021-22,480,437,2022-23,429,429,1350000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-156.pdf
+S30,TAPMI Manipal,IR-M-S-156,570,2022-23,630,597,2023-24,514,514,1309000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-156.pdf
+S31,IMI Delhi,IR-M-I-1064,398,2020-21,360,342,2021-22,338,337,1417000,1,99.7,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1064.pdf
+S31,IMI Delhi,IR-M-I-1064,398,2021-22,356,306,2022-23,302,302,1633000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1064.pdf
+S31,IMI Delhi,IR-M-I-1064,398,2022-23,390,407,2023-24,407,404,1660000,0,99.3,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1064.pdf
+S32,Jaipuria Noida,IR-M-S-3283,420,2020-21,360,324,2021-22,303,297,740000,3,98.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-3283.pdf
+S32,Jaipuria Noida,IR-M-S-3283,420,2021-22,360,360,2022-23,317,309,875000,4,97.5,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-3283.pdf
+S32,Jaipuria Noida,IR-M-S-3283,420,2022-23,360,360,2023-24,347,340,885000,4,98.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-3283.pdf
+S33,IMI Kolkata,IR-M-I-1408,180,2020-21,180,131,2021-22,131,131,871000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1408.pdf
+S33,IMI Kolkata,IR-M-I-1408,180,2021-22,180,187,2022-23,187,187,1050000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1408.pdf
+S33,IMI Kolkata,IR-M-I-1408,180,2022-23,180,189,2023-24,189,189,1248000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1408.pdf
+S34,GIM Goa,IR-M-S-87,570,2020-21,480,451,2021-22,449,449,1105057,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-87.pdf
+S34,GIM Goa,IR-M-S-87,570,2021-22,480,451,2022-23,451,451,1500000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-87.pdf
+S34,GIM Goa,IR-M-S-87,570,2022-23,480,431,2023-24,413,380,1440000,24,92.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-87.pdf
+S35,XIM Bhubaneswar,IR-M-U-0715,360,2020-21,360,355,2021-22,355,355,1710000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0715.pdf
+S35,XIM Bhubaneswar,IR-M-U-0715,360,2021-22,360,358,2022-23,358,358,1925000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0715.pdf
+S35,XIM Bhubaneswar,IR-M-U-0715,360,2022-23,360,350,2023-24,350,348,1953000,0,99.4,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0715.pdf
+S36,Great Lakes Gurgaon,IR-M-S-17295,180,2020-21,60,59,2021-22,58,34,918000,0,58.6,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-17295.pdf
+S36,Great Lakes Gurgaon,IR-M-S-17295,180,2021-22,120,117,2022-23,117,92,1000000,0,78.6,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-17295.pdf
+S36,Great Lakes Gurgaon,IR-M-S-17295,180,2022-23,120,120,2023-24,120,115,1000000,0,95.8,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-17295.pdf
+S39,IIFT Delhi,IR-M-U-0102,511,2020-21,511,415,2021-22,390,390,2400000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0102.pdf
+S39,IIFT Delhi,IR-M-U-0102,511,2021-22,511,422,2022-23,420,420,2650000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0102.pdf
+S39,IIFT Delhi,IR-M-U-0102,511,2022-23,511,419,2023-24,399,399,2500000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0102.pdf
+S40,IIT Bombay SJMSOM,IR-M-U-0306,198,2020-21,182,148,2021-22,115,114,2576000,1,99.1,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0306.pdf
+S40,IIT Bombay SJMSOM,IR-M-U-0306,198,2021-22,182,115,2022-23,115,115,2664000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0306.pdf
+S40,IIT Bombay SJMSOM,IR-M-U-0306,198,2022-23,191,114,2023-24,114,111,2673000,0,97.4,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0306.pdf
+S41,IIT Delhi DMS,IR-M-I-1074,158,2020-21,144,117,2021-22,112,112,2006000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1074.pdf
+S41,IIT Delhi DMS,IR-M-I-1074,158,2021-22,144,128,2022-23,124,124,2445000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1074.pdf
+S41,IIT Delhi DMS,IR-M-I-1074,158,2022-23,144,93,2023-24,89,89,2205000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1074.pdf
+S42,IIT Kharagpur VGSoM,IR-M-U-0573,206,2020-21,99,97,2021-22,97,97,1910000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0573.pdf
+S42,IIT Kharagpur VGSoM,IR-M-U-0573,206,2021-22,101,94,2022-23,94,94,2206000,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0573.pdf
+S42,IIT Kharagpur VGSoM,IR-M-U-0573,206,2022-23,206,125,2023-24,125,124,2065000,0,99.2,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0573.pdf
+S43,IIT Madras DoMS,IR-M-U-0456,96,2020-21,129,114,2021-22,106,105,1600000,1,99.1,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0456.pdf
+S43,IIT Madras DoMS,IR-M-U-0456,96,2021-22,146,67,2022-23,67,67,2045668,0,100.0,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0456.pdf
+S43,IIT Madras DoMS,IR-M-U-0456,96,2022-23,96,86,2023-24,84,83,1678293,1,98.8,https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0456.pdf

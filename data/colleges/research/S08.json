@@ -1,0 +1,361 @@
+{
+ "college_id": "S08",
+ "short_name": "IIM Shillong",
+ "programme": {
+  "name": {
+   "value": "PGP (MBA)",
+   "raw": "Post Graduate Programme (PGP) 2024-26 Batch",
+   "unit": "text",
+   "period": "Final placements, PGP 2024-26 batch",
+   "source_url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
+   "source_title": "IIM Shillong Placement Completion Report - PGP 2024-26 Batch",
+   "location": "Cover",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not confirmed from an IIM Shillong document read for this task. IIMs award MBA degrees under the IIM Act 2017 (see legal_status)."
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "PGP 2024-2026 Fee and Expenses Details ... Term 1 ... Term 6",
+   "unit": "years",
+   "period": "PGP 2024-26",
+   "source_url": "https://www.iimshillong.ac.in/finances/",
+   "source_title": "IIM Shillong PGP - Finances",
+   "location": "Fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 393,
+   "raw": "Total Students: 393",
+   "unit": "count",
+   "period": "Final placements, PGP 2024-26 batch",
+   "source_url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
+   "source_title": "IIM Shillong Placement Completion Report - PGP 2024-26 Batch",
+   "location": "Batch Profile, p.1",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act 2017 (awards MBA degree)",
+  "raw": "Indian Institutes of Management Act, 2017",
+  "unit": "text",
+  "period": "Act of 2017",
+  "source_url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Indian%20Institutes%20of%20Management%20Act,%202017.pdf",
+  "source_title": "Indian Institutes of Management Act, 2017 (copy on thc.nic.in)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "The saved Act PDF is a scan with no text layer, so the Schedule entry for this institute was not text-verified. "
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "Indian Institute of Management, Shillong | AACSB Accredited; Accreditation: Business",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited/i/indian-institute-of-management-shillong",
+   "source_title": "AACSB - Indian Institute of Management, Shillong",
+   "location": "School page",
+   "source_type": "accreditor",
+   "note": "Business accreditation shown on AACSB's school page. Directory checked 2026-11-28."
+  },
+  "equis": {
+   "value": true,
+   "raw": "Indian Institute of Management Shillong (IIM Shillong) (3 years)",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD - EQUIS accredited schools list",
+   "location": "India section",
+   "source_type": "accreditor",
+   "note": "Listed with a 3 years accreditation term. Directory checked 2026-11-28. Institution-level accreditation."
+  },
+  "amba": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA - Accredited schools directory",
+   "location": "India entries",
+   "source_type": "accreditor",
+   "note": "Not among the IIMs listed (Calcutta, Indore, Kozhikode, Lucknow, Ranchi, Rohtak, Tiruchirappalli). Directory checked 2026-11-28."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2618000,
+   "raw": "Acceptance Fee + caution deposit + advance for mess charges 90,000; Term 1 ... 3,63,000; Term 2-6 ... 4,33,000 each",
+   "unit": "INR total",
+   "period": "PGP 2024-26 batch",
+   "source_url": "https://www.iimshillong.ac.in/finances/",
+   "source_title": "IIM Shillong PGP - Finances ('PGP 2024-2026 Fee and Expenses Details')",
+   "location": "Fee table",
+   "source_type": "official",
+   "note": "Sum of the printed amounts (90,000 + 3,63,000 + 5 x 4,33,000). Includes caution deposit and mess advances. This is the only official fee table found, and its batch is older than the brief's target. No 2025-27 or 2026-28 table found on the site."
+  },
+  "includes": {
+   "value": "Term fees + acceptance fee + caution deposit + mess advance",
+   "raw": "Term N fees + advance for mess charges",
+   "unit": "text",
+   "period": "PGP 2024-26",
+   "source_url": "https://www.iimshillong.ac.in/finances/",
+   "source_title": "IIM Shillong PGP - Finances",
+   "location": "Fee table",
+   "source_type": "official",
+   "note": "The term fees are not itemised."
+  },
+  "hostel_mess": {
+   "value": "Mess advance included in each term payment; hostel not itemised",
+   "raw": "Term 2 fees + advance for mess charges 4,33,000",
+   "unit": "text",
+   "period": "PGP 2024-26",
+   "source_url": "https://www.iimshillong.ac.in/finances/",
+   "source_title": "IIM Shillong PGP - Finances",
+   "location": "Fee table",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
+   "raw": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
+   "unit": "text",
+   "period": "Final placements, PGP 2024-26 batch",
+   "source_url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
+   "source_title": "IIM Shillong Placement Completion Report - PGP 2024-26 Batch",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements, PGP 2024-26 batch",
+   "source_url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
+   "source_title": "IIM Shillong Placement Completion Report - PGP 2024-26 Batch",
+   "location": "",
+   "source_type": "official",
+   "note": "No audit or IPRS statement in the report text."
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "count",
+   "period": "Final placements, PGP 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not reported."
+  },
+  "pct_placed": {
+   "value": 100.0,
+   "raw": "All 393 students secured placements ... 100% Placement Achievement",
+   "unit": "%",
+   "period": "Final placements, PGP 2024-26 batch",
+   "source_url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
+   "source_title": "IIM Shillong Placement Completion Report - PGP 2024-26 Batch",
+   "location": "Key Highlights & Achievements",
+   "source_type": "official",
+   "note": ""
+  },
+  "median_ctc": {
+   "value": 2600000,
+   "raw": "median CTC of INR 26.00 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements, PGP 2024-26 batch",
+   "source_url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
+   "source_title": "IIM Shillong Placement Completion Report - PGP 2024-26 Batch",
+   "location": "Executive Summary",
+   "source_type": "official",
+   "note": "Domestic or international not stated."
+  },
+  "average_ctc": {
+   "value": 2703000,
+   "raw": "an average CTC of INR 27.03 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements, PGP 2024-26 batch",
+   "source_url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
+   "source_title": "IIM Shillong Placement Completion Report - PGP 2024-26 Batch",
+   "location": "Executive Summary",
+   "source_type": "official",
+   "note": "Top 10% average 43.26 LPA; top 20% 38.62 LPA; top 50% 30.51 LPA."
+  },
+  "highest_domestic_ctc": {
+   "value": 7150000,
+   "raw": "highest CTC of INR 71.50 LPA from Microsoft",
+   "unit": "INR/yr",
+   "period": "Final placements, PGP 2024-26 batch",
+   "source_url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
+   "source_title": "IIM Shillong Placement Completion Report - PGP 2024-26 Batch",
+   "location": "Executive Summary; Key Highlights",
+   "source_type": "official",
+   "note": "Domestic or international not stated. The offer was from Microsoft (IT & Analytics domain)."
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting",
+     "share_pct": 27
+    },
+    {
+     "sector": "BFSI",
+     "share_pct": 24
+    },
+    {
+     "sector": "IT & Analytics",
+     "share_pct": 16
+    },
+    {
+     "sector": "HR & Operations",
+     "share_pct": 5
+    },
+    {
+     "sector": "Others",
+     "share_pct": 28
+    }
+   ],
+   "raw": "Sector-Wise Placement Analysis - Sector Percentage of Offers",
+   "unit": "%",
+   "period": "Final placements, PGP 2024-26 batch",
+   "source_url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
+   "source_title": "IIM Shillong Placement Completion Report - PGP 2024-26 Batch",
+   "location": "Sector-Wise Placement Analysis",
+   "source_type": "official",
+   "note": "Domain split, also reported: Consulting 30%, Finance 25%, Sales & Marketing 18%, IT & Analytics 14%, General Management 8%, HR & Operations 5%. Labels were matched to values from the PDF's text layout."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements, PGP 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "'Top Recruiters' sections and the 'Prominent Recruiters' page are logos only, with no text to copy. 147 recruiters (51 new); 102 PPO/PPI."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.iimshillong.ac.in/wp-content/uploads/2026/08/SUMMER-INTERNSHIP-PLACEMENT-REPORT_PGP-2025-2027.pdf",
+   "raw": "https://www.iimshillong.ac.in/wp-content/uploads/2026/08/SUMMER-INTERNSHIP-PLACEMENT-REPORT_PGP-2025-2027.pdf",
+   "unit": "text",
+   "period": "Summer internship placement 2026, PGP 2025-27 batch",
+   "source_url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/08/SUMMER-INTERNSHIP-PLACEMENT-REPORT_PGP-2025-2027.pdf",
+   "source_title": "IIM Shillong Summer Internship Placement Report - PGP 2025-27 Batch (Summer Internship Placement 2026)",
+   "location": "",
+   "source_type": "official",
+   "note": "112 recruiters (39 new)."
+  },
+  "average_stipend": {
+   "value": 200515,
+   "raw": "Average Stipend 2,00,515 (INR)",
+   "unit": "INR (period not stated)",
+   "period": "Summer internship placement 2026, PGP 2025-27 batch",
+   "source_url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/08/SUMMER-INTERNSHIP-PLACEMENT-REPORT_PGP-2025-2027.pdf",
+   "source_title": "IIM Shillong Summer Internship Placement Report - PGP 2025-27 Batch (Summer Internship Placement 2026)",
+   "location": "Placement Outcomes",
+   "source_type": "official",
+   "note": "Period not stated (likely the whole internship, but not stated, so not normalised). Confirmed in text: 'a robust average of INR 2,00,515'."
+  },
+  "median_stipend": {
+   "value": 181500,
+   "raw": "Median Stipend 1,81,500 (INR)",
+   "unit": "INR (period not stated)",
+   "period": "Summer internship placement 2026, PGP 2025-27 batch",
+   "source_url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/08/SUMMER-INTERNSHIP-PLACEMENT-REPORT_PGP-2025-2027.pdf",
+   "source_title": "IIM Shillong Summer Internship Placement Report - PGP 2025-27 Batch (Summer Internship Placement 2026)",
+   "location": "Placement Outcomes",
+   "source_type": "official",
+   "note": "Label-to-value mapping is from the PDF text layout. Period not stated."
+  },
+  "highest_stipend": {
+   "value": 480000,
+   "raw": "Highest Stipend 4,80,000 (INR)",
+   "unit": "INR (period not stated)",
+   "period": "Summer internship placement 2026, PGP 2025-27 batch",
+   "source_url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/08/SUMMER-INTERNSHIP-PLACEMENT-REPORT_PGP-2025-2027.pdf",
+   "source_title": "IIM Shillong Summer Internship Placement Report - PGP 2025-27 Batch (Summer Internship Placement 2026)",
+   "location": "Placement Outcomes",
+   "source_type": "official",
+   "note": "General Management domain. Period not stated."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summer internship placement 2026, PGP 2025-27 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "'Top Recruiters' are logos only."
+  }
+ },
+ "admission_tests": {
+  "value": null,
+  "raw": "",
+  "unit": "text",
+  "period": "",
+  "source_url": "",
+  "source_title": "",
+  "location": "",
+  "source_type": "",
+  "note": "Not checked from an official IIM Shillong admissions document."
+ },
+ "searched_but_missing": [
+  "Fee for 2025-27 / 2026-28 (finances page shows only 2024-26; the PGP Handbook 2026-28 on the LMS was not read)",
+  "Top recruiters as text (logos only)",
+  "AICTE/AIU/NBA status (not researched)"
+ ]
+}

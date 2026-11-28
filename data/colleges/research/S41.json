@@ -1,0 +1,348 @@
+{
+ "college_id": "S41",
+ "short_name": "IIT Delhi DMS",
+ "programme": {
+  "name": {
+   "value": "MBA (Full Time)",
+   "raw": "MBA Full Time Programme",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://dms.iitd.ac.in/admission-mba/",
+   "source_title": "DMS IIT Delhi MBA admission page",
+   "location": "Fee",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "MBA",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://dms.iitd.ac.in/admission-mba/",
+   "source_title": "DMS IIT Delhi MBA admission page",
+   "location": "",
+   "source_type": "official",
+   "note": "Degree awarded by IIT Delhi"
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Rs. 12.00 Lacs for the entire MBA Full Time Programme payable in equal installments (4 Semesters)",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://dms.iitd.ac.in/admission-mba/",
+   "source_title": "DMS IIT Delhi MBA admission page",
+   "location": "Fee",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not in extractable text of final/summer reports"
+  }
+ },
+ "legal_status": {
+  "value": "Department of IIT Delhi (Institute of National Importance under the Institutes of Technology Act, 1961)",
+  "raw": "Department of Management Studies, Indian Institute of Technology Delhi",
+  "unit": "text",
+  "period": "",
+  "source_url": "http://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Final-Placement-Report-2023-2025.pdf",
+  "source_title": "DMS IIT Delhi Final Placement Report 2023-25",
+  "location": "cover",
+  "source_type": "official_claim",
+  "note": "Act citation not checked against a government source"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched; IIT department"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: IIT degree"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB accredited schools directory, filter India (32 results)",
+   "location": "India results pages 1-4",
+   "source_type": "accreditor",
+   "note": "IIT Delhi / DMS not among the 32 India entries"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIT Delhi / DMS not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "IIT Delhi / DMS not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 1200000,
+   "raw": "Tution Fees for Indian Citizen: Rs. 12.00 Lacs for the entire MBA Full Time Programme payable in equal installments (4 Semesters)",
+   "unit": "INR total",
+   "period": "MBA batch 2026-28",
+   "source_url": "https://dms.iitd.ac.in/admission-mba/",
+   "source_title": "DMS IIT Delhi MBA admission page",
+   "location": "Fee",
+   "source_type": "official",
+   "note": "TUITION ONLY. Plus per semester (as printed for 2026-28 batch): Other Charges Rs 22,400 and Institute Residence Fee Rs 8,600. 'Exact amount ... will be indicated in the offer of admission'"
+  },
+  "includes": {
+   "value": "Tuition only (Rs 3,00,000 per semester); other charges and residence fee are separate",
+   "raw": "General/OBC/EWS: Tution Fees: Rs. 3,00,000/-, Other Charges: Rs. 22,400/-, and Institute Residence Fee: Rs. 8,600/-",
+   "unit": "text",
+   "period": "MBA 2026-28",
+   "source_url": "https://dms.iitd.ac.in/admission-mba/",
+   "source_title": "DMS IIT Delhi MBA admission page",
+   "location": "Fee",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": 8600,
+   "raw": "Institute Residence Fee: Rs. 8,600/-",
+   "unit": "INR (per semester as printed)",
+   "period": "MBA 2026-28",
+   "source_url": "https://dms.iitd.ac.in/admission-mba/",
+   "source_title": "DMS IIT Delhi MBA admission page",
+   "location": "Fee",
+   "source_type": "official",
+   "note": "Page does not label the period explicitly; listed alongside the per-semester tuition of Rs 3,00,000. Mess charges not stated"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "http://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Final-Placement-Report-2023-2025.pdf",
+   "raw": "FINAL PLACEMENT REPORT 2023-25",
+   "unit": "text",
+   "period": "Final placements MBA 2023-25",
+   "source_url": "https://dms.iitd.ac.in/placement-reports/",
+   "source_title": "DMS placement reports page",
+   "location": "",
+   "source_type": "official",
+   "note": "Latest final report listed (no 2024-26 report as of 2026-11-28). Report header reads 'ABOUT MBA & MBA TELECOM' - figures may combine MBA and MBA (Telecom)"
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "MBA 2023-25",
+   "source_url": "http://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Final-Placement-Report-2023-2025.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "MBA 2023-25",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated"
+  },
+  "pct_placed": {
+   "value": 98,
+   "raw": "98% PLACEMENT",
+   "unit": "%",
+   "period": "MBA 2023-25",
+   "source_url": "http://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Final-Placement-Report-2023-2025.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "Placement statistics",
+   "source_type": "official",
+   "note": "Report header reads 'ABOUT MBA & MBA TELECOM' - figures may combine MBA and MBA (Telecom)"
+  },
+  "median_ctc": {
+   "value": 2250782,
+   "raw": "Median 22,50,782",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2023-25",
+   "source_url": "http://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Final-Placement-Report-2023-2025.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "Placement statistics",
+   "source_type": "official",
+   "note": "Report header reads 'ABOUT MBA & MBA TELECOM' - figures may combine MBA and MBA (Telecom)"
+  },
+  "average_ctc": {
+   "value": 2252966,
+   "raw": "Average 22,52,966",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2023-25",
+   "source_url": "http://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Final-Placement-Report-2023-2025.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "Placement statistics",
+   "source_type": "official",
+   "note": "Report header reads 'ABOUT MBA & MBA TELECOM' - figures may combine MBA and MBA (Telecom). Female average 23,28,717"
+  },
+  "highest_domestic_ctc": {
+   "value": 4355300,
+   "raw": "Highest 43,55,300",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2023-25",
+   "source_url": "http://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Final-Placement-Report-2023-2025.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "Placement statistics",
+   "source_type": "official",
+   "note": "Domestic/international not stated"
+  },
+  "sector_split": {
+   "value": null,
+   "raw": "SECTOR-WISE SPLIT: 23.78%, 30.07%, 19.58%, 8.39%, 10.49%, 7.69% over Information Technology, Finance, Strategy & Consulting, Sales & Marketing, HR & General Management, Operations & Supply Chain",
+   "unit": "%",
+   "period": "MBA 2023-25",
+   "source_url": "http://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Final-Placement-Report-2023-2025.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "Placement statistics",
+   "source_type": "official",
+   "note": "Label-value pairing not recoverable from PDF text; left null"
+  },
+  "top_recruiters": {
+   "value": [
+    "Bain & Company",
+    "McKinsey & Company",
+    "Amazon",
+    "Tata Consumer Products"
+   ],
+   "raw": "regular recruiters ... including Bain & Company, McKinsey & Company, Amazon, and Tata Consumer Products",
+   "unit": "text",
+   "period": "MBA 2023-25",
+   "source_url": "http://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Final-Placement-Report-2023-2025.pdf",
+   "source_title": "Final Placement Report 2023-25",
+   "location": "Message board",
+   "source_type": "official",
+   "note": "Only names in text; rest are logos"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "http://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Summer-Placement-Report_2024-2026.pdf",
+   "raw": "SUMMER PLACEMENT REPORT 2024-26",
+   "unit": "text",
+   "period": "Summer MBA 2024-26",
+   "source_url": "https://dms.iitd.ac.in/summer-placement-report/",
+   "source_title": "DMS summer placement report page",
+   "location": "",
+   "source_type": "official",
+   "note": "Report header reads 'ABOUT MBA & MBA TELECOM' - figures may combine MBA and MBA (Telecom)"
+  },
+  "average_stipend": {
+   "value": 165958,
+   "raw": "Average 1,65,958",
+   "unit": "INR (as reported)",
+   "period": "Summer MBA 2024-26",
+   "source_url": "http://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Summer-Placement-Report_2024-2026.pdf",
+   "source_title": "Summer Placement Report 2024-26",
+   "location": "Placement statistics",
+   "source_type": "official",
+   "note": "Period not stated; female average 1,83,974"
+  },
+  "median_stipend": {
+   "value": 150000,
+   "raw": "Median 1,50,000",
+   "unit": "INR (as reported)",
+   "period": "Summer MBA 2024-26",
+   "source_url": "http://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Summer-Placement-Report_2024-2026.pdf",
+   "source_title": "Summer Placement Report 2024-26",
+   "location": "Placement statistics",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_stipend": {
+   "value": 400000,
+   "raw": "Highest 4,00,000",
+   "unit": "INR (as reported)",
+   "period": "Summer MBA 2024-26",
+   "source_url": "http://dms.iitd.ac.in/wp-content/uploads/2026/03/DMS-IIT-Delhi-Summer-Placement-Report_2024-2026.pdf",
+   "source_title": "Summer Placement Report 2024-26",
+   "location": "Placement statistics",
+   "source_type": "official",
+   "note": ""
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summer MBA 2024-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Logos only"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "Those having applied to IIT Delhi MBA programmes on qualifying the CAT 2026 will be shortlisted",
+  "unit": "text",
+  "period": "MBA 2027-29 cycle",
+  "source_url": "https://dms.iitd.ac.in/admission-mba/",
+  "source_title": "DMS IIT Delhi MBA admission page",
+  "location": "",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "2024-26 final placement report - not on dms.iitd.ac.in/placement-reports (2026-11-28)",
+  "Batch size and students in process - not in extractable report text",
+  "Sector split pairing - PDF text order ambiguous",
+  "Mess charges - not on admission page"
+ ]
+}

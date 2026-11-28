@@ -1,0 +1,391 @@
+{
+ "college_id": "S27",
+ "short_name": "IMT Ghaziabad",
+ "programme": {
+  "name": {
+   "value": "Post Graduate Diploma in Management (PGDM) Full-Time",
+   "raw": "PGDM (Full-Time, Residential)",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.imt.edu/pgdm",
+   "source_title": "IMT Ghaziabad Two-year PGDM Full Time Program page",
+   "location": "PGDM At A Glance",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "PGDM",
+   "raw": "PGDM",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.imt.edu/pgdm",
+   "source_title": "IMT Ghaziabad Two-year PGDM Full Time Program page",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Duration 2 Years",
+   "unit": "count",
+   "period": "",
+   "source_url": "https://www.imt.edu/pgdm",
+   "source_title": "IMT Ghaziabad Two-year PGDM Full Time Program page",
+   "location": "PGDM At A Glance",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.imt.edu/pgdm",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Intake/batch size not published on PGDM, admissions or placements pages."
+  }
+ },
+ "legal_status": {
+  "value": "AICTE-approved autonomous PGDM institute run by Lajpat Rai Educational Society",
+  "raw": "set up under the aegis of Lajpat Rai Educational Society (LES), a society duly registered under Societies Act 1860",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://www.imt.edu/admissions/pgdm/",
+  "source_title": "IMT Ghaziabad PGDM Admissions page",
+  "location": "About IMT Ghaziabad",
+  "source_type": "official",
+  "note": ""
+ },
+ "approvals": {
+  "aicte": {
+   "value": true,
+   "raw": "AACSB, NBA, AICTE Approved",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.imt.edu/pgdm",
+   "source_title": "IMT Ghaziabad Two-year PGDM Full Time Program page",
+   "location": "PGDM At A Glance",
+   "source_type": "official_claim",
+   "note": "AICTE approval-process PDF linked at http://web.imt.edu/DownloadFiles/approval/aicte-approval-process.pdf (not read)."
+  },
+  "aiu_mba_equivalence": {
+   "value": true,
+   "raw": "accredited by ... the Association of Indian Universities (AIU)",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.imt.edu/admissions/pgdm/",
+   "source_title": "IMT Ghaziabad PGDM Admissions page",
+   "location": "About IMT Ghaziabad",
+   "source_type": "official_claim",
+   "note": "AIU document linked at http://web.imt.edu/DownloadFiles/accreditation/AIU.pdf (not read)."
+  },
+  "nba": {
+   "value": true,
+   "raw": "AACSB, NBA, AICTE Approved",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.imt.edu/pgdm",
+   "source_title": "IMT Ghaziabad Two-year PGDM Full Time Program page",
+   "location": "PGDM At A Glance",
+   "source_type": "official_claim",
+   "note": "NBA document linked at http://web.imt.edu/DownloadFiles/accreditation/NBA.pdf (not read)."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "Institute of Management Technology, Ghaziabad",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB Accredited School Search (country filter India, 32 schools, pages 1-4)",
+   "location": "India listing",
+   "source_type": "accreditor",
+   "note": ""
+  },
+  "equis": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS Accredited Schools",
+   "location": "India section (12 schools)",
+   "source_type": "accreditor",
+   "note": "Not among the 12 India entries on the EQUIS list."
+  },
+  "amba": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA Accredited Business Schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": "Not among the 15 India entries on the AMBA accredited-schools page."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2300000,
+   "raw": "Total 13,00,000 (First Year) 10,00,000 (Second Year) 23,00,000 (Total)",
+   "unit": "INR total",
+   "period": "2027-29 batch",
+   "source_url": "https://web.imt.edu/downloadfiles/admissions/2026/fees/fees-pgdm-imtg.pdf",
+   "source_title": "Fee Structure for the Two-Year PGDM, PGDM FM, PGDM Marketing and PGDM BFS at IMT Ghaziabad, 2027-29 Batch",
+   "location": "p.1 table",
+   "source_type": "official",
+   "note": "Same fee for PGDM, PGDM-FM, PGDM-Marketing, PGDM-BFS. 'Provisional and subject to revision.' Includes refundable caution deposit 15,000. 2026-28 fee sheet not checked."
+  },
+  "includes": {
+   "value": "Admission 50,000; Tuition 22,27,000; Lifetime alumni 8,000; Caution deposit (refundable) 15,000. PGDM page FAQ says programme fee covers tuition, boarding, lodging and academic materials.",
+   "raw": "the programme fee at IMT Ghaziabad covers all expenses, including tuition fees, boarding, lodging and academic materials such as books, course packs and case studies",
+   "unit": "text",
+   "period": "2027-29",
+   "source_url": "https://web.imt.edu/downloadfiles/admissions/2026/fees/fees-pgdm-imtg.pdf",
+   "source_title": "Fee Structure for the Two-Year PGDM, PGDM FM, PGDM Marketing and PGDM BFS at IMT Ghaziabad, 2027-29 Batch",
+   "location": "p.1; PGDM page FAQ",
+   "source_type": "official",
+   "note": "Fee table does not show boarding/lodging lines; the inclusion claim is from the PGDM page FAQ (https://www.imt.edu/pgdm)."
+  },
+  "hostel_mess": {
+   "value": "Included per institute FAQ",
+   "raw": "covers all expenses, including tuition fees, boarding, lodging",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.imt.edu/pgdm",
+   "source_title": "IMT Ghaziabad Two-year PGDM Full Time Program page",
+   "location": "FAQ",
+   "source_type": "official_claim",
+   "note": ""
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.imt.edu/placements",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26",
+   "source_url": "https://www.imt.edu/placements",
+   "source_title": "IMT Ghaziabad Placements page",
+   "location": "Placement over the years - Final Placement 2024-26",
+   "source_type": "official",
+   "note": "No PDF report; stats published as images on placements page. Placements page does not say which programmes are covered; most likely all two-year full-time PGDM programmes combined (PGDM, PGDM-Marketing, PGDM-FM, PGDM-BFS, DCP), not flagship PGDM alone."
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "Figures marked with '*' on page; no audit statement",
+   "unit": "text",
+   "period": "Final placements 2024-26",
+   "source_url": "https://www.imt.edu/placements",
+   "source_title": "IMT Ghaziabad Placements page",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.imt.edu/placements",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not published."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.imt.edu/placements",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not published."
+  },
+  "median_ctc": {
+   "value": 1650000,
+   "raw": "16.50 LPA MEDIAN CTC",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26",
+   "source_url": "https://www.imt.edu/wp-content/uploads/2026/09/placements-stats-web-2024-26-20Aug.jpg",
+   "source_title": "IMT Ghaziabad placement stats graphic, Final Placement 2024-26 (placements page)",
+   "location": "image",
+   "source_type": "official",
+   "note": "Placements page does not say which programmes are covered; most likely all two-year full-time PGDM programmes combined (PGDM, PGDM-Marketing, PGDM-FM, PGDM-BFS, DCP), not flagship PGDM alone. Median."
+  },
+  "average_ctc": {
+   "value": 1764000,
+   "raw": "17.64 LPA AVERAGE CTC",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26",
+   "source_url": "https://www.imt.edu/wp-content/uploads/2026/09/placements-stats-web-2024-26-20Aug.jpg",
+   "source_title": "IMT Ghaziabad placement stats graphic, Final Placement 2024-26 (placements page)",
+   "location": "image",
+   "source_type": "official",
+   "note": "Placements page does not say which programmes are covered; most likely all two-year full-time PGDM programmes combined (PGDM, PGDM-Marketing, PGDM-FM, PGDM-BFS, DCP), not flagship PGDM alone. Average."
+  },
+  "highest_domestic_ctc": {
+   "value": 3500000,
+   "raw": "35.00 LPA HIGHEST CTC (Domestic)",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26",
+   "source_url": "https://www.imt.edu/wp-content/uploads/2026/09/placements-stats-web-2024-26-20Aug.jpg",
+   "source_title": "IMT Ghaziabad placement stats graphic, Final Placement 2024-26 (placements page)",
+   "location": "image",
+   "source_type": "official",
+   "note": "Highest international 46.17 LPA. Page also lists 195 recruiters, 86 new."
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "BFSI",
+     "share_pct": 27
+    },
+    {
+     "sector": "IT / ITES",
+     "share_pct": 18
+    },
+    {
+     "sector": "Consulting",
+     "share_pct": 10
+    },
+    {
+     "sector": "GCC",
+     "share_pct": 9
+    },
+    {
+     "sector": "Manfacturing & Eng.",
+     "share_pct": 9
+    },
+    {
+     "sector": "FMCG-CD / Retail",
+     "share_pct": 8
+    },
+    {
+     "sector": "Auto & Auto Components",
+     "share_pct": 5
+    },
+    {
+     "sector": "E-Commerce",
+     "share_pct": 5
+    },
+    {
+     "sector": "Healthcare & Pharma",
+     "share_pct": 2
+    },
+    {
+     "sector": "Real estate & Const.",
+     "share_pct": 2
+    },
+    {
+     "sector": "Others",
+     "share_pct": 5
+    }
+   ],
+   "raw": "sector-wise chart 2026",
+   "unit": "%",
+   "period": "Final placements 2026 (2024-26)",
+   "source_url": "https://www.imt.edu/wp-content/uploads/2026/09/placements-stats-sectorwsie-2026.png",
+   "source_title": "IMT Ghaziabad sector-wise placement graphic 2026 (placements page)",
+   "location": "image",
+   "source_type": "official",
+   "note": "Chart does not state whether % of offers or of students. Placements page does not say which programmes are covered; most likely all two-year full-time PGDM programmes combined (PGDM, PGDM-Marketing, PGDM-FM, PGDM-BFS, DCP), not flagship PGDM alone."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.imt.edu/placements",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Recruiter list on separate page/logos; not extracted."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.imt.edu/placements",
+   "raw": "",
+   "unit": "text",
+   "period": "Summer internship 2025-27",
+   "source_url": "https://www.imt.edu/placements",
+   "source_title": "IMT Ghaziabad Placements page",
+   "location": "Summer Internship stats",
+   "source_type": "official",
+   "note": "Image only."
+  },
+  "average_stipend": {
+   "value": 74653,
+   "raw": "74653 AVERAGE STIPEND",
+   "unit": "INR (period not stated)",
+   "period": "Summer internship 2025-27",
+   "source_url": "https://www.imt.edu/wp-content/uploads/2026/09/placements-stats-SIP-2025-27.jpg",
+   "source_title": "IMT Ghaziabad summer internship stats graphic 2025-27 (placements page)",
+   "location": "image",
+   "source_type": "official",
+   "note": "Graphic does not state per month vs total. Placements page does not say which programmes are covered; most likely all two-year full-time PGDM programmes combined (PGDM, PGDM-Marketing, PGDM-FM, PGDM-BFS, DCP), not flagship PGDM alone."
+  },
+  "median_stipend": {
+   "value": 65000,
+   "raw": "65000 MEDIAN STIPEND",
+   "unit": "INR (period not stated)",
+   "period": "Summer internship 2025-27",
+   "source_url": "https://www.imt.edu/wp-content/uploads/2026/09/placements-stats-SIP-2025-27.jpg",
+   "source_title": "IMT Ghaziabad summer internship stats graphic 2025-27 (placements page)",
+   "location": "image",
+   "source_type": "official",
+   "note": "Period not stated"
+  },
+  "highest_stipend": {
+   "value": 250000,
+   "raw": "250000 HIGHEST STIPEND",
+   "unit": "INR (period not stated)",
+   "period": "Summer internship 2025-27",
+   "source_url": "https://www.imt.edu/wp-content/uploads/2026/09/placements-stats-SIP-2025-27.jpg",
+   "source_title": "IMT Ghaziabad summer internship stats graphic 2025-27 (placements page)",
+   "location": "image",
+   "source_type": "official",
+   "note": "Period not stated"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.imt.edu/placements",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Summer recruiters page (http://imt.edu/placements/summer-internship-recruiters/) not extracted."
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT",
+   "XAT",
+   "GMAT"
+  ],
+  "raw": "IMT Ghaziabad accepts CAT, XAT and GMAT scores for admission to its Two-Year Full-Time PGDM Programmes",
+  "unit": "text",
+  "period": "Admissions 2027-29",
+  "source_url": "https://www.imt.edu/pgdm",
+  "source_title": "IMT Ghaziabad Two-year PGDM Full Time Program page",
+  "location": "FAQ",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "Programme coverage of placement stats (flagship PGDM vs all PGDM variants) not stated",
+  "Batch size, students in process, % placed",
+  "Placement PDF report (only images on placements page)",
+  "Stipend period (monthly vs total)",
+  "Recruiter names"
+ ]
+}

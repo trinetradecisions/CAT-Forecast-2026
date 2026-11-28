@@ -1,0 +1,412 @@
+{
+ "college_id": "S21",
+ "short_name": "IIM Jammu",
+ "programme": {
+  "name": {
+   "value": "MBA",
+   "raw": "9th batch of its flagship MBA programme",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "https://drive.google.com/file/d/1C1WSavwrbocYgZWVujXartZssZjLtqff/view?usp=sharing",
+   "source_title": "IIM Jammu Finals Placement Report (MBA 24-26) (linked from iimj.ac.in/final-placements.php)",
+   "location": "Placement summary",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "MBA",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+   "source_title": "IIM Act 2017",
+   "location": "",
+   "source_type": "government",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "First Year Terms I-III, Second Year Terms IV-VI",
+   "unit": "text",
+   "period": "MBA 2026-28",
+   "source_url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/fee-structure-and-financing.php",
+   "source_title": "MBA (2026-2028) Fee Structure",
+   "location": "fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 283,
+   "raw": "283 BATCH SIZE",
+   "unit": "count",
+   "period": "Class of 2026 (MBA 2024-26)",
+   "source_url": "https://drive.google.com/file/d/1C1WSavwrbocYgZWVujXartZssZjLtqff/view?usp=sharing",
+   "source_title": "IIM Jammu Finals Placement Report (MBA 24-26)",
+   "location": "Batch profile",
+   "source_type": "official",
+   "note": "Summer report gives batch size 305 for MBA 2025-27"
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act, 2017 (institution of national importance; awards MBA degree)",
+  "raw": "Indian Institute of Management, Jammu (listed in the Schedule)",
+  "unit": "text",
+  "period": "Act No. 33 of 2017",
+  "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+  "source_title": "The Indian Institutes of Management Act, 2017 (India Code)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "Schedule entry confirmed via search snippet of the Act text; serial number not verified"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable as reported: IIMs are statutory degree-granting institutions under the IIM Act 2017; no AICTE approval document searched"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: programme awards an MBA degree under the IIM Act 2017, not a PGDM needing AIU equivalence"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched (time budget)"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB accredited schools directory, filter India (32 results)",
+   "location": "India results pages 1-4",
+   "source_type": "accreditor",
+   "note": "IIM Jammu not among the 32 India entries"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIM Jammu not among the 12 Indian EQUIS schools. Report cover claims '5th IIM to Achieve Dual International Accreditations'; news (2025) identifies these as BGA (AMBA's Business Graduates Association) institutional accreditation and EFMD Programme Accreditation for the MBA - neither is AACSB/EQUIS/AMBA accreditation"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "IIM Jammu not among the 15 Indian AMBA-accredited schools. Report cover claims '5th IIM to Achieve Dual International Accreditations'; news (2025) identifies these as BGA (AMBA's Business Graduates Association) institutional accreditation and EFMD Programme Accreditation for the MBA - neither is AACSB/EQUIS/AMBA accreditation"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2280756,
+   "raw": "Total Fees for the Program 22,80,756",
+   "unit": "INR total",
+   "period": "MBA batch 2026-28",
+   "source_url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/fee-structure-and-financing.php",
+   "source_title": "IIM Jammu MBA (2026-2028) Fee Structure",
+   "location": "fee table, last row",
+   "source_type": "official",
+   "note": "First year 11,37,378 + second year 11,43,378"
+  },
+  "includes": {
+   "value": "Tuition fee (7,18,905/yr) + Other academic/non-academic expense (Academic support, Library fees, Hostel fees, IT Infrastructure, Student welfare, Alumni fees, Health Insurance etc.)",
+   "raw": "*Other Academic/Non-Academic expenses includes Academic support, Library fees, Hostel fees, IT Infrastructure, Student welfare, Alumni fees, Health Insurance etc.",
+   "unit": "text",
+   "period": "MBA 2026-28",
+   "source_url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/fee-structure-and-financing.php",
+   "source_title": "MBA (2026-2028) Fee Structure",
+   "location": "footnote",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "Mess Bills is to be paid as per actuals. Caution Deposit (Refundable) of Rs. 50000 ... in addition",
+   "unit": "INR/yr",
+   "period": "MBA 2026-28",
+   "source_url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/fee-structure-and-financing.php",
+   "source_title": "MBA (2026-2028) Fee Structure",
+   "location": "footnote",
+   "source_type": "official",
+   "note": "Hostel inside the total; mess billed at actuals (amount not published)"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://drive.google.com/file/d/1C1WSavwrbocYgZWVujXartZssZjLtqff/view?usp=sharing",
+   "raw": "MBA Batch 2024-2026 - View Report",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://www.iimj.ac.in/final-placements.php",
+   "source_title": "IIM Jammu final placements page",
+   "location": "report table",
+   "source_type": "official",
+   "note": "Hosted on Google Drive, linked from the official page"
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "https://drive.google.com/file/d/1C1WSavwrbocYgZWVujXartZssZjLtqff/view?usp=sharing",
+   "source_title": "Finals Placement Report (MBA 24-26)",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": 283,
+   "raw": "283 BATCH SIZE; 320 Total Number of Offers",
+   "unit": "count",
+   "period": "MBA 2024-26",
+   "source_url": "https://drive.google.com/file/d/1C1WSavwrbocYgZWVujXartZssZjLtqff/view?usp=sharing",
+   "source_title": "Finals Placement Report (MBA 24-26)",
+   "location": "Batch profile / offer statistics",
+   "source_type": "official",
+   "note": "Batch size; number seeking placement not stated"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated (report says 'successful completion of the Final Placement Process')"
+  },
+  "median_ctc": {
+   "value": 1500000,
+   "raw": "median CTC of INR 15.00 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://drive.google.com/file/d/1C1WSavwrbocYgZWVujXartZssZjLtqff/view?usp=sharing",
+   "source_title": "Finals Placement Report (MBA 24-26)",
+   "location": "Placement summary",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_ctc": {
+   "value": 1647000,
+   "raw": "average CTC of INR 16.47 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://drive.google.com/file/d/1C1WSavwrbocYgZWVujXartZssZjLtqff/view?usp=sharing",
+   "source_title": "Finals Placement Report (MBA 24-26)",
+   "location": "Placement summary",
+   "source_type": "official",
+   "note": "Lowest CTC 9.00 LPA; top 10% avg 22.90 LPA; top 25% avg 21.13 LPA"
+  },
+  "highest_domestic_ctc": {
+   "value": 2660000,
+   "raw": "The highest CTC stood at INR 26.60 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://drive.google.com/file/d/1C1WSavwrbocYgZWVujXartZssZjLtqff/view?usp=sharing",
+   "source_title": "Finals Placement Report (MBA 24-26)",
+   "location": "Placement summary",
+   "source_type": "official",
+   "note": "Domestic/international not stated"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting and Strategy",
+     "share_pct": 13
+    },
+    {
+     "sector": "Finance",
+     "share_pct": 14
+    },
+    {
+     "sector": "Operations",
+     "share_pct": 5
+    },
+    {
+     "sector": "IT & Analytics",
+     "share_pct": 8
+    },
+    {
+     "sector": "Sales & Marketing",
+     "share_pct": 36
+    },
+    {
+     "sector": "(unlabelled)",
+     "share_pct": 5
+    },
+    {
+     "sector": "General Management",
+     "share_pct": 24
+    }
+   ],
+   "raw": "DOMAIN WISE OFFERS: 13% Consulting and Strategy, 14% Finance, 5% Operations, 8% IT & Analytics, 36% Sales & Marketing, 5% [no label], 24% General Management",
+   "unit": "%",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://drive.google.com/file/d/1C1WSavwrbocYgZWVujXartZssZjLtqff/view?usp=sharing",
+   "source_title": "Finals Placement Report (MBA 24-26)",
+   "location": "Domain wise offers",
+   "source_type": "official",
+   "note": "Domain split as extracted (sums to 105%; one 5% slice has no label in the text). Sector-wise chart (BFSI, Consulting, Others, IT & Analytics, FMCG, Manufacturing & Retail with 24/13/12/29/12/10%) could not be paired reliably"
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture",
+    "Aditya Birla Capital",
+    "Axis Bank",
+    "Barclays",
+    "BNY",
+    "Capgemini",
+    "Cognizant",
+    "Deloitte",
+    "Diageo",
+    "EY",
+    "Havells",
+    "HCLTech",
+    "HDFC AMC",
+    "HDFC Life",
+    "Hyundai",
+    "ICICI Bank",
+    "Infosys",
+    "JPMC",
+    "Larsen & Toubro",
+    "Lenskart"
+   ],
+   "raw": "Prominent recruiters included Accenture, Aditya Birla Capital, ...",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "https://drive.google.com/file/d/1C1WSavwrbocYgZWVujXartZssZjLtqff/view?usp=sharing",
+   "source_title": "Finals Placement Report (MBA 24-26)",
+   "location": "Placement summary",
+   "source_type": "official",
+   "note": "First 20 of the printed list"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://drive.google.com/file/d/1qh5P7mqWqlfs--8OWmA0uzq8byb2oklp/view?usp=sharing",
+   "raw": "MBA Batch 2025-2027 - View Report",
+   "unit": "text",
+   "period": "Summer placements MBA 2025-27",
+   "source_url": "https://www.iimj.ac.in/summer-placements.php",
+   "source_title": "IIM Jammu summer placements page",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 73200,
+   "raw": "the average stipend stood at INR 73,200",
+   "unit": "INR (as reported)",
+   "period": "Summer placements MBA 2025-27",
+   "source_url": "https://drive.google.com/file/d/1qh5P7mqWqlfs--8OWmA0uzq8byb2oklp/view?usp=sharing",
+   "source_title": "Summer Placement Report MBA 2025-27",
+   "location": "Placement summary",
+   "source_type": "official",
+   "note": "Stipend period not stated"
+  },
+  "median_stipend": {
+   "value": 50000,
+   "raw": "the median stipend stood at INR 50,000",
+   "unit": "INR (as reported)",
+   "period": "Summer placements MBA 2025-27",
+   "source_url": "https://drive.google.com/file/d/1qh5P7mqWqlfs--8OWmA0uzq8byb2oklp/view?usp=sharing",
+   "source_title": "Summer Placement Report MBA 2025-27",
+   "location": "Placement summary",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_stipend": {
+   "value": 290000,
+   "raw": "The highest stipend stood at INR 2.90 lakh",
+   "unit": "INR (as reported)",
+   "period": "Summer placements MBA 2025-27",
+   "source_url": "https://drive.google.com/file/d/1qh5P7mqWqlfs--8OWmA0uzq8byb2oklp/view?usp=sharing",
+   "source_title": "Summer Placement Report MBA 2025-27",
+   "location": "Placement summary",
+   "source_type": "official",
+   "note": ""
+  },
+  "top_recruiters": {
+   "value": [
+    "Aditya Birla Capital",
+    "Agilisium Consulting",
+    "Atomberg",
+    "BNY",
+    "DS Group",
+    "EY",
+    "Godrej Properties Limited",
+    "ICICI Bank",
+    "Infosys BPM",
+    "Morris Garages India",
+    "Myntra",
+    "Piramal Pharma",
+    "Reliance Retail",
+    "SAP Labs",
+    "Takshashila Consulting",
+    "Tata Consumer Products",
+    "Tata Elxsi",
+    "Union Bank"
+   ],
+   "raw": "Prominent recruiters included Aditya Birla Capital, ...",
+   "unit": "text",
+   "period": "Summer placements MBA 2025-27",
+   "source_url": "https://drive.google.com/file/d/1qh5P7mqWqlfs--8OWmA0uzq8byb2oklp/view?usp=sharing",
+   "source_title": "Summer Placement Report MBA 2025-27",
+   "location": "Placement summary",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "IIM Jammu will use CAT 2025 score",
+  "unit": "text",
+  "period": "MBA admissions",
+  "source_url": "https://www.iimj.ac.in/mba-admission-policy.php",
+  "source_title": "IIM Jammu MBA Admission Policy",
+  "location": "",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "% placed for MBA 2024-26 - not in final report",
+  "Reliable sector-wise (industry) shares - chart labels not recoverable from PDF text",
+  "Mess charge amount - billed at actuals",
+  "NBA status not searched"
+ ]
+}

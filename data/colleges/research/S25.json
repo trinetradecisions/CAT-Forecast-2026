@@ -1,0 +1,415 @@
+{
+ "college_id": "S25",
+ "short_name": "SPJIMR Mumbai",
+ "programme": {
+  "name": {
+   "value": "Post Graduate Diploma in Management (PGDM)",
+   "raw": "SPJIMR's Post Graduate Diploma in Management (PGDM)",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.spjimr.org/course/post-graduate-diploma-in-management-pgdm/",
+   "source_title": "SPJIMR PGDM programme page",
+   "location": "Overview",
+   "source_type": "official",
+   "note": "SPJIMR also runs PGDM (BM) for experienced candidates; placement report combines them, headline stats on placements page are shown separately."
+  },
+  "degree_type": {
+   "value": "PGDM",
+   "raw": "PGDM ... equivalent to an MBA",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.spjimr.org/course/post-graduate-diploma-in-management-pgdm/",
+   "source_title": "SPJIMR PGDM programme page",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "a two-year, full-time residential programme",
+   "unit": "count",
+   "period": "",
+   "source_url": "https://www.spjimr.org/course/post-graduate-diploma-in-management-pgdm/",
+   "source_title": "SPJIMR PGDM programme page",
+   "location": "Overview",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 342,
+   "raw": "Batch Size (342 Students)",
+   "unit": "count",
+   "period": "PGDM 2023-25 (audited)",
+   "source_url": "https://www.spjimr.org/wp-content/uploads/2026/06/2023-25-finals-audited-report.pdf",
+   "source_title": "SPJIMR Final Placement 2023-25 PGDM - audited report (Gandhi & Lakhani CA, IPRS v2.2)",
+   "location": "p.5 Key Highlights",
+   "source_type": "official",
+   "note": "Latest audited batch size; 333 sought placement, 9 did not."
+  }
+ },
+ "legal_status": {
+  "value": "AICTE-approved autonomous PGDM institute (Bharatiya Vidya Bhavan)",
+  "raw": "PGDM is approved by AICTE, accredited by NBA and AMBA, UK",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://www.spjimr.org/course/post-graduate-diploma-in-management-pgdm/",
+  "source_title": "SPJIMR PGDM programme page",
+  "location": "Overview",
+  "source_type": "official",
+  "note": ""
+ },
+ "approvals": {
+  "aicte": {
+   "value": true,
+   "raw": "PGDM is approved by AICTE",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.spjimr.org/course/post-graduate-diploma-in-management-pgdm/",
+   "source_title": "SPJIMR PGDM programme page",
+   "location": "Overview",
+   "source_type": "official_claim",
+   "note": ""
+  },
+  "aiu_mba_equivalence": {
+   "value": "Claimed MBA-equivalent; AIU certificate not seen",
+   "raw": "equivalent to an MBA",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.spjimr.org/course/post-graduate-diploma-in-management-pgdm/",
+   "source_title": "SPJIMR PGDM programme page",
+   "location": "Overview",
+   "source_type": "official_claim",
+   "note": "AIU equivalence document not located."
+  },
+  "nba": {
+   "value": true,
+   "raw": "accredited by NBA",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.spjimr.org/course/post-graduate-diploma-in-management-pgdm/",
+   "source_title": "SPJIMR PGDM programme page",
+   "location": "Overview",
+   "source_type": "official_claim",
+   "note": ""
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "S.P. Jain Institute of Management and Research",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB Accredited School Search (country filter India, 32 schools, pages 1-4)",
+   "location": "India listing",
+   "source_type": "accreditor",
+   "note": ""
+  },
+  "equis": {
+   "value": true,
+   "raw": "S.P. Jain Institute of Management & Research (SPJIMR) (3 years)",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS Accredited Schools",
+   "location": "India section (12 schools)",
+   "source_type": "accreditor",
+   "note": ""
+  },
+  "amba": {
+   "value": true,
+   "raw": "SP Jain Institute of Management & Research",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA Accredited Business Schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": ""
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2486000,
+   "raw": "The fee for Indian participants is ₹ 24,86,000*",
+   "unit": "INR total",
+   "period": "Current published fee (batch year not stated on page; admissions cycle shown is 2027 intake / batch 2028-30 calendar)",
+   "source_url": "https://www.spjimr.org/course/post-graduate-diploma-in-management-pgdm/fees-scholarships/",
+   "source_title": "SPJIMR PGDM Fees and Scholarships",
+   "location": "PGDM fee structure",
+   "source_type": "official",
+   "note": "'*This fee is indicative and is subject to revision.' Excludes optional Global Fast Track / exchange. International participants: ₹34,77,500."
+  },
+  "includes": {
+   "value": "Tuition fee and basic hostel/accommodation",
+   "raw": "This fee includes tuition fee and basic hostel/ accommodation.",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.spjimr.org/course/post-graduate-diploma-in-management-pgdm/fees-scholarships/",
+   "source_title": "SPJIMR PGDM Fees and Scholarships",
+   "location": "PGDM fee structure",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": "Basic hostel included; mess not mentioned in fee",
+   "raw": "This fee includes tuition fee and basic hostel/ accommodation.",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.spjimr.org/course/post-graduate-diploma-in-management-pgdm/fees-scholarships/",
+   "source_title": "SPJIMR PGDM Fees and Scholarships",
+   "location": "",
+   "source_type": "official",
+   "note": "Mess charges not stated on the fee page."
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.spjimr.org/wp-content/uploads/2026/05/pgdm-pgdmbm-report-2026.pdf",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM 2024-26",
+   "source_url": "https://www.spjimr.org/placements/",
+   "source_title": "SPJIMR Placements page",
+   "location": "",
+   "source_type": "official",
+   "note": "2024-26 report PDF is image-based (no extractable text); headline numbers taken from the official placements page. Latest audited report is 2023-25: https://www.spjimr.org/wp-content/uploads/2026/06/2023-25-finals-audited-report.pdf"
+  },
+  "audited": {
+   "value": "2024-26: none stated; 2023-25 audited by Gandhi & Lakhani Chartered Accountants per IPRS Version 2.2",
+   "raw": "Gandhi and Lakhani Chartered Accountants, have audited the Placement Report ... compiles with the requirements of Indian Placement Reporting Standards (IPRS) Version 2.2",
+   "unit": "text",
+   "period": "2023-25",
+   "source_url": "https://www.spjimr.org/wp-content/uploads/2026/06/2023-25-finals-audited-report.pdf",
+   "source_title": "SPJIMR Final Placement 2023-25 PGDM - audited report (Gandhi & Lakhani CA, IPRS v2.2)",
+   "location": "p.2",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": 333,
+   "raw": "Graduates seeking placement through the institute 333",
+   "unit": "count",
+   "period": "PGDM 2023-25 (audited)",
+   "source_url": "https://www.spjimr.org/wp-content/uploads/2026/06/2023-25-finals-audited-report.pdf",
+   "source_title": "SPJIMR Final Placement 2023-25 PGDM - audited report (Gandhi & Lakhani CA, IPRS v2.2)",
+   "location": "p.4",
+   "source_type": "official",
+   "note": "2024-26 figure not extractable."
+  },
+  "pct_placed": {
+   "value": 100,
+   "raw": "Number unplaced, if any: - ; 333 offers accepted of 333 seeking",
+   "unit": "%",
+   "period": "PGDM 2023-25 (audited)",
+   "source_url": "https://www.spjimr.org/wp-content/uploads/2026/06/2023-25-finals-audited-report.pdf",
+   "source_title": "SPJIMR Final Placement 2023-25 PGDM - audited report (Gandhi & Lakhani CA, IPRS v2.2)",
+   "location": "p.4, p.7",
+   "source_type": "official",
+   "note": "Unplaced shown as '-' and 333 accepted offers = 333 seekers. Placements page claims 100% final placements for eligible participants."
+  },
+  "median_ctc": {
+   "value": 3285000,
+   "raw": "32.85 LPA Median CTC",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM 2024-26",
+   "source_url": "https://www.spjimr.org/placements/",
+   "source_title": "SPJIMR Placements page",
+   "location": "PGDM 2024-26 (Final placements)",
+   "source_type": "official",
+   "note": "Median, PGDM. Audited 2023-25 median Total CTC was ₹29,13,675 (p.11 Table 5); press release had cited 30.50 LPA."
+  },
+  "average_ctc": {
+   "value": 3360000,
+   "raw": "33.6 LPA Average CTC",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM 2024-26",
+   "source_url": "https://www.spjimr.org/placements/",
+   "source_title": "SPJIMR Placements page",
+   "location": "PGDM 2024-26 (Final placements)",
+   "source_type": "official",
+   "note": "Average, PGDM. PGDM (BM) 2024-26 average 34.05 LPA. Audited 2023-25 mean ₹31,21,336."
+  },
+  "highest_domestic_ctc": {
+   "value": 7500000,
+   "raw": "75 LPA Highest CTC",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM 2024-26",
+   "source_url": "https://www.spjimr.org/placements/",
+   "source_title": "SPJIMR Placements page",
+   "location": "PGDM 2024-26 (Final placements)",
+   "source_type": "official",
+   "note": "Highest CTC, domestic/international not specified."
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting",
+     "offers": 118
+    },
+    {
+     "sector": "FMCG",
+     "offers": 60
+    },
+    {
+     "sector": "BFSI",
+     "offers": 38
+    },
+    {
+     "sector": "General Management",
+     "offers": 34
+    },
+    {
+     "sector": "E-commerce",
+     "offers": 23
+    },
+    {
+     "sector": "Technology",
+     "offers": 20
+    },
+    {
+     "sector": "IB PE",
+     "offers": 11
+    },
+    {
+     "sector": "Real Estate",
+     "offers": 9
+    },
+    {
+     "sector": "Pharma",
+     "offers": 6
+    },
+    {
+     "sector": "Product Management",
+     "offers": 4
+    },
+    {
+     "sector": "Healthcare",
+     "offers": 3
+    },
+    {
+     "sector": "Retail",
+     "offers": 3
+    },
+    {
+     "sector": "Automobile",
+     "offers": 2
+    },
+    {
+     "sector": "Energy",
+     "offers": 1
+    },
+    {
+     "sector": "Manufacturing",
+     "offers": 1
+    }
+   ],
+   "raw": "Table 2: Classification of Placement Based on Sector (offers accepted, total 333)",
+   "unit": "count",
+   "period": "PGDM 2023-25 (audited)",
+   "source_url": "https://www.spjimr.org/wp-content/uploads/2026/06/2023-25-finals-audited-report.pdf",
+   "source_title": "SPJIMR Final Placement 2023-25 PGDM - audited report (Gandhi & Lakhani CA, IPRS v2.2)",
+   "location": "p.7 Table 2",
+   "source_type": "official",
+   "note": "Previous batch (2024-26 not extractable)."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.spjimr.org/wp-content/uploads/2026/06/2023-25-finals-audited-report.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Audited 2023-25 report lists counts by sector, not recruiter names; 2024-26 report image-based."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.spjimr.org/newsroom/press-release/spjimr-sees-100-rise-in-ib-pe-offers-56-growth-in-pm-roles/",
+   "raw": "",
+   "unit": "text",
+   "period": "Summers PGDM 2025-27",
+   "source_url": "https://www.spjimr.org/newsroom/press-release/spjimr-sees-100-rise-in-ib-pe-offers-56-growth-in-pm-roles/",
+   "source_title": "SPJIMR press release: SPJIMR sees 100% rise in IB/PE offers, 56% growth in PM roles (PGDM 2025-27 summers)",
+   "location": "",
+   "source_type": "official",
+   "note": "Institute press release on spjimr.org; no PDF for 2025-27."
+  },
+  "average_stipend": {
+   "value": 166000,
+   "raw": "The average stipend stood at ₹1.66 lakhs per month",
+   "unit": "INR/month",
+   "period": "Summers PGDM 2025-27 (361 participants)",
+   "source_url": "https://www.spjimr.org/newsroom/press-release/spjimr-sees-100-rise-in-ib-pe-offers-56-growth-in-pm-roles/",
+   "source_title": "SPJIMR press release: SPJIMR sees 100% rise in IB/PE offers, 56% growth in PM roles (PGDM 2025-27 summers)",
+   "location": "",
+   "source_type": "official",
+   "note": "Per month"
+  },
+  "median_stipend": {
+   "value": 171000,
+   "raw": "with the median stipend at ₹1.71 lakhs per month",
+   "unit": "INR/month",
+   "period": "Summers PGDM 2025-27",
+   "source_url": "https://www.spjimr.org/newsroom/press-release/spjimr-sees-100-rise-in-ib-pe-offers-56-growth-in-pm-roles/",
+   "source_title": "SPJIMR press release: SPJIMR sees 100% rise in IB/PE offers, 56% growth in PM roles (PGDM 2025-27 summers)",
+   "location": "",
+   "source_type": "official",
+   "note": "Per month"
+  },
+  "highest_stipend": {
+   "value": 250000,
+   "raw": "The highest stipend touched ₹2.5 lakhs per month",
+   "unit": "INR/month",
+   "period": "Summers PGDM 2025-27",
+   "source_url": "https://www.spjimr.org/newsroom/press-release/spjimr-sees-100-rise-in-ib-pe-offers-56-growth-in-pm-roles/",
+   "source_title": "SPJIMR press release: SPJIMR sees 100% rise in IB/PE offers, 56% growth in PM roles (PGDM 2025-27 summers)",
+   "location": "",
+   "source_type": "official",
+   "note": "Per month"
+  },
+  "top_recruiters": {
+   "value": [
+    "Alvarez & Marsal",
+    "Airtel",
+    "Dabur",
+    "Diageo",
+    "HCCB",
+    "Mastercard",
+    "Perfetti Van Melle",
+    "Phillip Capital",
+    "Visa"
+   ],
+   "raw": "",
+   "unit": "text",
+   "period": "Summers PGDM 2025-27",
+   "source_url": "https://www.spjimr.org/newsroom/press-release/spjimr-sees-100-rise-in-ib-pe-offers-56-growth-in-pm-roles/",
+   "source_title": "SPJIMR press release: SPJIMR sees 100% rise in IB/PE offers, 56% growth in PM roles (PGDM 2025-27 summers)",
+   "location": "",
+   "source_type": "official",
+   "note": "Named as first-time recruiters only."
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT",
+   "GMAT"
+  ],
+  "raw": "CAT and GMAT entrance scores are accepted",
+  "unit": "text",
+  "period": "Admissions 2027 intake",
+  "source_url": "https://www.spjimr.org/course/post-graduate-diploma-in-management-pgdm/admissions/",
+  "source_title": "SPJIMR PGDM admissions",
+  "location": "Eligibility",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "2024-26 final placement report text (PDF is image-only); used official placements page headline figures",
+  "2024-26 sector split and recruiters",
+  "Mess charges",
+  "Fee batch year not labelled on fee page"
+ ]
+}

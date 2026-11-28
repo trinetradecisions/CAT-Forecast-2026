@@ -1,0 +1,377 @@
+{
+ "college_id": "S24",
+ "short_name": "SIBM Pune",
+ "programme": {
+  "name": {
+   "value": "Master of Business Administration (MBA)",
+   "raw": "The two-year full-time residential M.B.A. is SIBM Pune's flagship programme",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sibm.edu/mba/",
+   "source_title": "SIBM Pune MBA programme page",
+   "location": "Overview",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "M.B.A.",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sibm.edu/mba/",
+   "source_title": "SIBM Pune MBA programme page",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "two-year full-time residential M.B.A.",
+   "unit": "count",
+   "period": "",
+   "source_url": "https://sibm.edu/mba/",
+   "source_title": "SIBM Pune MBA programme page",
+   "location": "Overview",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 180,
+   "raw": "Intake 180 students",
+   "unit": "count",
+   "period": "Page section headed 'Admission Calendar 2022-2024'",
+   "source_url": "https://sibm.edu/mba/",
+   "source_title": "SIBM Pune MBA programme page",
+   "location": "Intake",
+   "source_type": "official",
+   "note": "Stale: appears on the same page as the 2022-24 admission calendar; current intake not found. NIRF 2025 shows larger intake (see nirf_placements.csv)."
+  }
+ },
+ "legal_status": {
+  "value": "Constituent institute of Symbiosis International (Deemed University); awards MBA degree",
+  "raw": "(DEEMED UNIVERSITY) Established under section 3 of the UGC Act, 1956; Re-accredited by NAAC with grade \"A++\"",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://sibm.edu/mba/",
+  "source_title": "SIBM Pune MBA programme page",
+  "location": "page header",
+  "source_type": "official",
+  "note": ""
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sibm.edu/mba/",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Deemed-university MBA; AICTE approval not applicable/not found (page only has an 'AICTE Feedback' link)."
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sibm.edu/mba/",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: degree is a university MBA."
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sibm.edu/mba/",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB Accredited School Search (country filter India, 32 schools, pages 1-4)",
+   "location": "India listing",
+   "source_type": "accreditor",
+   "note": "Not among the 32 India entries in the AACSB directory."
+  },
+  "equis": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS Accredited Schools",
+   "location": "India section (12 schools)",
+   "source_type": "accreditor",
+   "note": "Not among the 12 India entries on the EQUIS list."
+  },
+  "amba": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA Accredited Business Schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": "Not among the 15 India entries on the AMBA accredited-schools page."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2620000,
+   "raw": "Academic Fees (Per Annum) 6,55,000 x 4 instalments (1st Year: 6,55,000 + 6,55,000; 2nd Year: 6,55,000 + 6,55,000)",
+   "unit": "INR total",
+   "period": "Batch 2026-2028",
+   "source_url": "https://sibm.edu/mobile/assets/mobile/pdf/mbafee2026-28.pdf",
+   "source_title": "SIBM Pune - Fees Structure, Batch 2026-2028",
+   "location": "p.1 table",
+   "source_type": "official",
+   "note": "Academic fees only = sum of the four printed instalments. Excludes refundable deposits (Institute 20,000; Hostel 20,000), hostel and mess. Government taxes additional."
+  },
+  "includes": {
+   "value": "Academic fees only",
+   "raw": "Academic Fees (Per Annum)",
+   "unit": "text",
+   "period": "Batch 2026-2028",
+   "source_url": "https://sibm.edu/mobile/assets/mobile/pdf/mbafee2026-28.pdf",
+   "source_title": "SIBM Pune - Fees Structure, Batch 2026-2028",
+   "location": "p.1",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": "Year 1: Hostel (three sharing) 1,57,300 + Mess 1,19,600 (59,800 x 2); year 2 to be communicated",
+   "raw": "Hostel Fees (Three Sharing) (Per Annum) 1,57,300; Mess Fees (Per Annum) 59,800 59,800",
+   "unit": "text",
+   "period": "Batch 2026-2028 (1st year)",
+   "source_url": "https://sibm.edu/mobile/assets/mobile/pdf/mbafee2026-28.pdf",
+   "source_title": "SIBM Pune - Fees Structure, Batch 2026-2028",
+   "location": "p.1",
+   "source_type": "official",
+   "note": "Second-year hostel/mess 'would be communicated before commencement of the next year'; can increase up to 15%/yr."
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://sibm.edu/assets/pdf/placement-report/CRPReport2025.pdf",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements (CRP 2025) MBA batch 2024-26",
+   "source_url": "https://sibm.edu/assets/pdf/placement-report/CRPReport2025.pdf",
+   "source_title": "SIBM Pune Placement Report, Campus Recruitment Programme 2025 (MBA Batch 2024-26)",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements (CRP 2025) MBA batch 2024-26",
+   "source_url": "https://sibm.edu/assets/pdf/placement-report/CRPReport2025.pdf",
+   "source_title": "SIBM Pune Placement Report, Campus Recruitment Programme 2025 (MBA Batch 2024-26)",
+   "location": "",
+   "source_type": "official",
+   "note": "No auditor/IPRS statement in report."
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sibm.edu/assets/pdf/placement-report/CRPReport2025.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Number of students in process not stated in CRP 2025 report."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sibm.edu/assets/pdf/placement-report/CRPReport2025.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated."
+  },
+  "median_ctc": {
+   "value": 2700000,
+   "raw": "a median CTC of INR 27.00 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements (CRP 2025) MBA batch 2024-26",
+   "source_url": "https://sibm.edu/assets/pdf/placement-report/CRPReport2025.pdf",
+   "source_title": "SIBM Pune Placement Report, Campus Recruitment Programme 2025 (MBA Batch 2024-26)",
+   "location": "Foreword p.1; Placement Highlights p.5",
+   "source_type": "official",
+   "note": "Median, MBA flagship"
+  },
+  "average_ctc": {
+   "value": 2818000,
+   "raw": "an average CTC of INR 28.18 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements (CRP 2025) MBA batch 2024-26",
+   "source_url": "https://sibm.edu/assets/pdf/placement-report/CRPReport2025.pdf",
+   "source_title": "SIBM Pune Placement Report, Campus Recruitment Programme 2025 (MBA Batch 2024-26)",
+   "location": "Foreword p.1",
+   "source_type": "official",
+   "note": "Average"
+  },
+  "highest_domestic_ctc": {
+   "value": 7484000,
+   "raw": "a highest CTC of INR 74.84 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements (CRP 2025) MBA batch 2024-26",
+   "source_url": "https://sibm.edu/assets/pdf/placement-report/CRPReport2025.pdf",
+   "source_title": "SIBM Pune Placement Report, Campus Recruitment Programme 2025 (MBA Batch 2024-26)",
+   "location": "Foreword p.1",
+   "source_type": "official",
+   "note": "Highest; domestic/international not specified"
+  },
+  "sector_split": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://sibm.edu/assets/pdf/placement-report/CRPReport2025.pdf",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Sector-wise offers chart is a graphic without extractable values."
+  },
+  "top_recruiters": {
+   "value": [
+    "Alvarez & Marsal",
+    "Apple India",
+    "Birla Pivot",
+    "Gallagher",
+    "HCLSoftware",
+    "HCLTech",
+    "Himalaya Wellness Company",
+    "JSW Paints Limited",
+    "LNJ Bhilwara Group",
+    "Nayara Energy Limited",
+    "SAP Labs India",
+    "The Bank of New York Mellon Corporation",
+    "Wipro Consulting",
+    "Accenture",
+    "Airtel",
+    "Cipla",
+    "Godrej Industries",
+    "ITC",
+    "Marico",
+    "Reliance"
+   ],
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements (CRP 2025) MBA batch 2024-26",
+   "source_url": "https://sibm.edu/assets/pdf/placement-report/CRPReport2025.pdf",
+   "source_title": "SIBM Pune Placement Report, Campus Recruitment Programme 2025 (MBA Batch 2024-26)",
+   "location": "Foreword p.1",
+   "source_type": "official",
+   "note": "First 13 are named as NEW recruiters; last 7 are named via PPO leadership programmes (Accenture TAP, Airtel YLP, Cipla ALIVE, Godrej GALLOP, ITC KITES, Marico STAMP, Reliance ELP). Report does not rank recruiters."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://sibm.edu/assets/pdf/SIRF/SIRP_Report_2025.pdf",
+   "raw": "",
+   "unit": "text",
+   "period": "Summer internships 2025 (MBA batch 2025-27)",
+   "source_url": "https://sibm.edu/assets/pdf/SIRF/SIRP_Report_2025.pdf",
+   "source_title": "SIBM Pune Summer Internship Recruitment Programme 2025 report (MBA batch 2025-27)",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 296000,
+   "raw": "the average and median stipends stood at 2.96 lakhs and 3.00 lakhs respectively for a two-month period",
+   "unit": "INR total (2 months)",
+   "period": "SIRP 2025, batch 2025-27",
+   "source_url": "https://sibm.edu/assets/pdf/SIRF/SIRP_Report_2025.pdf",
+   "source_title": "SIBM Pune Summer Internship Recruitment Programme 2025 report (MBA batch 2025-27)",
+   "location": "Foreword p.1; p.3",
+   "source_type": "official",
+   "note": "Average, two months"
+  },
+  "median_stipend": {
+   "value": 300000,
+   "raw": "median ... 3.00 lakhs ... for a two-month period",
+   "unit": "INR total (2 months)",
+   "period": "SIRP 2025, batch 2025-27",
+   "source_url": "https://sibm.edu/assets/pdf/SIRF/SIRP_Report_2025.pdf",
+   "source_title": "SIBM Pune Summer Internship Recruitment Programme 2025 report (MBA batch 2025-27)",
+   "location": "Foreword p.1",
+   "source_type": "official",
+   "note": "Median, two months"
+  },
+  "highest_stipend": {
+   "value": 480000,
+   "raw": "the highest stipend touching 4.80 lakhs",
+   "unit": "INR total (2 months)",
+   "period": "SIRP 2025, batch 2025-27",
+   "source_url": "https://sibm.edu/assets/pdf/SIRF/SIRP_Report_2025.pdf",
+   "source_title": "SIBM Pune Summer Internship Recruitment Programme 2025 report (MBA batch 2025-27)",
+   "location": "Foreword p.1",
+   "source_type": "official",
+   "note": "Two months"
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture Strategy & Consulting",
+    "Asian Paints",
+    "British Petroleum",
+    "BP Castrol",
+    "Colgate-Palmolive",
+    "Godrej Industries Limited & Associated Companies",
+    "Haleon",
+    "JPMorgan Chase & Co.",
+    "Marico",
+    "Pidilite Industries",
+    "Procter & Gamble",
+    "Reliance Industries Limited"
+   ],
+   "raw": "",
+   "unit": "text",
+   "period": "SIRP 2025",
+   "source_url": "https://sibm.edu/assets/pdf/SIRF/SIRP_Report_2025.pdf",
+   "source_title": "SIBM Pune Summer Internship Recruitment Programme 2025 report (MBA batch 2025-27)",
+   "location": "Foreword p.1",
+   "source_type": "official",
+   "note": "Named as legacy recruiters"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "SNAP"
+  ],
+  "raw": "For SNAP Test information log on to http://www.snaptest.org and register",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://sibm.edu/mba/",
+  "source_title": "SIBM Pune MBA programme page",
+  "location": "How to Apply",
+  "source_type": "official",
+  "note": "CAT not accepted for SIBM Pune MBA (Indian candidates) per page; GMAT route for international students not checked."
+ },
+ "searched_but_missing": [
+  "Students in process / % placed: not in CRP 2025 report",
+  "Sector split: graphic only",
+  "Current intake: MBA page shows stale 2022-24 intake of 180",
+  "Second-year hostel/mess fee: not yet announced"
+ ]
+}

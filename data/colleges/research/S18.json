@@ -1,0 +1,379 @@
+{
+ "college_id": "S18",
+ "short_name": "IIM Amritsar",
+ "programme": {
+  "name": {
+   "value": "MBA",
+   "raw": "flagship two-year full-time MBA in General Management",
+   "unit": "text",
+   "period": "2023-25 report",
+   "source_url": "https://iimamritsar.ac.in/storage/files/1773814617-1-5662.pdf",
+   "source_title": "IIM Amritsar Final Placement Report 2023-25",
+   "location": "p.2 About IIM Amritsar",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "MBA",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+   "source_title": "IIM Act 2017",
+   "location": "",
+   "source_type": "government",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "two-year, full-time MBA",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://iimamritsar.ac.in/storage/files/1773814617-1-5662.pdf",
+   "source_title": "IIM Amritsar Final Placement Report 2023-25",
+   "location": "p.2",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 256,
+   "raw": "Our graduating cohort of 256 students",
+   "unit": "count",
+   "period": "MBA batch 2024-26",
+   "source_url": "https://iimamritsar.ac.in/storage/files/1783419470-0-5478.docx",
+   "source_title": "Final Placements 2025-26 Press Release (DOCX)",
+   "location": "para 5",
+   "source_type": "official",
+   "note": "Official fee sheet labels the intake 'MBA 12, MBA-BA 06 & MBA-HR 06'; unclear whether 256 includes MBA-BA/MBA-HR"
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act, 2017 (institution of national importance; awards MBA degree)",
+  "raw": "Indian Institute of Management, Amritsar (listed in the Schedule)",
+  "unit": "text",
+  "period": "Act No. 33 of 2017",
+  "source_url": "https://indiacode.nic.in/bitstream/123456789/2248/1/A201733.pdf",
+  "source_title": "The Indian Institutes of Management Act, 2017 (India Code)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "Schedule entry confirmed via search snippet of the Act text; serial number not verified"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable as reported: IIMs are statutory degree-granting institutions under the IIM Act 2017; no AICTE approval document searched"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: programme awards an MBA degree under the IIM Act 2017, not a PGDM needing AIU equivalence"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched (time budget)"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB accredited schools directory, filter India (32 results)",
+   "location": "India results pages 1-4",
+   "source_type": "accreditor",
+   "note": "IIM Amritsar not among the 32 India entries"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIM Amritsar not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "IIM Amritsar not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 1950000,
+   "raw": "Total Program fee amount: 975000 (AY 2026-27) + 975000 (AY 2027-28)",
+   "unit": "INR total",
+   "period": "MBA batch 2026-28",
+   "source_url": "http://iimamritsar.ac.in/img/Fee-Structure-MBA-2026-28.pdf",
+   "source_title": "Notional Fees Structure for MBA Batch 2026-28 (dated 10 April 2026)",
+   "location": "table row 'Total Program fee amount'",
+   "source_type": "official",
+   "note": "Sum of the two printed year totals (no 2-year total printed). 'Total Payment amount' incl. caution and mess deposits = 1100000 + 1050000 = 2150000. Sheet covers MBA, MBA-BA and MBA-HR alike"
+  },
+  "includes": {
+   "value": "Tuition (710000/yr), Academic Support (188000/yr), Hostel (60000/yr), Student Activities & Health (17000/yr)",
+   "raw": "Tuition 710000; Academic Support 188000; Hostel 60000; Student Activities & Health 17000",
+   "unit": "text",
+   "period": "MBA batch 2026-28",
+   "source_url": "http://iimamritsar.ac.in/img/Fee-Structure-MBA-2026-28.pdf",
+   "source_title": "Notional Fees Structure for MBA Batch 2026-28",
+   "location": "rows 1-4",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": 75000,
+   "raw": "Mess Deposit## 75000 (per year); Caution Deposit# 50000 (first year, refundable)",
+   "unit": "INR/yr",
+   "period": "MBA batch 2026-28",
+   "source_url": "http://iimamritsar.ac.in/img/Fee-Structure-MBA-2026-28.pdf",
+   "source_title": "Notional Fees Structure for MBA Batch 2026-28",
+   "location": "rows 5-6",
+   "source_type": "official",
+   "note": "Hostel is inside the programme fee; mess is a per-year deposit adjusted against actual mess expenses"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://iimamritsar.ac.in/storage/files/1783419470-0-5478.docx",
+   "raw": "FINAL PLACEMENTS 2025-26 | PRESS RELEASE, MBA Batch 2024-26",
+   "unit": "text",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://iimamritsar.ac.in/placements/final-placement",
+   "source_title": "IIM Amritsar final placement page",
+   "location": "MBA Batch 2024-26 section",
+   "source_type": "official",
+   "note": "Only a press release (DOCX) for 2024-26; last full PDF report is 2023-25: https://iimamritsar.ac.in/storage/files/1773814617-1-5662.pdf"
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "https://iimamritsar.ac.in/storage/files/1783419470-0-5478.docx",
+   "source_title": "Final Placements 2025-26 Press Release",
+   "location": "",
+   "source_type": "official",
+   "note": "No auditor or IPRS mention"
+  },
+  "students_in_process": {
+   "value": 256,
+   "raw": "graduating cohort of 256 students",
+   "unit": "count",
+   "period": "MBA 2024-26",
+   "source_url": "https://iimamritsar.ac.in/storage/files/1783419470-0-5478.docx",
+   "source_title": "Final Placements 2025-26 Press Release",
+   "location": "para 5",
+   "source_type": "official",
+   "note": "Batch size; number actually seeking placement not stated"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated in 2024-26 press release or 2023-25 report"
+  },
+  "median_ctc": {
+   "value": null,
+   "raw": "median of INR 18.00 LPA (top 50 students); median of INR 15.25 LPA (top 50% of the batch)",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://iimamritsar.ac.in/storage/files/1783419470-0-5478.docx",
+   "source_title": "Final Placements 2025-26 Press Release",
+   "location": "para 4",
+   "source_type": "official",
+   "note": "No whole-batch median published. Top-50-students median 1800000; top-50%-of-batch median 1525000. 2023-25 report also gives only 'Median top 20% 18 LPA'"
+  },
+  "average_ctc": {
+   "value": null,
+   "raw": "average CTC for the top 50 students stood at INR 18.60 LPA ... top 50% of the batch was INR 16.30 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://iimamritsar.ac.in/storage/files/1783419470-0-5478.docx",
+   "source_title": "Final Placements 2025-26 Press Release",
+   "location": "para 4",
+   "source_type": "official",
+   "note": "No whole-batch average published; only top-50 (1860000) and top-50% (1630000) averages"
+  },
+  "highest_domestic_ctc": {
+   "value": 4300000,
+   "raw": "The highest CTC offered stood at INR 43.00 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements MBA 2024-26",
+   "source_url": "https://iimamritsar.ac.in/storage/files/1783419470-0-5478.docx",
+   "source_title": "Final Placements 2025-26 Press Release",
+   "location": "para 4",
+   "source_type": "official",
+   "note": "Not stated whether domestic or international; release mentions global organisations made offers"
+  },
+  "sector_split": {
+   "value": null,
+   "raw": "sectors including BFSI, IT and ITeS, Consulting, Manufacturing, FMCG and FMCD, Fintech, Analytics, Logistics, Construction and Real Estate, Energy, EdTech, Hospitality, and Media",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "https://iimamritsar.ac.in/storage/files/1783419470-0-5478.docx",
+   "source_title": "Final Placements 2025-26 Press Release",
+   "location": "para 1",
+   "source_type": "official",
+   "note": "Sector names only, no shares published"
+  },
+  "top_recruiters": {
+   "value": [
+    "ICICI Bank",
+    "ICICI Lombard",
+    "Arcesium",
+    "Moody's",
+    "D.E. Shaw",
+    "Flipkart",
+    "Cognizant",
+    "TresVista",
+    "PwC",
+    "EY",
+    "Genpact",
+    "Kotak Life",
+    "Axis Bank",
+    "CRISIL",
+    "MongoDB",
+    "Tech Mahindra",
+    "TATA Capital",
+    "Bharat Electronics Limited",
+    "Hewlett Packard Enterprise",
+    "Network18"
+   ],
+   "raw": "Key recruiters included ICICI Bank, ICICI Lombard, Arcesium, ...",
+   "unit": "text",
+   "period": "MBA 2024-26",
+   "source_url": "https://iimamritsar.ac.in/storage/files/1783419470-0-5478.docx",
+   "source_title": "Final Placements 2025-26 Press Release",
+   "location": "para 2",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://iimamritsar.ac.in/storage/files/summer-placement-report-25-26-new.pdf",
+   "raw": "Summer Placements 2024-25 (batch size 260)",
+   "unit": "text",
+   "period": "Summer placements of MBA batch 2024-26 (summer 2025)",
+   "source_url": "https://www.iimamritsar.ac.in/placements/summer-placement",
+   "source_title": "IIM Amritsar summer placement page",
+   "location": "MBA 2024-2026 section",
+   "source_type": "official",
+   "note": "Newer 2025-27 cohort has only a web summary (355 students, highest INR 3,20,000 domestic / AED 9,000 intl), no average/median"
+  },
+  "average_stipend": {
+   "value": 65000,
+   "raw": "65,000 Mean",
+   "unit": "INR (as reported)",
+   "period": "Summer placements MBA 2024-26",
+   "source_url": "https://iimamritsar.ac.in/storage/files/summer-placement-report-25-26-new.pdf",
+   "source_title": "IIM Amritsar Summer Placement Report (2024-26 batch)",
+   "location": "Summer placements statistics page",
+   "source_type": "official",
+   "note": "Report presents MBA, MBA-HR, MBA-BA and MSDSM students; not stated whether stats are MBA-only. Period of stipend (total vs monthly) not stated"
+  },
+  "median_stipend": {
+   "value": 60000,
+   "raw": "60,000 Median",
+   "unit": "INR (as reported)",
+   "period": "Summer placements MBA 2024-26",
+   "source_url": "https://iimamritsar.ac.in/storage/files/summer-placement-report-25-26-new.pdf",
+   "source_title": "IIM Amritsar Summer Placement Report (2024-26 batch)",
+   "location": "statistics page",
+   "source_type": "official",
+   "note": "Same programme-mix caveat as average"
+  },
+  "highest_stipend": {
+   "value": 240000,
+   "raw": "2,40,000 Highest Stipend",
+   "unit": "INR (as reported)",
+   "period": "Summer placements MBA 2024-26",
+   "source_url": "https://iimamritsar.ac.in/storage/files/summer-placement-report-25-26-new.pdf",
+   "source_title": "IIM Amritsar Summer Placement Report (2024-26 batch)",
+   "location": "statistics page",
+   "source_type": "official",
+   "note": "Web page for the same batch says highest ₹2,45,000 (conflict between official sources)"
+  },
+  "top_recruiters": {
+   "value": [
+    "ACH Management Consultants",
+    "EY",
+    "ICICI Bank",
+    "Union Bank of India",
+    "Bisk Farm",
+    "Country Delight",
+    "GAIL (India) Limited",
+    "Schneider Electric",
+    "MongoDB",
+    "Infosys BPM",
+    "Larsen & Toubro",
+    "Jindal Stainless",
+    "Zomato",
+    "Rupeek"
+   ],
+   "raw": "including ACH Management Consultants, EY, ...",
+   "unit": "text",
+   "period": "Summer placements MBA 2024-26",
+   "source_url": "https://www.iimamritsar.ac.in/placements/summer-placement",
+   "source_title": "IIM Amritsar summer placement page",
+   "location": "MBA 2024-2026 section",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "candidate's section wise scores in CAT",
+  "unit": "text",
+  "period": "MBA admission policy (current)",
+  "source_url": "https://iimamritsar.ac.in/academics/mba/admission",
+  "source_title": "IIM Amritsar MBA admission page",
+  "location": "admission policy text",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "Whole-batch median/average CTC and % placed for 2024-26 and 2023-25 (only top-50/top-50%/top-20% figures published) - iimamritsar.ac.in final placement page, 2024-26 press release, 2023-25 PDF",
+  "Sector shares for final placements - same sources",
+  "Average/median stipend for MBA 2025-27 summer (web summary only gives highest) - iimamritsar.ac.in summer placement page",
+  "NBA status not searched"
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "college_id": "S32",
+ "short_name": "Jaipuria Noida",
+ "programme": {
+  "name": {
+   "value": "PGDM",
+   "raw": "PGDM",
+   "unit": "text",
+   "period": "2027-29",
+   "source_url": "https://www.jaipuria.ac.in/noida/fees",
+   "source_title": "Jaipuria Noida - Fee Structure for PGDM Programmes 2027-29",
+   "location": "fee table",
+   "source_type": "official",
+   "note": "PGDM (Marketing) is a parallel programme at Noida with the same fee"
+  },
+  "degree_type": {
+   "value": "PGDM",
+   "raw": "PGDM",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.jaipuria.ac.in/noida/fees",
+   "source_title": "Jaipuria Noida - Fee Structure for PGDM Programmes 2027-29",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "Year 1 | Year 2 (6 trimesters)",
+   "unit": "count",
+   "period": "2027-29",
+   "source_url": "https://www.jaipuria.ac.in/noida/fees",
+   "source_title": "Jaipuria Noida - Fee Structure for PGDM Programmes 2027-29",
+   "location": "fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Noida batch size not found on fee/placement pages"
+  }
+ },
+ "legal_status": {
+  "value": null,
+  "raw": "",
+  "unit": "text",
+  "period": "",
+  "source_url": "",
+  "source_title": "",
+  "location": "",
+  "source_type": "official",
+  "note": "AICTE-approved autonomous PGDM institute expected; approval document not read this pass"
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not verified in a document this pass"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not verified"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not verified"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "Main Campus | Jaipuria Institute of Management (Lucknow, Noida, Jaipur, Indore) | Accreditation | Business",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited/j/jaipuria-institute-of-management",
+   "source_title": "AACSB: Jaipuria Institute of Management",
+   "location": "school page",
+   "source_type": "accreditor",
+   "note": "Single AACSB entry covering all four campuses incl. Noida"
+  },
+  "equis": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EQUIS accredited schools",
+   "location": "INDIA",
+   "source_type": "accreditor",
+   "note": "EQUIS list (checked 2026-11-28) India section: IIMA, IIMB, IIMC, IIMI, IIMK, IIML, IIM Shillong, ISB, MDI, NMIMS SBM, SPJIMR, XLRI only."
+  },
+  "amba": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA accredited schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": "AMBA accredited-schools page (checked 2026-11-28) INDIA (15): GIM, Great Lakes Chennai, IIM C/Indore/K/L/Ranchi/Rohtak/Trichy, ISB, IMI New Delhi (additional campuses Bhubaneswar and Kolkata), MDI, SPJIMR, TAPMI, XLRI."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 1650000,
+   "raw": "PGDM | ₹8,30,000 | ₹8,20,000 | ₹16,50,000",
+   "unit": "INR total",
+   "period": "Batch 2027-29",
+   "source_url": "https://www.jaipuria.ac.in/noida/fees",
+   "source_title": "Jaipuria Noida - Fee Structure for PGDM Programmes 2027-29",
+   "location": "Fee Structure for PGDM Programmes 2027-29",
+   "source_type": "official",
+   "note": "Noida page now shows 2027-29 (search snippets showed same 16,50,000 labelled 2026-28). GST/other taxes extra if notified; refundable security deposit 15,000 extra."
+  },
+  "includes": {
+   "value": "Course tuition fees and other related costs; book-bank courseware",
+   "raw": "PGDM fees include course tuition fees and other related costs",
+   "unit": "text",
+   "period": "2027-29",
+   "source_url": "https://www.jaipuria.ac.in/noida/fees",
+   "source_title": "Jaipuria Noida - Fee Structure for PGDM Programmes 2027-29",
+   "location": "notes",
+   "source_type": "official",
+   "note": "Excludes hostel and mess"
+  },
+  "hostel_mess": {
+   "value": 165000,
+   "raw": "Girls/Boys – AC DOUBLE ₹1,65,000 (per year)",
+   "unit": "INR/yr",
+   "period": "2026-27 session",
+   "source_url": "https://www.jaipuria.ac.in/noida/fees",
+   "source_title": "Jaipuria Noida - Fee Structure for PGDM Programmes 2027-29",
+   "location": "Hostel",
+   "source_type": "official",
+   "note": "Mess charges extra (amount not given); hostel deposit 10,000 refundable"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.jaipuria.ac.in/placements/",
+   "raw": "https://www.jaipuria.ac.in/placements/",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2024-26 (all four campuses)",
+   "source_url": "https://www.jaipuria.ac.in/placements/",
+   "source_title": "Jaipuria Institute of Management - Placements (Placement Highlights 2024-26)",
+   "location": "",
+   "source_type": "official",
+   "note": "'Placement Report 2024-26' is a popup without PDF URL"
+  },
+  "audited": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2024-26 (all four campuses)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "No auditor stated"
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2024-26 (all four campuses)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated; '1100+ Student Placed' all campuses"
+  },
+  "pct_placed": {
+   "value": 97,
+   "raw": "Current Placement Status 97% Placements Currently Stand",
+   "unit": "%",
+   "period": "Final placements PGDM class of 2024-26 (all four campuses)",
+   "source_url": "https://www.jaipuria.ac.in/placements/",
+   "source_title": "Jaipuria Institute of Management - Placements (Placement Highlights 2024-26)",
+   "location": "highlights",
+   "source_type": "official",
+   "note": "All-campus figure (Lucknow, Noida, Jaipur, Indore); no Noida-only breakdown published. Interim status"
+  },
+  "median_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2024-26 (all four campuses)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Median not published"
+  },
+  "average_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2024-26 (all four campuses)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Overall average not published; only Top 10% avg 14.7 LPA and Top 20% avg 13.18 LPA (all campuses)"
+  },
+  "highest_domestic_ctc": {
+   "value": 2411000,
+   "raw": "Highest CTC 24.11 LPA",
+   "unit": "INR/yr",
+   "period": "Final placements PGDM class of 2024-26 (all four campuses)",
+   "source_url": "https://www.jaipuria.ac.in/placements/",
+   "source_title": "Jaipuria Institute of Management - Placements (Placement Highlights 2024-26)",
+   "location": "highlights",
+   "source_type": "official",
+   "note": "All-campus figure (Lucknow, Noida, Jaipur, Indore); no Noida-only breakdown published. "
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Banking & Financial Services",
+     "share_pct": 37
+    },
+    {
+     "sector": "IT/ITeS",
+     "share_pct": 15
+    },
+    {
+     "sector": "Consulting & Research",
+     "share_pct": 13
+    },
+    {
+     "sector": "Manufacturing & Automobile",
+     "share_pct": 12
+    },
+    {
+     "sector": "Others",
+     "share_pct": 11
+    },
+    {
+     "sector": "FMCG & Consumer Durables",
+     "share_pct": 7
+    },
+    {
+     "sector": "Retail & Telecommunications",
+     "share_pct": 5
+    }
+   ],
+   "raw": "sector split as printed",
+   "unit": "%",
+   "period": "Final placements PGDM class of 2024-26 (all four campuses)",
+   "source_url": "https://www.jaipuria.ac.in/placements/",
+   "source_title": "Jaipuria Institute of Management - Placements (Placement Highlights 2024-26)",
+   "location": "sector chart",
+   "source_type": "official",
+   "note": "All-campus figure (Lucknow, Noida, Jaipur, Indore); no Noida-only breakdown published. Read via WebFetch summary; page also states '61% Placements in Consulting, Finance & Banking Sectors'."
+  },
+  "top_recruiters": {
+   "value": [
+    "Deloitte",
+    "Tata Consumer Products",
+    "Tech Mahindra",
+    "Tata Power",
+    "HDFC Bank",
+    "ICICI Bank",
+    "Genpact",
+    "BNY",
+    "Berkadia",
+    "Bajaj General Insurance",
+    "Atomberg"
+   ],
+   "raw": "top recruiters / PPO recruiters",
+   "unit": "text",
+   "period": "Final placements PGDM class of 2024-26 (all four campuses)",
+   "source_url": "https://www.jaipuria.ac.in/placements/",
+   "source_title": "Jaipuria Institute of Management - Placements (Placement Highlights 2024-26)",
+   "location": "recruiters",
+   "source_type": "official",
+   "note": "All-campus figure (Lucknow, Noida, Jaipur, Indore); no Noida-only breakdown published. "
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.jaipuria.ac.in/placements/",
+   "raw": "https://www.jaipuria.ac.in/placements/",
+   "unit": "text",
+   "period": "Summer internships (2024-26 page)",
+   "source_url": "https://www.jaipuria.ac.in/placements/",
+   "source_title": "Jaipuria Institute of Management - Placements (Placement Highlights 2024-26)",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 36000,
+   "raw": "₹36,000 Average Stipend",
+   "unit": "INR total",
+   "period": "Summer internships, page section 2024-26",
+   "source_url": "https://www.jaipuria.ac.in/placements/",
+   "source_title": "Jaipuria Institute of Management - Placements (Placement Highlights 2024-26)",
+   "location": "internship section",
+   "source_type": "official",
+   "note": "All-campus figure (Lucknow, Noida, Jaipur, Indore); no Noida-only breakdown published. Period/total vs monthly not stated; batch not explicitly labelled"
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not published"
+  },
+  "highest_stipend": {
+   "value": 175000,
+   "raw": "₹1.75 lakh Top stipend offered",
+   "unit": "INR total",
+   "period": "Summer internships",
+   "source_url": "https://www.jaipuria.ac.in/placements/",
+   "source_title": "Jaipuria Institute of Management - Placements (Placement Highlights 2024-26)",
+   "location": "internship section",
+   "source_type": "official",
+   "note": "All-campus figure (Lucknow, Noida, Jaipur, Indore); no Noida-only breakdown published. 1,338 internship offers"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not listed separately"
+  }
+ },
+ "admission_tests": {
+  "value": null,
+  "raw": "",
+  "unit": "text",
+  "period": "",
+  "source_url": "",
+  "source_title": "",
+  "location": "",
+  "source_type": "official",
+  "note": "Not checked this pass"
+ },
+ "searched_but_missing": [
+  "Noida-specific placement figures: only all-campus figures published",
+  "Median and overall average CTC: not published (only top 10%/20%)",
+  "Admission tests, approvals: not checked",
+  "Placement report PDF: popup only"
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "college_id": "S05",
+ "short_name": "IIM Kozhikode",
+ "programme": {
+  "name": {
+   "value": "PGP (MBA)",
+   "raw": "Final Placements for the 29th Batch of PGP and the 6th Batches of PGP Finance and PGP Liberal Studies & Management (PGP-LSM)",
+   "unit": "text",
+   "period": "Final placements 2025, batch 2023-25 (PGP + PGP-Finance + PGP-LSM)",
+   "source_url": "https://iimk.ac.in/uploads/userfiles/Final-Placements-Report-2025.pdf",
+   "source_title": "IIM Kozhikode Final Placements Report 2025",
+   "location": "Foreword",
+   "source_type": "official",
+   "note": "Placement figures combine PGP, PGP-Finance and PGP-LSM."
+  },
+  "degree_type": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not confirmed from an IIMK document read for this task. IIMs award MBA degrees under the IIM Act 2017 (see legal_status)."
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "First Year (2026-2027) Second Year (2027-28)",
+   "unit": "years",
+   "period": "Batch 2026-28",
+   "source_url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Fee%20Structure%202026-28_20260507095700.pdf",
+   "source_title": "IIM Kozhikode Fee Structure (PGP, PGP-Finance and PGP-LSM) 2026-28",
+   "location": "Fee table header",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 561,
+   "raw": "561 STUDENTS PARTICIPATED",
+   "unit": "count",
+   "period": "Final placements 2025, batch 2023-25 (PGP + PGP-Finance + PGP-LSM)",
+   "source_url": "https://iimk.ac.in/uploads/userfiles/Final-Placements-Report-2025.pdf",
+   "source_title": "IIM Kozhikode Final Placements Report 2025",
+   "location": "Final Placements 2025 | Statistics",
+   "source_type": "official",
+   "note": "Students who participated in placements, across PGP + PGP-Finance + PGP-LSM. Not the full batch size."
+  }
+ },
+ "legal_status": {
+  "value": "IIM under the Indian Institutes of Management Act 2017 (awards MBA degree)",
+  "raw": "Indian Institutes of Management Act, 2017",
+  "unit": "text",
+  "period": "Act of 2017",
+  "source_url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Indian%20Institutes%20of%20Management%20Act,%202017.pdf",
+  "source_title": "Indian Institutes of Management Act, 2017 (copy on thc.nic.in)",
+  "location": "Schedule",
+  "source_type": "government",
+  "note": "The saved Act PDF is a scan with no text layer, so the Schedule entry for this institute was not text-verified. "
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not researched against the AICTE, AIU or NBA portals. IIMs award degrees under the IIM Act 2017, so AICTE approval and AIU equivalence normally do not apply, but this was not verified for this institute."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": false,
+   "raw": "",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited",
+   "source_title": "AACSB - Find an Accredited School",
+   "location": "Alphabetical listing pages 30-34",
+   "source_type": "accreditor",
+   "note": "Not found: the 'Indian Institute of Management ...' entries in AACSB's alphabetical listing are only Calcutta, Indore, Lucknow, Shillong and Udaipur, and guessed school-page URLs returned 404. Directory checked 2026-11-28. The listing is long and dynamic, so re-check by hand before treating this as definitive."
+  },
+  "equis": {
+   "value": true,
+   "raw": "Indian Institute of Management Kozhikode (IIMK) (5 years)",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD - EQUIS accredited schools list",
+   "location": "India section",
+   "source_type": "accreditor",
+   "note": "Listed with a 5 years accreditation term. Directory checked 2026-11-28. Institution-level accreditation."
+  },
+  "amba": {
+   "value": true,
+   "raw": "Indian Institute of Management Kozhikode",
+   "unit": "text",
+   "period": "As listed on 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA - Accredited schools directory",
+   "location": "India entries",
+   "source_type": "accreditor",
+   "note": "The school is listed. AMBA accredits specific programmes, and which programmes (for example the 2-year PGP/MBA) the listing covers was not checked. Directory checked 2026-11-28."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2350000,
+   "raw": "Total 11,75,000 [First Year (2026-2027)] 11,75,000 [Second Year (2027-28)]",
+   "unit": "INR total",
+   "period": "PGP batch 2026-28",
+   "source_url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Fee%20Structure%202026-28_20260507095700.pdf",
+   "source_title": "IIM Kozhikode Fee Structure (PGP, PGP-Finance and PGP-LSM) 2026-28",
+   "location": "Fee table",
+   "source_type": "official",
+   "note": "Sum of the two printed annual totals. The same fee applies to PGP, PGP-Finance and PGP-LSM. Scanned PDF, read from the page image."
+  },
+  "includes": {
+   "value": "Tuition 7,00,000/yr; admission; IT, infrastructure & misc; library; hostel; books & study material; student activities; orientation; student support; workshops; examination; alumni",
+   "raw": "Tuition 7,00,000 ... Hostel 45,000 ... Books & Study Material 1,15,000 ... Total 11,75,000",
+   "unit": "text",
+   "period": "PGP 2026-28",
+   "source_url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Fee%20Structure%202026-28_20260507095700.pdf",
+   "source_title": "IIM Kozhikode Fee Structure (PGP, PGP-Finance and PGP-LSM) 2026-28",
+   "location": "Fee table",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": "Hostel 45,000/yr included; mess & student activities deposit 40,000 per term extra (refunded on actual consumption); caution deposit 25,000 and Students' Welfare Fund 2,000 extra",
+   "raw": "at the beginning of each academic term, an amount of ₹40,000/- shall be payable towards mess and students' activities deposit, which will be refunded after each term based on actual consumption",
+   "unit": "text",
+   "period": "PGP 2026-28",
+   "source_url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Fee%20Structure%202026-28_20260507095700.pdf",
+   "source_title": "IIM Kozhikode Fee Structure (PGP, PGP-Finance and PGP-LSM) 2026-28",
+   "location": "Notes",
+   "source_type": "official",
+   "note": ""
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://iimk.ac.in/uploads/userfiles/Final-Placements-Report-2025.pdf",
+   "raw": "https://iimk.ac.in/uploads/userfiles/Final-Placements-Report-2025.pdf",
+   "unit": "text",
+   "period": "Final placements 2025, batch 2023-25 (PGP + PGP-Finance + PGP-LSM)",
+   "source_url": "https://iimk.ac.in/uploads/userfiles/Final-Placements-Report-2025.pdf",
+   "source_title": "IIM Kozhikode Final Placements Report 2025",
+   "location": "",
+   "source_type": "official",
+   "note": "This 2025 report (batch 2023-25) is the newest on the IIMK final placements page (checked 2026-11-28). No 2026 report was published (the guessed URL Final-Placements-Report-2026.pdf returned 404)."
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2025, batch 2023-25 (PGP + PGP-Finance + PGP-LSM)",
+   "source_url": "https://iimk.ac.in/uploads/userfiles/Final-Placements-Report-2025.pdf",
+   "source_title": "IIM Kozhikode Final Placements Report 2025",
+   "location": "",
+   "source_type": "official",
+   "note": "No audit or IPRS statement in the report text."
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "count",
+   "period": "Final placements 2025, batch 2023-25 (PGP + PGP-Finance + PGP-LSM)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not reported."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "%",
+   "period": "Final placements 2025, batch 2023-25 (PGP + PGP-Finance + PGP-LSM)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "Not stated. 561 students participated; 169 recruiters."
+  },
+  "median_ctc": {
+   "value": 2750000,
+   "raw": "27.50 LPA MEDIAN CTC",
+   "unit": "INR/yr",
+   "period": "Final placements 2025, batch 2023-25 (PGP + PGP-Finance + PGP-LSM)",
+   "source_url": "https://iimk.ac.in/uploads/userfiles/Final-Placements-Report-2025.pdf",
+   "source_title": "IIM Kozhikode Final Placements Report 2025",
+   "location": "Final Placements 2025 | Statistics",
+   "source_type": "official",
+   "note": "PGP + PGP-Finance + PGP-LSM combined. Domestic or international not stated. Labels were matched to values from the PDF's text layout."
+  },
+  "average_ctc": {
+   "value": 2818000,
+   "raw": "28.18 LPA MEAN CTC",
+   "unit": "INR/yr",
+   "period": "Final placements 2025, batch 2023-25 (PGP + PGP-Finance + PGP-LSM)",
+   "source_url": "https://iimk.ac.in/uploads/userfiles/Final-Placements-Report-2025.pdf",
+   "source_title": "IIM Kozhikode Final Placements Report 2025",
+   "location": "Final Placements 2025 | Statistics",
+   "source_type": "official",
+   "note": "Mean CTC for women is printed as 31.04 LPA."
+  },
+  "highest_domestic_ctc": {
+   "value": 8100000,
+   "raw": "81.00 LPA HIGHEST CTC",
+   "unit": "INR/yr",
+   "period": "Final placements 2025, batch 2023-25 (PGP + PGP-Finance + PGP-LSM)",
+   "source_url": "https://iimk.ac.in/uploads/userfiles/Final-Placements-Report-2025.pdf",
+   "source_title": "IIM Kozhikode Final Placements Report 2025",
+   "location": "Statistics; Finance domain: 81.00 LPA Highest CTC",
+   "source_type": "official",
+   "note": "Domestic or international not stated. 13 international offers were reported."
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting",
+     "share_pct": 32
+    },
+    {
+     "sector": "Finance",
+     "share_pct": 19.2
+    },
+    {
+     "sector": "General Management",
+     "share_pct": 16.4
+    },
+    {
+     "sector": "Sales & Marketing",
+     "share_pct": 14.4
+    },
+    {
+     "sector": "IT & Analytics",
+     "share_pct": 13.5
+    },
+    {
+     "sector": "Operations",
+     "share_pct": 4.5
+    }
+   ],
+   "raw": "DOMAIN-WISE PLACEMENTS",
+   "unit": "%",
+   "period": "Final placements 2025, batch 2023-25 (PGP + PGP-Finance + PGP-LSM)",
+   "source_url": "https://iimk.ac.in/uploads/userfiles/Final-Placements-Report-2025.pdf",
+   "source_title": "IIM Kozhikode Final Placements Report 2025",
+   "location": "Statistics page",
+   "source_type": "official",
+   "note": ""
+  },
+  "top_recruiters": {
+   "value": [
+    "Bain & Co.",
+    "BCG",
+    "Kearney",
+    "Accenture Strategy",
+    "EYP",
+    "PwC",
+    "Deloitte",
+    "KPMG",
+    "O3 Capital",
+    "Ambit Capital",
+    "JPMC",
+    "Citi",
+    "Goldman Sachs",
+    "Deutsche Bank",
+    "Microsoft",
+    "Walmart",
+    "Amazon",
+    "ABG",
+    "Maruti Suzuki",
+    "HUL"
+   ],
+   "raw": "Prestigious recruiters such as Bain & Co., BCG, Kearney, Accenture Strategy, EYP, PwC, Deloitte, KPMG ...",
+   "unit": "text",
+   "period": "Final placements 2025, batch 2023-25 (PGP + PGP-Finance + PGP-LSM)",
+   "source_url": "https://iimk.ac.in/uploads/userfiles/Final-Placements-Report-2025.pdf",
+   "source_title": "IIM Kozhikode Final Placements Report 2025",
+   "location": "Domain highlights",
+   "source_type": "official",
+   "note": "Named per domain in the domain write-ups, with no offer counts. Truncated at 20."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summers 2025 / 2026",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "The IIMK summer placements page (iimk.ac.in/academic-programmes/pgp/summer-placements) lists reports only up to 'SIP 2024 Report'. No 2025 or 2026 summer report was found."
+  },
+  "average_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/month",
+   "period": "Summers 2025 / 2026",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "No 2025/2026 official summer report found."
+  },
+  "median_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/month",
+   "period": "Summers 2025 / 2026",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "No 2025/2026 official summer report found."
+  },
+  "highest_stipend": {
+   "value": null,
+   "raw": "",
+   "unit": "INR/month",
+   "period": "Summers 2025 / 2026",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "No 2025/2026 official summer report found."
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summers 2025 / 2026",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "",
+   "note": "No 2025/2026 official summer report found."
+  }
+ },
+ "admission_tests": {
+  "value": null,
+  "raw": "",
+  "unit": "text",
+  "period": "",
+  "source_url": "",
+  "source_title": "",
+  "location": "",
+  "source_type": "",
+  "note": "Not checked. The PGP Admissions Policy 26-28 PDF is linked on iimk.ac.in but was not read."
+ },
+ "searched_but_missing": [
+  "2026 final placement report (not yet published on iimk.ac.in as of 2026-11-28)",
+  "Summer placement report 2025/2026 (latest on site is SIP 2024)",
+  "PGP-only salary figures",
+  "AACSB directory entry (not found)",
+  "AICTE/AIU/NBA status (not researched)"
+ ]
+}

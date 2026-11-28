@@ -1,0 +1,386 @@
+{
+ "college_id": "S23",
+ "short_name": "XLRI Jamshedpur",
+ "programme": {
+  "name": {
+   "value": "PGDM (Business Management)",
+   "raw": "PGDM (Business Management Programme)",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://xlri.ac.in/academic-programmes/admission-procedure/overview/xat",
+   "source_title": "XLRI Admission Procedure - XAT (PGDM BM/HRM/GM/LSCM)",
+   "location": "PGDM (BM) section",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "PGDM",
+   "raw": "PGDM",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://xlri.ac.in/academic-programmes/admission-procedure/overview/xat",
+   "source_title": "XLRI Admission Procedure - XAT (PGDM BM/HRM/GM/LSCM)",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "XLRI's flagship two-year PGDBM programme",
+   "unit": "count",
+   "period": "",
+   "source_url": "https://xlri.ac.in/academic-programmes/school-of-business/pgdbm",
+   "source_title": "XLRI PGDM (BM) programme page",
+   "location": "page description",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://xlri.ac.in/academic-programmes/admission-procedure/overview/xat",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "BM-only intake not found. Combined BM+HRM final placement cohort was 576 students across both campuses (press release)."
+  }
+ },
+ "legal_status": {
+  "value": "AICTE-approved autonomous PGDM institute (private)",
+  "raw": "AICTE EoA (link on site)",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://xlri.ac.in/academic-programmes/school-of-business/pgdbm",
+  "source_title": "XLRI PGDM (BM) programme page",
+  "location": "site navigation 'AICTE EoA'",
+  "source_type": "official_claim",
+  "note": "EoA document itself not opened (site is client-side rendered)."
+ },
+ "approvals": {
+  "aicte": {
+   "value": "Claimed (AICTE EoA linked on site)",
+   "raw": "AICTE EoA",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://xlri.ac.in/academic-programmes/school-of-business/pgdbm",
+   "source_title": "XLRI PGDM (BM) programme page",
+   "location": "navigation",
+   "source_type": "official_claim",
+   "note": "Document not read."
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://xlri.ac.in/academic-programmes/school-of-business/pgdbm",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found; xlri.ac.in is client-side rendered and could not be crawled."
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://xlri.ac.in/academic-programmes/school-of-business/pgdbm",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not found."
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "XLRI - Xavier School of Management",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB Accredited School Search (country filter India, 32 schools, pages 1-4)",
+   "location": "India listing",
+   "source_type": "accreditor",
+   "note": ""
+  },
+  "equis": {
+   "value": true,
+   "raw": "XLRI - Xavier School of Management (3 years)",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS Accredited Schools",
+   "location": "India section (12 schools)",
+   "source_type": "accreditor",
+   "note": ""
+  },
+  "amba": {
+   "value": true,
+   "raw": "XLRI - Xavier School of Management",
+   "unit": "text",
+   "period": "Directory checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA Accredited Business Schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": ""
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": null,
+   "raw": "Fee: Rs. 15.25 lakh per annum* (* The institute reserves the right to revise the fee) [Mess and Hostel expenses would be charged extra]",
+   "unit": "INR total",
+   "period": "Admissions via XAT 2027 (batch 2027-29)",
+   "source_url": "https://xlri.ac.in/academic-programmes/admission-procedure/overview/xat",
+   "source_title": "XLRI Admission Procedure - XAT (PGDM BM/HRM/GM/LSCM)",
+   "location": "PGDM (Business Management Programme) section",
+   "source_type": "official",
+   "note": "Only a per-annum figure (INR 15,25,000/yr) is published; two-year total not stated, so value left null. Fee may be revised."
+  },
+  "includes": {
+   "value": "Programme fee only; mess and hostel extra",
+   "raw": "[Mess and Hostel expenses would be charged extra]",
+   "unit": "text",
+   "period": "2027-29",
+   "source_url": "https://xlri.ac.in/academic-programmes/admission-procedure/overview/xat",
+   "source_title": "XLRI Admission Procedure - XAT (PGDM BM/HRM/GM/LSCM)",
+   "location": "PGDM (BM) section",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://xlri.ac.in/academic-programmes/admission-procedure/overview/xat",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Separate charge; amount not published on the XAT admissions page."
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://xlri.ac.in/corporate-relations-and-placement/placement-reports",
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch (PGDM BM + HRM, Jamshedpur + Delhi-NCR combined)",
+   "source_url": "https://xlri.ac.in/corporate-relations-and-placement/placement-reports",
+   "source_title": "XLRI Placement Reports page",
+   "location": "",
+   "source_type": "official",
+   "note": "Official page loads content client-side from an API; report text/PDF could not be retrieved. Figures below are from XLRI's press release."
+  },
+  "audited": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.tribuneindia.com/news/business/xlri-records-strong-final-placements-for-pgdm-bm-pgdm-hrm-batch-2024-26/",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated in press release."
+  },
+  "students_in_process": {
+   "value": 576,
+   "raw": "576 students from both campuses",
+   "unit": "count",
+   "period": "Final placements 2024-26 batch (PGDM BM + HRM, Jamshedpur + Delhi-NCR combined)",
+   "source_url": "https://www.tribuneindia.com/news/business/xlri-records-strong-final-placements-for-pgdm-bm-pgdm-hrm-batch-2024-26/",
+   "source_title": "XLRI Records Strong Final Placements for PGDM (BM) & PGDM (HRM) Batch 2024-26 (VMPL/ANI press release, Tribune, 11 Feb 2026)",
+   "location": "",
+   "source_type": "news",
+   "note": "Combined PGDM(BM) + PGDM(HRM), both campuses; no BM-only figure published in the release."
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://www.tribuneindia.com/news/business/xlri-records-strong-final-placements-for-pgdm-bm-pgdm-hrm-batch-2024-26/",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Release gives no % placed figure."
+  },
+  "median_ctc": {
+   "value": 2900000,
+   "raw": "median salary INR 29 lakhs per annum",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 batch (PGDM BM + HRM, Jamshedpur + Delhi-NCR combined)",
+   "source_url": "https://www.tribuneindia.com/news/business/xlri-records-strong-final-placements-for-pgdm-bm-pgdm-hrm-batch-2024-26/",
+   "source_title": "XLRI Records Strong Final Placements for PGDM (BM) & PGDM (HRM) Batch 2024-26 (VMPL/ANI press release, Tribune, 11 Feb 2026)",
+   "location": "",
+   "source_type": "news",
+   "note": "Combined PGDM(BM) + PGDM(HRM), both campuses; no BM-only figure published in the release. Median."
+  },
+  "average_ctc": {
+   "value": 3140000,
+   "raw": "average salary INR 31.40 lakhs per annum",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 batch (PGDM BM + HRM, Jamshedpur + Delhi-NCR combined)",
+   "source_url": "https://www.tribuneindia.com/news/business/xlri-records-strong-final-placements-for-pgdm-bm-pgdm-hrm-batch-2024-26/",
+   "source_title": "XLRI Records Strong Final Placements for PGDM (BM) & PGDM (HRM) Batch 2024-26 (VMPL/ANI press release, Tribune, 11 Feb 2026)",
+   "location": "",
+   "source_type": "news",
+   "note": "Combined PGDM(BM) + PGDM(HRM), both campuses; no BM-only figure published in the release. Average."
+  },
+  "highest_domestic_ctc": {
+   "value": 5900000,
+   "raw": "highest domestic offer INR 59 lakhs per annum",
+   "unit": "INR/yr",
+   "period": "Final placements 2024-26 batch (PGDM BM + HRM, Jamshedpur + Delhi-NCR combined)",
+   "source_url": "https://www.tribuneindia.com/news/business/xlri-records-strong-final-placements-for-pgdm-bm-pgdm-hrm-batch-2024-26/",
+   "source_title": "XLRI Records Strong Final Placements for PGDM (BM) & PGDM (HRM) Batch 2024-26 (VMPL/ANI press release, Tribune, 11 Feb 2026)",
+   "location": "",
+   "source_type": "news",
+   "note": "Combined PGDM(BM) + PGDM(HRM), both campuses; no BM-only figure published in the release. Highest international INR 1.10 crore."
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Consulting",
+     "share_pct": 36
+    },
+    {
+     "sector": "BFSI",
+     "share_pct": 18
+    },
+    {
+     "sector": "ITES",
+     "share_pct": 15
+    },
+    {
+     "sector": "Sales & Marketing",
+     "share_pct": 12
+    }
+   ],
+   "raw": "Consulting offers to 36% of candidates; BFSI 18% of roles; ITES 15%; Sales & Marketing 12%",
+   "unit": "%",
+   "period": "Final placements 2024-26 batch (PGDM BM + HRM, Jamshedpur + Delhi-NCR combined)",
+   "source_url": "https://www.tribuneindia.com/news/business/xlri-records-strong-final-placements-for-pgdm-bm-pgdm-hrm-batch-2024-26/",
+   "source_title": "XLRI Records Strong Final Placements for PGDM (BM) & PGDM (HRM) Batch 2024-26 (VMPL/ANI press release, Tribune, 11 Feb 2026)",
+   "location": "",
+   "source_type": "news",
+   "note": "Combined PGDM(BM) + PGDM(HRM), both campuses; no BM-only figure published in the release. Mixes sector and function labels as printed; only four categories given."
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture Strategy and Consulting",
+    "Accenture Technology",
+    "Aditya Birla Group",
+    "Amazon",
+    "American Express",
+    "Bajaj Auto",
+    "Boston Consulting Group",
+    "Deloitte USI",
+    "EY Parthenon",
+    "HUL",
+    "ITC",
+    "Kotak Mahindra Bank",
+    "PwC"
+   ],
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements 2024-26 batch (PGDM BM + HRM, Jamshedpur + Delhi-NCR combined)",
+   "source_url": "https://www.tribuneindia.com/news/business/xlri-records-strong-final-placements-for-pgdm-bm-pgdm-hrm-batch-2024-26/",
+   "source_title": "XLRI Records Strong Final Placements for PGDM (BM) & PGDM (HRM) Batch 2024-26 (VMPL/ANI press release, Tribune, 11 Feb 2026)",
+   "location": "",
+   "source_type": "news",
+   "note": "Combined PGDM(BM) + PGDM(HRM), both campuses; no BM-only figure published in the release."
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.tribuneindia.com/news/business/xlri-successfully-completes-summer-internship-placements-2025",
+   "raw": "",
+   "unit": "text",
+   "period": "Summer placements 2025-27 batch",
+   "source_url": "https://www.tribuneindia.com/news/business/xlri-successfully-completes-summer-internship-placements-2025",
+   "source_title": "XLRI Successfully Completes Summer Internship Placements 2025 (VMPL/ANI press release, Tribune, 11 Nov 2025)",
+   "location": "",
+   "source_type": "news",
+   "note": "No official SIP document retrievable from xlri.ac.in."
+  },
+  "average_stipend": {
+   "value": 160000,
+   "raw": "average stipend of INR 1.6 lakhs per month",
+   "unit": "INR/month",
+   "period": "Summer 2025-27 batch",
+   "source_url": "https://www.tribuneindia.com/news/business/xlri-successfully-completes-summer-internship-placements-2025",
+   "source_title": "XLRI Successfully Completes Summer Internship Placements 2025 (VMPL/ANI press release, Tribune, 11 Nov 2025)",
+   "location": "",
+   "source_type": "news",
+   "note": "Combined PGDM HRM + BM + LSCM, 583 students, both campuses. Per month."
+  },
+  "median_stipend": {
+   "value": 155000,
+   "raw": "a median of INR 1.55 lakhs per month",
+   "unit": "INR/month",
+   "period": "Summer 2025-27 batch",
+   "source_url": "https://www.tribuneindia.com/news/business/xlri-successfully-completes-summer-internship-placements-2025",
+   "source_title": "XLRI Successfully Completes Summer Internship Placements 2025 (VMPL/ANI press release, Tribune, 11 Nov 2025)",
+   "location": "",
+   "source_type": "news",
+   "note": "Combined HRM+BM+LSCM; per month"
+  },
+  "highest_stipend": {
+   "value": 350000,
+   "raw": "the highest stipend stood at INR 3.50 lakhs per month",
+   "unit": "INR/month",
+   "period": "Summer 2025-27 batch",
+   "source_url": "https://www.tribuneindia.com/news/business/xlri-successfully-completes-summer-internship-placements-2025",
+   "source_title": "XLRI Successfully Completes Summer Internship Placements 2025 (VMPL/ANI press release, Tribune, 11 Nov 2025)",
+   "location": "",
+   "source_type": "news",
+   "note": "BFSI sector; per month"
+  },
+  "top_recruiters": {
+   "value": [
+    "Aditya Birla Group",
+    "Accenture Strategy",
+    "Amazon",
+    "American Express",
+    "Bajaj Auto",
+    "Boston Consulting Group",
+    "Flipkart",
+    "HUL",
+    "ITC"
+   ],
+   "raw": "",
+   "unit": "text",
+   "period": "Summer 2025-27 batch",
+   "source_url": "https://www.tribuneindia.com/news/business/xlri-successfully-completes-summer-internship-placements-2025",
+   "source_title": "XLRI Successfully Completes Summer Internship Placements 2025 (VMPL/ANI press release, Tribune, 11 Nov 2025)",
+   "location": "",
+   "source_type": "news",
+   "note": "Combined programmes"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "XAT",
+   "GMAT (NRI/PIO/OCI/foreign only)"
+  ],
+  "raw": "All Indian candidates can appear for XAT 2027. However NRI, PIO, OCI and foreign candidates may apply either through GMAT score or XAT.",
+  "unit": "text",
+  "period": "Admissions 2027-29",
+  "source_url": "https://xlri.ac.in/academic-programmes/admission-procedure/overview/xat",
+  "source_title": "XLRI Admission Procedure - XAT (PGDM BM/HRM/GM/LSCM)",
+  "location": "PGDM (BM) eligibility",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "Official placement report text: xlri.ac.in placement-reports page loads content via API, not retrievable; used XLRI press releases (news)",
+  "BM-only placement figures: not published separately from HRM",
+  "Two-year total fee and hostel/mess amounts: only per-annum fee published",
+  "Batch size / intake for BM",
+  "AIU, NBA status"
+ ]
+}

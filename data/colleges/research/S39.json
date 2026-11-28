@@ -1,0 +1,390 @@
+{
+ "college_id": "S39",
+ "short_name": "IIFT Delhi",
+ "programme": {
+  "name": {
+   "value": "MBA (International Business)",
+   "raw": "MBA (IB) & MBA (BA) Programme 2026-2028",
+   "unit": "text",
+   "period": "2026-28",
+   "source_url": "https://iift.ac.in/uploads/manage-files/2025/11/brochure-mbaib_mbaba_2026.pdf",
+   "source_title": "IIFT MBA (IB) & MBA (BA) brochure 2026",
+   "location": "headers",
+   "source_type": "official",
+   "note": ""
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "MBA (International Business)",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://iift.ac.in/uploads/manage-files/2025/11/brochure-mbaib_mbaba_2026.pdf",
+   "source_title": "IIFT MBA brochure 2026",
+   "location": "",
+   "source_type": "official",
+   "note": "Awarded by IIFT as a Deemed to be University"
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "two year",
+   "unit": "text",
+   "period": "",
+   "source_url": "https://iift.ac.in/uploads/manage-files/2025/11/brochure-mbaib_mbaba_2026.pdf",
+   "source_title": "IIFT MBA brochure 2026",
+   "location": "programme sections",
+   "source_type": "official",
+   "note": "Brochure describes MBA (BA) as 'two year ... spread over six-trimester'; MBA (IB) section assumed same - verify"
+  },
+  "batch_size": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Batch profile PDF (iift.ac.in/uploads/manage-files/2025/10/batchprofile_2024_26.pdf) not opened within time budget"
+  }
+ },
+ "legal_status": {
+  "value": "Deemed to be University; autonomous institute under Ministry of Commerce & Industry",
+  "raw": "(Deemed to be University) (An Autonomous Institute under Ministry of Commerce & Industry, Govt. of India)",
+  "unit": "text",
+  "period": "",
+  "source_url": "https://www.iift.ac.in/uploads/manage-files/2025/12/finalplacementhighlight2025.pdf",
+  "source_title": "IIFT Final Placement Highlights 2025",
+  "location": "p.1",
+  "source_type": "official",
+  "note": ""
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched; deemed university"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: deemed-university MBA degree"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not searched"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "Listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited?countries=india",
+   "source_title": "AACSB accredited schools directory, filter India (32 results)",
+   "location": "India results pages 1-4",
+   "source_type": "accreditor",
+   "note": "Listed as 'Indian Institute of Foreign Trade', New Delhi"
+  },
+  "equis": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EFMD EQUIS accredited schools list",
+   "location": "India entries (12)",
+   "source_type": "accreditor",
+   "note": "IIFT not among the 12 Indian EQUIS schools"
+  },
+  "amba": {
+   "value": false,
+   "raw": "Not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools/",
+   "source_title": "AMBA accredited schools list",
+   "location": "India entries (15)",
+   "source_type": "accreditor",
+   "note": "IIFT not among the 15 Indian AMBA-accredited schools"
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": 2182000,
+   "raw": "Delhi Rs. 21.82 lacs (Total fees for the batch of MBA (IB) 2025-27)",
+   "unit": "INR total",
+   "period": "MBA (IB) batch 2025-27, Delhi campus",
+   "source_url": "https://iift.ac.in/uploads/manage-files/2025/11/brochure-mbaib_mbaba_2026.pdf",
+   "source_title": "IIFT MBA brochure 2026",
+   "location": "Fee Structure - MBA in International Business",
+   "source_type": "official",
+   "note": "Kolkata Rs. 21.32 lacs; Kakinada and GIFT City Rs. 19.68 lacs excl. boarding & lodging. Exact 2026-28 fee 'will be informed ... at the time of sending the offer letters'. Refundable security Rs 10,000 extra"
+  },
+  "includes": {
+   "value": "Tuition fee, Boarding & Lodging charges and other charges for Library, Computer & Internet facility, Medical Insurance, Alumni & Students body",
+   "raw": "*Fee covers Tuition fee, Boarding & Lodging charges and other charges for Library, Computer & Internet facility, Medical Insurance, Alumni & Students body..",
+   "unit": "text",
+   "period": "MBA (IB) 2025-27",
+   "source_url": "https://iift.ac.in/uploads/manage-files/2025/11/brochure-mbaib_mbaba_2026.pdf",
+   "source_title": "IIFT MBA brochure 2026",
+   "location": "Fee Structure footnote",
+   "source_type": "official",
+   "note": ""
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "Fee covers ... Boarding & Lodging charges",
+   "unit": "INR/yr",
+   "period": "MBA (IB) 2025-27",
+   "source_url": "https://iift.ac.in/uploads/manage-files/2025/11/brochure-mbaib_mbaba_2026.pdf",
+   "source_title": "IIFT MBA brochure 2026",
+   "location": "Fee Structure",
+   "source_type": "official",
+   "note": "Included in total for Delhi; not separately itemised"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.iift.ac.in/uploads/manage-files/2025/12/finalplacementhighlight2025.pdf",
+   "raw": "Final Placement Highlights 2025 - BATCH 2023-25 MBA (IB)",
+   "unit": "text",
+   "period": "Final placements MBA (IB) 2023-25",
+   "source_url": "https://www.iift.ac.in/industry-connect",
+   "source_title": "IIFT industry connect page",
+   "location": "Final Placement",
+   "source_type": "official",
+   "note": "Latest final placement document on site; no 2024-26 final report found (2026-11-28). Report does not say whether figures cover Delhi only or Delhi+Kolkata(+Kakinada/GIFT City) combined"
+  },
+  "audited": {
+   "value": "none stated",
+   "raw": "",
+   "unit": "text",
+   "period": "MBA (IB) 2023-25",
+   "source_url": "https://www.iift.ac.in/uploads/manage-files/2025/12/finalplacementhighlight2025.pdf",
+   "source_title": "Final Placement Highlights 2025",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "students_in_process": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "MBA (IB) 2023-25",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated in highlights"
+  },
+  "pct_placed": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "MBA (IB) 2023-25",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not stated in highlights"
+  },
+  "median_ctc": {
+   "value": 2600000,
+   "raw": "26L Median CTC (All figures in Lakhs INR)",
+   "unit": "INR/yr",
+   "period": "Final placements MBA (IB) 2023-25",
+   "source_url": "https://www.iift.ac.in/uploads/manage-files/2025/12/finalplacementhighlight2025.pdf",
+   "source_title": "Final Placement Highlights 2025",
+   "location": "p.2",
+   "source_type": "official",
+   "note": "Report does not say whether figures cover Delhi only or Delhi+Kolkata(+Kakinada/GIFT City) combined"
+  },
+  "average_ctc": {
+   "value": 3130000,
+   "raw": "31.30L Average CTC",
+   "unit": "INR/yr",
+   "period": "Final placements MBA (IB) 2023-25",
+   "source_url": "https://www.iift.ac.in/uploads/manage-files/2025/12/finalplacementhighlight2025.pdf",
+   "source_title": "Final Placement Highlights 2025",
+   "location": "p.2",
+   "source_type": "official",
+   "note": "Report does not say whether figures cover Delhi only or Delhi+Kolkata(+Kakinada/GIFT City) combined. Top 25% CTC 49.60 L"
+  },
+  "highest_domestic_ctc": {
+   "value": 7200000,
+   "raw": "72L Highest Domestic CTC; 1.23Cr Highest International CTC",
+   "unit": "INR/yr",
+   "period": "Final placements MBA (IB) 2023-25",
+   "source_url": "https://www.iift.ac.in/uploads/manage-files/2025/12/finalplacementhighlight2025.pdf",
+   "source_title": "Final Placement Highlights 2025",
+   "location": "p.2",
+   "source_type": "official",
+   "note": ""
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "Sales & Marketing",
+     "share_pct": 19
+    },
+    {
+     "sector": "Finance",
+     "share_pct": 21
+    },
+    {
+     "sector": "Consulting",
+     "share_pct": 22
+    },
+    {
+     "sector": "General Management",
+     "share_pct": 14
+    },
+    {
+     "sector": "Trade & Operations",
+     "share_pct": 13
+    },
+    {
+     "sector": "IT/Analytics",
+     "share_pct": 11
+    }
+   ],
+   "raw": "DOMAIN WISE DISTRIBUTION pie: 19%, 21%, 22%, 14%, 13%, 11%; legend Sales & Marketing, Finance, Consulting, General Management, Trade & Operations, IT/Analytics",
+   "unit": "%",
+   "period": "MBA (IB) 2023-25",
+   "source_url": "https://www.iift.ac.in/uploads/manage-files/2025/12/finalplacementhighlight2025.pdf",
+   "source_title": "Final Placement Highlights 2025",
+   "location": "p.2 chart",
+   "source_type": "official",
+   "note": "Domain split read from chart image; the four blue shades were matched to the legend in clockwise order - Trade & Ops (orange) and IT/Analytics (red) are certain, the blue slices less so"
+  },
+  "top_recruiters": {
+   "value": [
+    "Accenture Strategy",
+    "Accordion",
+    "Adani Wilmar",
+    "Adidas",
+    "Aditya Birla Capital",
+    "Amazon",
+    "Asian Paints",
+    "Axtria",
+    "Bajaj Finserv",
+    "Bloomberg",
+    "Capgemini",
+    "Citi",
+    "Cognizant",
+    "Deloitte",
+    "Diageo",
+    "Flipkart",
+    "Goldman Sachs",
+    "HSBC",
+    "JPMorgan Chase & Co.",
+    "McKinsey & Company"
+   ],
+   "raw": "CORPORATE ASSOCIATIONS (logos)",
+   "unit": "text",
+   "period": "MBA (IB) 2023-25",
+   "source_url": "https://www.iift.ac.in/uploads/manage-files/2025/12/finalplacementhighlight2025.pdf",
+   "source_title": "Final Placement Highlights 2025",
+   "location": "p.4 logo wall",
+   "source_type": "official",
+   "note": "Read from logo images; 20 of ~80 shown, not ranked"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.iift.ac.in/uploads/manage-files/2025/10/summerplacementreport2024-26.pdf",
+   "raw": "IIFT announces successful completion of summer placements for its MBA(IB) batch of 2026",
+   "unit": "text",
+   "period": "Summer placements MBA (IB) 2024-26",
+   "source_url": "https://www.iift.ac.in/industry-connect",
+   "source_title": "IIFT industry connect page",
+   "location": "Summer Placements",
+   "source_type": "official",
+   "note": "Latest summer report listed; Report does not say whether figures cover Delhi only or Delhi+Kolkata(+Kakinada/GIFT City) combined"
+  },
+  "average_stipend": {
+   "value": 273000,
+   "raw": "2.73L STIPEND AVERAGE *All figures are for a duration of 2 months",
+   "unit": "INR total (2 months)",
+   "period": "Summer MBA (IB) 2024-26",
+   "source_url": "https://www.iift.ac.in/uploads/manage-files/2025/10/summerplacementreport2024-26.pdf",
+   "source_title": "Summer Placement Report 2024-26",
+   "location": "p.1",
+   "source_type": "official",
+   "note": ""
+  },
+  "median_stipend": {
+   "value": 250000,
+   "raw": "2.5OL STIPEND MEDIAN",
+   "unit": "INR total (2 months)",
+   "period": "Summer MBA (IB) 2024-26",
+   "source_url": "https://www.iift.ac.in/uploads/manage-files/2025/10/summerplacementreport2024-26.pdf",
+   "source_title": "Summer Placement Report 2024-26",
+   "location": "p.1",
+   "source_type": "official",
+   "note": ""
+  },
+  "highest_stipend": {
+   "value": 450000,
+   "raw": "4.50L HIGHEST STIPEND DOMESTIC; 6.0L HIGHEST INTERNATIONAL STIPEND",
+   "unit": "INR total (2 months)",
+   "period": "Summer MBA (IB) 2024-26",
+   "source_url": "https://www.iift.ac.in/uploads/manage-files/2025/10/summerplacementreport2024-26.pdf",
+   "source_title": "Summer Placement Report 2024-26",
+   "location": "p.1",
+   "source_type": "official",
+   "note": "Value is highest domestic; highest international 600000"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summer MBA (IB) 2024-26",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Logos only"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT"
+  ],
+  "raw": "For short-listing/selecting the candidates, IIFT will use score of CAT 2025",
+  "unit": "text",
+  "period": "MBA (IB) 2026-28",
+  "source_url": "https://iift.ac.in/uploads/manage-files/2025/11/brochure-mbaib_mbaba_2026.pdf",
+  "source_title": "IIFT MBA brochure 2026",
+  "location": "Admission procedure",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "2024-26 final placement report - not on iift.ac.in/industry-connect (2026-11-28)",
+  "% placed and students in process - final highlights",
+  "Campus-wise split of placement figures (Delhi vs Kolkata/Kakinada) - not stated in any IIFT placement PDF",
+  "Exact 2026-28 fee (brochure gives 2025-27 and says 2026-28 will be in offer letters); MBA prospectus 2027-29 is behind a contact-details form (not used)",
+  "Batch size - batch profile PDF not opened"
+ ]
+}

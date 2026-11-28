@@ -1,0 +1,44 @@
+college_id,short_name,aacsb_accredited,listed_as
+S01,IIM Ahmedabad,no,
+S02,IIM Bangalore,no,
+S03,IIM Calcutta,yes,Indian Institute of Management Calcutta (Kolkata)
+S04,IIM Lucknow,yes,Indian Institute of Management Lucknow (Lucknow)
+S05,IIM Kozhikode,no,
+S06,IIM Indore,yes,Indian Institute of Management Indore (Indore)
+S07,IIM Mumbai,no,
+S08,IIM Shillong,yes,"Indian Institute of Management, Shillong (Shillong)"
+S09,IIM Rohtak,no,
+S10,IIM Ranchi,no,
+S11,IIM Raipur,no,
+S12,IIM Tiruchirappalli,no,
+S13,IIM Udaipur,yes,Indian Institute of Management Udaipur (Udaipur)
+S14,IIM Kashipur,no,
+S15,IIM Nagpur,no,
+S16,IIM Visakhapatnam,no,
+S17,IIM Bodh Gaya,yes,Indian Institute of Management Bodh Gaya (Bodh Gaya)
+S18,IIM Amritsar,no,
+S19,IIM Sambalpur,no,
+S20,IIM Sirmaur,no,
+S21,IIM Jammu,no,
+S22,MDI Gurgaon,yes,"Management Development Institute, Gurgaon (Gurgaon)"
+S23,XLRI Jamshedpur,yes,Xavier School of Management (Jamshedpur)
+S24,SIBM Pune,no,(only SCMHRD of Symbiosis is listed)
+S25,SPJIMR Mumbai,yes,S.P. Jain Institute of Management and Research (Mumbai)
+S26,NMIMS Mumbai,yes,"School of Business Management, SVKM's NMIMS University (Mumbai)"
+S27,IMT Ghaziabad,yes,"Institute of Management Technology, Ghaziabad (Ghaziabad)"
+S28,MICA Ahmedabad,no,
+S29,Great Lakes Chennai,yes,"Great Lakes Institute of Management, Chennai (Kanchipuram District)"
+S30,TAPMI Manipal,yes,"T. A. Pai Management Institute, Manipal Academy of Higher Education (Manipal)"
+S31,IMI Delhi,yes,IMI Delhi (New Delhi)
+S32,Jaipuria Noida,yes,"Jaipuria Institute of Management (Lucknow, Noida, Jaipur, Indore)"
+S33,IMI Kolkata,no,(only IMI Delhi is listed)
+S34,GIM Goa,yes,Goa Institute of Management (Ribandar)
+S35,XIM Bhubaneswar,no,
+S36,Great Lakes Gurgaon,yes,"Great Lakes Institute of Management, Gurgaon (Gurugram)"
+S37,FMS Delhi,no,
+S38,JBIMS Mumbai,no,
+S39,IIFT Delhi,yes,Indian Institute of Foreign Trade (New Delhi)
+S40,IIT Bombay SJMSOM,no,
+S41,IIT Delhi DMS,no,
+S42,IIT Kharagpur VGSoM,yes,Vinod Gupta School of Management (Kharagpur)
+S43,IIT Madras DoMS,no,

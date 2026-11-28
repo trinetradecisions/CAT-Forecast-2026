@@ -1,0 +1,366 @@
+{
+ "college_id": "S30",
+ "short_name": "TAPMI Manipal",
+ "programme": {
+  "name": {
+   "value": "MBA - General Program",
+   "raw": "MBA - General Program",
+   "unit": "text",
+   "period": "2024-26",
+   "source_url": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/PLACEMENT-2026.pdf",
+   "source_title": "TAPMI Placement Report - 2026 (Batch 2024-26)",
+   "location": "p.2",
+   "source_type": "official",
+   "note": "Flagship (formerly PGDM). TAPMI is now a constituent unit of MAHE and awards an MBA; other tracks: MKT, HRM, BKFS, IB, AI&DS"
+  },
+  "degree_type": {
+   "value": "MBA degree",
+   "raw": "Master of Business Administration (MBA) - Management",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited/t/t-a-pai-management-institute",
+   "source_title": "AACSB: T A Pai Management Institute",
+   "location": "Programs",
+   "source_type": "accreditor",
+   "note": "Not PGDM: CSV guess 'PGDM' is outdated"
+  },
+  "duration_years": {
+   "value": 2,
+   "raw": "MBA Batch 2025-2027",
+   "unit": "count",
+   "period": "2025-27",
+   "source_url": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/TAPMI-Summer-Internship-2026.pdf",
+   "source_title": "TAPMI Internship 2026 (MBA Batch 2025-2027)",
+   "location": "cover",
+   "source_type": "official",
+   "note": ""
+  },
+  "batch_size": {
+   "value": 353,
+   "raw": "Total Students 353",
+   "unit": "count",
+   "period": "MBA-General 2024-26",
+   "source_url": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/PLACEMENT-2026.pdf",
+   "source_title": "TAPMI Placement Report - 2026 (Batch 2024-26)",
+   "location": "p.2",
+   "source_type": "official",
+   "note": "General track only; MKT 52, HRM 44 etc. separate"
+  }
+ },
+ "legal_status": {
+  "value": "Constituent unit of MAHE (Institution of Eminence Deemed to be University); awards MBA",
+  "raw": "T. A. Pai Management Institute, Manipal Academy of Higher Education (Institution of Eminence Deemed to be University)",
+  "unit": "text",
+  "period": "checked 2026-11-28",
+  "source_url": "https://www.aacsb.edu/accredited/t/t-a-pai-management-institute",
+  "source_title": "AACSB: T A Pai Management Institute",
+  "location": "Main Campus",
+  "source_type": "accreditor",
+  "note": ""
+ },
+ "approvals": {
+  "aicte": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable/not checked: MBA awarded by deemed university MAHE"
+  },
+  "aiu_mba_equivalence": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not applicable: university MBA degree"
+  },
+  "nba": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not checked"
+  }
+ },
+ "accreditations": {
+  "aacsb": {
+   "value": true,
+   "raw": "T. A. Pai Management Institute ... | Accreditation | Business",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.aacsb.edu/accredited/t/t-a-pai-management-institute",
+   "source_title": "AACSB: T A Pai Management Institute",
+   "location": "school page",
+   "source_type": "accreditor",
+   "note": ""
+  },
+  "equis": {
+   "value": false,
+   "raw": "not listed",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.efmdglobal.org/accreditations-assessments/business-schools/equis/equis-accredited-schools/",
+   "source_title": "EQUIS accredited schools",
+   "location": "INDIA",
+   "source_type": "accreditor",
+   "note": "EQUIS list (checked 2026-11-28) India section: IIMA, IIMB, IIMC, IIMI, IIMK, IIML, IIM Shillong, ISB, MDI, NMIMS SBM, SPJIMR, XLRI only."
+  },
+  "amba": {
+   "value": true,
+   "raw": "T A Pai Management Institute - A Constituent unit of MAHE Manipal",
+   "unit": "text",
+   "period": "checked 2026-11-28",
+   "source_url": "https://www.associationofmbas.com/business-schools/accreditation/accredited-schools",
+   "source_title": "AMBA accredited schools",
+   "location": "INDIA (15)",
+   "source_type": "accreditor",
+   "note": "AMBA accredited-schools page (checked 2026-11-28) INDIA (15): GIM, Great Lakes Chennai, IIM C/Indore/K/L/Ranchi/Rohtak/Trichy, ISB, IMI New Delhi (additional campuses Bhubaneswar and Kolkata), MDI, SPJIMR, TAPMI, XLRI."
+  }
+ },
+ "fees": {
+  "total_programme_fee": {
+   "value": null,
+   "raw": "Tuition fee | Program | Tuition (per year) | (empty)",
+   "unit": "INR total",
+   "period": "Admissions 2027-29",
+   "source_url": "https://www.tapmi.edu.in/admissions/",
+   "source_title": "TAPMI MBA admissions 2027-29",
+   "location": "#adm-fees",
+   "source_type": "official",
+   "note": "Indian tuition table is JS-rendered/empty in page HTML; tapmi.edu.in/admissions/program-fees returns 404. Additional charges printed: alumni lifetime membership 20,000; caution deposit 40,000 (refundable); SBI/BSE training 1,00,000 (BKFS only); international immersion 2,50,000 (IB only). NRI/foreign tuition USD 19,000/yr. Aggregators cite 9.75 L/yr for 2026-28 (not used)."
+  },
+  "includes": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not available (tuition table not readable)"
+  },
+  "hostel_mess": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Not published on admissions page"
+  }
+ },
+ "final_placements": {
+  "report_url": {
+   "value": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/PLACEMENT-2026.pdf",
+   "raw": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/PLACEMENT-2026.pdf",
+   "unit": "text",
+   "period": "Final placements MBA-General 2024-26 batch",
+   "source_url": "https://www.tapmi.edu.in/placement-and-internship-brochures/",
+   "source_title": "TAPMI Placement and Internship Brochures",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "audited": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements MBA-General 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "No auditor stated; report notes '* indicative placement on going'"
+  },
+  "students_in_process": {
+   "value": 341,
+   "raw": "Interested Students 341",
+   "unit": "count",
+   "period": "Final placements MBA-General 2024-26 batch",
+   "source_url": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/PLACEMENT-2026.pdf",
+   "source_title": "TAPMI Placement Report - 2026 (Batch 2024-26)",
+   "location": "p.2",
+   "source_type": "official",
+   "note": "353 total, 12 opted out"
+  },
+  "pct_placed": {
+   "value": 100,
+   "raw": "Placement Percentage 100%",
+   "unit": "%",
+   "period": "Final placements MBA-General 2024-26 batch",
+   "source_url": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/PLACEMENT-2026.pdf",
+   "source_title": "TAPMI Placement Report - 2026 (Batch 2024-26)",
+   "location": "p.2",
+   "source_type": "official",
+   "note": ""
+  },
+  "median_ctc": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements MBA-General 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Median not published in TAPMI report"
+  },
+  "average_ctc": {
+   "value": 1435000,
+   "raw": "Average CTC (INR Lakh per annum) 14.35",
+   "unit": "INR/yr",
+   "period": "Final placements MBA-General 2024-26 batch",
+   "source_url": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/PLACEMENT-2026.pdf",
+   "source_title": "TAPMI Placement Report - 2026 (Batch 2024-26)",
+   "location": "p.2",
+   "source_type": "official",
+   "note": "MBA-General only; top 50/100/200 averages 20.09/17.98/15.92; freshers 14.43, experienced 14.30; 71 PPOs (avg 15.91). Indicative, placements ongoing at report time. 2023-25 report: avg 13.99* , highest 32.77."
+  },
+  "highest_domestic_ctc": {
+   "value": 3202000,
+   "raw": "Highest CTC (INR Lakh per annum) 32.02",
+   "unit": "INR/yr",
+   "period": "Final placements MBA-General 2024-26 batch",
+   "source_url": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/PLACEMENT-2026.pdf",
+   "source_title": "TAPMI Placement Report - 2026 (Batch 2024-26)",
+   "location": "p.2",
+   "source_type": "official",
+   "note": "Domestic/international not stated"
+  },
+  "sector_split": {
+   "value": [
+    {
+     "sector": "IT & Analytics",
+     "share_pct": 19
+    },
+    {
+     "sector": "Consulting",
+     "share_pct": 20
+    },
+    {
+     "sector": "BFSI",
+     "share_pct": 34
+    },
+    {
+     "sector": "FMCG & Retail",
+     "share_pct": 8
+    },
+    {
+     "sector": "Others",
+     "share_pct": 19
+    }
+   ],
+   "raw": "Sectoral Analysis 2024-26: % Students Placed 19% 20% 34% 8% 19%; Average CTC 13.62 13.69 14.97 16.93 13.54",
+   "unit": "% students placed",
+   "period": "Final placements MBA-General 2024-26 batch",
+   "source_url": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/PLACEMENT-2026.pdf",
+   "source_title": "TAPMI Placement Report - 2026 (Batch 2024-26)",
+   "location": "p.2 sectoral analysis",
+   "source_type": "official",
+   "note": "Mapping by row order in text layer; sector avg CTCs in same order: 13.62/13.69/14.97/16.93/13.54 LPA"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Final placements MBA-General 2024-26 batch",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Key recruiters shown as logos only"
+  }
+ },
+ "summer_placements": {
+  "report_url": {
+   "value": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/TAPMI-Summer-Internship-2026.pdf",
+   "raw": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/TAPMI-Summer-Internship-2026.pdf",
+   "unit": "text",
+   "period": "Summer internship 2026 (MBA batch 2025-27)",
+   "source_url": "https://www.tapmi.edu.in/placement-and-internship-brochures/",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": ""
+  },
+  "average_stipend": {
+   "value": 31624,
+   "raw": "MBA - Core Average Stipend 31,624 (INR/Month)",
+   "unit": "INR/month",
+   "period": "Summer internship 2026 (MBA batch 2025-27)",
+   "source_url": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/TAPMI-Summer-Internship-2026.pdf",
+   "source_title": "TAPMI Internship 2026 (MBA Batch 2025-2027)",
+   "location": "Stipend details",
+   "source_type": "official",
+   "note": "MBA-Core; across all programs 30,516/month"
+  },
+  "median_stipend": {
+   "value": 20000,
+   "raw": "MBA - Core Median Stipend 20,000 (INR/Month)",
+   "unit": "INR/month",
+   "period": "Summer internship 2026 (MBA batch 2025-27)",
+   "source_url": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/TAPMI-Summer-Internship-2026.pdf",
+   "source_title": "TAPMI Internship 2026 (MBA Batch 2025-2027)",
+   "location": "Stipend details",
+   "source_type": "official",
+   "note": "Across all programs 20,000/month"
+  },
+  "highest_stipend": {
+   "value": 200000,
+   "raw": "MBA - Core Highest Stipend 2,00,000 (INR/Month)",
+   "unit": "INR/month",
+   "period": "Summer internship 2026 (MBA batch 2025-27)",
+   "source_url": "https://www.tapmi.edu.in/wp-content/uploads/2026/09/TAPMI-Summer-Internship-2026.pdf",
+   "source_title": "TAPMI Internship 2026 (MBA Batch 2025-2027)",
+   "location": "Stipend details",
+   "source_type": "official",
+   "note": "Monthly; across all programs 2,00,000"
+  },
+  "top_recruiters": {
+   "value": null,
+   "raw": "",
+   "unit": "text",
+   "period": "Summer internship 2026 (MBA batch 2025-27)",
+   "source_url": "",
+   "source_title": "",
+   "location": "",
+   "source_type": "official",
+   "note": "Logos only"
+  }
+ },
+ "admission_tests": {
+  "value": [
+   "CAT",
+   "XAT",
+   "GMAT"
+  ],
+  "raw": "CAT 2026, XAT 2027, and GMAT taken between 1 January 2022 and 31 January 2027. NMAT 2026 is not accepted for the MBA program",
+  "unit": "text",
+  "period": "Admissions 2027-29",
+  "source_url": "https://www.tapmi.edu.in/admissions/",
+  "source_title": "TAPMI MBA admissions 2027-29",
+  "location": "eligibility",
+  "source_type": "official",
+  "note": ""
+ },
+ "searched_but_missing": [
+  "Median CTC: not published",
+  "Indian tuition fee: table not readable on official page",
+  "Hostel/mess fee: not published",
+  "Recruiter names: logos only"
+ ]
+}
