@@ -3,207 +3,124 @@ import { useData } from "../lib/data.js";
 import { computeRoi, money } from "../lib/roi.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
 
-const DEFAULTS = { salary: 8, raise: 10, postRaise: 10, living: 1.5, horizon: 10, loanShare: 0, loanRate: 10, loanYears: 7 };
-const AREAS = [
-  ["consulting", "Consulting"], ["finance", "Finance & banking"], ["marketing", "Sales & marketing"],
-  ["tech", "Tech, product & analytics"], ["operations", "Operations & manufacturing"], ["general", "General management"], ["hr", "HR"],
-];
-const AREA_NAME = Object.fromEntries(AREAS);
-const CATS = [["All", "All"], ["IIM", "IIMs"], ["Private", "Private"], ["Government", "Govt (non-IIM)"]];
-const SORTS = { fit: "Best match for me", net: "Highest net gain", payback: "Fastest payback", cost: "Lowest total cost", salary: "Highest salary" };
-
-const fitOf = (c, areas) => (c.fit && areas.length ? areas.reduce((t, a) => t + (c.fit[a] || 0), 0) : null);
+const DEFAULTS = { salary: 8, raise: 8, every: 3, jump: 15, living: 1.5, horizon: 10, loanShare: 0, loanRate: 10, loanYears: 7 };
+const CATS = [["All", "All colleges"], ["IIM", "IIMs"], ["Private", "Private"], ["Government", "Govt (non-IIM)"]];
 
 export default function Roi() {
   const { data, error } = useData("colleges");
   const [f, setF] = useState(DEFAULTS);
-  const [areas, setAreas] = useState([]);
   const [cat, setCat] = useState("All");
-  const [sort, setSort] = useState("net");
   const [q, setQ] = useState("");
   const [open, setOpen] = useState(null);
 
-  const inp = { ...f, salary: (Number(f.salary) || 0) * 1e5, living: (Number(f.living) || 0) * 1e5,
-                raise: Number(f.raise) || 0, postRaise: Number(f.postRaise) || 0, loanShare: Number(f.loanShare) || 0,
-                loanRate: Number(f.loanRate) || 0, loanYears: Number(f.loanYears) || 0 };
+  const n = (k) => Number(f[k]) || 0;
+  const inp = { salary: n("salary") * 1e5, raise: n("raise") / 100, every: n("every"), jump: n("jump") / 100, living: n("living") * 1e5,
+                horizon: n("horizon") || 10, loanShare: n("loanShare"), loanRate: n("loanRate"), loanYears: n("loanYears") };
+  const H = inp.horizon;
 
-  const { rows, all } = useMemo(() => {
-    if (!data) return { rows: [], all: [] };
-    const all = data[0].colleges.map((c) => ({ c, r: computeRoi(c, inp), fit: fitOf(c, areas) })).filter((x) => x.r);
-    // Best match: half your fit (share of the batch placed in your areas), half the money (net gain), each scaled 0-1.
-    const maxFit = Math.max(1, ...all.map((x) => x.fit ?? 0)), maxGain = Math.max(1, ...all.map((x) => x.r.net));
-    all.forEach((x) => { x.match = areas.length ? 0.5 * ((x.fit ?? 0) / maxFit) + 0.5 * (Math.max(0, x.r.net) / maxGain) : null; });
-    const rows = all.filter((x) => (cat === "All" || x.c.category === cat) && x.c.name.toLowerCase().includes(q.trim().toLowerCase()));
-    const key = {
-      fit: (x) => -x.match, net: (x) => -x.r.net, payback: (x) => x.r.payback ?? 1e9,
-      cost: (x) => x.r.cost, salary: (x) => -x.r.basis.value,
-    }[sort === "fit" && !areas.length ? "net" : sort];
-    rows.sort((a, b) => key(a) - key(b));
-    return { rows, all };
+  const { good, bad } = useMemo(() => {
+    if (!data) return { good: [], bad: [] };
+    const rows = data[0].colleges
+      .filter((c) => (cat === "All" || c.category === cat) && c.name.toLowerCase().includes(q.trim().toLowerCase()))
+      .map((c) => ({ c, r: computeRoi(c, inp) }))
+      .filter((x) => x.r)
+      .sort((a, b) => b.r.net - a.r.net);
+    return { good: rows.filter((x) => x.r.net >= 0), bad: rows.filter((x) => x.r.net < 0) };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, cat, sort, q, JSON.stringify(f), areas.join()]);
+  }, [data, cat, q, JSON.stringify(f)]);
 
   if (!data) return <Loading error={error} />;
   const set = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.value }));
-  const toggleArea = (a) => {
-    setAreas((xs) => {
-      const next = xs.includes(a) ? xs.filter((x) => x !== a) : [...xs, a];
-      setSort(next.length ? "fit" : "net");
-      return next;
-    });
-  };
-  const H = Number(f.horizon);
-  const maxNet = Math.max(1, ...rows.map((x) => Math.abs(x.r.net)));
-
-  // Top picks across all colleges (ignores the category filter and search).
-  const used = new Set();
-  const best = (score) => {
-    const x = [...all].sort((a, b) => score(b) - score(a)).find((y) => !used.has(y.c.id));
-    if (x) used.add(x.c.id);
-    return x;
-  };
-  const picks = [
-    areas.length && { label: "Best match for you", x: best((x) => x.match),
-      value: (x) => `${x.fit === null ? "—" : x.fit.toFixed(0) + "% of batch in your areas"} · ${money(x.r.net)} gain` },
-    { label: areas.length ? `Also strong: net gain over ${H} yrs` : `Highest net gain over ${H} years`, x: best((x) => x.r.net), value: (x) => money(x.r.net) },
-    { label: "Fastest payback", x: best((x) => -(x.r.payback ?? 1e9)), value: (x) => x.r.payback === null ? "—" : `${x.r.payback.toFixed(1)} years after graduating` },
-    !areas.length && { label: "Lowest total cost", x: best((x) => -x.r.cost), value: (x) => money(x.r.cost) },
-  ].filter(Boolean);
+  const maxNet = Math.max(1, ...[...good, ...bad].map((x) => Math.abs(x.r.net)));
+  const anyRow = good[0] || bad[0];
 
   return (
     <div>
       <header className="mb-8 max-w-3xl">
-        <p className="mb-3 text-[12px] font-semibold uppercase tracking-[0.16em] text-accent">Free tool · {all.length} colleges</p>
+        <p className="mb-3 text-[12px] font-semibold uppercase tracking-[0.16em] text-accent">Free tool · {data[0].colleges.length} colleges</p>
         <h1 className="text-[34px] text-ink sm:text-[44px]">Is an MBA worth it for you?</h1>
         <p className="mt-3 text-[17px] leading-relaxed text-ink-soft">
-          Tell us your salary and what you want to do after the MBA. We'll show what each college would really cost you, how fast it pays back,
-          and how much of its batch goes into your field, from each college's own fee notices and placement reports.
+          We compare two paths: you do the MBA, or you stay on your current career path. Both grow with yearly raises and job switches.
+          Then we show which colleges leave you better off after {H} years, and which don't.
         </p>
       </header>
 
-      <div className="grid gap-8 lg:grid-cols-[340px_1fr] lg:items-start">
-        {/* ---- profile ---- */}
-        <aside aria-label="Your details" className="rounded-xl border border-rule bg-card p-5 lg:sticky lg:top-20">
-          <h2 className="text-[13px] font-semibold uppercase tracking-[0.12em] text-muted">1 · Your money</h2>
-          <div className="mt-3 space-y-3">
-            <Field label="Current salary (CTC)" unit="₹ lakh/yr" hint="0 if you're a fresher" value={f.salary} onChange={set("salary")} step="0.5" />
-            <div className="grid grid-cols-2 gap-3">
-              <Field label="Raise if you stay" unit="%/yr" value={f.raise} onChange={set("raise")} step="1" />
-              <Field label="Raise after MBA" unit="%/yr" value={f.postRaise} onChange={set("postRaise")} step="1" />
-            </div>
-            <Field label="Living costs not in the fee" unit="₹ lakh/yr" hint="mess, travel, personal" value={f.living} onChange={set("living")} step="0.25" />
-            <details className="group rounded-md border border-rule-soft px-3 py-2">
-              <summary className="cursor-pointer text-[13.5px] text-ink-soft group-open:mb-3">Education loan (optional){Number(f.loanShare) ? ` · ${f.loanShare}% of fee` : ""}</summary>
-              <div className="space-y-3">
-                <Field label="Share of the fee borrowed" unit="%" value={f.loanShare} onChange={set("loanShare")} step="10" max="100" />
-                <div className="grid grid-cols-2 gap-3">
-                  <Field label="Interest" unit="%/yr" value={f.loanRate} onChange={set("loanRate")} step="0.25" />
-                  <Field label="Repaid over" unit="yrs" value={f.loanYears} onChange={set("loanYears")} step="1" />
-                </div>
-              </div>
-            </details>
-          </div>
-
-          <h2 className="mt-6 text-[13px] font-semibold uppercase tracking-[0.12em] text-muted">2 · What you want to do</h2>
-          <p className="mt-1 text-[12.5px] text-muted">Pick one or more. "Best match" weighs how much of each college's last batch went into these areas equally with the net gain.</p>
-          <div className="mt-3 flex flex-wrap gap-2">
-            {AREAS.map(([k, label]) => (
-              <button key={k} type="button" onClick={() => toggleArea(k)} aria-pressed={areas.includes(k)}
-                      className={`rounded-full border px-3 py-1 text-[13px] transition-colors ${areas.includes(k) ? "border-accent bg-accent text-paper" : "border-rule text-ink-soft hover:border-accent hover:text-ink"}`}>
-                {label}
-              </button>
-            ))}
-          </div>
-
-          <h2 className="mt-6 text-[13px] font-semibold uppercase tracking-[0.12em] text-muted">3 · Compare over</h2>
-          <div className="mt-2 grid grid-cols-3 gap-1 rounded-md border border-rule p-1">
-            {[5, 10, 15].map((y) => (
-              <button key={y} type="button" onClick={() => setF((s) => ({ ...s, horizon: y }))} aria-pressed={H === y}
-                      className={`rounded px-2 py-1.5 text-[13.5px] ${H === y ? "bg-accent-soft font-medium text-ink" : "text-ink-soft hover:text-ink"}`}>
-                {y} years
-              </button>
-            ))}
-          </div>
-          <button type="button" onClick={() => { setF(DEFAULTS); setAreas([]); setSort("net"); }} className="mt-4 text-[12.5px] text-muted underline hover:text-ink">Reset</button>
-        </aside>
-
-        {/* ---- results ---- */}
-        <section aria-label="Results" className="min-w-0">
-          <div className="mb-6 grid gap-3 sm:grid-cols-3">
-            {picks.map((p) => p.x && (
-              <button key={p.label} type="button" onClick={() => { setCat("All"); setQ(""); setOpen(p.x.c.id); document.getElementById(`row-${p.x.c.id}`)?.scrollIntoView({ behavior: "smooth", block: "center" }); }}
-                      className="rounded-xl border border-accent/30 bg-accent-soft/40 p-4 text-left transition-colors hover:border-accent">
-                <span className="block text-[11.5px] font-semibold uppercase tracking-wide text-accent">{p.label}</span>
-                <span className="mt-1 block text-[18px] font-semibold text-ink">{p.x.c.name}</span>
-                <span className="block text-[13px] text-ink-soft">{p.value(p.x)}</span>
-              </button>
-            ))}
-          </div>
-
-          <div className="mb-3 flex flex-wrap items-center gap-2">
-            <div className="flex rounded-md border border-rule p-0.5">
-              {CATS.map(([k, label]) => (
-                <button key={k} type="button" onClick={() => setCat(k)} aria-pressed={cat === k}
-                        className={`rounded px-2.5 py-1 text-[13px] ${cat === k ? "bg-accent-soft font-medium text-ink" : "text-ink-soft hover:text-ink"}`}>{label}</button>
-              ))}
-            </div>
-            <input type="search" placeholder="Search college" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search colleges"
-                   className="min-w-0 flex-1 rounded-md border border-rule bg-paper px-3 py-1.5 text-[14px] text-ink placeholder:text-muted focus:border-accent focus:outline-none sm:max-w-[200px]" />
-            <select value={sort === "fit" && !areas.length ? "net" : sort} onChange={(e) => setSort(e.target.value)} aria-label="Sort by"
-                    className="rounded-md border border-rule bg-paper px-2.5 py-1.5 text-[13.5px] text-ink focus:border-accent focus:outline-none">
-              {Object.entries(SORTS).filter(([k]) => k !== "fit" || areas.length).map(([k, v]) => <option key={k} value={k}>Sort: {v}</option>)}
+      <section aria-label="Your details" className="rounded-xl border border-rule bg-card p-5 sm:p-6">
+        <div className="grid gap-x-5 gap-y-4 sm:grid-cols-2 lg:grid-cols-4">
+          <Field label="Your salary today (CTC)" unit="₹ lakh/yr" hint="0 if you're a fresher" value={f.salary} onChange={set("salary")} step="0.5" />
+          <Field label="Normal yearly raise" unit="%/yr" hint="in years you don't switch" value={f.raise} onChange={set("raise")} step="1" />
+          <label className="block">
+            <span className="block text-[13px] font-medium text-ink">How often you switch company</span>
+            <select value={f.every} onChange={set("every")}
+                    className="mt-1 w-full rounded-md border border-rule bg-paper px-3 py-2 text-[15px] text-ink focus:border-accent focus:outline-none">
+              <option value={0}>I don't switch</option>
+              <option value={2}>Every 2 years</option>
+              <option value={3}>Every 3 years</option>
+              <option value={4}>Every 4 years</option>
+              <option value={5}>Every 5 years</option>
             </select>
-          </div>
+            <span className="mt-1 block text-[12px] text-muted">same in both paths</span>
+          </label>
+          <Field label="Pay rise when you switch" unit="%" hint="instead of the normal raise that year" value={f.jump} onChange={set("jump")} step="1" disabled={!Number(f.every)} />
+          <Field label="Living costs during the MBA" unit="₹ lakh/yr" hint="mess, travel, personal (not in the fee)" value={f.living} onChange={set("living")} step="0.25" />
+          <label className="block">
+            <span className="block text-[13px] font-medium text-ink">Compare over</span>
+            <select value={f.horizon} onChange={set("horizon")}
+                    className="mt-1 w-full rounded-md border border-rule bg-paper px-3 py-2 text-[15px] text-ink focus:border-accent focus:outline-none">
+              {[5, 10, 15, 20].map((y) => <option key={y} value={y}>{y} years after the MBA</option>)}
+            </select>
+          </label>
+          <details className="self-start rounded-md border border-rule-soft px-3 py-2 sm:col-span-2">
+            <summary className="cursor-pointer text-[13.5px] text-ink-soft">Education loan (optional){Number(f.loanShare) ? ` · ${f.loanShare}% of fee at ${f.loanRate}%` : ""}</summary>
+            <div className="mt-3 grid grid-cols-3 gap-3">
+              <Field label="Share of fee" unit="%" value={f.loanShare} onChange={set("loanShare")} step="10" max="100" />
+              <Field label="Interest" unit="%/yr" value={f.loanRate} onChange={set("loanRate")} step="0.25" />
+              <Field label="Repaid over" unit="yrs" value={f.loanYears} onChange={set("loanYears")} step="1" />
+            </div>
+          </details>
+        </div>
+      </section>
 
-          <div className={`hidden gap-3 px-4 pb-2 text-[11.5px] uppercase tracking-wide text-muted xl:grid ${areas.length ? "xl:grid-cols-[1.5fr_0.8fr_0.9fr_0.7fr_0.7fr_1.2fr]" : "xl:grid-cols-[1.6fr_0.9fr_0.9fr_0.7fr_1.3fr]"}`}>
-            <span>College</span><span className="text-right">Total cost</span><span className="text-right">Salary after</span>
-            <span className="text-right">Payback</span>{areas.length > 0 && <span className="text-right">Your fit</span>}<span className="text-right">Net gain · {H} yrs</span>
-          </div>
-          <ul className="space-y-2">
-            {rows.map(({ c, r, fit }) => (
-              <li key={c.id} id={`row-${c.id}`} className={`rounded-xl border bg-card ${open === c.id ? "border-accent/50" : "border-rule"}`}>
-                <button type="button" onClick={() => setOpen(open === c.id ? null : c.id)} aria-expanded={open === c.id}
-                        className={`grid w-full grid-cols-2 gap-x-4 gap-y-2 px-4 py-3.5 text-left sm:grid-cols-4 xl:items-center ${areas.length ? "xl:grid-cols-[1.5fr_0.8fr_0.9fr_0.7fr_0.7fr_1.2fr]" : "xl:grid-cols-[1.6fr_0.9fr_0.9fr_0.7fr_1.3fr]"}`}>
-                  <span className="col-span-2 sm:col-span-4 xl:col-span-1">
-                    <span className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[15.5px] font-medium text-ink">
-                      {c.name}
-                      {c.fee_basis === "unofficial" && <span className="rounded bg-warn-soft px-1.5 py-0.5 text-[10.5px] font-medium text-warn">unofficial fee</span>}
-                      {c.fee_basis === "calculated_official" && <span className="rounded bg-rule-soft px-1.5 py-0.5 text-[10.5px] text-muted">fee calculated</span>}
-                    </span>
-                    <span className="block text-[12.5px] text-muted">{c.category === "Government" ? "Govt" : c.category}{c.nirf_rank ? ` · NIRF #${c.nirf_rank}` : " · not NIRF-ranked"} · {c.city}</span>
-                  </span>
-                  <Cell label="Total cost" value={money(r.cost)} />
-                  <Cell label="Salary after" value={money(r.basis.value)} sub={r.basis.kind} />
-                  <Cell label="Payback" value={r.payback === null ? `> ${H} yrs` : `${r.payback.toFixed(1)} yrs`} />
-                  {areas.length > 0 && <Cell label="Your fit" value={fit === null ? "—" : `${fit.toFixed(0)}%`} sub={fit === null ? "no sector data" : "of batch"} tone={fit >= 40 ? "text-good" : "text-ink"} />}
-                  <span className="col-span-2 sm:col-span-4 xl:col-span-1 xl:text-right">
-                    <span className="block text-[11.5px] uppercase tracking-wide text-muted xl:hidden">Net gain · {H} yrs</span>
-                    <span className={`block text-[15px] font-semibold tnum ${r.net >= 0 ? "text-good" : "text-warn"}`}>{money(r.net)}</span>
-                    <span className="mt-1 block h-1.5 w-full overflow-hidden rounded-full bg-rule-soft" aria-hidden>
-                      <span className={`block h-full rounded-full ${r.net >= 0 ? "bg-good/70" : "bg-warn/70"} xl:ml-auto`} style={{ width: `${Math.max(2, (Math.abs(r.net) / maxNet) * 100)}%` }} />
-                    </span>
-                  </span>
-                </button>
-                {open === c.id && <Details c={c} r={r} H={H} areas={areas} />}
-              </li>
-            ))}
-          </ul>
-          {!rows.length && <p className="py-8 text-center text-muted">No colleges match.</p>}
-        </section>
+      {anyRow && (
+        <p className="mt-6 rounded-lg border border-rule bg-card px-5 py-4 text-[15px] leading-relaxed text-ink-soft">
+          Without an MBA you'd earn about <strong className="text-ink">{money(anyRow.r.earnNo)}</strong> over the next {H + 2} years,
+          reaching <strong className="text-ink">{money(anyRow.r.noEnd)}</strong> a year.{" "}
+          <strong className="text-good">{good.length}</strong> of the {good.length + bad.length} colleges below leave you better off than that;{" "}
+          <strong className="text-warn">{bad.length}</strong> don't.
+        </p>
+      )}
+
+      <div className="mb-3 mt-8 flex flex-wrap items-center gap-2">
+        <div className="flex flex-wrap rounded-md border border-rule p-0.5">
+          {CATS.map(([k, label]) => (
+            <button key={k} type="button" onClick={() => setCat(k)} aria-pressed={cat === k}
+                    className={`rounded px-2.5 py-1 text-[13px] ${cat === k ? "bg-accent-soft font-medium text-ink" : "text-ink-soft hover:text-ink"}`}>{label}</button>
+          ))}
+        </div>
+        <input type="search" placeholder="Search college" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search colleges"
+               className="min-w-0 flex-1 rounded-md border border-rule bg-paper px-3 py-1.5 text-[14px] text-ink placeholder:text-muted focus:border-accent focus:outline-none sm:max-w-[220px]" />
       </div>
+
+      <Group title="MBA worth it" tone="good" count={good.length}
+             note={`These colleges leave you ahead of your no-MBA path after ${H} years, after paying the fee and giving up 2 years of salary.`}>
+        {good.map((x) => <RowItem key={x.c.id} {...x} H={H} maxNet={maxNet} open={open} setOpen={setOpen} />)}
+      </Group>
+      <Group title="Not worth it on these numbers" tone="warn" count={bad.length}
+             note={`After ${H} years you'd still be behind where you'd be without the MBA.`}>
+        {bad.map((x) => <RowItem key={x.c.id} {...x} H={H} maxNet={maxNet} open={open} setOpen={setOpen} />)}
+      </Group>
 
       <section aria-labelledby="how-h" className="mt-12 rounded-xl border border-rule bg-card p-6 text-[14.5px] leading-relaxed text-ink-soft">
         <h2 id="how-h" className="mb-3 text-[22px] text-ink">How this is calculated</h2>
         <ul className="list-disc space-y-1.5 pl-5">
-          <li><strong className="text-ink">Total cost</strong> = programme fee + 2 years of your living costs + the salary you'd have earned in those 2 years + loan interest − the average summer stipend (only where the report states the period it covers).</li>
-          <li><strong className="text-ink">Fees</strong> come from each college's official fee notice. Where a college publishes only per-year or per-semester fees, we add up its official figures ("fee calculated"). For IIM Ahmedabad, JBIMS, IIT Bombay and TAPMI no official total was available, so we show the figure reported by an education website, marked "unofficial fee".</li>
-          <li><strong className="text-ink">Salary after the MBA</strong> is the college's final-placement median; if it doesn't publish one, its average; if neither, the median it reported to NIRF.</li>
-          <li><strong className="text-ink">Your fit</strong> is the share of the college's last placed batch that went into the areas you picked, from the sector or role split in its placement report. Colleges report these differently (some by industry, some by role), so treat it as a guide. <strong className="text-ink">Best match</strong> gives equal weight to your fit and to the net gain, each scaled against the best college.</li>
-          <li><strong className="text-ink">Payback and net gain</strong> compare your post-MBA salary with what you'd earn by staying in your job, year by year, after the total cost. Pre-tax, not adjusted for inflation; salaries are CTC as reported.</li>
+          <li><strong className="text-ink">Without the MBA:</strong> your salary today grows every year by your normal raise, and by your switch raise in the years you change company. We add up {H + 2} years of it (the 2 years the MBA would take + {H} years after).</li>
+          <li><strong className="text-ink">With the MBA:</strong> 2 years with no salary (the summer stipend counts where the college reports its period), then the college's post-MBA salary, growing by the same raise and switch rules for {H} years. From that we take off the fee, your living costs and any loan interest.</li>
+          <li><strong className="text-ink">Net gain</strong> is the difference between the two paths. Positive means the MBA is worth it on these numbers.</li>
+          <li><strong className="text-ink">Post-MBA salary</strong> is the college's final-placement median; if it doesn't publish one, its average; if neither, the median it reported to NIRF. <strong className="text-ink">Fees</strong> are official; where a college publishes only per-year figures we add them up ("fee calculated"); four colleges publish no total, so we use a figure from an education website ("unofficial fee").</li>
+          <li>Pre-tax, not adjusted for inflation; salaries are CTC as reported by colleges. Batch medians are not a promise of what you'll earn.</li>
         </ul>
         <p className="mt-4 text-[13.5px] text-muted">
-          A planning aid, not financial advice. Batch medians and averages are not a promise of what you'll earn. Your chances of getting into each
-          college aren't shown here; that's the shortlist predictor we're building next. Found a wrong or newer number?{" "}
+          A planning aid, not financial advice. Found a wrong or newer number?{" "}
           <a href={`mailto:${CONTACT_EMAIL}?subject=MBA%20calculator%20-%20data%20correction`}>{CONTACT_EMAIL}</a>
         </p>
       </section>
@@ -211,9 +128,58 @@ export default function Roi() {
   );
 }
 
+function Group({ title, tone, count, note, children }) {
+  return (
+    <section className="mt-6" aria-label={title}>
+      <div className="mb-1 flex items-baseline gap-3">
+        <h2 className={`text-[22px] ${tone === "good" ? "text-good" : "text-warn"}`}>{title}</h2>
+        <span className="text-[14px] text-muted tnum">{count} colleges</span>
+      </div>
+      <p className="mb-3 text-[13.5px] text-muted">{note}</p>
+      {count > 0 && (
+        <div className="hidden grid-cols-[1.6fr_0.9fr_0.9fr_0.8fr_1.3fr] gap-4 px-4 pb-2 text-[11.5px] uppercase tracking-wide text-muted lg:grid">
+          <span>College</span><span className="text-right">Fee</span><span className="text-right">Salary after MBA</span>
+          <span className="text-right">Pays back</span><span className="text-right">Net gain vs no MBA</span>
+        </div>
+      )}
+      {count ? <ul className="space-y-2">{children}</ul> : <p className="rounded-xl border border-dashed border-rule px-4 py-6 text-center text-[14px] text-muted">None.</p>}
+    </section>
+  );
+}
+
+function RowItem({ c, r, H, maxNet, open, setOpen }) {
+  const isOpen = open === c.id;
+  return (
+    <li className={`rounded-xl border bg-card ${isOpen ? "border-accent/50" : "border-rule"}`}>
+      <button type="button" onClick={() => setOpen(isOpen ? null : c.id)} aria-expanded={isOpen}
+              className="grid w-full grid-cols-2 gap-x-4 gap-y-2 px-4 py-3.5 text-left sm:grid-cols-4 lg:grid-cols-[1.6fr_0.9fr_0.9fr_0.8fr_1.3fr] lg:items-center">
+        <span className="col-span-2 sm:col-span-4 lg:col-span-1">
+          <span className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[15.5px] font-medium text-ink">
+            {c.name}
+            {c.fee_basis === "unofficial" && <span className="rounded bg-warn-soft px-1.5 py-0.5 text-[10.5px] font-medium text-warn">unofficial fee</span>}
+            {c.fee_basis === "calculated_official" && <span className="rounded bg-rule-soft px-1.5 py-0.5 text-[10.5px] text-muted">fee calculated</span>}
+          </span>
+          <span className="block text-[12.5px] text-muted">{c.category === "Government" ? "Govt" : c.category}{c.nirf_rank ? ` · NIRF #${c.nirf_rank}` : " · not NIRF-ranked"} · {c.city}</span>
+        </span>
+        <Cell label="Fee" value={money(r.fee)} />
+        <Cell label="Salary after MBA" value={money(r.basis.value)} sub={r.basis.kind} />
+        <Cell label="Pays back" value={r.payback === null ? "no" : `${r.payback.toFixed(1)} yrs`} sub={r.payback === null ? `within ${H} yrs` : "after MBA"} />
+        <span className="col-span-2 sm:col-span-1 lg:text-right">
+          <span className="block text-[11.5px] uppercase tracking-wide text-muted lg:hidden">Net gain after {H} yrs</span>
+          <span className={`block text-[15px] font-semibold tnum ${r.net >= 0 ? "text-good" : "text-warn"}`}>{r.net >= 0 ? "+" : ""}{money(r.net)}</span>
+          <span className="mt-1 block h-1.5 w-full overflow-hidden rounded-full bg-rule-soft" aria-hidden>
+            <span className={`block h-full rounded-full ${r.net >= 0 ? "bg-good/70" : "bg-warn/70"} lg:ml-auto`} style={{ width: `${Math.max(2, (Math.abs(r.net) / maxNet) * 100)}%` }} />
+          </span>
+        </span>
+      </button>
+      {isOpen && <Details c={c} r={r} H={H} />}
+    </li>
+  );
+}
+
 function Field({ label, unit, hint, ...rest }) {
   return (
-    <label className="block">
+    <label className={`block ${rest.disabled ? "opacity-50" : ""}`}>
       <span className="block text-[13px] font-medium text-ink">{label}</span>
       <span className="mt-1 flex items-center rounded-md border border-rule bg-paper focus-within:border-accent">
         <input type="number" inputMode="decimal" min={rest.min ?? 0} {...rest}
@@ -225,47 +191,50 @@ function Field({ label, unit, hint, ...rest }) {
   );
 }
 
-function Cell({ label, value, sub, tone = "text-ink" }) {
+function Cell({ label, value, sub }) {
   return (
-    <span className="xl:text-right">
-      <span className="block text-[11.5px] uppercase tracking-wide text-muted xl:hidden">{label}</span>
-      <span className={`block text-[15px] font-medium tnum ${tone}`}>{value}</span>
+    <span className="lg:text-right">
+      <span className="block text-[11.5px] uppercase tracking-wide text-muted lg:hidden">{label}</span>
+      <span className="block text-[15px] font-medium tnum text-ink">{value}</span>
       {sub && <span className="block text-[12px] text-muted">{sub}</span>}
     </span>
   );
 }
 
-function Src({ href, children = "source" }) {
-  return href ? <a href={href} target="_blank" rel="noopener noreferrer" className="whitespace-nowrap text-[12.5px]">{children} ↗</a> : null;
+function Src({ href }) {
+  return href ? <a href={href} target="_blank" rel="noopener noreferrer" className="whitespace-nowrap text-[12.5px]">source ↗</a> : null;
 }
 
-function Details({ c, r, H, areas }) {
+function Details({ c, r, H }) {
   const acc = [c.aacsb && "AACSB", c.equis && "EQUIS", c.amba && "AMBA"].filter(Boolean);
   return (
     <div className="grid gap-6 border-t border-rule px-4 py-5 text-[14px] leading-relaxed lg:grid-cols-2">
       <div>
-        <h3 className="mb-2 text-[12px] font-semibold uppercase tracking-wide text-muted">Cost breakdown</h3>
+        <h3 className="mb-2 text-[12px] font-semibold uppercase tracking-wide text-muted">The two paths over {H + 2} years</h3>
+        <dl className="space-y-1.5">
+          <Row k="Without MBA: total earnings" v={money(r.earnNo)} />
+          <Row k="With MBA: total earnings after costs" v={money(r.earnMba)} />
+          <Row k={r.net >= 0 ? "MBA leaves you ahead by" : "MBA leaves you behind by"} v={money(Math.abs(r.net))} bold tone={r.net >= 0 ? "text-good" : "text-warn"} />
+        </dl>
+        <p className="mt-2 text-[12.5px] text-muted">Salary {H} years after the MBA: {money(r.mbaEnd)} with it vs {money(r.noEnd)} without.</p>
+
+        <h3 className="mb-2 mt-5 text-[12px] font-semibold uppercase tracking-wide text-muted">What the MBA costs you</h3>
         <dl className="space-y-1.5">
           <Row k="Programme fee" v={money(r.fee)} extra={<Src href={c.fee_info?.source} />} />
           <p className="text-[12.5px] text-muted">
             {c.fee_basis === "unofficial" && <strong className="text-warn">Unofficial: </strong>}
             {c.fee_basis === "calculated_official" && <strong className="text-ink-soft">Calculated from official figures: </strong>}
-            {[c.fee_info?.period, c.fee_includes && `covers: ${c.fee_includes}`, c.fee_info?.note].filter(Boolean).join(" · ")}
+            {[c.fee_info?.period, c.fee_info?.note].filter(Boolean).join(" · ")}
           </p>
-          <Row k="Your living costs (2 yrs)" v={money(r.living)} />
-          <Row k="Salary given up (2 yrs)" v={money(r.forgone)} />
+          <Row k="Living costs (2 yrs)" v={money(r.living)} />
           {r.interest > 0 && <Row k="Loan interest" v={money(r.interest)} />}
+          <Row k="Salary you give up (2 yrs)" v={money(r.forgone)} />
           <Row k="Summer stipend" v={r.stipend ? `− ${money(r.stipend)}` : "not counted"} extra={<Src href={c.stipend_info?.source} />} />
-          {!r.stipend && c.stipend_raw && <p className="text-[12.5px] text-muted">Reported as {money(c.stipend_raw)}, but the source doesn't say if that's per month or for the whole internship.</p>}
-          <Row k="Total cost" v={money(r.cost)} bold />
+          <Row k="Total opportunity cost" v={money(r.totalCost)} bold />
         </dl>
-        <p className="mt-4 text-ink-soft">
-          After {H} years you'd be {r.net >= 0 ? "ahead by " : "behind by "}<strong className={r.net >= 0 ? "text-good" : "text-warn"}>{money(Math.abs(r.net))}</strong>
-          {r.payback !== null ? `, with the MBA paid back ${r.payback.toFixed(1)} years after graduating.` : `; it doesn't pay back within ${H} years on these figures.`}
-        </p>
       </div>
       <div>
-        <h3 className="mb-2 text-[12px] font-semibold uppercase tracking-wide text-muted">Salary used</h3>
+        <h3 className="mb-2 text-[12px] font-semibold uppercase tracking-wide text-muted">Post-MBA salary used</h3>
         <p className="text-ink">{r.basis.kind}: <strong>{money(r.basis.value)}</strong> a year <Src href={r.basis.source} /></p>
         <p className="text-[12.5px] text-muted">{[r.basis.period, r.basis.note].filter(Boolean).join(" · ")}</p>
         <p className="mt-2 text-[13px] text-ink-soft">
@@ -273,36 +242,21 @@ function Details({ c, r, H, areas }) {
             c.nirf_median && `NIRF median ${money(c.nirf_median)} (${c.nirf_batch})`].filter(Boolean).join(" · ")}
         </p>
         {c.audited && <p className="text-[12.5px] text-muted">Audit: {c.audited}</p>}
-
-        {c.fit && (
-          <>
-            <h3 className="mb-2 mt-5 text-[12px] font-semibold uppercase tracking-wide text-muted">Where the last batch went</h3>
-            <ul className="space-y-1.5">
-              {AREAS.filter(([k]) => c.fit[k] > 0).sort((a, b) => c.fit[b[0]] - c.fit[a[0]]).map(([k, label]) => (
-                <li key={k} className="grid grid-cols-[150px_1fr_44px] items-center gap-2 text-[13px]">
-                  <span className={areas.includes(k) ? "font-medium text-ink" : "text-ink-soft"}>{label}</span>
-                  <span className="h-1.5 overflow-hidden rounded-full bg-rule-soft"><span className={`block h-full rounded-full ${areas.includes(k) ? "bg-accent" : "bg-muted/50"}`} style={{ width: `${Math.min(100, c.fit[k])}%` }} /></span>
-                  <span className="text-right tnum text-muted">{c.fit[k].toFixed(0)}%</span>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-1.5 text-[12px] text-muted">From the report's split: {c.sectors}</p>
-          </>
-        )}
+        {c.sectors && <p className="mt-3 text-[13px] text-ink-soft"><span className="text-muted">Where the batch went: </span>{c.sectors}</p>}
+        {c.recruiters && <p className="mt-1 text-[13px] text-ink-soft"><span className="text-muted">Recruiters: </span>{c.recruiters}</p>}
         <div className="mt-4 flex flex-wrap gap-1.5">
           {c.degree && <Pill>{c.degree}</Pill>}
           {acc.length ? acc.map((a) => <Pill key={a} tone="accent">{a}</Pill>) : <Pill>No AACSB / EQUIS / AMBA</Pill>}
         </div>
-        {c.recruiters && <p className="mt-3 text-[13px] text-ink-soft"><span className="text-muted">Recruiters: </span>{c.recruiters}</p>}
       </div>
     </div>
   );
 }
 
-function Row({ k, v, extra, bold }) {
+function Row({ k, v, extra, bold, tone }) {
   return (
     <div className={`flex items-baseline justify-between gap-3 ${bold ? "border-t border-rule pt-1.5 font-semibold text-ink" : "text-ink-soft"}`}>
-      <dt>{k} {extra}</dt><dd className="tnum">{v}</dd>
+      <dt>{k} {extra}</dt><dd className={`tnum ${tone || ""}`}>{v}</dd>
     </div>
   );
 }
