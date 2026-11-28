@@ -2,7 +2,7 @@ import { useState } from "react";
 
 // Google Apps Script web-app URL that appends sign-ups to the owner's Google Sheet
 // (script: tools/google-sheet-signup.gs). While empty, the sign-up box is not shown.
-export const SIGNUP_URL = "";
+export const SIGNUP_URL = "https://script.google.com/macros/s/AKfycbxZTzUtbZ5wCoW3-pohvDTfNkpw6zIVSuCtoT7wizqwJjeepUuiOMoQj3kYZ-bfMK4_NQ/exec";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
