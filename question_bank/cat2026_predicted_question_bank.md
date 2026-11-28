@@ -528,79 +528,85 @@ Paragraph: For decades, ornithologists recorded a steady decline in the songbird
 #### DI - Tables
 **Set S1 (TABLE_DI)**
 
-The table below gives, for five products of a company, the number of units sold and the average selling price per unit (in rupees) in 2024 and 2025.
+A company sells five products, A to E. The table below gives each product's revenue in 2024 and the number of units it sold in 2024 and 2025. The 2025 revenues are not given.
 
-| Product | Units 2024 | Price 2024 | Units 2025 | Price 2025 |
-|---|---:|---:|---:|---:|
-| Alpha | 1200 | 250 | 1100 | 300 |
-| Beta | 900 | 400 | 1000 | 380 |
-| Gamma | 1500 | 180 | 1350 | 200 |
-| Delta | 600 | 520 | 660 | 500 |
-| Epsilon | 2000 | 90 | 1800 | 105 |
+| Product | Revenue 2024 (Rs lakh) | Units sold 2024 ('000) | Units sold 2025 ('000) |
+|---|---:|---:|---:|
+| A | 120 | 40 | 45 |
+| B | 80 | 20 | 25 |
+| C | 150 | 50 | 50 |
+| D | 60 | 30 | 30 |
+| E | 90 | 36 | 40 |
 
-Revenue = units sold x price per unit.
+The following is also known:
+1. From 2024 to 2025, the revenues of the five products changed by -10%, 0%, 10%, 20% and 25%, in some order, each product having a different percentage change.
+2. The total revenue of the five products in 2025 was Rs 535 lakh.
+3. The product with the highest revenue in 2024 did not have the highest revenue in 2025.
+4. D's revenue grew by a smaller percentage than B's.
 
-**DILR-S1-Q1** - MCQ - difficulty: Easy - confidence: Low
+Average selling price per unit = revenue / units sold (1 lakh = 1,00,000).
 
-Which product recorded the highest percentage growth in revenue from 2024 to 2025?
+**DILR-S1-Q1** - MCQ - difficulty: Medium - confidence: Low
 
-1. Alpha
-2. Beta
-3. Delta
-4. Epsilon
+Which product's revenue grew by 25% from 2024 to 2025?
 
-*Answer:* 1 (Alpha)
+1. A
+2. B
+3. D
+4. E
 
-*Solution:* Revenue growth: Alpha: 10.0%; Beta: 5.6%; Gamma: 0.0%; Delta: 5.8%; Epsilon: 5.0%. Highest: Alpha.
+*Answer:* 2 (B)
 
-*Archetype:* Growth comparison from two-period table
+*Solution:* The 2024 total is 500, so the five changes must add up to +35 lakh. Only five assignments of the percentages do this. Clue 3 says C (the 2024 leader) is not the 2025 leader, which removes the three in which C stays on top, leaving (A, B, C, D, E) = (+20%, +25%, -10%, +10%, 0%) and (+25%, +10%, -10%, +20%, 0%). Clue 4 keeps only the first. 2025 revenues (Rs lakh): A 144, B 100, C 135, D 66, E 90. The 25% growth is B's.
 
-*Prediction rationale:* Blueprint: expected 4.06 q in 2026 (integer allocation 4), P(appears in a given slot) = 0.59; 2025 share 13.6%, 2021-25 share 15.2% of section/VA.
-
----
-
-**DILR-S1-Q2** - TITA - difficulty: Easy - confidence: Low
-
-What was the total revenue of the five products in 2025, in thousands of rupees?
-
-*Answer:* 1499
-
-*Solution:* 2025 revenues (Rs '000): Alpha: 330, Beta: 380, Gamma: 270, Delta: 330, Epsilon: 189. Total = 1499.
-
-*Archetype:* Aggregation
+*Archetype:* Missing-data table: recover the hidden assignment from total and ordering clues
 
 *Prediction rationale:* Blueprint: expected 4.06 q in 2026 (integer allocation 4), P(appears in a given slot) = 0.59; 2025 share 13.6%, 2021-25 share 15.2% of section/VA.
 
 ---
 
-**DILR-S1-Q3** - TITA - difficulty: Medium - confidence: Low
+**DILR-S1-Q2** - TITA - difficulty: Medium - confidence: Low
 
-For how many products did revenue increase from 2024 to 2025 even though the number of units sold decreased?
+What was C's revenue in 2025, in Rs lakh?
+
+*Answer:* 135
+
+*Solution:* The 2024 total is 500, so the five changes must add up to +35 lakh. Only five assignments of the percentages do this. Clue 3 says C (the 2024 leader) is not the 2025 leader, which removes the three in which C stays on top, leaving (A, B, C, D, E) = (+20%, +25%, -10%, +10%, 0%) and (+25%, +10%, -10%, +20%, 0%). Clue 4 keeps only the first. 2025 revenues (Rs lakh): A 144, B 100, C 135, D 66, E 90. C fell 10%: 150 x 0.9 = 135.
+
+*Archetype:* Missing-data table: value after deduction
+
+*Prediction rationale:* Blueprint: expected 4.06 q in 2026 (integer allocation 4), P(appears in a given slot) = 0.59; 2025 share 13.6%, 2021-25 share 15.2% of section/VA.
+
+---
+
+**DILR-S1-Q3** - TITA - difficulty: Hard - confidence: Low
+
+For how many of the five products did the average selling price per unit increase from 2024 to 2025?
 
 *Answer:* 2
 
-*Solution:* Units fell for Alpha, Gamma and Epsilon. Their revenues ('000): Alpha 300 -> 330, Gamma 270 -> 270, Epsilon 180 -> 189. Revenue rose for Alpha and Epsilon only (Gamma is unchanged). Answer: 2.
+*Solution:* The 2024 total is 500, so the five changes must add up to +35 lakh. Only five assignments of the percentages do this. Clue 3 says C (the 2024 leader) is not the 2025 leader, which removes the three in which C stays on top, leaving (A, B, C, D, E) = (+20%, +25%, -10%, +10%, 0%) and (+25%, +10%, -10%, +20%, 0%). Clue 4 keeps only the first. 2025 revenues (Rs lakh): A 144, B 100, C 135, D 66, E 90. Average price (Rs per unit) = revenue in lakh x 100 / units in '000: A: 300 -> 320; B: 400 -> 400; C: 300 -> 270; D: 200 -> 220; E: 250 -> 225. It rose for 2 products.
 
-*Archetype:* Conditional count - divergence between volume and value
+*Archetype:* Two-layer DI: derived ratio from deduced values
 
 *Prediction rationale:* Blueprint: expected 4.06 q in 2026 (integer allocation 4), P(appears in a given slot) = 0.59; 2025 share 13.6%, 2021-25 share 15.2% of section/VA.
 
 ---
 
-**DILR-S1-Q4** - MCQ - difficulty: Medium - confidence: Low
+**DILR-S1-Q4** - MCQ - difficulty: Hard - confidence: Low
 
-Delta's share of the company's total 2025 revenue (from these five products) is closest to
+If clue 4 were not given, which one of the following could NOT be determined uniquely?
 
-1. 18%
-2. 20%
-3. 22%
-4. 24%
+1. C's revenue in 2025
+2. The product whose revenue did not change
+3. The percentage growth in B's revenue
+4. The product whose revenue fell
 
-*Answer:* 3 (22%)
+*Answer:* 3 (The percentage growth in B's revenue)
 
-*Solution:* Delta 2025 revenue = 660 x 500 = 330,000; total = 1,499,000; share = 22.01%.
+*Solution:* Without clue 4, clues 1-3 leave two assignments: (A, B, C, D, E) = (+20%, +25%, -10%, +10%, 0%) and (+25%, +10%, -10%, +20%, 0%). In both, C falls 10% (to 135) and E is unchanged, but B grows 25% in one and 10% in the other.
 
-*Archetype:* Share of total
+*Archetype:* Sufficiency: which quantity depends on a removed clue
 
 *Prediction rationale:* Blueprint: expected 4.06 q in 2026 (integer allocation 4), P(appears in a given slot) = 0.59; 2025 share 13.6%, 2021-25 share 15.2% of section/VA.
 
@@ -618,17 +624,32 @@ A bar chart (reproduced as data below) shows the number of applications received
 | R | 360 | 440 |
 | S | 540 | 260 |
 
-Additional information about MBA admissions:
+Additional information about admissions:
 1. The four colleges admitted 10%, 12.5%, 15% and 20% of their MBA applicants, not necessarily in that order, each college having a different rate.
 2. The number of MBA students admitted by each college was a whole number.
 3. Q admitted more MBA students than each of the other three colleges.
 4. R's MBA admission rate was higher than P's.
 5. S admitted fewer MBA students than P.
 6. R admitted more MBA students than P.
+7. Each college's MSc admission rate was exactly half of its MBA admission rate.
 
-**DILR-S2-Q1** - MCQ - difficulty: Easy - confidence: Low
+**DILR-S2-Q1** - TITA - difficulty: Medium - confidence: Low
 
-Which college received the highest proportion of its total applications for the MSc programme?
+How many MSc students did R admit?
+
+*Answer:* 44
+
+*Solution:* S cannot have 12.5% (540 x 0.125 = 67.5 is not a whole number). Conditions 2-5 leave three assignments: (P 12.5, Q 15, R 20, S 10), (P 12.5, Q 20, R 15, S 10) and (P 15, Q 12.5, R 20, S 10); condition 6 keeps only the first. MBA admits: P 60, Q 90, R 72, S 54. R's MBA rate is 20%, so its MSc rate is 10%: 440 x 0.10 = 44.
+
+*Archetype:* Chart data combined with a deduced rate
+
+*Prediction rationale:* Blueprint: expected 2.78 q in 2026 (integer allocation 3), P(appears in a given slot) = 0.50; 2025 share 19.7%, 2021-25 share 13.6% of section/VA.
+
+---
+
+**DILR-S2-Q2** - MCQ - difficulty: Hard - confidence: Low
+
+Taking both programmes together, which college admitted the highest percentage of all the applications it received?
 
 1. P
 2. Q
@@ -637,42 +658,28 @@ Which college received the highest proportion of its total applications for the 
 
 *Answer:* 3 (R)
 
-*Solution:* MSc share: P: 40.0%, Q: 25.0%, R: 55.0%, S: 32.5%. R is highest (55%).
+*Solution:* S cannot have 12.5% (540 x 0.125 = 67.5 is not a whole number). Conditions 2-5 leave three assignments: (P 12.5, Q 15, R 20, S 10), (P 12.5, Q 20, R 15, S 10) and (P 15, Q 12.5, R 20, S 10); condition 6 keeps only the first. MBA admits: P 60, Q 90, R 72, S 54. MSc admits (half the MBA rate): P 20, Q 15, R 44, S 13. Overall admission rate = (MBA + MSc admits) / all applications: P 80/800 = 10.00%, Q 105/800 = 13.12%, R 116/800 = 14.50%, S 67/800 = 8.38%. Highest: R.
 
-*Archetype:* Proportion read-off from clustered bars
-
-*Prediction rationale:* Blueprint: expected 2.78 q in 2026 (integer allocation 3), P(appears in a given slot) = 0.50; 2025 share 19.7%, 2021-25 share 13.6% of section/VA.
-
----
-
-**DILR-S2-Q2** - TITA - difficulty: Easy - confidence: Low
-
-By how many did the total number of MBA applications across the four colleges exceed the total number of MSc applications?
-
-*Answer:* 760
-
-*Solution:* MBA total = 480 + 600 + 360 + 540 = 1980; MSc total = 320 + 200 + 440 + 260 = 1220. Difference = 760.
-
-*Archetype:* Difference of category totals
+*Archetype:* Combined ratio across chart categories after deduction
 
 *Prediction rationale:* Blueprint: expected 2.78 q in 2026 (integer allocation 3), P(appears in a given slot) = 0.50; 2025 share 19.7%, 2021-25 share 13.6% of section/VA.
 
 ---
 
-**DILR-S2-Q3** - MCQ - difficulty: Medium - confidence: Low
+**DILR-S2-Q3** - MCQ - difficulty: Hard - confidence: Low
 
-For how many colleges is the number of MBA applications more than 1.5 times the number of MSc applications?
+If condition 6 were not given, how many different assignments of MBA admission rates to the four colleges would be possible?
 
-1. 0
-2. 1
-3. 2
-4. 3
+1. 1
+2. 2
+3. 3
+4. 4
 
-*Answer:* 3 (2)
+*Answer:* 3 (3)
 
-*Solution:* Ratios MBA/MSc: P 1.5 (not more than 1.5), Q 3.0, R 0.82, S 2.08. Only Q and S qualify, so the answer is 2.
+*Solution:* Of the 24 ways to assign the four rates, whole-number admits rule out every assignment giving S 12.5%. Checking conditions 3-5 on the rest leaves exactly three: (P 12.5, Q 15, R 20, S 10), (P 12.5, Q 20, R 15, S 10) and (P 15, Q 12.5, R 20, S 10).
 
-*Archetype:* Threshold count on ratio
+*Archetype:* Sufficiency: count of cases when a clue is removed
 
 *Prediction rationale:* Blueprint: expected 2.78 q in 2026 (integer allocation 3), P(appears in a given slot) = 0.50; 2025 share 19.7%, 2021-25 share 13.6% of section/VA.
 

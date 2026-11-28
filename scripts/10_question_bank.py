@@ -275,45 +275,71 @@ def set_add(set_id, arch_ctx, context, items):
         add(id=f"DILR-{set_id}-Q{i}", section="DILR", set_id=set_id, set_context=context, set_architecture=arch_ctx, **it)
 
 
-# ---- Set 1: TABLE_DI ----
-prods = {"Alpha": (1200, 250, 1100, 300), "Beta": (900, 400, 1000, 380), "Gamma": (1500, 180, 1350, 200),
-         "Delta": (600, 520, 660, 500), "Eps": (2000, 90, 1800, 105)}  # units24, price24, units25, price25
-rev24 = {k: u * p for k, (u, p, _, _) in prods.items()}; rev25 = {k: u * p for k, (_, _, u, p) in prods.items()}
-g = {k: rev25[k] / rev24[k] - 1 for k in prods}
-best = max(g, key=g.get)
-tot25 = sum(rev25.values()) / 1000
-cnt = sum(1 for k, (u1, p1, u2, p2) in prods.items() if u2 < u1 and rev25[k] > rev24[k])
-share_delta = rev25["Delta"] / sum(rev25.values()) * 100
-ctx1 = ("The table below gives, for five products of a company, the number of units sold and the average selling price per unit (in rupees) in 2024 and 2025.\n\n"
-        "| Product | Units 2024 | Price 2024 | Units 2025 | Price 2025 |\n|---|---:|---:|---:|---:|\n" +
-        "\n".join(f"| {k if k != 'Eps' else 'Epsilon'} | {u1} | {p1} | {u2} | {p2} |" for k, (u1, p1, u2, p2) in prods.items()) +
-        "\n\nRevenue = units sold x price per unit.")
+# ---- Set 1: TABLE_DI (missing data recovered from clues) ----
+r24 = {"A": 120, "B": 80, "C": 150, "D": 60, "E": 90}            # Rs lakh
+units = {"A": (40, 45), "B": (20, 25), "C": (50, 50), "D": (30, 30), "E": (36, 40)}  # '000 units, 2024 / 2025
+GROWTH = [-10, 0, 10, 20, 25]
+
+
+def s1_solutions(use_clue3=True, use_clue4=True):
+    out = []
+    for perm in itertools.permutations(GROWTH):
+        gr = dict(zip("ABCDE", perm)); rv = {k: Fr(r24[k] * (100 + gr[k]), 100) for k in gr}
+        if sum(rv.values()) != 535: continue                                                      # clue 2
+        if use_clue3 and max(rv, key=rv.get) == max(r24, key=r24.get): continue                    # clue 3
+        if use_clue4 and not gr["D"] < gr["B"]: continue                                           # clue 4
+        out.append((gr, rv))
+    return out
+
+
+check(len(s1_solutions(False, False)) == 5, "S1 five candidates from the total")
+s1 = s1_solutions(); check(len(s1) == 1, f"S1 uniqueness {len(s1)}")
+gr1, rv1 = s1[0]
+s1_no4 = s1_solutions(True, False); check(len(s1_no4) == 2, "S1 Q4 premise")
+price = {k: (Fr(r24[k] * 100, units[k][0]), rv1[k] * 100 / units[k][1]) for k in r24}   # Rs per unit
+n_up = sum(1 for a, b in price.values() if b > a)
+varies = {name: len({f(sol) for sol in s1_no4}) > 1 for name, f in [
+    ("C25", lambda s: s[1]["C"]), ("zero", lambda s: [k for k in s[0] if s[0][k] == 0][0]),
+    ("Bg", lambda s: s[0]["B"]), ("fell", lambda s: [k for k in s[0] if s[0][k] < 0][0])]}
+check(varies == {"C25": False, "zero": False, "Bg": True, "fell": False}, f"S1 Q4 options {varies}")
+grow25 = [k for k in gr1 if gr1[k] == 25][0]
+ctx1 = ("A company sells five products, A to E. The table below gives each product's revenue in 2024 and the number of units it sold in 2024 and "
+        "2025. The 2025 revenues are not given.\n\n"
+        "| Product | Revenue 2024 (Rs lakh) | Units sold 2024 ('000) | Units sold 2025 ('000) |\n|---|---:|---:|---:|\n" +
+        "\n".join(f"| {k} | {r24[k]} | {units[k][0]} | {units[k][1]} |" for k in r24) +
+        "\n\nThe following is also known:\n"
+        "1. From 2024 to 2025, the revenues of the five products changed by -10%, 0%, 10%, 20% and 25%, in some order, each product having a different percentage change.\n"
+        "2. The total revenue of the five products in 2025 was Rs 535 lakh.\n"
+        "3. The product with the highest revenue in 2024 did not have the highest revenue in 2025.\n"
+        "4. D's revenue grew by a smaller percentage than B's.\n\n"
+        "Average selling price per unit = revenue / units sold (1 lakh = 1,00,000).")
+s1_work = ("The 2024 total is 500, so the five changes must add up to +35 lakh. Only five assignments of the percentages do this. "
+           "Clue 3 says C (the 2024 leader) is not the 2025 leader, which removes the three in which C stays on top, leaving "
+           "(A, B, C, D, E) = (+20%, +25%, -10%, +10%, 0%) and (+25%, +10%, -10%, +20%, 0%). Clue 4 keeps only the first. "
+           "2025 revenues (Rs lakh): " + ", ".join(f"{k} {float(v):g}" for k, v in rv1.items()) + ".")
 set_add("S1", "TABLE_DI", ctx1, [
-    dict(topic="Data Interpretation", subtopic="DI - Tables", code="TABLE_DI", format="MCQ", difficulty="Easy",
-         question="Which product recorded the highest percentage growth in revenue from 2024 to 2025?",
-         options=["Alpha", "Beta", "Delta", "Epsilon"], answer="Epsilon" if best == "Eps" else best,
-         solution="Revenue growth: " + "; ".join(f"{'Epsilon' if k == 'Eps' else k}: {100 * v:.1f}%" for k, v in g.items()) + f". Highest: {'Epsilon' if best == 'Eps' else best}.",
-         archetype="Growth comparison from two-period table"),
-    dict(topic="Data Interpretation", subtopic="DI - Tables", code="TABLE_DI", format="TITA", difficulty="Easy",
-         question="What was the total revenue of the five products in 2025, in thousands of rupees?",
-         options=[], answer=str(int(tot25)) if tot25 == int(tot25) else str(tot25),
-         solution="2025 revenues (Rs '000): " + ", ".join(f"{'Epsilon' if k == 'Eps' else k}: {v / 1000:g}" for k, v in rev25.items()) + f". Total = {tot25:g}.",
-         archetype="Aggregation"),
-    dict(topic="Data Interpretation", subtopic="DI - Tables", code="TABLE_DI", format="TITA", difficulty="Medium",
-         question="For how many products did revenue increase from 2024 to 2025 even though the number of units sold decreased?",
-         options=[], answer=str(cnt),
-         solution="Units fell for Alpha, Gamma and Epsilon. Their revenues ('000): " + ", ".join(f"{k if k != 'Eps' else 'Epsilon'} {rev24[k] / 1000:g} -> {rev25[k] / 1000:g}"
-                  for k in ["Alpha", "Gamma", "Eps"]) + f". Revenue rose for Alpha and Epsilon only (Gamma is unchanged). Answer: {cnt}.",
-         archetype="Conditional count - divergence between volume and value"),
     dict(topic="Data Interpretation", subtopic="DI - Tables", code="TABLE_DI", format="MCQ", difficulty="Medium",
-         question="Delta's share of the company's total 2025 revenue (from these five products) is closest to",
-         options=["18%", "20%", "22%", "24%"], answer=min(["18%", "20%", "22%", "24%"], key=lambda o: abs(float(o[:-1]) - share_delta)),
-         solution=f"Delta 2025 revenue = 660 x 500 = 330,000; total = {tot25 * 1000:,.0f}; share = {share_delta:.2f}%.",
-         archetype="Share of total"),
+         question="Which product's revenue grew by 25% from 2024 to 2025?",
+         options=["A", "B", "D", "E"], answer=grow25, solution=s1_work + f" The 25% growth is {grow25}'s.",
+         archetype="Missing-data table: recover the hidden assignment from total and ordering clues"),
+    dict(topic="Data Interpretation", subtopic="DI - Tables", code="TABLE_DI", format="TITA", difficulty="Medium",
+         question="What was C's revenue in 2025, in Rs lakh?",
+         options=[], answer=f"{float(rv1['C']):g}", solution=s1_work + f" C fell 10%: 150 x 0.9 = {float(rv1['C']):g}.",
+         archetype="Missing-data table: value after deduction"),
+    dict(topic="Data Interpretation", subtopic="DI - Tables", code="TABLE_DI", format="TITA", difficulty="Hard",
+         question="For how many of the five products did the average selling price per unit increase from 2024 to 2025?",
+         options=[], answer=str(n_up),
+         solution=s1_work + " Average price (Rs per unit) = revenue in lakh x 100 / units in '000: " +
+                  "; ".join(f"{k}: {float(a):g} -> {float(b):g}" for k, (a, b) in price.items()) + f". It rose for {n_up} products.",
+         archetype="Two-layer DI: derived ratio from deduced values"),
+    dict(topic="Data Interpretation", subtopic="DI - Tables", code="TABLE_DI", format="MCQ", difficulty="Hard",
+         question="If clue 4 were not given, which one of the following could NOT be determined uniquely?",
+         options=["C's revenue in 2025", "The product whose revenue did not change", "The percentage growth in B's revenue",
+                  "The product whose revenue fell"], answer="The percentage growth in B's revenue",
+         solution="Without clue 4, clues 1-3 leave two assignments: (A, B, C, D, E) = (+20%, +25%, -10%, +10%, 0%) and (+25%, +10%, -10%, +20%, 0%). "
+                  "In both, C falls 10% (to 135) and E is unchanged, but B grows 25% in one and 10% in the other.",
+         archetype="Sufficiency: which quantity depends on a removed clue"),
 ])
-check(rev25["Gamma"] == rev24["Gamma"] and cnt == 2, "S1 count")
-check(sorted(g.values())[-1] - sorted(g.values())[-2] > 0.01, "S1 unique max growth")
-check(abs(share_delta - 22) < 0.5, "S1 share option clear")
 
 # ---- Set 2: CHART_DI + CASELET_DI ----
 apps = {"P": (480, 320), "Q": (600, 200), "R": (360, 440), "S": (540, 260)}  # MBA, MSc
@@ -332,7 +358,7 @@ rt, adm = sols[0]
 msc_share = {c: apps[c][1] / sum(apps[c]) for c in apps}
 ctx2 = ("A bar chart (reproduced as data below) shows the number of applications received in 2025 by four colleges P, Q, R and S for their MBA and MSc programmes.\n\n"
         "| College | MBA applications | MSc applications |\n|---|---:|---:|\n" + "\n".join(f"| {c} | {m} | {s} |" for c, (m, s) in apps.items()) +
-        "\n\nAdditional information about MBA admissions:\n"
+        "\n\nAdditional information about admissions:\n"
         "1. The four colleges admitted 10%, 12.5%, 15% and 20% of their MBA applicants, not necessarily in that order, each college having a different rate.\n"
         "2. The number of MBA students admitted by each college was a whole number.\n"
         "3. Q admitted more MBA students than each of the other three colleges.\n"
@@ -340,23 +366,41 @@ ctx2 = ("A bar chart (reproduced as data below) shows the number of applications
         "5. S admitted fewer MBA students than P.\n"
         "6. R admitted more MBA students than P.")
 fewest = min(adm, key=adm.get)
+# Clue 7: MSc admission rate = half the college's MBA rate (all MSc admits must be whole numbers).
+msc_adm = {c: apps[c][1] * rt[c] / 2 for c in apps}
+check(all(v.denominator == 1 for v in msc_adm.values()), "S2 MSc admits integral")
+overall = {c: (adm[c] + msc_adm[c]) / sum(apps[c]) for c in apps}
+best_overall = max(overall, key=overall.get)
+check(sorted(overall.values())[-1] > sorted(overall.values())[-2], "S2 unique best overall")
+n_without6 = 0
+for perm in itertools.permutations(rates):
+    r_ = dict(zip("PQRS", perm)); a_ = {c: apps[c][0] * r_[c] for c in "PQRS"}
+    if any(v.denominator != 1 for v in a_.values()): continue
+    if all(a_["Q"] > a_[c] for c in "PRS") and r_["R"] > r_["P"] and a_["S"] < a_["P"]: n_without6 += 1
+check(n_without6 == 3, f"S2 without clue 6: {n_without6}")
+ctx2 += "\n7. Each college's MSc admission rate was exactly half of its MBA admission rate."
+s2_work = ("S cannot have 12.5% (540 x 0.125 = 67.5 is not a whole number). Conditions 2-5 leave three assignments: (P 12.5, Q 15, R 20, S 10), "
+           "(P 12.5, Q 20, R 15, S 10) and (P 15, Q 12.5, R 20, S 10); condition 6 keeps only the first. MBA admits: " +
+           ", ".join(f"{c} {int(v)}" for c, v in adm.items()) + ".")
 set_add("S2", "CHART_DI+CASELET_DI", ctx2, [
-    dict(topic="Data Interpretation", subtopic="DI - Charts/Graphs", code="CHART_DI", format="MCQ", difficulty="Easy",
-         question="Which college received the highest proportion of its total applications for the MSc programme?",
-         options=["P", "Q", "R", "S"], answer=max(msc_share, key=msc_share.get),
-         solution="MSc share: " + ", ".join(f"{c}: {100 * v:.1f}%" for c, v in msc_share.items()) + ". R is highest (55%).",
-         archetype="Proportion read-off from clustered bars"),
-    dict(topic="Data Interpretation", subtopic="DI - Charts/Graphs", code="CHART_DI", format="TITA", difficulty="Easy",
-         question="By how many did the total number of MBA applications across the four colleges exceed the total number of MSc applications?",
-         options=[], answer=str(sum(v[0] for v in apps.values()) - sum(v[1] for v in apps.values())),
-         solution=f"MBA total = 480 + 600 + 360 + 540 = {sum(v[0] for v in apps.values())}; MSc total = 320 + 200 + 440 + 260 = {sum(v[1] for v in apps.values())}. "
-                  f"Difference = {sum(v[0] for v in apps.values()) - sum(v[1] for v in apps.values())}.",
-         archetype="Difference of category totals"),
-    dict(topic="Data Interpretation", subtopic="DI - Charts/Graphs", code="CHART_DI", format="MCQ", difficulty="Medium",
-         question="For how many colleges is the number of MBA applications more than 1.5 times the number of MSc applications?",
-         options=["0", "1", "2", "3"], answer=str(sum(1 for m, s in apps.values() if m > 1.5 * s)),
-         solution="Ratios MBA/MSc: P 1.5 (not more than 1.5), Q 3.0, R 0.82, S 2.08. Only Q and S qualify, so the answer is 2.",
-         archetype="Threshold count on ratio"),
+    dict(topic="Data Interpretation", subtopic="DI - Charts/Graphs", code="CHART_DI", format="TITA", difficulty="Medium",
+         question="How many MSc students did R admit?",
+         options=[], answer=str(int(msc_adm["R"])),
+         solution=s2_work + f" R's MBA rate is 20%, so its MSc rate is 10%: 440 x 0.10 = {int(msc_adm['R'])}.",
+         archetype="Chart data combined with a deduced rate"),
+    dict(topic="Data Interpretation", subtopic="DI - Charts/Graphs", code="CHART_DI", format="MCQ", difficulty="Hard",
+         question="Taking both programmes together, which college admitted the highest percentage of all the applications it received?",
+         options=["P", "Q", "R", "S"], answer=best_overall,
+         solution=s2_work + " MSc admits (half the MBA rate): " + ", ".join(f"{c} {int(v)}" for c, v in msc_adm.items()) +
+                  ". Overall admission rate = (MBA + MSc admits) / all applications: " +
+                  ", ".join(f"{c} {int(adm[c] + msc_adm[c])}/{sum(apps[c])} = {100 * float(overall[c]):.2f}%" for c in apps) + f". Highest: {best_overall}.",
+         archetype="Combined ratio across chart categories after deduction"),
+    dict(topic="Data Interpretation", subtopic="DI - Charts/Graphs", code="CHART_DI", format="MCQ", difficulty="Hard",
+         question="If condition 6 were not given, how many different assignments of MBA admission rates to the four colleges would be possible?",
+         options=["1", "2", "3", "4"], answer=str(n_without6),
+         solution="Of the 24 ways to assign the four rates, whole-number admits rule out every assignment giving S 12.5%. Checking conditions 3-5 on the rest leaves "
+                  "exactly three: (P 12.5, Q 15, R 20, S 10), (P 12.5, Q 20, R 15, S 10) and (P 15, Q 12.5, R 20, S 10).",
+         archetype="Sufficiency: count of cases when a clue is removed"),
     dict(topic="Data Interpretation", subtopic="DI - Caselets", code="CASELET_DI", format="MCQ", difficulty="Medium",
          question="What was R's MBA admission rate?",
          options=["10%", "12.5%", "15%", "20%"], answer=f"{float(rt['R']) * 100:g}%",
