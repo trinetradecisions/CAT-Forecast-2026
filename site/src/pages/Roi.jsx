@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { useData } from "../lib/data.js";
 import { computeRoi, money } from "../lib/roi.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
+import { SignupForm } from "../components/Signup.jsx";
 
 const DEFAULTS = { salary: 8, raise: 8, every: 3, jump: 15, living: 1.5, oneTime: 0, horizon: 10, tax: true, discount: 0, loanShare: 0, loanRate: 10, loanYears: 7 };
 const CATS = [["All", "All colleges"], ["IIM", "IIMs"], ["Private", "Private"], ["Government", "Govt (non-IIM)"]];
@@ -125,6 +126,15 @@ export default function Roi() {
              note={`After ${H} years you'd still be behind where you'd be without the MBA.`}>
         {bad.map((x) => <RowItem key={x.c.id} {...x} H={H} f={f} maxNet={maxNet} open={open} setOpen={setOpen} />)}
       </Group>
+
+      <section aria-labelledby="updates-h" className="mt-10 rounded-xl border border-accent/30 bg-card p-6">
+        <h2 id="updates-h" className="text-[20px] text-ink">Get updates (optional)</h2>
+        <p className="mt-1 text-[14.5px] leading-relaxed text-ink-soft">
+          We'll email you when fees or placement figures change and when new free tools launch, like the CAT shortlist predictor.
+        </p>
+        <SignupForm page="mba-roi" product="MBA calculator updates" button="Keep me updated"
+                    collegePlaceholder="College you're considering (optional)" doneText="We'll email you when there's an update." />
+      </section>
 
       <section aria-labelledby="how-h" className="mt-12 rounded-xl border border-rule bg-card p-6 text-[14.5px] leading-relaxed text-ink-soft">
         <h2 id="how-h" className="mb-3 text-[22px] text-ink">How this is calculated</h2>
