@@ -302,8 +302,8 @@ function percentileForScaled(score) {
 
 export function neededPercentile(c, inp) {
   const elig = eligibility(c, inp);
-  if (elig.length) return { kind: "ineligible", reasons: elig };
   const gate = gateFor(c, inp);
+  if (elig.length) return { kind: "ineligible", reasons: elig, gate };
   const minO = gate?.o ?? null;
   const W = CAT_WEIGHT[c.slug];
   if (W) {
@@ -316,12 +316,12 @@ export function neededPercentile(c, inp) {
       const pct = percentileForScaled(scaled);
       const low = pct != null && pct < 70 && (minO || 0) < 70; // the reported table has no points below 70
       return { kind: "score", cutoff: actual.value, cycle: actual.cycle, source: actual.source_type, category: actual.category, profile, catPoints, weight: W, scaled,
-               pct: pct == null ? null : Math.max(pct, minO || 0), beyond: pct == null, low, minO };
+               pct: pct == null ? null : Math.max(pct, minO || 0), beyond: pct == null, low, minO, gate };
     }
   }
   if (PERCENTILE_ONLY.has(c.slug)) {
     const pct = latestActual(c, inp, true);
-    if (pct) return { kind: "percentile", pct: Math.max(pct.value, minO || 0), cutoff: pct.value, cycle: pct.cycle, source: pct.source_type, category: pct.category, minO };
+    if (pct) return { kind: "percentile", pct: Math.max(pct.value, minO || 0), cutoff: pct.value, cycle: pct.cycle, source: pct.source_type, category: pct.category, minO, gate };
   }
   return gate ? { kind: "minimum", gate } : { kind: "none" };
 }

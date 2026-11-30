@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { useData } from "../lib/data.js";
 import { BANDS, CATS, DISCIPLINES, FORMULA_NOTES, degreeWarnings, gradPct, mathsDefault, neededPercentile, overallScaled, predict } from "../lib/shortlist.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
@@ -19,15 +19,9 @@ export default function Shortlist() {
   useEffect(() => { try { localStorage.setItem(KEY, JSON.stringify(f)); } catch { /* private mode */ } }, [f]);
 
   const ready = ["pOverall", "pV", "pD", "pQ"].every((k) => f[k] !== "" && !Number.isNaN(+f[k]));
-  const results = useMemo(() => {
-    if (!data || !ready) return [];
-    return data[0].colleges.map((c) => ({ ...predict(c, f), needed: neededPercentile(c, f) })).sort((a, b) => BANDS[a.band].rank - BANDS[b.band].rank);
-  }, [data, f, ready]);
 
   if (!data) return <Loading error={error} />;
   const set = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.type === "checkbox" ? e.target.checked : e.target.value }));
-  const counts = results.reduce((t, r) => ({ ...t, [r.band]: (t[r.band] || 0) + 1 }), {});
-  const est = ready && overallScaled(f);
 
   return (
     <div>
@@ -103,33 +97,7 @@ export default function Shortlist() {
         </fieldset>
       </form>
 
-      {!ready ? (
-        <Needed colleges={data[0].colleges} f={f} />
-      ) : (
-        <section aria-label="Results" className="mt-8">
-          {degreeWarnings(f).map((w) => (
-            <p key={w} role="status" className="mb-3 rounded-[5px] border border-warn/30 bg-warn-soft px-4 py-3 text-[14.5px] text-ink">{w}</p>
-          ))}
-          {f.gradMode === "cgpa" && gradPct(f) > 0 && (
-            <p className="mb-3 text-[14px] text-muted">Your degree counts as {fmt(gradPct(f), 1)}% for colleges that convert CGPA to a percentage.</p>
-          )}
-          <p className="mb-5 text-[15px] leading-relaxed text-ink-soft">
-            {["strong", "likely", "borderline", "low", "meets", "ineligible"].filter((b) => counts[b]).map((b) => `${counts[b]} ${BANDS[b].label.toLowerCase()}`).join(", ")}.
-            {est.estimated && ` Where a college uses your scaled score, we estimate it at ${fmt(est.value, 1)} from your percentile using CAT 2025's reported score table. Enter your real scaled score once results are out.`}
-          </p>
-          {GROUPS.map(([g, title]) => {
-            const rows = results.filter((r) => r.college.group === g);
-            return rows.length ? (
-              <div key={g} className="mb-8">
-                <h2 className="mb-3 text-[22px] text-ink">{title}</h2>
-                <ul className="space-y-2">
-                  {rows.map((r) => <Result key={r.college.slug} r={r} f={f} open={open === r.college.slug} toggle={() => setOpen(open === r.college.slug ? null : r.college.slug)} />)}
-                </ul>
-              </div>
-            ) : null;
-          })}
-        </section>
-      )}
+      <ResultsTable colleges={data[0].colleges} f={f} ready={ready} open={open} setOpen={setOpen} />
 
       <section aria-labelledby="how-h" className="mt-12 rounded-[5px] border border-rule bg-card p-6 text-[14.5px] leading-relaxed text-ink-soft">
         <h2 id="how-h" className="mb-3 text-[22px] text-ink">How this works</h2>
@@ -146,56 +114,6 @@ export default function Shortlist() {
         </p>
       </section>
     </div>
-  );
-}
-
-function Result({ r, f, open, toggle }) {
-  const c = r.college, b = BANDS[r.band];
-  const current = c.cycle === "2027-29";
-  let line;
-  if (r.band === "ineligible") line = [...r.elig, ...r.gateFails.map((x) => `Below the minimum: ${x}`)].join(". ");
-  else if (r.compare?.kind === "score") line = `Your score ${fmt(r.composite.total)} out of ${r.composite.max} vs last year's last call ${r.compare.cutoff} (${r.compare.source === "reported" ? "reported" : "official"})`;
-  else if (r.compare?.kind === "percentile") line = `Your ${f.pOverall} percentile vs last year's call cut-off ${r.compare.cutoff} (${r.compare.source === "reported" ? "reported" : "official"})`;
-  else line = r.gate ? "You clear the published minimum percentiles. The final shortlist uses more than CAT." : "No minimum percentiles published.";
-  return (
-    <li className={`rounded-[5px] border bg-card ${open ? "border-accent/50" : "border-rule"}`}>
-      <button type="button" onClick={toggle} aria-expanded={open} className="w-full px-5 py-4 text-left">
-        <span className="flex flex-wrap items-center gap-2">
-          <span className="text-[16px] font-bold text-ink">{c.name}</span>
-          <Pill tone={b.tone}>{b.label}</Pill>
-          <span className="text-[12px] text-muted">{current ? "2027-29 rules" : "last year's rules (2027-29 not published yet)"}</span>
-        </span>
-        <span className="mt-1.5 block text-[14px] leading-relaxed text-ink-soft">{line}</span>
-        {r.band !== "ineligible" && r.needed && ["score", "percentile"].includes(r.needed.kind) && (
-          <span className="mt-1 block text-[13.5px] text-muted">{neededLine(r.needed, f)}</span>
-        )}
-      </button>
-      {open && (
-        <div className="border-t border-rule px-5 pb-5 pt-4 text-[14px] leading-relaxed text-ink-soft">
-          {r.gate && (
-            <p><strong className="text-ink">Minimum for you: </strong>
-              {[r.gate.o != null && `overall ${r.gate.o}`, r.gate.v != null && `VARC ${r.gate.v}`, r.gate.d != null && `DILR ${r.gate.d}`, r.gate.q != null && `QA ${r.gate.q}`].filter(Boolean).join(", ")}
-            </p>
-          )}
-          {r.composite && (
-            <div className="mt-3">
-              <p className="font-bold text-ink">Your score: {fmt(r.composite.total, r.composite.max === 1 ? 3 : 2)} / {r.composite.max}</p>
-              <Meter value={r.composite.total} max={r.composite.max} cutoff={r.compare?.kind === "score" ? r.compare.cutoff : null} band={r.band} />
-              <ul className="mt-1 grid gap-x-6 sm:grid-cols-2">
-                {r.composite.parts.map(([k, v]) => <li key={k} className="flex justify-between gap-3"><span>{k}</span><span className="tnum">{fmt(v)}</span></li>)}
-              </ul>
-              {r.composite.detail && <p className="mt-2 text-[13px] text-ink-soft">{r.composite.detail}</p>}
-              {r.composite.notes.length > 0 && <p className="mt-2 text-[12.5px] text-muted">{r.composite.notes.join(". ")}.</p>}
-            </div>
-          )}
-          {!r.composite && FORMULA_NOTES[c.slug] && <p className="mt-2"><strong className="text-ink">How they shortlist: </strong>{FORMULA_NOTES[c.slug]}</p>}
-          {r.context && <p className="mt-2 text-[13px] text-muted">Last year the lowest percentile called was {r.context.value} ({r.context.cycle}, {r.context.source_type}). Profile scores mean this varies a lot by person.</p>}
-          {c.sources?.length > 0 && (
-            <p className="mt-3 text-[13px]">Official source: {c.sources.map((s, i) => <a key={i} href={s.url} target="_blank" rel="noopener noreferrer" className="mr-3">{s.title || "admission policy"}</a>)}</p>
-          )}
-        </div>
-      )}
-    </li>
   );
 }
 
@@ -254,43 +172,146 @@ function neededLine(n, f = {}) {
   return `Percentile you'd need: about ${fmt(n.pct, 1)}, our estimate: ${base}, using CAT 2025's reported score table.${noPwd}`;
 }
 
-// Shown before percentiles are entered: what this profile would need, college by college.
-function Needed({ colleges, f }) {
-  const rows = colleges.map((c) => ({ c, n: neededPercentile(c, f) }));
+// One table for every college: published minimums, the percentile you'd need, your score, last year's cut-off and
+// your chance. Click a row for the working and sources.
+function ResultsTable({ colleges, f, ready, open, setOpen }) {
+  const rows = colleges.map((c) => ({ c, n: neededPercentile(c, f), r: ready ? predict(c, f) : null }));
   const hasProfile = Number(f.p10) > 0 && Number(f.p12) > 0 && gradPct(f) > 0;
-  const gateText = (g) => [g.o != null && `overall ${g.o}`, g.v != null && `VARC ${g.v}`, g.d != null && `DILR ${g.d}`, g.q != null && `QA ${g.q}`].filter(Boolean).join(", ");
+  const counts = rows.reduce((t, { n, r }) => {
+    const b = n.kind === "ineligible" ? "ineligible" : r?.band;
+    return b ? { ...t, [b]: (t[b] || 0) + 1 } : t;
+  }, {});
+  const est = ready && overallScaled(f);
   return (
-    <section aria-labelledby="need-h" className="mt-8">
-      <h2 id="need-h" className="text-[24px] text-ink">What percentile would you need?</h2>
-      <p className="mt-2 max-w-[70ch] text-[15px] leading-relaxed text-ink-soft">
-        {hasProfile
-          ? "Worked back from last year's cut-off only where a college publishes both its formula and that cut-off. Elsewhere we show the official minimum percentiles; clearing them gets you considered, not called. Add your percentiles above to check your calls."
-          : "Fill in Class 10, Class 12 and your degree marks above to see this for your profile."}
-      </p>
-      {degreeWarnings(f).filter((w) => !/Enter your bachelor/.test(w)).map((w) => (
-        <p key={w} role="status" className="mt-3 rounded-[5px] border border-warn/30 bg-warn-soft px-4 py-3 text-[14.5px] text-ink">{w}</p>
+    <section aria-label="Results" className="mt-8">
+      {degreeWarnings(f).map((w) => (
+        <p key={w} role="status" className="mb-3 rounded-[5px] border border-warn/30 bg-warn-soft px-4 py-3 text-[14.5px] text-ink">{w}</p>
       ))}
-      {hasProfile && GROUPS.map(([g, title]) => {
-        const list = rows.filter((r) => r.c.group === g);
-        return list.length ? (
-          <div key={g} className="mt-6">
-            <h3 className="mb-2 text-[18px] text-ink">{title}</h3>
-            <ul className="divide-y divide-rule-soft rounded-[5px] border border-rule bg-card">
-              {list.map(({ c, n }) => (
-                <li key={c.slug} className="px-5 py-3 text-[14px] leading-relaxed">
-                  <span className="font-bold text-ink">{c.name}</span>
-                  <span className="mt-0.5 block text-ink-soft">
-                    {n.kind === "ineligible" ? `Not eligible: ${n.reasons.join(". ")}`
-                      : n.kind === "score" || n.kind === "percentile" ? neededLine(n, f)
-                      : n.kind === "minimum" ? `No past cut-off to work back from. Official minimum: ${gateText(n.gate)}.`
-                      : "No minimum percentiles or past cut-off published."}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ) : null;
-      })}
+      {f.gradMode === "cgpa" && gradPct(f) > 0 && (
+        <p className="mb-3 text-[14px] text-muted">Your degree counts as {fmt(gradPct(f), 1)}% for colleges that convert CGPA to a percentage.</p>
+      )}
+      <p className="mb-4 text-[15px] leading-relaxed text-ink-soft">
+        {ready
+          ? <>{["strong", "likely", "borderline", "low", "meets", "ineligible"].filter((b) => counts[b]).map((b) => `${counts[b]} ${BANDS[b].label.toLowerCase()}`).join(", ")}.
+              {est.estimated && ` Where a college uses your scaled score, we estimate it at ${fmt(est.value, 1)} from your percentile using CAT 2025's reported score table. Enter your real scaled score once results are out.`}</>
+          : hasProfile
+            ? "Add your four percentiles above to see your chances. The percentile you'd need is worked out from your profile alone."
+            : "Fill in Class 10, Class 12 and your degree above to see the percentile you'd need, then your percentiles to see your chances."}
+      </p>
+      <div className="overflow-x-auto rounded-[5px] border border-rule bg-card">
+        <table className="w-full min-w-[820px] border-collapse text-left text-[14px]">
+          <thead>
+            <tr className="text-[12px] font-bold uppercase tracking-wide text-muted">
+              <th scope="col" className="sticky left-0 z-10 bg-card px-4 pt-3">College</th>
+              <th scope="col" className="px-2 pt-3 text-right">VARC</th>
+              <th scope="col" className="px-2 pt-3 text-right">DILR</th>
+              <th scope="col" className="px-2 pt-3 text-right">QA</th>
+              <th scope="col" className="px-2 pt-3 text-right">Overall</th>
+              <th scope="col" className="px-3 pt-3 text-right">%ile you'd need</th>
+              <th scope="col" className="px-3 pt-3 text-right">Your score</th>
+              <th scope="col" className="px-3 pt-3 text-right">Last year's cut-off</th>
+              <th scope="col" className="px-4 pt-3">Status</th>
+            </tr>
+            <tr className="border-b border-rule text-[11.5px] text-muted">
+              <td className="sticky left-0 z-10 bg-card px-4 pb-2" />
+              <td colSpan={4} className="px-2 pb-2 text-center">minimum %ile for your category</td>
+              <td colSpan={4} className="pb-2" />
+            </tr>
+          </thead>
+          {GROUPS.map(([g, title]) => {
+            const list = rows.filter((x) => x.c.group === g);
+            return list.length ? (
+              <tbody key={g}>
+                <tr><th colSpan={9} scope="colgroup" className="bg-paper/60 px-4 py-2 text-[13px] font-bold text-ink">{title}</th></tr>
+                {list.map((x) => (
+                  <Row key={x.c.slug} {...x} f={f} open={open === x.c.slug} toggle={() => setOpen(open === x.c.slug ? null : x.c.slug)} />
+                ))}
+              </tbody>
+            ) : null;
+          })}
+        </table>
+      </div>
+      <p className="mt-2 text-[12.5px] leading-relaxed text-muted">
+        "~" is our estimate. "r" marks a cut-off reported from an RTI reply, not published by the institute. Minimums in red are ones you
+        don't clear. Click a college for the working and the official source.
+      </p>
     </section>
+  );
+}
+
+function Row({ c, n, r, f, open, toggle }) {
+  const gate = r?.gate ?? n.gate;
+  const mine = { o: +f.pOverall, v: +f.pV, d: +f.pD, q: +f.pQ };
+  const dash = <span className="text-muted">-</span>;
+  const min = (k) => gate?.[k] == null ? dash
+    : <span className={r && !(mine[k] >= gate[k]) ? "font-bold text-warn" : ""}>{fmt(gate[k])}</span>;
+  const need = n.kind === "score" ? (n.beyond ? "above 99.9" : n.low ? "under 70" : `~${fmt(n.pct, 1)}`) : n.kind === "percentile" ? fmt(n.pct) : null;
+  const score = r?.composite ? `${fmt(r.composite.total, r.composite.max === 1 ? 3 : 2)} / ${r.composite.max}` : r && n.kind === "percentile" ? `${f.pOverall} %ile` : null;
+  const cut = n.cutoff != null ? `${fmt(n.cutoff)}${n.source === "reported" ? " r" : ""}` : null;
+  const inelig = n.kind === "ineligible" || r?.band === "ineligible";
+  return (
+    <>
+      <tr onClick={toggle} className={`cursor-pointer border-b border-rule-soft align-top hover:bg-accent-soft/40 ${open ? "bg-accent-soft/40" : ""}`}>
+        <th scope="row" className={`sticky left-0 z-10 px-4 py-3 font-bold text-ink ${open ? "bg-accent-soft" : "bg-card"}`}>
+          <button type="button" aria-expanded={open} onClick={(e) => { e.stopPropagation(); toggle(); }} className="flex items-start gap-2 text-left">
+            <span aria-hidden className="mt-0.5 w-3 shrink-0 text-muted">{open ? "-" : "+"}</span>
+            <span>{c.name}</span>
+          </button>
+        </th>
+        <td className="px-2 py-3 text-right tnum">{min("v")}</td>
+        <td className="px-2 py-3 text-right tnum">{min("d")}</td>
+        <td className="px-2 py-3 text-right tnum">{min("q")}</td>
+        <td className="px-2 py-3 text-right tnum">{min("o")}</td>
+        <td className="px-3 py-3 text-right tnum font-bold text-ink">{n.kind === "ineligible" ? dash : need ?? dash}</td>
+        <td className="whitespace-nowrap px-3 py-3 text-right tnum">{score ?? dash}</td>
+        <td className="px-3 py-3 text-right tnum">{cut ?? dash}</td>
+        <td className="whitespace-nowrap px-4 py-3">
+          {inelig ? <Pill tone="warn">Not eligible</Pill>
+            : r ? <Pill tone={BANDS[r.band].tone}>{BANDS[r.band].label}</Pill>
+            : <span className="text-[13px] text-muted">Add %iles</span>}
+        </td>
+      </tr>
+      {open && (
+        <tr className="border-b border-rule">
+          <td colSpan={9} className="bg-paper/40 px-5 py-4">
+            <div className="sticky left-5 max-w-[calc(100vw-5rem)] sm:max-w-3xl">
+              <Details c={c} n={n} r={r} f={f} />
+            </div>
+          </td>
+        </tr>
+      )}
+    </>
+  );
+}
+
+function Details({ c, n, r, f }) {
+  const current = c.cycle === "2027-29";
+  const reasons = n.kind === "ineligible" ? n.reasons : r?.band === "ineligible" ? [...r.elig, ...r.gateFails.map((x) => `Below the minimum: ${x}`)] : [];
+  return (
+    <div className="text-[14px] leading-relaxed text-ink-soft">
+      <p className="text-[12.5px] text-muted">{current ? "Using the 2027-29 rules." : "Using last year's rules; 2027-29 rules aren't published yet."}</p>
+      {reasons.length > 0 && <p className="mt-2 font-bold text-warn">{reasons.join(". ")}.</p>}
+      {r?.compare?.kind === "score" && <p className="mt-2">Your score {fmt(r.composite.total)} out of {r.composite.max} vs last year's last call {r.compare.cutoff} ({r.compare.source === "reported" ? "reported" : "official"}). Within 3 points either side is "Borderline".</p>}
+      {r?.compare?.kind === "percentile" && <p className="mt-2">Your {f.pOverall} percentile vs last year's call cut-off {r.compare.cutoff} ({r.compare.source === "reported" ? "reported" : "official"}).</p>}
+      {r && !r.compare && r.band === "meets" && <p className="mt-2">{r.gate ? "You clear the published minimum percentiles. The final shortlist uses more than CAT." : "No minimum percentiles published."}</p>}
+      {["score", "percentile"].includes(n.kind) && <p className="mt-2">{neededLine(n, f)}</p>}
+      {n.kind === "minimum" && <p className="mt-2">No past cut-off on the same scale to work back from, so we show only the official minimums.</p>}
+      {r?.composite && (
+        <div className="mt-3">
+          <p className="font-bold text-ink">Your score: {fmt(r.composite.total, r.composite.max === 1 ? 3 : 2)} / {r.composite.max}</p>
+          <Meter value={r.composite.total} max={r.composite.max} cutoff={r.compare?.kind === "score" ? r.compare.cutoff : null} band={r.band} />
+          <ul className="mt-1 grid gap-x-6 sm:grid-cols-2">
+            {r.composite.parts.map(([k, v]) => <li key={k} className="flex justify-between gap-3"><span>{k}</span><span className="tnum">{fmt(v)}</span></li>)}
+          </ul>
+          {r.composite.detail && <p className="mt-2 text-[13px]">{r.composite.detail}</p>}
+          {r.composite.notes.length > 0 && <p className="mt-2 text-[12.5px] text-muted">{r.composite.notes.join(". ")}.</p>}
+        </div>
+      )}
+      {!r?.composite && FORMULA_NOTES[c.slug] && <p className="mt-2"><strong className="text-ink">How they shortlist: </strong>{FORMULA_NOTES[c.slug]}</p>}
+      {r?.context && <p className="mt-2 text-[13px] text-muted">Last year the lowest percentile called was {r.context.value} ({r.context.cycle}, {r.context.source_type}). Profile scores mean this varies a lot by person.</p>}
+      {c.sources?.length > 0 && (
+        <p className="mt-3 text-[13px]">Official source: {c.sources.map((s, i) => <a key={i} href={s.url} target="_blank" rel="noopener noreferrer" className="mr-3">{s.title || "admission policy"}</a>)}</p>
+      )}
+    </div>
   );
 }
