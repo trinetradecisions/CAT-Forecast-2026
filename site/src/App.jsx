@@ -9,12 +9,14 @@ const Home = lazy(() => import("./pages/Home.jsx"));
 const Paper = lazy(() => import("./pages/Paper.jsx"));
 const Archive = lazy(() => import("./pages/Archive.jsx"));
 const Roi = lazy(() => import("./pages/Roi.jsx"));
+const Interviews = lazy(() => import("./pages/Interviews.jsx"));
 
 const ROUTES = [
   { path: "/", label: "Home", Component: Home },
   { path: "/predicted-paper", label: "Predicted Paper", Component: Paper, prefetch: ["questions", "blueprint"], load: () => import("./pages/Paper.jsx") },
   { path: "/previous-papers", label: "Previous Papers", Component: Archive, prefetch: ["papers"], load: () => import("./pages/Archive.jsx") },
   { path: "/mba-roi", label: "MBA Calculator", Component: Roi, prefetch: ["colleges"], load: () => import("./pages/Roi.jsx") },
+  { path: "/interviews", label: "Interviews", Component: Interviews, prefetch: ["interviews"], load: () => import("./pages/Interviews.jsx") },
 ];
 
 const currentPath = () => (window.location.hash.replace(/^#/, "") || "/").split("?")[0];
@@ -50,7 +52,7 @@ export default function App() {
   const base = "/" + (path.split("/")[1] || "");
   const route = ROUTES.find((r) => r.path === base) || ROUTES[0];
   useEffect(() => {
-    document.title = route.path === "/" ? "CAT 2026 Predicted Paper" : route.path === "/mba-roi" ? "Is an MBA worth it for you? · Free MBA ROI calculator" : `${route.label} · CAT 2026 Predicted Paper`;
+    document.title = route.path === "/" ? "CAT 2026 Predicted Paper" : route.path === "/mba-roi" ? "Is an MBA worth it for you? · Free MBA ROI calculator" : route.path === "/interviews" ? "IIM & B-school interview experiences · CAT 2026" : `${route.label} · CAT 2026 Predicted Paper`;
   }, [route]);
 
   return (

@@ -17,3 +17,8 @@ data/page_images/
 
 # College research downloads (third-party documents; sources are cited in data/colleges/sources.csv)
 data/colleges/raw/
+
+# Interview research files keep source links; only the rewritten, link-free site/public/data/interviews.json is published
+data/interviews/raw/
+data/interviews/interviews.jsonl
+data/interviews/questions.csv
