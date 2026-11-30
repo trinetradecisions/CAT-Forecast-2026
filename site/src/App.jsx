@@ -11,6 +11,7 @@ const Archive = lazy(() => import("./pages/Archive.jsx"));
 const Roi = lazy(() => import("./pages/Roi.jsx"));
 const Interviews = lazy(() => import("./pages/Interviews.jsx"));
 const Shortlist = lazy(() => import("./pages/Shortlist.jsx"));
+const Casebooks = lazy(() => import("./pages/Casebooks.jsx"));
 
 const ROUTES = [
   { path: "/", label: "Home", Component: Home, prefetch: ["interviews", "colleges"] },
@@ -18,6 +19,7 @@ const ROUTES = [
   { path: "/interviews", label: "Interviews", Component: Interviews, prefetch: ["interviews"], load: () => import("./pages/Interviews.jsx") },
   { path: "/mba-roi", label: "MBA Calculator", Component: Roi, prefetch: ["colleges"], load: () => import("./pages/Roi.jsx") },
   { path: "/predicted-paper", label: "2026 Forecast", Component: Paper, prefetch: ["questions", "blueprint"], load: () => import("./pages/Paper.jsx") },
+  { path: "/casebooks", label: "Casebooks", Component: Casebooks, load: () => import("./pages/Casebooks.jsx") },
   { path: "/previous-papers", label: "Past Papers", Component: Archive, prefetch: ["papers"], load: () => import("./pages/Archive.jsx") },
 ];
 
@@ -61,6 +63,7 @@ export default function App() {
       "/mba-roi": "Is an MBA worth it for you? Free MBA calculator | CAT Forecast",
       "/predicted-paper": "CAT 2026 forecast and practice questions | CAT Forecast",
       "/previous-papers": "CAT past papers, 1991 to 2025 | CAT Forecast",
+      "/casebooks": "Free consulting casebooks from IIMs, ISB, IITs and SRCC | CAT Forecast",
     };
     document.title = TITLES[route.path] || `${route.label} | CAT Forecast`;
   }, [route]);
