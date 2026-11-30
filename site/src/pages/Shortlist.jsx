@@ -189,8 +189,10 @@ function neededLine(n, f = {}) {
   const name = { nc_obc: "NC-OBC", ews: "EWS", sc: "SC", st: "ST", pwd: "PwD" }[n.category] || "";
   const cat = name ? ` ${name}` : "";
   const noPwd = f.pwd && n.category !== "pwd" ? " No PwD figure was published, so this uses your category's." : "";
-  const src = n.source === "reported" ? "reported" : "official";
-  if (n.kind === "percentile") return `Percentile you'd need: about ${fmt(n.pct)} (last year's${cat} cut-off, ${src}).${noPwd}`;
+  const src = n.source === "reported" ? "reported" : n.source === "third-party" ? "third-party figure, not verified" : "official";
+  if (n.kind === "percentile") return n.pct > n.cutoff
+    ? `Percentile you'd need: at least ${fmt(n.pct)}, the official minimum for your category, which is higher than last year's${cat} cut-off of ${fmt(n.cutoff)} (${src}).${noPwd}`
+    : `Percentile you'd need: about ${fmt(n.pct)} (last year's${cat} cut-off, ${src}).${noPwd}`;
   const base = `last year's${cat} cut-off ${fmt(n.cutoff)} (${src}) minus your ${fmt(n.profile)} profile points leaves ${fmt(n.catPoints)} CAT points, a scaled score of about ${fmt(n.scaled, 1)}`;
   if (n.beyond) return `Percentile you'd need: above 99.9, our estimate: ${base}, more than the 99.9 percentile scored in CAT 2025.${noPwd}`;
   if (n.low) return `Percentile you'd need: under 70, our estimate: ${base}. Last year's score table starts at 70, so we can't be more exact.${noPwd}`;
@@ -263,7 +265,7 @@ function ResultsTable({ colleges, f, mode, ready, open, setOpen }) {
       </div>
       <p className="mt-2 text-[12.5px] leading-relaxed text-muted">
         {need
-          ? `"~" is our estimate. A dash means the college doesn't publish enough to work it out. "r" marks a cut-off reported from an RTI reply, not published by the institute. Click a college for the working and the official source.`
+          ? `"~" is an estimate. "at least" is the official minimum, where there's no cut-off to work back from: clearing it gets you considered, not called. "r" marks a cut-off reported from an RTI reply; "u" a figure from a third-party compilation we haven't verified. Cut-offs are on each college's own scale. Click a college for the working and the source.`
           : `"r" marks a cut-off reported from an RTI reply, not published by the institute. Minimums in red are ones you don't clear. Click a college for the working and the official source.`}
       </p>
     </section>
@@ -276,9 +278,13 @@ function Row({ c, n, r, f, mode, cols, open, toggle }) {
   const dash = <span className="text-muted">-</span>;
   const min = (k) => gate?.[k] == null ? dash
     : <span className={r && !(mine[k] >= gate[k]) ? "font-bold text-warn" : ""}>{fmt(gate[k])}</span>;
-  const need = n.kind === "score" ? (n.beyond ? "above 99.9" : n.low ? "under 70" : `~${fmt(n.pct, 1)}`) : n.kind === "percentile" ? fmt(n.pct) : null;
+  const tp = n.source === "third-party";
+  const need = n.kind === "score" ? (n.beyond ? "above 99.9" : n.low ? "under 70" : `~${fmt(n.pct, 1)}`)
+    : n.kind === "percentile" ? (n.pct > n.cutoff ? `at least ${fmt(n.pct)}` : `${tp ? "~" : ""}${fmt(n.pct)}`)
+    : n.kind === "minimum" && n.gate?.o != null ? `at least ${fmt(n.gate.o)}` : null;
   const score = r?.composite ? `${fmt(r.composite.total, r.composite.max === 1 ? 3 : 2)} / ${r.composite.max}` : r && n.kind === "percentile" ? `${f.pOverall} %ile` : null;
-  const cut = n.cutoff != null ? `${fmt(n.cutoff)}${n.source === "reported" ? " r" : ""}` : null;
+  const mark = (src) => (src === "reported" ? " r" : src === "third-party" ? " u" : "");
+  const cut = n.cutoff != null ? `${fmt(n.cutoff)}${mark(n.source)}` : n.last ? `${fmt(n.last.value, 3)}${mark(n.last.source_type)}` : null;
   const inelig = n.kind === "ineligible" || r?.band === "ineligible";
   return (
     <>

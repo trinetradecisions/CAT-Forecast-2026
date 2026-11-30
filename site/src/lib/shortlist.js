@@ -158,6 +158,15 @@ const COMPOSITES = {
     return { max: 45, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", "CAT taken as scaled score / 204 x 20",
       inp.gradMode === "cgpa" && "Degree % converted with VGSoM's formula: 60 + (40/3.5) x (CGPA/scale x 10 - 6.5)", "Work experience counted as on 31 July 2026", "Master's rating (E) not included"].filter(Boolean) };
   },
+  // IIFT MBA (IB/BA), 2026-28 as reported (Careers360; the official prospectus is behind an OTP form):
+  // CAT score / maximum x 90 + work experience (max 5, peaks at 30-36 months) + 5 for female / other gender.
+  iift(inp) {
+    const s = overallScaled(inp), m = +inp.weMonths || 0;
+    const we = m < 6 ? 0 : m <= 12 ? 1 : m <= 18 ? 2 : m <= 24 ? 3 : m <= 30 ? 4 : m <= 36 ? 5 : m <= 42 ? 4 : m <= 48 ? 3 : m <= 54 ? 2 : m <= 60 ? 1 : 0;
+    const parts = [["CAT (90)", (90 * s.value) / MAX_POSSIBLE], ["Work experience (5)", we], ["Gender diversity (5)", nonMale(inp) ? 5 : 0]];
+    return { max: 100, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", "Formula as reported for 2026-28, not from an IIFT document",
+      "Maximum CAT score taken as 204"].filter(Boolean) };
+  },
   // IIM Calcutta, MBA 2027-29 policy: (A/B) x 56 + Class 10 (max 10) + Class 12 (max 15) + 4 for female/transgender.
   iim_calcutta(inp) {
     const s = overallScaled(inp);
@@ -287,7 +296,27 @@ export function predict(c, inp) {
 // (IIM Calcutta, IIT Delhi DMS, IIT Madras DoMS), or calls go on percentile alone (JAP, IISc). Your profile points
 // are taken off last year's cut-off; the CAT points left are turned into a scaled score and then a percentile using
 // CAT 2025's reported score table. Everywhere else we show only the published minimum percentiles.
-const CAT_WEIGHT = { iim_calcutta: 56, iit_delhi_dms: 65, iit_madras_doms: 75 };
+const CAT_WEIGHT = { iim_calcutta: 56, iit_delhi_dms: 65, iit_madras_doms: 75, iift: 90, iit_kharagpur_vgsom: 20 };
+
+// Figures from a third-party compilation the site owner supplied ("B-School Composite Score RTI Cutoffs &
+// Shortlisting Criteria"), NOT verified against institute documents. Used only to fill gaps where we have no official
+// or RTI figure; where an official figure exists it always wins. No PwD figures are given, so PwD uses the category's.
+const THIRD_PARTY = {
+  percentile: {
+    iim_mumbai: { general: 94, ews: 88, nc_obc: 88, sc: 78, st: 68 },
+    cap_2027: { general: 81, ews: 70, nc_obc: 70, sc: 55, st: 40 },
+    iim_rohtak: { general: 83, ews: 75, nc_obc: 75, sc: 60, st: 50 },
+    iit_kanpur: { general: 90, ews: 85, nc_obc: 82, sc: 70, st: 60 },
+  },
+  score: {
+    iift: { general: 25, ews: 19.5, nc_obc: 18.5, sc: 14, st: 10.5 },
+    iit_kharagpur_vgsom: { general: 20.8, ews: 16.5, nc_obc: 15.5, sc: 11.5, st: 8.5 },
+  },
+};
+const thirdParty = (kind, c, inp) => {
+  const v = THIRD_PARTY[kind][c.slug]?.[inp.category];
+  return v == null ? null : { value: v, cycle: "last year", source_type: "third-party", category: inp.category, scale: kind };
+};
 
 function percentileForScaled(score) {
   const c = CURVE_2025.o;
@@ -307,7 +336,7 @@ export function neededPercentile(c, inp) {
   const minO = gate?.o ?? null;
   const W = CAT_WEIGHT[c.slug];
   if (W) {
-    const actual = latestActual(c, inp);
+    const actual = latestActual(c, inp) || thirdParty("score", c, inp);
     if (actual && !/percentile/i.test(actual.scale || "")) {
       const r = COMPOSITES[c.slug]({ ...inp, pOverall: "0", scaled: "" }); // CAT part is the first entry; with no CAT it is 0
       const profile = r.parts.slice(1).reduce((t, [, v]) => t + v, 0);
@@ -323,5 +352,9 @@ export function neededPercentile(c, inp) {
     const pct = latestActual(c, inp, true);
     if (pct) return { kind: "percentile", pct: Math.max(pct.value, minO || 0), cutoff: pct.value, cycle: pct.cycle, source: pct.source_type, category: pct.category, minO, gate };
   }
-  return gate ? { kind: "minimum", gate } : { kind: "none" };
+  const tp = thirdParty("percentile", c, inp);
+  if (tp) return { kind: "percentile", pct: Math.max(tp.value, minO || 0), cutoff: tp.value, cycle: tp.cycle, source: tp.source_type, category: tp.category, minO, gate };
+  // Nothing to work back from: the official minimum overall percentile is still a real floor.
+  const last = latestActual(c, inp); // shown for reference only; on the college's own scale
+  return gate ? { kind: "minimum", gate, last } : { kind: "none", last };
 }
