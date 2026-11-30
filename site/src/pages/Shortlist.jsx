@@ -24,14 +24,17 @@ export default function Shortlist() {
   useEffect(() => { try { localStorage.setItem("shortlist-mode", mode); } catch { /* private mode */ } setOpen(null); }, [mode]);
 
   const ready = mode === "call" && ["pOverall", "pV", "pD", "pQ"].every((k) => f[k] !== "" && !Number.isNaN(+f[k]));
-  // Count a profile check once per browser session, when results first show (profile filled in).
+  // Results show only after "Predict now"; each tool's first prediction in a visit adds 1 to the shared counter.
   const [checks, hitCheck] = useCounter("call-predictor");
+  const [shown, setShown] = useState({ need: false, call: false });
   const filled = Number(f.p10) > 0 && Number(f.p12) > 0 && (Number(f.pGrad) > 0 || Number(f.cgpa) > 0);
-  useEffect(() => {
-    if (!filled) return;
-    try { if (sessionStorage.getItem("counted-check")) return; sessionStorage.setItem("counted-check", "1"); } catch { /* private mode */ }
-    hitCheck();
-  }, [filled, hitCheck]);
+  const canPredict = filled && (mode === "need" || ready);
+  const onPredict = (e) => {
+    e.preventDefault();
+    if (!canPredict) return;
+    if (!shown[mode]) { setShown((s) => ({ ...s, [mode]: true })); hitCheck(); }
+    setTimeout(() => document.getElementById("results")?.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
+  };
 
   if (!data) return <Loading error={error} />;
   const set = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.type === "checkbox" ? e.target.checked : e.target.value }));
@@ -67,7 +70,7 @@ export default function Shortlist() {
         )}
       </header>
 
-      <form className="rounded-[5px] border border-rule bg-card p-5 sm:p-6" onSubmit={(e) => e.preventDefault()} aria-label={mode === "call" ? "Your CAT and profile" : "Your profile"}>
+      <form className="rounded-[5px] border border-rule bg-card p-5 sm:p-6" onSubmit={onPredict} aria-label={mode === "call" ? "Your CAT and profile" : "Your profile"}>
         {mode === "call" && (
           <fieldset className="mb-6 grid min-w-0 gap-4 sm:grid-cols-2 lg:grid-cols-5">
             <legend className="mb-3 text-[15px] font-bold text-ink">Your CAT 2026 percentiles</legend>
@@ -130,9 +133,25 @@ export default function Shortlist() {
             <label className="flex items-start gap-2"><input id="profQual" name="profQual" type="checkbox" checked={f.profQual} onChange={set("profQual")} className="mt-1 h-4 w-4 shrink-0 accent-[var(--color-accent)]" /> I'm a CA, CS, CMA, CFA or FRM</label>
           </div>
         </fieldset>
+        <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-rule pt-5">
+          <button type="submit" disabled={!canPredict}
+                  className="rounded-md bg-accent px-6 py-2.5 text-[16px] font-bold text-paper hover:bg-accent-strong disabled:cursor-not-allowed disabled:opacity-50">
+            Predict now
+          </button>
+          {!canPredict && (
+            <span className="text-[14px] text-muted">
+              Fill in {[mode === "call" && !ready && "your four percentiles", !filled && "Class 10, Class 12 and your degree marks"].filter(Boolean).join(" and ")} first.
+            </span>
+          )}
+          {canPredict && shown[mode] && <span className="text-[14px] text-muted">Results below update as you change your details.</span>}
+        </div>
       </form>
 
-      <ResultsTable colleges={data[0].colleges} f={f} mode={mode} ready={ready} open={open} setOpen={setOpen} />
+      {shown[mode] && (
+        <div id="results" className="scroll-mt-20">
+          <ResultsTable colleges={data[0].colleges} f={f} mode={mode} ready={ready} open={open} setOpen={setOpen} />
+        </div>
+      )}
 
       <section aria-labelledby="how-h" className="mt-12 rounded-[5px] border border-rule bg-card p-6 text-[14.5px] leading-relaxed text-ink-soft">
         <h2 id="how-h" className="mb-3 text-[22px] text-ink">How this works</h2>
