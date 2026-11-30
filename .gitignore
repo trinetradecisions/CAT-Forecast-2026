@@ -22,3 +22,4 @@ data/colleges/raw/
 data/interviews/raw/
 data/interviews/interviews.jsonl
 data/interviews/questions.csv
+.counter_admin_keys

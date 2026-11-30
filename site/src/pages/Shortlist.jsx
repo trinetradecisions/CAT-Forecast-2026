@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useData } from "../lib/data.js";
+import { fmtCount, useCounter } from "../lib/counter.js";
 import { BANDS, CATS, DISCIPLINES, FORMULA_NOTES, degreeWarnings, gradPct, mathsDefault, neededPercentile, overallScaled, predict } from "../lib/shortlist.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
 
@@ -23,6 +24,14 @@ export default function Shortlist() {
   useEffect(() => { try { localStorage.setItem("shortlist-mode", mode); } catch { /* private mode */ } setOpen(null); }, [mode]);
 
   const ready = mode === "call" && ["pOverall", "pV", "pD", "pQ"].every((k) => f[k] !== "" && !Number.isNaN(+f[k]));
+  // Count a profile check once per browser session, when results first show (profile filled in).
+  const [checks, hitCheck] = useCounter("call-predictor");
+  const filled = Number(f.p10) > 0 && Number(f.p12) > 0 && (Number(f.pGrad) > 0 || Number(f.cgpa) > 0);
+  useEffect(() => {
+    if (!filled) return;
+    try { if (sessionStorage.getItem("counted-check")) return; sessionStorage.setItem("counted-check", "1"); } catch { /* private mode */ }
+    hitCheck();
+  }, [filled, hitCheck]);
 
   if (!data) return <Loading error={error} />;
   const set = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.type === "checkbox" ? e.target.checked : e.target.value }));
@@ -37,6 +46,7 @@ export default function Shortlist() {
         ))}
       </div>
       <header className="mb-8 max-w-3xl">
+        {checks != null && <p className="mb-3 text-[15px] text-ink-soft"><strong className="font-serif text-[20px] text-ink tnum">{fmtCount(checks)}</strong> have checked their calls</p>}
         {mode === "need" ? (
           <>
             <h1 className="text-[34px] text-ink sm:text-[44px]">What percentile do you need?</h1>

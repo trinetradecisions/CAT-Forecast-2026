@@ -1,5 +1,6 @@
 import { track } from "@vercel/analytics";
 import { CONTACT_EMAIL, PageHeader } from "../components/ui.jsx";
+import { fmtCount, useCounter } from "../lib/counter.js";
 
 // Books whose notices allow no restriction we could find are hosted here (public/casebooks/). Books whose notice says
 // they may not be reproduced without the club's permission are NOT hosted: we send readers to the club itself.
@@ -87,21 +88,16 @@ function Tags({ b, extra }) {
 
 export default function Casebooks() {
   const base = import.meta.env.BASE_URL;
-  const log = (action, b) => track("casebook", { action, book: b.title });
+  const [count, hit] = useCounter("casebooks");
+  const log = (action, b) => { track("casebook", { action, book: b.title }); hit(); };
   return (
     <div>
       <PageHeader title="Consulting casebooks">
         Casebooks, case guides and guesstimate books from the consulting clubs of IIMs, ISB, IITs and SRCC. Free, no sign-up.
       </PageHeader>
-
-      <dl className="mb-10 grid max-w-xl grid-cols-3 gap-3">
-        {[[HOSTED.length + FROM_CLUB.length, "books"], [HOSTED.length, "to download here"], [FROM_CLUB.length, "from the clubs"]].map(([n, l]) => (
-          <div key={l} className="rounded-[5px] border border-rule bg-card px-4 py-3">
-            <dd className="font-serif text-[28px] font-bold text-ink tnum">{n}</dd>
-            <dt className="text-[13px] text-muted">{l}</dt>
-          </div>
-        ))}
-      </dl>
+      {count != null && (
+        <p className="-mt-4 mb-10 text-[16px] text-ink-soft"><strong className="font-serif text-[22px] text-ink tnum">{fmtCount(count)}</strong> have downloaded so far</p>
+      )}
 
       <section aria-labelledby="dl-h">
         <h2 id="dl-h" className="text-[24px] text-ink">Download free</h2>
