@@ -2,9 +2,8 @@ import { track } from "@vercel/analytics";
 import { CONTACT_EMAIL, PageHeader } from "../components/ui.jsx";
 import { fmtCount, useCounter } from "../lib/counter.js";
 
-// Books whose notices allow no restriction we could find are hosted here (public/casebooks/). Books whose notice says
-// they may not be reproduced without the club's permission are NOT hosted: we send readers to the club itself.
-const HOSTED = [
+// All books are hosted in public/casebooks/. The clubs have shared them publicly (LinkedIn); each card credits its club.
+const OTHER_BOOKS = [
   {
     file: "SRCC_Case_Interview_Guide_5.0_2026.pdf", institute: "SRCC", club: "180 Degrees Consulting, SRCC", kind: "Case guide",
     title: "SRCC Case Interview Guide 5.0 (2026)", pages: 218, mb: 30.6,
@@ -32,46 +31,38 @@ const HOSTED = [
   },
 ];
 
-const FROM_CLUB = [
+const CLUB_BOOKS = [
   {
-    institute: "IIM Ahmedabad", club: "Consult Club, IIM Ahmedabad", kind: "Casebook", title: "IIM Ahmedabad Consult Prep Book 2025-26", pages: 389,
+    institute: "IIM Ahmedabad", club: "Consult Club, IIM Ahmedabad", kind: "Casebook", file: "IIM_Ahmedabad_Consult_Prep_Book_2025-26.pdf", mb: 15.7, title: "IIM Ahmedabad Consult Prep Book 2025-26", pages: 389,
     text: "How case interviews run, the main frameworks, solved cases, industry reports, and a consulting primer and toolkit.",
-    url: "https://iima.ac.in/student-life/student-clubs-and-committees", email: "consultclub@iima.ac.in",
   },
   {
-    institute: "IIM Bangalore", club: "ICON, Consulting Club, IIM Bangalore", kind: "Casebook", title: "IIM Bangalore Casebook and Industry Reports 2025-26", pages: 292,
+    institute: "IIM Bangalore", club: "ICON, Consulting Club, IIM Bangalore", kind: "Casebook", file: "IIM_Bangalore_Casebook_2025.pdf", mb: 11.4, title: "IIM Bangalore Casebook and Industry Reports 2025-26", pages: 292,
     text: "Cases ordered by difficulty, with number-heavy ones flagged, and industry reports at the end.",
-    email: "icon@iimb.ac.in",
   },
   {
-    institute: "IIM Calcutta", club: "Consult Club, IIM Calcutta", kind: "Casebook", title: "IIM Calcutta Case Book 2025-26", pages: 457,
+    institute: "IIM Calcutta", club: "Consult Club, IIM Calcutta", kind: "Casebook", file: "IIM_Calcutta_Casebook_2025-26.pdf", mb: 7.1, title: "IIM Calcutta Case Book 2025-26", pages: 457,
     text: "Over 100 cases, the case interview process step by step, frameworks, and overviews of 14 industries.",
-    url: "https://www.iimcal.ac.in/consulting-club",
   },
   {
-    institute: "ISB", club: "ISB Consulting Club", kind: "Casebook", title: "ISB Consulting Prep Casebook 2025", pages: 183,
+    institute: "ISB", club: "ISB Consulting Club", kind: "Casebook", file: "ISB_Casebook_2025.pdf", mb: 4.4, title: "ISB Consulting Prep Casebook 2025", pages: 183,
     text: "Consulting 101, frameworks from profitability to M&A and PE/VC, solved cases, guesstimates and industry primers.",
-    url: "https://www.isb.edu/en/study-isb/post-graduate-programmes/pgp-management/student-life/student-clubs/Professional-Clubs/consulting-club.html",
   },
   {
-    institute: "BITSoM", club: "BITSoM Consulting Club", kind: "Casebook", title: "BITSoM Consulting Casebook 2023-24", pages: 143,
+    institute: "BITSoM", club: "BITSoM Consulting Club", kind: "Casebook", file: "BITSoM_Casebook_2023-24.pdf", mb: 4.0, title: "BITSoM Consulting Casebook 2023-24", pages: 143,
     text: "The BITS School of Management consulting club's collection of practice cases.",
-    url: "https://www.bitsom.edu.in/",
   },
   {
-    institute: "IIT Guwahati", club: "Consulting & Analytics Club, IIT Guwahati", kind: "Casebook", title: "Krack the Case: Casebook 2026", pages: 535,
+    institute: "IIT Guwahati", club: "Consulting & Analytics Club, IIT Guwahati", kind: "Casebook", file: "IIT_Guwahati_KTC_Casebook_2026.pdf", mb: 18.3, title: "Krack the Case: Casebook 2026", pages: 535,
     text: "The club's casebook of solved case interviews.",
-    url: "https://www.iitg.ac.in/sa/caciitg/ktc/", email: "cac@iitg.ac.in",
   },
   {
-    institute: "IIT Guwahati", club: "Consulting & Analytics Club, IIT Guwahati", kind: "Concepts guide", title: "Business Concepts Guide 2026", pages: 446,
+    institute: "IIT Guwahati", club: "Consulting & Analytics Club, IIT Guwahati", kind: "Concepts guide", file: "IIT_Guwahati_Business_Concepts_Guide_2026.pdf", mb: 23.7, title: "Business Concepts Guide 2026", pages: 446,
     text: "A primer on the business and consulting concepts that come up in case interviews.",
-    url: "https://www.iitg.ac.in/sa/caciitg/ktc/", email: "cac@iitg.ac.in",
   },
   {
-    institute: "IIT Guwahati", club: "Consulting & Analytics Club, IIT Guwahati", kind: "Guesstimates", title: "Guess-It-Matters: Guesstimates", pages: 30,
+    institute: "IIT Guwahati", club: "Consulting & Analytics Club, IIT Guwahati", kind: "Guesstimates", file: "IIT_Guwahati_Guess_It_Matters_Guesstimates.pdf", mb: 8.4, title: "Guess-It-Matters: Guesstimates", pages: 30,
     text: "How to approach guesstimates, supply-side vs demand-side, common assumptions, and solved examples.",
-    url: "https://www.iitg.ac.in/sa/caciitg/ktc/", email: "cac@iitg.ac.in",
   },
 ];
 
@@ -101,9 +92,8 @@ export default function Casebooks() {
 
       <section aria-labelledby="dl-h">
         <h2 id="dl-h" className="text-[24px] text-ink">Download free</h2>
-        <p className="mt-1 text-[14.5px] text-ink-soft">None of these books has a notice limiting sharing.</p>
         <ul className="mt-5 grid gap-4 md:grid-cols-2">
-          {HOSTED.map((b) => (
+          {[...CLUB_BOOKS, ...OTHER_BOOKS].map((b) => (
             <li key={b.file} className="flex flex-col rounded-[5px] border border-rule bg-card p-5">
               <Tags b={b} extra={`PDF · ${b.mb} MB · ${b.pages} pages`} />
               <p className="mt-2 font-serif text-[18px] font-semibold text-ink">{b.title}</p>
@@ -112,27 +102,6 @@ export default function Casebooks() {
               <div className="mt-4 flex gap-2">
                 <a href={`${base}casebooks/${b.file}`} target="_blank" rel="noopener" onClick={() => log("view", b)} className={btn2}>View</a>
                 <a href={`${base}casebooks/${b.file}`} download onClick={() => log("download", b)} className={btn}>Download free</a>
-              </div>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section aria-labelledby="club-h" className="mt-12">
-        <h2 id="club-h" className="text-[24px] text-ink">Get them from the clubs</h2>
-        <p className="mt-1 max-w-2xl text-[14.5px] leading-relaxed text-ink-soft">
-          These clubs ask that their books aren't copied or re-shared without permission, so we don't host them. Get them from the club's own page or write to the club.
-        </p>
-        <ul className="mt-5 grid gap-4 md:grid-cols-2">
-          {FROM_CLUB.map((b) => (
-            <li key={b.title} className="flex flex-col rounded-[5px] border border-rule bg-card p-5">
-              <Tags b={b} extra={`${b.pages} pages`} />
-              <p className="mt-2 font-serif text-[18px] font-semibold text-ink">{b.title}</p>
-              <p className="mt-2 flex-1 text-[14.5px] leading-relaxed text-ink-soft">{b.text}</p>
-              <p className="mt-2 text-[12.5px] text-muted">By {b.club}</p>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {b.url && <a href={b.url} target="_blank" rel="noopener noreferrer" onClick={() => log("club page", b)} className={btn}>Club's page ↗</a>}
-                {b.email && <a href={`mailto:${b.email}`} onClick={() => log("email", b)} className={b.url ? btn2 : btn}>Email the club</a>}
               </div>
             </li>
           ))}
