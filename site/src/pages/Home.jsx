@@ -88,9 +88,9 @@ export default function Home() {
 // The admission journey from CAT to an IIM offer. The first stop is done; the rest map to the three steps below.
 const STOPS = [
   { label: "CAT score", when: "29 November", done: true },
-  { label: "Calls", when: "January" },
-  { label: "Interviews", when: "February to April" },
-  { label: "IIM offer", when: "April and May" },
+  { label: "Calls", when: "January", href: "#/call-predictor" },
+  { label: "Interviews", when: "February to April", href: "#/interviews" },
+  { label: "IIM offer", when: "April and May", href: "#/mba-roi" },
 ];
 
 function Journey() {
@@ -101,9 +101,13 @@ function Journey() {
           {i < STOPS.length - 1 && (
             <span aria-hidden className={`absolute left-3 right-0 top-[11px] h-[2px] ${s.done ? "bg-accent" : "bg-rule"}`} />
           )}
-          <span aria-hidden
-                className={`relative z-10 block h-6 w-6 rounded-full border-2 ${s.done ? "border-accent bg-accent" : i === 1 ? "border-accent bg-paper" : "border-rule bg-paper"}`} />
-          <span className="mt-3 block font-serif text-[15px] font-bold leading-tight text-ink sm:text-[20px]">{s.label}</span>
+          <span aria-hidden className="relative z-10 block h-6 w-6">
+            {i === 1 && <span className="pulse-ring absolute inset-0 rounded-full border-2 border-accent" />}
+            <span className={`relative block h-6 w-6 rounded-full border-2 ${s.done ? "border-accent bg-accent" : i === 1 ? "border-accent bg-paper" : "border-rule bg-paper"}`} />
+          </span>
+          {s.href
+            ? <a href={s.href} className="mt-3 block font-serif text-[15px] font-bold leading-tight text-ink no-underline hover:text-accent sm:text-[20px]">{s.label}</a>
+            : <span className="mt-3 block font-serif text-[15px] font-bold leading-tight text-ink sm:text-[20px]">{s.label}</span>}
           <span className="block text-[12px] leading-snug text-muted sm:text-[13px]">{s.done ? "Done" : s.when}</span>
         </li>
       ))}

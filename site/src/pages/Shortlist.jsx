@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
 import { useData } from "../lib/data.js";
-import { BANDS, CATS, FORMULA_NOTES, overallScaled, predict } from "../lib/shortlist.js";
+import { BANDS, CATS, DISCIPLINES, FORMULA_NOTES, degreeWarnings, gradPct, mathsDefault, overallScaled, predict } from "../lib/shortlist.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
 
-const KEY = "shortlist-inputs-v1";
+const KEY = "shortlist-inputs-v2";
 const DEFAULTS = { category: "general", pwd: false, gender: "male", pOverall: "", pV: "", pD: "", pQ: "", scaled: "",
-                   p10: "", p12: "", pGrad: "", weMonths: "0", engineer: true, ini: false };
+                   p10: "", p12: "", discipline: "Engineering & Technology", gradMode: "pct", pGrad: "", cgpa: "", cgpaScale: "10",
+                   gradConv: "", maths: true, masters: false, profQual: false, weMonths: "0", ini: false };
 const GROUPS = [["IIM", "IIMs"], ["IIT", "IIT schools of management"], ["Other", "Other B-schools"]];
 const fmt = (n, d = 2) => (Math.round(n * 10 ** d) / 10 ** d).toString();
 
@@ -40,29 +41,64 @@ export default function Shortlist() {
       </header>
 
       <form className="rounded-[5px] border border-rule bg-card p-5 sm:p-6" onSubmit={(e) => e.preventDefault()} aria-label="Your CAT and profile">
-        <fieldset className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <fieldset className="grid min-w-0 gap-4 sm:grid-cols-2 lg:grid-cols-5">
           <legend className="mb-3 text-[15px] font-bold text-ink">Your CAT 2026 percentiles</legend>
           <Num id="pOverall" label="Overall" value={f.pOverall} onChange={set("pOverall")} />
           <Num id="pV" label="VARC" value={f.pV} onChange={set("pV")} />
           <Num id="pD" label="DILR" value={f.pD} onChange={set("pD")} />
           <Num id="pQ" label="QA" value={f.pQ} onChange={set("pQ")} />
-          <Num id="scaled" label="Overall scaled score" hint="optional, from your scorecard" value={f.scaled} onChange={set("scaled")} max={204} />
+          <Num id="scaled" label="Overall scaled score" unit="marks" hint="optional, from your scorecard" value={f.scaled} onChange={set("scaled")} max={204} />
         </fieldset>
-        <fieldset className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <fieldset className="mt-6 grid min-w-0 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <legend className="mb-3 text-[15px] font-bold text-ink">About you</legend>
           <Select id="category" label="Category" value={f.category} onChange={set("category")} options={CATS} />
           <Select id="gender" label="Gender" value={f.gender} onChange={set("gender")}
                   options={[["male", "Male"], ["female", "Female"], ["transgender", "Transgender"]]} />
-          <Select id="engineer" label="Bachelor's degree" value={f.engineer ? "yes" : "no"}
-                  onChange={(e) => setF((s) => ({ ...s, engineer: e.target.value === "yes" }))}
-                  options={[["yes", "Engineering / Technology"], ["no", "Any other discipline"]]} />
-          <Num id="weMonths" label="Full-time work experience" unit="months" hint="as on 31 July 2026" value={f.weMonths} onChange={set("weMonths")} max={240} step="1" />
           <Num id="p10" label="Class 10" unit="%" value={f.p10} onChange={set("p10")} />
           <Num id="p12" label="Class 12" unit="%" value={f.p12} onChange={set("p12")} />
-          <Num id="pGrad" label="Bachelor's degree" unit="%" value={f.pGrad} onChange={set("pGrad")} />
-          <div className="flex flex-col justify-end gap-2 text-[14px] text-ink-soft">
-            <label className="flex items-center gap-2"><input id="pwd" name="pwd" type="checkbox" checked={f.pwd} onChange={set("pwd")} className="h-4 w-4 accent-[var(--color-accent)]" /> Person with disability (PwD)</label>
-            <label className="flex items-center gap-2"><input id="ini" name="ini" type="checkbox" checked={f.ini} onChange={set("ini")} className="h-4 w-4 accent-[var(--color-accent)]" /> Graduated from an IIT, NIT or other centrally funded institute</label>
+          <Num id="weMonths" label="Full-time work experience" unit="months" hint="after graduation, as on 31 July 2026" value={f.weMonths} onChange={set("weMonths")} max={240} step="1" />
+          <div className="flex flex-col justify-end gap-2 text-[14px] text-ink-soft sm:col-span-1 lg:col-span-3">
+            <label className="flex items-start gap-2"><input id="pwd" name="pwd" type="checkbox" checked={f.pwd} onChange={set("pwd")} className="mt-1 h-4 w-4 shrink-0 accent-[var(--color-accent)]" /> Person with disability (PwD)</label>
+          </div>
+        </fieldset>
+        <fieldset className="mt-6 grid min-w-0 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <legend className="mb-3 text-[15px] font-bold text-ink">Your bachelor's degree</legend>
+          <label htmlFor="discipline" className="block sm:col-span-2">
+            <span className="block text-[13px] font-bold text-ink">Discipline</span>
+            <select id="discipline" name="discipline" value={f.discipline}
+                    onChange={(e) => { const d = e.target.value; setF((s) => ({ ...s, discipline: d, maths: mathsDefault(d) || s.maths })); }}
+                    className="mt-1 w-full rounded-md border border-rule bg-paper px-3 py-2 text-[15px] text-ink focus:border-accent focus:outline-none">
+              {DISCIPLINES.map(([group, items]) => (
+                <optgroup key={group} label={group}>{items.map((d) => <option key={d} value={d}>{d}</option>)}</optgroup>
+              ))}
+            </select>
+            <span className="mt-1 block text-[12px] text-muted">BTech/BE in any branch, including CS, is Engineering & Technology. BSc CS or BCA is Computer Science & IT.</span>
+          </label>
+          <div className="block" role="group" aria-labelledby="grad-mode-label">
+            <span id="grad-mode-label" className="block text-[13px] font-bold text-ink">Marks given as</span>
+            <span className="mt-1 flex rounded-md border border-rule p-0.5">
+              {[["pct", "Percentage"], ["cgpa", "CGPA"]].map(([v, l]) => (
+                <button key={v} type="button" aria-pressed={f.gradMode === v} onClick={() => setF((s) => ({ ...s, gradMode: v }))}
+                        className={`flex-1 rounded px-2 py-1.5 text-[14px] ${f.gradMode === v ? "bg-accent-soft font-bold text-ink" : "text-ink-soft hover:text-ink"}`}>{l}</button>
+              ))}
+            </span>
+          </div>
+          {f.gradMode === "pct" ? (
+            <Num id="pGrad" label="Degree aggregate" unit="%" hint="final-year: your aggregate so far" value={f.pGrad} onChange={set("pGrad")} />
+          ) : (
+            <div className="grid grid-cols-2 gap-3">
+              <Num id="cgpa" label="CGPA" unit="" value={f.cgpa} onChange={set("cgpa")} max={Number(f.cgpaScale) || 10} />
+              <Select id="cgpaScale" label="Out of" value={f.cgpaScale} onChange={set("cgpaScale")} options={[["10", "10"], ["4", "4"], ["7", "7"], ["5", "5"]]} />
+            </div>
+          )}
+          {f.gradMode === "cgpa" && (
+            <Num id="gradConv" label="University's own % conversion" unit="%" hint="optional; otherwise CGPA / scale x 100" value={f.gradConv} onChange={set("gradConv")} />
+          )}
+          <div className="flex flex-col justify-end gap-2 text-[14px] text-ink-soft sm:col-span-2">
+            <label className="flex items-start gap-2"><input id="maths" name="maths" type="checkbox" checked={f.maths} onChange={set("maths")} className="mt-1 h-4 w-4 shrink-0 accent-[var(--color-accent)]" /> Mathematics was a subject in my degree</label>
+            <label className="flex items-start gap-2"><input id="ini" name="ini" type="checkbox" checked={f.ini} onChange={set("ini")} className="mt-1 h-4 w-4 shrink-0 accent-[var(--color-accent)]" /> Graduated from an IIT, NIT, IIIT or other MoE-funded institute, an Institute of National Importance, or an Institute of Eminence (e.g. BITS Pilani, Manipal)</label>
+            <label className="flex items-start gap-2"><input id="masters" name="masters" type="checkbox" checked={f.masters} onChange={set("masters")} className="mt-1 h-4 w-4 shrink-0 accent-[var(--color-accent)]" /> I also have a master's degree</label>
+            <label className="flex items-start gap-2"><input id="profQual" name="profQual" type="checkbox" checked={f.profQual} onChange={set("profQual")} className="mt-1 h-4 w-4 shrink-0 accent-[var(--color-accent)]" /> I'm a CA, CS, CMA, CFA or FRM</label>
           </div>
         </fieldset>
       </form>
@@ -73,6 +109,12 @@ export default function Shortlist() {
         </p>
       ) : (
         <section aria-label="Results" className="mt-8">
+          {degreeWarnings(f).map((w) => (
+            <p key={w} role="status" className="mb-3 rounded-[5px] border border-warn/30 bg-warn-soft px-4 py-3 text-[14.5px] text-ink">{w}</p>
+          ))}
+          {f.gradMode === "cgpa" && gradPct(f) > 0 && (
+            <p className="mb-3 text-[14px] text-muted">Your degree counts as {fmt(gradPct(f), 1)}% for colleges that convert CGPA to a percentage.</p>
+          )}
           <p className="mb-5 text-[15px] leading-relaxed text-ink-soft">
             {["strong", "likely", "borderline", "low", "meets", "ineligible"].filter((b) => counts[b]).map((b) => `${counts[b]} ${BANDS[b].label.toLowerCase()}`).join(", ")}.
             {est.estimated && ` Where a college uses your scaled score, we estimate it at ${fmt(est.value, 1)} from your percentile using CAT 2025's reported score table. Enter your real scaled score once results are out.`}
@@ -135,10 +177,12 @@ function Result({ r, f, open, toggle }) {
           )}
           {r.composite && (
             <div className="mt-3">
-              <p className="font-bold text-ink">Your score: {fmt(r.composite.total)} / {r.composite.max}</p>
+              <p className="font-bold text-ink">Your score: {fmt(r.composite.total, r.composite.max === 1 ? 3 : 2)} / {r.composite.max}</p>
+              <Meter value={r.composite.total} max={r.composite.max} cutoff={r.compare?.kind === "score" ? r.compare.cutoff : null} band={r.band} />
               <ul className="mt-1 grid gap-x-6 sm:grid-cols-2">
                 {r.composite.parts.map(([k, v]) => <li key={k} className="flex justify-between gap-3"><span>{k}</span><span className="tnum">{fmt(v)}</span></li>)}
               </ul>
+              {r.composite.detail && <p className="mt-2 text-[13px] text-ink-soft">{r.composite.detail}</p>}
               {r.composite.notes.length > 0 && <p className="mt-2 text-[12.5px] text-muted">{r.composite.notes.join(". ")}.</p>}
             </div>
           )}
@@ -175,5 +219,22 @@ function Select({ id, label, options, ...rest }) {
         {options.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
       </select>
     </label>
+  );
+}
+
+function Meter({ value, max, cutoff, band }) {
+  const [shown, setShown] = useState(0);
+  useEffect(() => { const id = requestAnimationFrame(() => setShown(Math.max(0, Math.min(1, value / max)))); return () => cancelAnimationFrame(id); }, [value, max]);
+  const tone = band === "strong" || band === "likely" ? "bg-good" : band === "borderline" ? "bg-accent" : band === "low" ? "bg-warn" : "bg-ink-soft";
+  return (
+    <div className="relative mt-3 mb-5 h-2.5 rounded-full bg-rule-soft" role="img"
+         aria-label={`Score ${Math.round(value * 100) / 100} of ${max}${cutoff != null ? `, last year's cut-off ${cutoff}` : ""}`}>
+      <span className={`meter-fill absolute inset-y-0 left-0 w-full rounded-full ${tone}`} style={{ transform: `scaleX(${shown})` }} />
+      {cutoff != null && (
+        <span className="absolute -top-1 -bottom-1 w-0.5 bg-ink" style={{ left: `${(100 * cutoff) / max}%` }}>
+          <span className="absolute left-1/2 top-4 -translate-x-1/2 whitespace-nowrap text-[11.5px] text-muted">last year {cutoff}</span>
+        </span>
+      )}
+    </div>
   );
 }

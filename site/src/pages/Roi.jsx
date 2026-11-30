@@ -132,7 +132,7 @@ export default function Roi() {
       <section aria-labelledby="updates-h" className="mt-10 rounded-[5px] border border-accent/30 bg-card p-6">
         <h2 id="updates-h" className="text-[20px] text-ink">Get updates (optional)</h2>
         <p className="mt-1 text-[14.5px] leading-relaxed text-ink-soft">
-          We'll email you when fees or placement figures change and when new free tools launch, like the CAT shortlist predictor.
+          We'll email you when fees or placement figures change and when CAT results are out. Meanwhile, <a href="#/call-predictor">check your calls</a>.
         </p>
         <SignupForm page="mba-roi" product="MBA calculator updates" button="Keep me updated"
                     collegePlaceholder="College you're considering (optional)" doneText="We'll email you when there's an update." />

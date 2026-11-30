@@ -28,6 +28,42 @@ const MAX_POSSIBLE = 204; // 68 questions x 3 marks; colleges that divide by the
 
 const nonMale = (inp) => inp.gender === "female" || inp.gender === "transgender";
 
+// IIM Ahmedabad's 20 undergraduate disciplines (Admission Policy PGP 2027-29, Table 3), grouped for the form.
+export const DISCIPLINES = [
+  ["Engineering and technology", ["Engineering & Technology", "Architecture & Planning"]],
+  ["Computing, maths and science", ["Computer Science & IT", "Mathematics", "Statistics & Actuarial Science", "Pure Sciences", "Life Sciences"]],
+  ["Commerce, economics and management", ["Commerce, Accounting & Finance", "Economics", "Management", "Professional (CA/CS/ICWA/FIAI)"]],
+  ["Health and agriculture", ["Medical & Health Sciences", "Agriculture & Allied Sciences", "Hospitality & Food Sciences"]],
+  ["Arts, law and media", ["Arts & Humanities", "Social Sciences", "Law", "Journalism & Media", "Fashion & Design", "Others"]],
+];
+export const isEngineer = (inp) => inp.discipline === "Engineering & Technology";
+const MATHS_LIKELY = new Set(["Engineering & Technology", "Computer Science & IT", "Mathematics", "Statistics & Actuarial Science", "Economics"]);
+export const mathsDefault = (discipline) => MATHS_LIKELY.has(discipline);
+
+// Degree marks as a percentage. CGPA: the university's own conversion if given, else CGPA / scale x 100
+// (the rule IIM Ahmedabad and others state when a university has no conversion scheme).
+export function gradPct(inp) {
+  if (inp.gradMode === "cgpa") {
+    if (Number(inp.gradConv) > 0) return Number(inp.gradConv);
+    const g = Number(inp.cgpa), sc = Number(inp.cgpaScale) || 10;
+    return g > 0 ? (100 * g) / sc : 0;
+  }
+  return Number(inp.pGrad) || 0;
+}
+// IIT Kharagpur VGSoM's mandatory CGPA conversion (2026-28 policy), used even if the university has its own.
+function vgsomGradPct(inp) {
+  if (inp.gradMode !== "cgpa" || !(Number(inp.cgpa) > 0)) return gradPct(inp);
+  const sc = Number(inp.cgpaScale) || 10;
+  return 60 + (40 / 3.5) * ((Number(inp.cgpa) / sc) * 10 - 6.5);
+}
+export function degreeWarnings(inp) {
+  const w = [];
+  if (inp.gradMode !== "cgpa" && Number(inp.pGrad) > 0 && Number(inp.pGrad) < 15)
+    w.push(`${inp.pGrad} looks like a CGPA, not a percentage. Switch your degree marks to CGPA.`);
+  if (!(gradPct(inp) > 0)) w.push("Enter your bachelor's marks to check each college's degree minimum.");
+  return w;
+}
+
 // ---- minimum-cutoff check ------------------------------------------------------------------------------------
 function gateFor(c, inp) {
   const cat = inp.category;
@@ -53,25 +89,75 @@ function checkGate(c, inp) {
   return { gate: g, pass: fails.length === 0, fails };
 }
 
+// Minimum bachelor's percentage from the college's own document (c.eligibility.min_grad_pct); where a college
+// only defers to CAT eligibility we use CAT's own rule: 50%, or 45% for SC, ST and PwD.
+function gradMinimum(c, inp) {
+  const m = c.eligibility?.min_grad_pct || {};
+  if (/no minimum/i.test(m.note || "")) return null; // e.g. TISS states no minimum percentage
+  const cat = inp.category, reserved = ["sc", "st"].includes(cat) || inp.pwd;
+  const keys = inp.pwd ? ["pwd", "sc_st_pwd", "obc_ncl_ews_pwd_cw", "sc_st_pd"] : [];
+  keys.push(cat, ...(cat === "sc" || cat === "st" ? ["sc_st_pwd", "sc_st", "sc_st_pd"] : ["general_ews_obc", "obc_ncl_ews_pwd_cw"]),
+            "all_categories", reserved ? "sc_st_pwd" : "general");
+  for (const k of keys) {
+    if (k === "obc_ncl_ews_pwd_cw" && cat === "general" && !inp.pwd) continue;
+    if (typeof m[k] === "number") return m[k];
+    if (k in m && m[k] !== null && typeof m[k] !== "number") return null; // e.g. "passing marks", "First Class"
+  }
+  return reserved ? 45 : 50;
+}
+
 function eligibility(c, inp) {
   const out = [];
   const reserved = ["sc", "st"].includes(inp.category) || inp.pwd;
+  const g = gradPct(inp), engineer = isEngineer(inp);
+  if (g > 0 && !(inp.gradMode !== "cgpa" && g < 15)) {
+    const min = c.slug === "iisc_mgmt" ? 60 : gradMinimum(c, inp);
+    if (min && g < min) out.push(`${c.slug === "iisc_mgmt" ? "First class (60%)" : `${min}%`} needed in your bachelor's degree; yours is ${Math.round(g * 10) / 10}%`);
+  }
   if (c.slug === "iim_kozhikode") {
     const min = reserved ? 55 : 60;
-    if (+inp.p10 < min || +inp.p12 < min) out.push(`IIM Kozhikode needs ${min}% in Class 10 and 12`);
-    if (+inp.pGrad < 60) out.push("IIM Kozhikode needs 60% in your bachelor's degree");
+    if (+inp.p10 < min || +inp.p12 < min) out.push(`${min}% needed in Class 10 and 12`);
   }
-  if (c.slug === "iit_kanpur" && !reserved && (+inp.p10 < 65 || +inp.p12 < 65)) out.push("IIT Kanpur needs 65% in Class 10 and 12");
-  if (c.slug === "iisc_mgmt" && !inp.engineer) out.push("IISc needs a BE/BTech with first class");
-  const gradMin = reserved ? 45 : 50;
-  if (c.group !== "Other" && +inp.pGrad > 0 && +inp.pGrad < gradMin) out.push(`Needs at least ${gradMin}% in your bachelor's degree`);
+  if (c.slug === "iit_kanpur") {
+    if (!reserved && (+inp.p10 < 65 || +inp.p12 < 65)) out.push("65% needed in Class 10 and 12");
+    if (!inp.maths) out.push("Mathematics must be a subject in your bachelor's degree");
+  }
+  if (c.slug === "iisc_mgmt" && !engineer) out.push("Only BE/BTech graduates are eligible");
+  if (c.slug === "iit_kharagpur_vgsom" && !engineer && !inp.masters)
+    out.push("Needs a 4-year engineering, technology or pharmacy degree, or a master's degree");
   return out;
 }
 
 // ---- composite scores, only where the formula and a past cut-off are on the same, published scale -----------
 const slab = (x, rows) => { for (const [min, pts] of rows) if (x >= min) return pts; return 0; };
 
+const iimaRating = (x) => (x > 90 ? 10 : x > 80 ? 8 : x > 70 ? 5 : x > 60 ? 3 : x > 55 ? 2 : 1);
+
 const COMPOSITES = {
+  // IIM Ahmedabad, Admission Policy PGP 2027-29: AR = A + B + C + D + E (max 38); raw composite = 0.35 x AR / top-50 average
+  // + 0.65 x percentile / 100, then normalised within the UG discipline. The top-50 average and discipline top-1% are not
+  // published; we assume a perfect 38 and 1.0, so the figure is your raw composite, not IIMA's final number.
+  iim_ahmedabad(inp) {
+    const m = +inp.weMonths || 0;
+    const A = iimaRating(+inp.p10), B = iimaRating(+inp.p12), C = iimaRating(gradPct(inp));
+    const D = m < 12 ? 0 : m <= 36 ? 0.2 * (m - 11) : 5, E = nonMale(inp) ? 3 : 0;
+    const ar = A + B + C + D + E;
+    return { max: 1, noCompare: true, parts: [["Profile rating out of 38 (x 0.35 / 38)", (0.35 * ar) / 38], ["CAT percentile (x 0.65)", (0.65 * +inp.pOverall) / 100]],
+             detail: `Profile rating ${Math.round(ar * 100) / 100} of 38: Class 10 ${A}, Class 12 ${B}, degree ${C}, work experience ${Math.round(D * 100) / 100}, gender ${E}`,
+             notes: ["IIMA divides by the average of the top 50 ratings (we assume 38) and then normalises within your degree discipline (not published), so this is your raw composite", "No past cut-off on this new scale yet"] };
+  },
+  // IIT Kharagpur VGSoM, 2026-28: CAT out of 20 + A (10th, 3) + B (12th, 4) + C/D (degree) + E (master's) + F (PG/professional, 2) + G (work-ex, 5) + 4 for women.
+  iit_kharagpur_vgsom(inp) {
+    const s = overallScaled(inp), d = (+inp.weMonths || 0) * 30.44, g = vgsomGradPct(inp);
+    const parts = [["CAT (20)", (20 * s.value) / MAX_POSSIBLE],
+      ["Class 10 (3)", slab(+inp.p10, [[85, 3], [75, 2], [65, 1]])], ["Class 12 (4)", slab(+inp.p12, [[85, 4], [75, 3], [65, 2], [55, 1]])],
+      [isEngineer(inp) ? "Degree, BE/BTech (7)" : "Degree, BSc/BCom/BA (4)", isEngineer(inp) ? slab(g, [[90, 7], [80, 6], [70, 5], [60, 4]]) : slab(g, [[80, 4], [70, 2], [60, 1]])],
+      ["PG / professional (2)", (inp.masters ? 1 : 0) + (inp.profQual ? 1 : 0)],
+      ["Work experience (5)", d < 180 ? 0 : d <= 730 ? 3 + (d - 180) * 0.003636 : d <= 1827 ? 5 - (d - 730) * 0.003646 : 0],
+      ["Gender diversity (4)", inp.gender === "female" ? 4 : 0]];
+    return { max: 45, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", "CAT taken as scaled score / 204 x 20",
+      inp.gradMode === "cgpa" && "Degree % converted with VGSoM's formula: 60 + (40/3.5) x (CGPA/scale x 10 - 6.5)", "Work experience counted as on 31 July 2026", "Master's rating (E) not included"].filter(Boolean) };
+  },
   // IIM Calcutta, MBA 2027-29 policy: (A/B) x 56 + Class 10 (max 10) + Class 12 (max 15) + 4 for female/transgender.
   iim_calcutta(inp) {
     const s = overallScaled(inp);
@@ -88,7 +174,7 @@ const COMPOSITES = {
     const m = +inp.weMonths || 0;
     const acad = [[90, 5], [85, 3], [80, 2], [75, 1]];
     const parts = [["CAT (65)", (65 * s.value) / MAX_POSSIBLE],
-      ["Degree (5)", slab(+inp.pGrad, [[90, 5], [85, 4], [80, 3], [75, 2], [70, 1]])],
+      ["Degree (5)", slab(gradPct(inp), [[90, 5], [85, 4], [80, 3], [75, 2], [70, 1]])],
       ["Class 12 (5)", slab(+inp.p12, acad)], ["Class 10 (5)", slab(+inp.p10, acad)],
       ["Work experience (7)", m < 6 ? 0 : m <= 11 ? 1 : m <= 18 ? 4 : m <= 36 ? 7 : m <= 48 ? 4 : 1],
       ["Gender diversity (8)", inp.gender === "female" ? 8 : 0],
@@ -102,9 +188,9 @@ const COMPOSITES = {
     const m = +inp.weMonths || 0;
     const parts = [["CAT (75)", (75 * s.value) / MAX_POSSIBLE],
       ["Class 12 (4)", slab(+inp.p12, [[95, 4], [90, 3], [85, 2], [80, 1]])],
-      ["Degree (6)", slab(+inp.pGrad, [[90, 6], [85, 5], [80, 4], [75, 3], [70, 2], [65, 1]])],
+      ["Degree (6)", slab(gradPct(inp), [[90, 6], [85, 5], [80, 4], [75, 3], [70, 2], [65, 1]])],
       ["Work experience (10)", m < 12 ? 0 : m <= 23 ? 8 : m <= 36 ? 10 : m <= 48 ? 6 : 2],
-      ["Gender diversity (3)", inp.gender === "female" ? 3 : 0], ["Academic diversity (2)", inp.engineer ? 0 : 2]];
+      ["Gender diversity (3)", inp.gender === "female" ? 3 : 0], ["Academic diversity (2)", isEngineer(inp) ? 0 : 2]];
     return { max: 100, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", "Total CAT score taken as 204", "Work experience counted as on 31 July 2026"].filter(Boolean) };
   },
 };
@@ -181,7 +267,7 @@ export function predict(c, inp) {
     const r = fn(inp);
     r.total = r.parts.reduce((t, [, v]) => t + v, 0);
     res.composite = r;
-    if (actual && !/percentile/i.test(actual.scale || "")) {
+    if (actual && !r.noCompare && !/percentile/i.test(actual.scale || "")) { // past cut-offs on an old scale are not compared
       res.compare = { kind: "score", cutoff: actual.value, cycle: actual.cycle, source: actual.source_type, diff: r.total - actual.value };
       res.band = band(res.compare.diff, MARGIN);
     }
