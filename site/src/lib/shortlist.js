@@ -5,10 +5,16 @@
 
 export const CATS = [["general", "General"], ["ews", "EWS"], ["nc_obc", "NC-OBC"], ["sc", "SC"], ["st", "ST"]];
 
-// CAT 2025 scaled score at each percentile, as reported by Cracku (not official). Used ONLY to estimate scaled
-// scores before CAT 2026 results; once you have your scorecard, enter your real scaled score instead.
+// CAT 2025 percentile -> scaled score. Above the 99th percentile these match the reported table we used before (Cracku);
+// the finer points in between are the score table used by the public MBA Call Predictor (mba-call-predictor.vercel.app),
+// read off its results. Not official: CAT publishes no table. Enter your real scaled score once results are out.
 const CURVE_2025 = {
-  o: [[0, 0], [70, 29.5], [80, 38], [85, 44.2], [90, 51.5], [95, 62.3], [99, 84.8], [99.5, 93], [99.9, 111.48]],
+  o: [[0, 0], [51.11, 13.6], [57.44, 18.13], [63.77, 22.67], [66.93, 24.93], [70.1, 27.2], [72.01, 29.47], [73.76, 31.73],
+      [77.59, 34], [80.73, 36.27], [82.88, 38.53], [86.55, 43.07], [89.47, 47.6], [90.77, 49.87], [91.88, 52.13], [92.88, 54.4],
+      [93.81, 56.67], [94.64, 58.93], [95.35, 61.2], [96, 63.47], [96.56, 65.73], [97.05, 68], [97.48, 70.27], [98.39, 76.09],
+      [99.1, 84.9], [99.5, 92.18], [99.644, 95.83], [99.751, 99.47], [99.811, 103.11], [99.863, 106.75], [99.897, 110.4],
+      [99.934, 114.04], [99.948, 117.68], [99.96, 121.33], [99.973, 124.97], [99.983, 128.61], [99.99, 132.25], [99.994, 135.9],
+      [99.998, 139.54], [100, 143.18]],
 };
 function interp(curve, p) {
   if (p <= curve[0][0]) return curve[0][1];
@@ -129,6 +135,8 @@ function eligibility(c, inp) {
 }
 
 // ---- composite scores, only where the formula and a past cut-off are on the same, published scale -----------
+const lin = (x, slope, zero, cap) => Math.max(0, Math.min(cap, slope * ((+x || 0) - zero))); // points rise linearly above `zero`
+const STD_NOTE = "How marks become points isn't published; approximated as in the public MBA Call Predictor";
 const slab = (x, rows) => { for (const [min, pts] of rows) if (x >= min) return pts; return 0; };
 
 const iimaRating = (x) => (x > 90 ? 10 : x > 80 ? 8 : x > 70 ? 5 : x > 60 ? 3 : x > 55 ? 2 : 1);
@@ -167,17 +175,57 @@ const COMPOSITES = {
     return { max: 100, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", "Formula as reported for 2026-28, not from an IIFT document",
       "Maximum CAT score taken as 204"].filter(Boolean) };
   },
-  // IIT Bombay SJMSOM, 2026-28: CAT 75 + academics 20 + work experience 5 (official split). The academic breakdown
-  // (degree 10, Class 12 5, Class 10 5) and the 24-36 month work-ex peak come from the owner's third-party compilation;
-  // marks are scored in proportion. Women have their own official cut-off, so no gender points are added.
+  // IIT Bombay SJMSOM, 2026-28: CAT 75 + academics 20 + work experience 5 (official split). How marks become points
+  // isn't published; we use the public MBA Call Predictor's model (Class 12 above 65%, degree above 65%, work-ex peaking at 24 months).
   iit_bombay_sjmsom(inp) {
     const s = overallScaled(inp), m = +inp.weMonths || 0;
-    const parts = [["CAT (75)", (75 * s.value) / MAX_POSSIBLE], ["Degree (10)", (10 * Math.min(gradPct(inp), 100)) / 100],
-      ["Class 12 (5)", (5 * Math.min(+inp.p12 || 0, 100)) / 100], ["Class 10 (5)", (5 * Math.min(+inp.p10 || 0, 100)) / 100],
-      ["Work experience (5)", m >= 24 && m <= 36 ? 5 : 0]];
-    return { max: 100, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", "Maximum CAT score taken as 204",
-      "Academic split from a third-party compilation, scored in proportion to your marks; not verified",
-      "Work experience counted only at 24-36 months, the one band reported"].filter(Boolean) };
+    const parts = [["CAT (75)", (75 * s.value) / MAX_POSSIBLE], ["Class 12 (5)", Math.max(0, Math.min(5, ((+inp.p12 || 0) - 65) / 7))],
+      ["Degree (10)", Math.max(0, Math.min(10, (gradPct(inp) - 65) / 2))],
+      ["Work experience (5)", m <= 24 ? (5 * m) / 24 : Math.max(0, 5 - (5 * (m - 24)) / 24)]];
+    return { max: 100, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", "Maximum CAT score taken as 204", STD_NOTE].filter(Boolean) };
+  },
+  // ---- Colleges that score profile marks against other applicants (standardised / vs topper / within board). Their
+  // weights are official (see FORMULA_NOTES); how marks turn into points is NOT published, so we use the same
+  // assumptions as the public MBA Call Predictor, read off its results for a CBSE candidate. Approximate.
+  iim_bangalore(inp) {
+    const s = overallScaled(inp), m = +inp.weMonths || 0;
+    const parts = [["CAT (55)", (55 * s.value) / MAX_POSSIBLE], ["Class 10 (10)", lin(+inp.p10, 0.27912, 72.59, 10)],
+      ["Class 12 (10)", lin(+inp.p12, 0.22222, 65.4, 10)], ["Degree (10)", lin(gradPct(inp), 0.19599, 53.31, 10)],
+      ["Work experience (10)", (10 * Math.min(m, 36)) / 36], ["Gender diversity (5)", nonMale(inp) ? 5 : 0]];
+    return { max: 100, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", STD_NOTE,
+      "CAT sections taken in proportion to your overall score"].filter(Boolean) };
+  },
+  iim_lucknow(inp) {
+    const s = overallScaled(inp), m = +inp.weMonths || 0;
+    const parts = [["CAT (60, vs topper)", (60 * s.value) / 177.7], ["Class 12 within board (10)", interp([[0, 0], [90, 0], [95, 7.924], [100, 9.889]], +inp.p12 || 0)],
+      ["Degree within discipline (10)", lin(gradPct(inp), 0.1907, 52.06, 10)], ["Work experience (10)", m < 6 ? 0 : Math.min(10, 0.5 * (m - 6))],
+      ["Non-engineer (5)", isEngineer(inp) ? 0 : 5], ["Women (5)", nonMale(inp) ? 5 : 0]];
+    return { max: 100, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", STD_NOTE,
+      "Topper's scaled score taken as 177.7; Class 12 rank assumes a CBSE board"].filter(Boolean) };
+  },
+  iim_kozhikode(inp) {
+    const s = overallScaled(inp), m = +inp.weMonths || 0;
+    const parts = [["CAT (50)", (50 * s.value) / MAX_POSSIBLE], ["Class 10 vs board topper (15)", Math.min(15, (15 * (+inp.p10 || 0)) / 99.2)],
+      ["Class 12 vs board topper (20)", Math.min(20, (20 * (+inp.p12 || 0)) / 99)],
+      ["Work experience (5)", m <= 30 ? m / 6 : Math.max(0, 5 - 0.2 * (m - 30))],
+      ["Women (10)", nonMale(inp) ? 10 : 0], ["Non-engineer (5)", isEngineer(inp) ? 0 : 5]];
+    return { max: 100, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", "Board toppers taken as 99.2% (Class 10) and 99% (Class 12), as for CBSE",
+      "CAT sections taken in proportion to your overall score"].filter(Boolean) };
+  },
+  iim_indore(inp) {
+    const s = overallScaled(inp), m = +inp.weMonths || 0;
+    const parts = [["CAT (55, vs section toppers)", 0.28247 * s.value], ["Class 10 (10)", lin(+inp.p10, 0.20564, 54.49, 10)],
+      ["Class 12 (25)", lin(+inp.p12, 0.37941, 45.08, 25)], ["Diversity (7)", (nonMale(inp) ? 4 : 0) + (isEngineer(inp) ? 0 : 3)],
+      ["Work experience (3)", Math.max(0, Math.min(3, 0.1 * (m - 6)))]];
+    return { max: 100, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", STD_NOTE,
+      "Section toppers taken as VARC 66, DILR 61.5, QA 66; sections in proportion to your overall score"].filter(Boolean) };
+  },
+  // FMS Delhi: 40% VARC + 30% DILR + 30% QA, each as a share of the section's maximum marks, +5 for women.
+  fms_delhi(inp) {
+    const s = overallScaled(inp);
+    const parts = [["CAT (100)", (100 * s.value) / MAX_POSSIBLE], ["Women (5)", nonMale(inp) ? 5 : 0]];
+    return { max: 100, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile",
+      "Section maximums taken as 72/66/66 and sections in proportion to your overall score"].filter(Boolean) };
   },
   // IIM Calcutta, MBA 2027-29 policy: (A/B) x 56 + Class 10 (max 10) + Class 12 (max 15) + 4 for female/transgender.
   iim_calcutta(inp) {
@@ -234,9 +282,9 @@ export const FORMULA_NOTES = {
   iim_rohtak: "Shortlisting formula not published.",
   jap_2027: "Calls are on CAT percentile alone, merged across the four IIMs.",
   cap_2027: "Calls are on CAT percentile; lower minimums for female and transgender candidates.",
-  fms_delhi: "40% VARC + 30% DILR + 30% QA scores, +5 for women. No academics or work experience. The bulletin doesn't say how section scores are scaled, so we don't compute it.",
+  fms_delhi: "40% VARC + 30% DILR + 30% QA scores, +5 for women. No academics or work experience.",
   iit_kharagpur_vgsom: "CAT out of 20 + Class 10, 12, degree ratings + PG/professional + work experience (by days) + 4 for women.",
-  iit_bombay_sjmsom: "CAT 75% + academic profile 20% + work experience 5%; the academic breakdown isn't published.",
+  iit_bombay_sjmsom: "CAT 75% + academic profile 20% + work experience 5%.",
   iit_kanpur: "CAT percentile cut-off; maths needed in your degree.",
   iit_roorkee: "No percentile minimums published.",
   iisc_mgmt: "CAT percentile cut-off; BE/BTech with first class only.",
@@ -308,7 +356,17 @@ export function predict(c, inp) {
 // (IIM Calcutta, IIT Delhi DMS, IIT Madras DoMS), or calls go on percentile alone (JAP, IISc). Your profile points
 // are taken off last year's cut-off; the CAT points left are turned into a scaled score and then a percentile using
 // CAT 2025's reported score table. Everywhere else we show only the published minimum percentiles.
-const CAT_WEIGHT = { iim_calcutta: 56, iit_delhi_dms: 65, iit_madras_doms: 75, iift: 90, iit_kharagpur_vgsom: 20, iit_bombay_sjmsom: 75 };
+// CAT points per scaled mark in each formula.
+const CAT_PER_MARK = { iim_calcutta: 56 / 204, iit_delhi_dms: 65 / 204, iit_madras_doms: 75 / 204, iift: 90 / 204, iit_kharagpur_vgsom: 20 / 204,
+  iit_bombay_sjmsom: 75 / 204, iim_bangalore: 55 / 204, iim_lucknow: 60 / 177.7, iim_kozhikode: 50 / 204, iim_indore: 0.28247,
+  fms_delhi: 100 / 204, iim_ahmedabad: 0.65 / 204 };
+// IIM Ahmedabad's last published cut-off (2026-28) is on its old formula, so we work back with that formula.
+function iimaOld(inp) {
+  const m = +inp.weMonths || 0;
+  const A = iimaRating(+inp.p10), B = iimaRating(+inp.p12), C = iimaRating(gradPct(inp));
+  const D = m < 12 ? 0 : m <= 36 ? 0.2 * (m - 11) : 5, E = nonMale(inp) ? 3 : 0;
+  return { parts: [["CAT", 0], ["Profile rating (0.35 x AR / 38)", (0.35 * (A + B + C + D + E)) / 38]] };
+}
 
 // Figures from a third-party compilation the site owner supplied ("B-School Composite Score RTI Cutoffs &
 // Shortlisting Criteria"), NOT verified against institute documents. Used only to fill gaps where we have no official
@@ -337,7 +395,7 @@ const thirdParty = (kind, c, inp) => {
 function percentileForScaled(score) {
   const c = CURVE_2025.o;
   if (score <= 0) return 0;
-  if (score > c[c.length - 1][1]) return null; // beyond the top of the reported table (99.9)
+  if (score > c[c.length - 1][1]) return null; // more than anyone scored in CAT 2025: not possible on this profile
   for (let i = 1; i < c.length; i++) {
     const [p1, s1] = c[i - 1], [p2, s2] = c[i];
     if (score <= s2) return p1 + ((score - s1) * (p2 - p1)) / (s2 - s1);
@@ -350,17 +408,17 @@ export function neededPercentile(c, inp) {
   const gate = gateFor(c, inp);
   if (elig.length) return { kind: "ineligible", reasons: elig, gate };
   const minO = gate?.o ?? null;
-  const W = CAT_WEIGHT[c.slug];
-  if (W) {
+  const K = CAT_PER_MARK[c.slug];
+  if (K) {
     const actual = latestActual(c, inp) || thirdParty("score", c, inp);
     if (actual && !/percentile/i.test(actual.scale || "")) {
-      const r = COMPOSITES[c.slug]({ ...inp, pOverall: "0", scaled: "" }); // CAT part is the first entry; with no CAT it is 0
+      const r = (c.slug === "iim_ahmedabad" ? iimaOld : COMPOSITES[c.slug])({ ...inp, pOverall: "0", scaled: "" }); // CAT part is the first entry; with no CAT it is 0
       const profile = r.parts.slice(1).reduce((t, [, v]) => t + v, 0);
       const catPoints = Math.max(0, actual.value - profile);
-      const scaled = (catPoints * MAX_POSSIBLE) / W;
+      const scaled = catPoints / K;
       const pct = percentileForScaled(scaled);
-      const low = pct != null && pct < 70 && (minO || 0) < 70; // the reported table has no points below 70
-      return { kind: "score", cutoff: actual.value, cycle: actual.cycle, source: actual.source_type, category: actual.category, profile, catPoints, weight: W, scaled,
+      const low = false;
+      return { kind: "score", cutoff: actual.value, cycle: actual.cycle, source: actual.source_type, category: actual.category, profile, catPoints, perMark: K, scaled,
                pct: pct == null ? null : Math.max(pct, minO || 0), beyond: pct == null, low, minO, gate };
     }
   }

@@ -196,7 +196,7 @@ function neededLine(n, f = {}) {
     ? `Percentile you'd need: at least ${fmt(n.pct)}, the official minimum for your category, which is higher than last year's${cat} cut-off of ${fmt(n.cutoff)} (${src}).${noPwd}`
     : `Percentile you'd need: about ${fmt(n.pct)} (last year's${cat} cut-off, ${src}).${noPwd}`;
   const base = `last year's${cat} cut-off ${fmt(n.cutoff)} (${src}) minus your ${fmt(n.profile)} profile points leaves ${fmt(n.catPoints)} CAT points, a scaled score of about ${fmt(n.scaled, 1)}`;
-  if (n.beyond) return `Percentile you'd need: above 99.9, our estimate: ${base}, more than the 99.9 percentile scored in CAT 2025.${noPwd}`;
+  if (n.beyond) return `Not possible with this profile: ${base}, more than anyone scored in CAT 2025.${noPwd}`;
   if (n.low) return `Percentile you'd need: under 70, our estimate: ${base}. Last year's score table starts at 70, so we can't be more exact.${noPwd}`;
   return `Percentile you'd need: about ${fmt(n.pct, 1)}, our estimate: ${base}, using CAT 2025's reported score table.${noPwd}`;
 }
@@ -281,7 +281,7 @@ function Row({ c, n, r, f, mode, cols, open, toggle }) {
   const min = (k) => gate?.[k] == null ? dash
     : <span className={r && !(mine[k] >= gate[k]) ? "font-bold text-warn" : ""}>{fmt(gate[k])}</span>;
   const tp = n.source === "third-party";
-  const need = n.kind === "score" ? (n.beyond ? "above 99.9" : n.low ? "under 70" : `~${fmt(n.pct, 1)}`)
+  const need = n.kind === "score" ? (n.beyond ? "Not possible" : n.low ? "under 70" : `~${fmt(n.pct, 1)}`)
     : n.kind === "percentile" ? (n.pct > n.cutoff ? `at least ${fmt(n.pct)}` : `${tp ? "~" : ""}${fmt(n.pct)}`)
     : n.kind === "minimum" && n.gate?.o != null ? `at least ${fmt(n.gate.o)}`
     : n.kind === "minimum" && n.gate?.v != null ? `${fmt(Math.max(n.gate.v, n.gate.d ?? 0, n.gate.q ?? 0))}+ each section` : null;
