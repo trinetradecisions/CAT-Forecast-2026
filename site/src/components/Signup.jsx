@@ -78,15 +78,14 @@ export function SignupForm({ page, product, button = "Get notified", doneText, c
 export default function Signup({ page, className = "" }) {
   if (!SIGNUP_URL) return null;
   return (
-    <section aria-labelledby="signup-h" className={`rounded-xl border border-accent/30 bg-card p-6 sm:p-8 ${className}`}>
-      <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-accent">New · Free tool</p>
-      <h2 id="signup-h" className="mt-1 text-[26px] text-ink">Is an MBA worth it for you?</h2>
+    <section aria-labelledby="signup-h" className={`rounded-[5px] border border-accent/30 bg-card p-6 sm:p-8 ${className}`}>
+      <h2 id="signup-h" className="text-[28px] text-ink">Is an MBA worth it for you?</h2>
       <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-ink-soft">
         See what an MBA at each of 43 colleges would really cost you, including fees, living costs and the salary you give up,
         and how fast it pays back, from the colleges' published placement reports.
       </p>
       <a href="#/mba-roi" className="mt-4 inline-block rounded-md bg-accent px-5 py-2.5 text-[15px] font-semibold text-paper no-underline hover:bg-accent-strong">
-        Open the MBA calculator →
+        Open the MBA calculator
       </a>
       <p className="mt-6 border-t border-rule pt-5 text-[14.5px] text-ink-soft">
         <strong className="text-ink">Next up: a free CAT shortlist predictor.</strong> Get an email when it launches.

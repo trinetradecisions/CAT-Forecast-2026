@@ -39,7 +39,6 @@ export default function Interviews({ path }) {
   return (
     <div>
       <header className="mb-8 max-w-3xl">
-        <p className="mb-3 text-[12px] font-semibold uppercase tracking-[0.16em] text-accent">Free · Interview prep</p>
         <h1 className="text-[34px] text-ink sm:text-[44px]">Interview experiences</h1>
         <p className="mt-3 text-[17px] leading-relaxed text-ink-soft">
           {experiences.length} real personal-interview experiences from IIMs, IIT B-schools, FMS and more, sorted by college.
@@ -52,14 +51,14 @@ export default function Interviews({ path }) {
       </header>
 
       <div className="grid gap-8 lg:grid-cols-[260px_1fr] lg:items-start">
-        <nav aria-label="Colleges" className="rounded-xl border border-rule bg-card p-4 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
+        <nav aria-label="Colleges" className="rounded-[5px] border border-rule bg-card p-4 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
           <button type="button" onClick={() => pick(null)} aria-pressed={!college}
                   className={`mb-3 flex w-full justify-between rounded-md px-2.5 py-1.5 text-left text-[14px] ${!college ? "bg-accent-soft font-medium text-ink" : "text-ink-soft hover:text-ink"}`}>
             <span>All colleges</span><span className="tnum text-muted">{experiences.length}</span>
           </button>
           {groups.map((g) => (
             <div key={g.group} className="mb-3">
-              <p className="mb-1 px-2.5 text-[11.5px] font-semibold uppercase tracking-wide text-muted">{g.group}</p>
+              <p className="mb-1 px-2.5 text-[11.5px] font-semibold text-muted">{g.group}</p>
               <ul>
                 {g.colleges.map((c) => (
                   <li key={c}>
@@ -76,7 +75,7 @@ export default function Interviews({ path }) {
 
         <section id="iv-list" aria-label="Experiences" className="min-w-0 scroll-mt-20">
           <div className="mb-4 flex flex-wrap items-center gap-2">
-            <h2 className="mr-auto text-[24px] text-ink">{college || "All colleges"} <span className="text-[15px] text-muted tnum">· {list.length}</span></h2>
+            <h2 className="mr-auto text-[24px] text-ink">{college || "All colleges"} <span className="text-[15px] font-normal text-muted tnum">({list.length})</span></h2>
             <div className="flex rounded-md border border-rule p-0.5">
               {PROFILES.map(([k, l]) => (
                 <button key={k} type="button" onClick={() => setWho(k)} aria-pressed={who === k}
@@ -103,7 +102,7 @@ function Experience({ x, showCollege }) {
   const meta = [x.season ? `${x.season}${x.season_estimated ? " (approx.)" : ""}` : "Year not stated",
                 x.rounds?.length ? x.rounds.join(" + ") : null, x.panel, x.duration_min ? `about ${x.duration_min} min` : null].filter(Boolean);
   return (
-    <li className={`rounded-xl border bg-card ${open ? "border-accent/50" : "border-rule"}`}>
+    <li className={`rounded-[5px] border bg-card ${open ? "border-accent/50" : "border-rule"}`}>
       <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} className="w-full px-5 py-4 text-left">
         <span className="flex flex-wrap items-center gap-2">
           {showCollege && <span className="text-[13px] font-semibold text-accent">{x.college}</span>}
@@ -112,14 +111,14 @@ function Experience({ x, showCollege }) {
           <span className="ml-auto text-[12.5px] text-muted">{x.questions.length} questions {open ? "▲" : "▼"}</span>
         </span>
         <span className="mt-1.5 block text-[15.5px] font-medium text-ink">{x.profile}</span>
-        <span className="mt-0.5 block text-[12.5px] text-muted">{meta.join(" · ")}</span>
+        <span className="mt-0.5 block text-[12.5px] text-muted">{meta.join(", ")}</span>
         {!open && <span className="mt-2 block text-[14px] leading-relaxed text-ink-soft">{x.summary}</span>}
       </button>
       {open && (
         <div className="border-t border-rule px-5 pb-5 pt-4">
           <p className="text-[14.5px] leading-relaxed text-ink-soft"><span className="font-semibold text-ink">How it went: </span>{x.summary}</p>
           {x.wat_or_gd_topic && <p className="mt-2 text-[14px] text-ink-soft"><span className="font-semibold text-ink">WAT / GD topic: </span>{x.wat_or_gd_topic}</p>}
-          <h3 className="mb-2 mt-4 text-[12px] font-semibold uppercase tracking-wide text-muted">The interview</h3>
+          <h3 className="mb-2 mt-4 text-[12px] font-semibold text-muted">The interview</h3>
           <ol className="space-y-2">
             {x.questions.map((y, i) => (
               <li key={i} className="grid grid-cols-[auto_1fr] gap-3 rounded-md bg-paper/60 px-3 py-2">

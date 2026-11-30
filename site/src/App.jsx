@@ -52,7 +52,7 @@ export default function App() {
   const base = "/" + (path.split("/")[1] || "");
   const route = ROUTES.find((r) => r.path === base) || ROUTES[0];
   useEffect(() => {
-    document.title = route.path === "/" ? "CAT 2026 Predicted Paper" : route.path === "/mba-roi" ? "Is an MBA worth it for you? · Free MBA ROI calculator" : route.path === "/interviews" ? "IIM & B-school interview experiences · CAT 2026" : `${route.label} · CAT 2026 Predicted Paper`;
+    document.title = route.path === "/" ? "CAT 2026 Predicted Paper" : route.path === "/mba-roi" ? "Is an MBA worth it for you? | Free MBA ROI calculator" : route.path === "/interviews" ? "IIM & B-school interview experiences | CAT 2026" : `${route.label} | CAT 2026 Predicted Paper`;
   }, [route]);
 
   return (
@@ -90,7 +90,7 @@ export default function App() {
 
       <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-5 pb-20 pt-10 sm:px-8 sm:pt-14">
         {/* MBA calculator promo + "Get notified" sign-up for the next tool, at the top of every page except the calculator */}
-        {route.path !== "/mba-roi" && <Signup page={route.path === "/" ? "home" : route.path.slice(1)} className="mb-10 sm:mb-12" />}
+        {route.path !== "/mba-roi" && route.path !== "/" && <Signup page={route.path === "/" ? "home" : route.path.slice(1)} className="mb-10 sm:mb-12" />}
         <Suspense fallback={<Loading />}>
           <route.Component path={path} />
         </Suspense>

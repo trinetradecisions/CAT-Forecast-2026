@@ -67,12 +67,12 @@ export default function Paper({ path }) {
             <p className="mt-1 text-[14px] leading-relaxed text-ink-soft">{SECTION_NAMES[section]}</p>
             <p className="mt-3 text-[14px] text-muted">
               {secBp.total} questions
-              {fmt && <> · {fmt.Predicted_MCQ_2026} MCQ · {fmt.Predicted_TITA_2026} TITA</>}
+              {fmt && <>, {fmt.Predicted_MCQ_2026} MCQ and {fmt.Predicted_TITA_2026} TITA</>}
             </p>
           </div>
 
           <nav aria-label="Topics in this section">
-            <p className="mb-2 text-[12px] font-semibold uppercase tracking-[0.14em] text-muted">Jump to</p>
+            <p className="mb-2 text-[12px] font-semibold text-muted">Jump to</p>
             <ul className="flex flex-wrap gap-2 lg:block lg:space-y-1">
               {secBp.topics.map((t) => (
                 <li key={t.code}>
@@ -122,7 +122,7 @@ export default function Paper({ path }) {
 function Segmented({ label, options, value, onChange }) {
   return (
     <fieldset>
-      <legend className="mb-2 text-[12px] font-semibold uppercase tracking-[0.14em] text-muted">{label}</legend>
+      <legend className="mb-2 text-[12px] font-semibold text-muted">{label}</legend>
       <div className="flex rounded-md border border-rule bg-card p-0.5">
         {options.map((o) => (
           <button
@@ -143,14 +143,14 @@ function Segmented({ label, options, value, onChange }) {
 function CountTable({ secBp }) {
   const max = Math.max(...secBp.topics.flatMap((t) => t.subtopics.map((s) => s.expected)), 1);
   return (
-    <details className="group mb-12 rounded-xl border border-rule bg-card">
+    <details className="group mb-12 rounded-[5px] border border-rule bg-card">
       <summary className="flex cursor-pointer items-center justify-between px-5 py-4 text-[15px] font-medium text-ink">
         Predicted question counts by topic
         <span aria-hidden className="text-accent transition-transform group-open:rotate-45">+</span>
       </summary>
       <div className="overflow-x-auto border-t border-rule">
         <table className="min-w-full text-[14px]">
-          <thead className="text-left text-[12px] uppercase tracking-wider text-muted">
+          <thead className="text-left text-[12px]r text-muted">
             <tr>
               <th className="px-5 py-2.5 font-medium">Topic</th>
               <th className="px-3 py-2.5 text-right font-medium">Predicted</th>
@@ -218,7 +218,7 @@ function TopicView({ secBp, qs, ctx }) {
                 <div key={s.code}>
                   <h4 className="mb-3 flex items-baseline gap-2 font-sans text-[14px] font-semibold text-ink">
                     {s.subtopic}
-                    <span className="font-normal text-muted">· {s.predicted} predicted · {Math.round(s.p_appear * 100)}% chance</span>
+                    <span className="font-normal text-muted">({s.predicted} predicted, {Math.round(s.p_appear * 100)}% chance)</span>
                   </h4>
                   <div className="space-y-3">
                     {byCode[s.code].map((q) => <QuestionCard key={q.id} q={q} ctx={ctx} />)}
@@ -252,9 +252,9 @@ function VarcView({ secBp, qs, ctx }) {
             {passages.map((p) => (
               <div key={p.set_id}>
                 <h4 className="mb-3 font-sans text-[14px] font-semibold text-ink">
-                  Passage {p.set_id.replace("RC", "")} <span className="font-normal text-muted">· {p.subtopic.replace("RC - ", "")}</span>
+                  Passage {p.set_id.replace("RC", "")} <span className="font-normal text-muted">: {p.subtopic.replace("RC - ", "")}</span>
                 </h4>
-                <details className="group mb-4 rounded-xl border border-rule bg-card">
+                <details className="group mb-4 rounded-[5px] border border-rule bg-card">
                   <summary className="flex cursor-pointer items-center justify-between px-5 py-3.5 text-[15px] font-medium text-accent">
                     Read the passage
                     <span aria-hidden className="transition-transform group-open:rotate-45">+</span>
@@ -302,13 +302,13 @@ function DilrView({ secBp, qs, ctx }) {
             <div className="space-y-12">
               {mine.map((s) => {
                 const nums = s.qs.map((q) => ctx.numbering[q.id]);
-                const type = s.arch.split("+").map((c) => SET_TYPE[c] || c).join(" · ");
+                const type = s.arch.split("+").map((c) => SET_TYPE[c] || c).join(" + ");
                 return (
                   <div key={s.set_id}>
                     <h4 className="mb-3 font-sans text-[14px] font-semibold text-ink">
-                      Set {s.set_id.replace("S", "")} <span className="font-normal text-muted">· {type} · Questions {Math.min(...nums)}–{Math.max(...nums)}</span>
+                      Set {s.set_id.replace("S", "")} <span className="font-normal text-muted">: {type}, questions {Math.min(...nums)}–{Math.max(...nums)}</span>
                     </h4>
-                    <details className="group mb-4 rounded-xl border border-rule bg-card" open>
+                    <details className="group mb-4 rounded-[5px] border border-rule bg-card" open>
                       <summary className="flex cursor-pointer items-center justify-between px-5 py-3.5 text-[15px] font-medium text-accent">
                         Read the set: common information for the next {s.qs.length} questions
                         <span aria-hidden className="transition-transform group-open:rotate-45">+</span>
@@ -356,7 +356,7 @@ function QuestionCard({ q, ctx, hideContext = false }) {
   const n = ctx.numbering[q.id];
 
   return (
-    <article className={`rounded-xl border bg-card transition-colors ${open ? "border-accent/40" : "border-rule hover:border-accent/40"}`}>
+    <article className={`rounded-[5px] border bg-card transition-colors ${open ? "border-accent/40" : "border-rule hover:border-accent/40"}`}>
       <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open}
               className="flex w-full items-start gap-4 px-5 py-4 text-left">
         <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent-soft text-[13px] font-semibold text-accent tnum">
@@ -378,7 +378,7 @@ function QuestionCard({ q, ctx, hideContext = false }) {
           {!hideContext && q.set_context && (
             <details className="group mb-5 rounded-lg border border-rule bg-paper" open>
               <summary className="flex cursor-pointer items-center justify-between px-4 py-2.5 text-[14px] font-medium text-accent">
-                Set information · {q.set_id}
+                Set information ({q.set_id})
                 <span aria-hidden className="transition-transform group-open:rotate-45">+</span>
               </summary>
               <div className="border-t border-rule px-4 py-4 text-[15px] leading-relaxed">
@@ -416,12 +416,12 @@ function QuestionCard({ q, ctx, hideContext = false }) {
           {reveal && (
             <div className="mt-5 space-y-5 rounded-lg bg-paper p-5">
               <p className="text-[15px]">
-                <span className="text-[12px] font-semibold uppercase tracking-[0.12em] text-muted">Answer</span>
+                <span className="text-[12px] font-semibold text-muted">Answer</span>
                 <br />
                 <strong className="font-serif text-[20px] font-semibold text-ink">{q.answer}</strong>
               </p>
               <div>
-                <p className="mb-1 text-[12px] font-semibold uppercase tracking-[0.12em] text-muted">Solution</p>
+                <p className="mb-1 text-[12px] font-semibold text-muted">Solution</p>
                 <RichText text={q.solution} className="text-[15px] leading-relaxed text-ink" />
               </div>
               <dl className="grid gap-3 border-t border-rule pt-4 text-[13.5px] text-ink-soft sm:grid-cols-2">

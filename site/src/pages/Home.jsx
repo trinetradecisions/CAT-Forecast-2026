@@ -1,4 +1,5 @@
 import { useData } from "../lib/data.js";
+import Signup from "../components/Signup.jsx";
 import { Bar, CONTACT_EMAIL, Disclaimer, Loading, SectionTitle } from "../components/ui.jsx";
 
 // Short, factual descriptions of each DILR set type (from the project's DILR taxonomy).
@@ -45,21 +46,26 @@ export default function Home() {
 
   return (
     <div>
-      <section className="pb-12 lg:pb-16">
-        <p className="mb-4 text-[12px] font-semibold uppercase tracking-[0.16em] text-accent">Independent forecast · {s.generated}</p>
-        <h1 className="max-w-4xl text-[40px] leading-[1.08] sm:text-[56px]">
-          The CAT 2026 paper, <span className="text-accent">predicted from {s.historical_papers} past CAT papers.</span>
+      <section className="board-grid -mx-5 mb-10 border-y border-rule px-5 py-14 sm:-mx-8 sm:px-8 sm:py-20 lg:mx-0 lg:rounded-[5px] lg:border lg:px-14">
+        <p className="mb-6 text-[15px] text-muted">Independent forecast, updated {s.generated}</p>
+        <h1 className="max-w-[15ch] text-[46px] text-heading sm:text-[72px] lg:text-[88px]">
+          The CAT 2026 paper, predicted from {s.historical_papers} past papers.
         </h1>
-        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-soft">
+        <p className="mt-8 max-w-[60ch] text-[18px] leading-relaxed text-ink-soft">
           We analysed {s.historical_papers} CAT papers ({s.year_range[0]}–{s.year_range[1]}), tested forecasting models against past exams, and wrote{" "}
           {s.total_questions} original questions that follow the predicted topic mix, each with a worked solution.
         </p>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <a href="#/predicted-paper" className="rounded-md bg-accent px-5 py-2.5 text-[15px] font-semibold text-paper no-underline hover:bg-accent-strong">
+        <div className="mt-9 flex flex-wrap gap-3">
+          <a href="#/predicted-paper" className="rounded-md bg-accent px-6 py-3 text-[16px] font-bold text-paper no-underline hover:bg-accent-strong">
             Open the predicted paper
+          </a>
+          <a href="#/previous-papers" className="rounded-md border border-rule bg-paper/60 px-6 py-3 text-[16px] font-bold text-ink no-underline hover:border-accent">
+            Download past papers
           </a>
         </div>
       </section>
+
+      <Signup page="home" className="mb-10" />
 
       <Disclaimer />
 
@@ -95,7 +101,7 @@ export default function Home() {
                      className="block rounded-lg border border-rule px-4 py-3 no-underline transition-colors hover:border-accent">
                     <span className="flex items-center justify-between gap-3">
                       <span>
-                        <span className="block text-[12px] text-muted">Set {i + 1} · {t.topic === "Data Interpretation" ? "DI" : "LR"}</span>
+                        <span className="block text-[12px] text-muted">Set {i + 1} ({t.topic === "Data Interpretation" ? "DI" : "LR"})</span>
                         <span className="block text-[15px] font-medium text-ink">{t.subtopic.replace(/^(DI|LR) - /, "")}</span>
                       </span>
                       <span className="shrink-0 text-[13px] text-muted tnum">{t.n} q</span>
@@ -116,11 +122,11 @@ export default function Home() {
                     <span className="shrink-0 font-medium text-ink tnum">{t.n} q</span>
                   </div>
                   <Bar value={t.n} max={qa[0].n} label={`${t.topic}: ${t.n} questions`} />
-                  <p className="mt-1 text-[12.5px] leading-snug text-muted">{t.subs.join(" · ")}</p>
+                  <p className="mt-1 text-[12.5px] leading-snug text-muted">{t.subs.join(", ")}</p>
                 </li>
               ))}
             </ul>
-            <a href="#/predicted-paper/QA" className="mt-5 inline-block text-[14px] font-medium">Open the QA questions →</a>
+            <a href="#/predicted-paper/QA" className="mt-5 inline-block text-[14px] font-medium">Open the QA questions</a>
           </Panel>
         </div>
       </section>
@@ -136,8 +142,8 @@ export default function Home() {
 
 function Panel({ kicker, title, note, children }) {
   return (
-    <div className="flex flex-col rounded-xl border border-rule bg-card p-6">
-      <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-accent">{kicker}</p>
+    <div className="flex flex-col rounded-[5px] border border-rule bg-card p-6">
+      <p className="text-[12px] font-semibold text-accent">{kicker}</p>
       <h3 className="mt-1 text-xl text-ink">{title}</h3>
       <p className="mt-1 mb-5 text-[13px] text-muted">{note}</p>
       <div className="flex-1">{children}</div>
@@ -147,9 +153,9 @@ function Panel({ kicker, title, note, children }) {
 
 function LinkCard({ href, title, text }) {
   return (
-    <a href={href} className="group block rounded-xl border border-rule bg-card p-6 no-underline transition-colors hover:border-accent">
+    <a href={href} className="group block rounded-[5px] border border-rule bg-card p-6 no-underline transition-colors hover:border-accent">
       <h3 className="text-lg text-ink">
-        {title} <span className="text-accent">→</span>
+        {title}
       </h3>
       <p className="mt-2 text-[14.5px] leading-relaxed text-ink-soft">{text}</p>
     </a>

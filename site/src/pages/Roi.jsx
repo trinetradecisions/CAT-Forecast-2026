@@ -38,7 +38,6 @@ export default function Roi() {
   return (
     <div>
       <header className="mb-8 max-w-3xl">
-        <p className="mb-3 text-[12px] font-semibold uppercase tracking-[0.16em] text-accent">Free tool · {data[0].colleges.length} colleges</p>
         <h1 className="text-[34px] text-ink sm:text-[44px]">Is an MBA worth it for you?</h1>
         <p className="mt-3 text-[17px] leading-relaxed text-ink-soft">
           We compare two paths: you do the MBA, or you stay on your current career path. Both grow with yearly raises and job switches.
@@ -50,7 +49,7 @@ export default function Roi() {
         </p>
       </header>
 
-      <section aria-label="Your details" className="rounded-xl border border-rule bg-card p-5 sm:p-6">
+      <section aria-label="Your details" className="rounded-[5px] border border-rule bg-card p-5 sm:p-6">
         <div className="grid gap-x-5 gap-y-4 sm:grid-cols-2 lg:grid-cols-4">
           <Field label="Your salary today (CTC)" unit="₹ lakh/yr" hint="fresher? enter the job offer you'd take instead" value={f.salary} onChange={set("salary")} step="0.5" />
           <Field label="Normal yearly raise" unit="%/yr" hint="in years you don't switch" value={f.raise} onChange={set("raise")} step="1" />
@@ -88,7 +87,7 @@ export default function Roi() {
             </select>
           </label>
           <details className="self-start rounded-md border border-rule-soft px-3 py-2 sm:col-span-2">
-            <summary className="cursor-pointer text-[13.5px] text-ink-soft">Education loan (optional){Number(f.loanShare) ? ` · ${f.loanShare}% of fee at ${f.loanRate}%` : ""}</summary>
+            <summary className="cursor-pointer text-[13.5px] text-ink-soft">Education loan (optional){Number(f.loanShare) ? `: ${f.loanShare}% of fee at ${f.loanRate}%` : ""}</summary>
             <div className="mt-3 grid grid-cols-3 gap-3">
               <Field label="Share of fee" unit="%" value={f.loanShare} onChange={set("loanShare")} step="10" max="100" />
               <Field label="Interest" unit="%/yr" value={f.loanRate} onChange={set("loanRate")} step="0.25" />
@@ -127,7 +126,7 @@ export default function Roi() {
         {bad.map((x) => <RowItem key={x.c.id} {...x} H={H} f={f} maxNet={maxNet} open={open} setOpen={setOpen} />)}
       </Group>
 
-      <section aria-labelledby="updates-h" className="mt-10 rounded-xl border border-accent/30 bg-card p-6">
+      <section aria-labelledby="updates-h" className="mt-10 rounded-[5px] border border-accent/30 bg-card p-6">
         <h2 id="updates-h" className="text-[20px] text-ink">Get updates (optional)</h2>
         <p className="mt-1 text-[14.5px] leading-relaxed text-ink-soft">
           We'll email you when fees or placement figures change and when new free tools launch, like the CAT shortlist predictor.
@@ -136,7 +135,7 @@ export default function Roi() {
                     collegePlaceholder="College you're considering (optional)" doneText="We'll email you when there's an update." />
       </section>
 
-      <section aria-labelledby="how-h" className="mt-12 rounded-xl border border-rule bg-card p-6 text-[14.5px] leading-relaxed text-ink-soft">
+      <section aria-labelledby="how-h" className="mt-12 rounded-[5px] border border-rule bg-card p-6 text-[14.5px] leading-relaxed text-ink-soft">
         <h2 id="how-h" className="mb-3 text-[22px] text-ink">How this is calculated</h2>
         <ul className="list-disc space-y-1.5 pl-5">
           <li><strong className="text-ink">Without the MBA:</strong> your salary today grows every year by your normal raise, and by your switch raise in the years you change company. We add up {H + 2} years of it (the 2 years the MBA would take + {H} years after).</li>
@@ -166,12 +165,12 @@ function Group({ title, tone, count, note, children }) {
       </div>
       <p className="mb-3 text-[13.5px] text-muted">{note}</p>
       {count > 0 && (
-        <div className="hidden grid-cols-[1.6fr_0.9fr_0.9fr_0.8fr_1.3fr] gap-4 px-4 pb-2 text-[11.5px] uppercase tracking-wide text-muted lg:grid">
+        <div className="hidden grid-cols-[1.6fr_0.9fr_0.9fr_0.8fr_1.3fr] gap-4 px-4 pb-2 text-[11.5px] text-muted lg:grid">
           <span>College</span><span className="text-right">Fee</span><span className="text-right">Salary after MBA</span>
           <span className="text-right">Pays back</span><span className="text-right">Net gain vs no MBA</span>
         </div>
       )}
-      {count ? <ul className="space-y-2">{children}</ul> : <p className="rounded-xl border border-dashed border-rule px-4 py-6 text-center text-[14px] text-muted">None.</p>}
+      {count ? <ul className="space-y-2">{children}</ul> : <p className="rounded-[5px] border border-dashed border-rule px-4 py-6 text-center text-[14px] text-muted">None.</p>}
     </section>
   );
 }
@@ -179,7 +178,7 @@ function Group({ title, tone, count, note, children }) {
 function RowItem({ c, r, H, f, maxNet, open, setOpen }) {
   const isOpen = open === c.id;
   return (
-    <li className={`rounded-xl border bg-card ${isOpen ? "border-accent/50" : "border-rule"}`}>
+    <li className={`rounded-[5px] border bg-card ${isOpen ? "border-accent/50" : "border-rule"}`}>
       <button type="button" onClick={() => setOpen(isOpen ? null : c.id)} aria-expanded={isOpen}
               className="grid w-full grid-cols-2 gap-x-4 gap-y-2 px-4 py-3.5 text-left sm:grid-cols-4 lg:grid-cols-[1.6fr_0.9fr_0.9fr_0.8fr_1.3fr] lg:items-center">
         <span className="col-span-2 sm:col-span-4 lg:col-span-1">
@@ -188,13 +187,13 @@ function RowItem({ c, r, H, f, maxNet, open, setOpen }) {
             {c.fee_basis === "unofficial" && <span className="rounded bg-warn-soft px-1.5 py-0.5 text-[10.5px] font-medium text-warn">unofficial fee</span>}
             {c.fee_basis === "calculated_official" && <span className="rounded bg-rule-soft px-1.5 py-0.5 text-[10.5px] text-muted">fee calculated</span>}
           </span>
-          <span className="block text-[12.5px] text-muted">{c.category === "Government" ? "Govt" : c.category}{c.nirf_rank ? ` · NIRF #${c.nirf_rank}` : " · not NIRF-ranked"} · {c.city}</span>
+          <span className="block text-[12.5px] text-muted">{c.category === "Government" ? "Govt" : c.category}{c.nirf_rank ? `, NIRF #${c.nirf_rank}` : ", not NIRF-ranked"}, {c.city}</span>
         </span>
         <Cell label="Fee" value={money(r.fee)} />
         <Cell label="Salary after MBA" value={money(r.basis.value)} sub={r.basis.kind} />
         <Cell label="Pays back" value={r.payback === null ? "no" : `${r.payback.toFixed(1)} yrs`} sub={r.payback === null ? `within ${H} yrs` : "after MBA"} />
         <span className="col-span-2 sm:col-span-1 lg:text-right">
-          <span className="block text-[11.5px] uppercase tracking-wide text-muted lg:hidden">Net gain after {H} yrs</span>
+          <span className="block text-[11.5px] text-muted lg:hidden">Net gain after {H} yrs</span>
           <span className={`block text-[15px] font-semibold tnum ${r.net >= 0 ? "text-good" : "text-warn"}`}>{r.net >= 0 ? "+" : ""}{money(r.net)}</span>
           <span className="mt-1 block h-1.5 w-full overflow-hidden rounded-full bg-rule-soft" aria-hidden>
             <span className={`block h-full rounded-full ${r.net >= 0 ? "bg-good/70" : "bg-warn/70"} lg:ml-auto`} style={{ width: `${Math.max(2, (Math.abs(r.net) / maxNet) * 100)}%` }} />
@@ -223,7 +222,7 @@ function Field({ label, unit, hint, ...rest }) {
 function Cell({ label, value, sub }) {
   return (
     <span className="lg:text-right">
-      <span className="block text-[11.5px] uppercase tracking-wide text-muted lg:hidden">{label}</span>
+      <span className="block text-[11.5px] text-muted lg:hidden">{label}</span>
       <span className="block text-[15px] font-medium tnum text-ink">{value}</span>
       {sub && <span className="block text-[12px] text-muted">{sub}</span>}
     </span>
@@ -239,7 +238,7 @@ function Details({ c, r, H, f }) {
   return (
     <div className="grid gap-6 border-t border-rule px-4 py-5 text-[14px] leading-relaxed lg:grid-cols-2">
       <div>
-        <h3 className="mb-2 text-[12px] font-semibold uppercase tracking-wide text-muted">The two paths over {H + 2} years</h3>
+        <h3 className="mb-2 text-[12px] font-semibold text-muted">The two paths over {H + 2} years</h3>
         <dl className="space-y-1.5">
           <Row k="Without MBA: total earnings" v={money(r.earnNo)} />
           <Row k="With MBA: total earnings after costs" v={money(r.earnMba)} />
@@ -250,13 +249,13 @@ function Details({ c, r, H, f }) {
           {f.tax && ` First year after the MBA, take-home: ${money(r.postTakeHome)} vs ${money(r.noTakeHome3)} without.`}
         </p>
 
-        <h3 className="mb-2 mt-5 text-[12px] font-semibold uppercase tracking-wide text-muted">What the MBA costs you</h3>
+        <h3 className="mb-2 mt-5 text-[12px] font-semibold text-muted">What the MBA costs you</h3>
         <dl className="space-y-1.5">
           <Row k="Programme fee" v={money(r.fee)} extra={<Src href={c.fee_info?.source} />} />
           <p className="text-[12.5px] text-muted">
             {c.fee_basis === "unofficial" && <strong className="text-warn">Unofficial: </strong>}
             {c.fee_basis === "calculated_official" && <strong className="text-ink-soft">Calculated from official figures: </strong>}
-            {[c.fee_info?.period, c.fee_info?.note].filter(Boolean).join(" · ")}
+            {[c.fee_info?.period, c.fee_info?.note].filter(Boolean).join("; ")}
           </p>
           <Row k="Fee + living + one-time costs + loan interest" v={money(r.spend)} />
           {r.interest > 0 && <p className="text-[12.5px] text-muted">includes loan interest of {money(r.interest)}, spread over the repayment years</p>}
@@ -267,12 +266,12 @@ function Details({ c, r, H, f }) {
         </dl>
       </div>
       <div>
-        <h3 className="mb-2 text-[12px] font-semibold uppercase tracking-wide text-muted">Post-MBA salary used</h3>
+        <h3 className="mb-2 text-[12px] font-semibold text-muted">Post-MBA salary used</h3>
         <p className="text-ink">{r.basis.kind}: <strong>{money(r.basis.value)}</strong> a year <Src href={r.basis.source} /></p>
-        <p className="text-[12.5px] text-muted">{[r.basis.period, r.basis.note].filter(Boolean).join(" · ")}</p>
+        <p className="text-[12.5px] text-muted">{[r.basis.period, r.basis.note].filter(Boolean).join("; ")}</p>
         <p className="mt-2 text-[13px] text-ink-soft">
-          {[c.median && c.average && `Median ${money(c.median)} · average ${money(c.average)}`, c.highest && `highest (domestic) ${money(c.highest)}`,
-            c.nirf_median && `NIRF median ${money(c.nirf_median)} (${c.nirf_batch})`].filter(Boolean).join(" · ")}
+          {[c.median && c.average && `Median ${money(c.median)}, average ${money(c.average)}`, c.highest && `highest (domestic) ${money(c.highest)}`,
+            c.nirf_median && `NIRF median ${money(c.nirf_median)} (${c.nirf_batch})`].filter(Boolean).join("; ")}
         </p>
         {c.audited && <p className="text-[12.5px] text-muted">Audit: {c.audited}</p>}
         {c.nirf_pct_placed && <p className="mt-1 text-[12.5px] text-muted">Placed (NIRF, graduated {c.nirf_batch}): {c.nirf_pct_placed}% of graduating students. The calculation assumes you're placed at the median.</p>}

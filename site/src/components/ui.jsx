@@ -23,7 +23,7 @@ export function PageHeader({ kicker, title, children, aside }) {
   return (
     <header className="mb-10 grid gap-6 sm:mb-12 lg:grid-cols-[1fr_auto] lg:items-end">
       <div>
-        {kicker && <p className="mb-3 text-[12px] font-semibold uppercase tracking-[0.16em] text-accent">{kicker}</p>}
+        {/* `kicker` is kept in the API but not shown: the menu already names the page. */}
         <h1 className="text-[34px] text-ink sm:text-[44px]">{title}</h1>
         {children && <div className="mt-4 max-w-2xl text-[17px] leading-relaxed text-ink-soft sm:text-lg">{children}</div>}
       </div>
