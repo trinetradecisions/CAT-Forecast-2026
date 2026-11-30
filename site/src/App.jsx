@@ -57,15 +57,15 @@ export default function App() {
   const route = ROUTES.find((r) => r.path === base) || ROUTES[0];
   useEffect(() => {
     const TITLES = {
-      "/": "From CAT score to IIM offer: free admission tools | CAT Forecast",
-      "/interviews": "IIM and B-school interview experiences | CAT Forecast",
-      "/call-predictor": "CAT 2026 call predictor: IIM and B-school shortlists | CAT Forecast",
-      "/mba-roi": "Is an MBA worth it for you? Free MBA calculator | CAT Forecast",
-      "/predicted-paper": "CAT 2026 forecast and practice questions | CAT Forecast",
-      "/previous-papers": "CAT past papers, 1991 to 2025 | CAT Forecast",
-      "/casebooks": "Free consulting casebooks from IIMs, ISB, IITs and SRCC | CAT Forecast",
+      "/": "From CAT score to IIM offer: free admission tools | Beyond CAT",
+      "/interviews": "IIM and B-school interview experiences | Beyond CAT",
+      "/call-predictor": "CAT 2026 call predictor: IIM and B-school shortlists | Beyond CAT",
+      "/mba-roi": "Is an MBA worth it for you? Free MBA calculator | Beyond CAT",
+      "/predicted-paper": "CAT 2026 forecast and practice questions | Beyond CAT",
+      "/previous-papers": "CAT past papers, 1991 to 2025 | Beyond CAT",
+      "/casebooks": "Free consulting casebooks from IIMs, ISB, IITs and SRCC | Beyond CAT",
     };
-    document.title = TITLES[route.path] || `${route.label} | CAT Forecast`;
+    document.title = TITLES[route.path] || `${route.label} | Beyond CAT`;
   }, [route]);
 
   return (
@@ -79,7 +79,7 @@ export default function App() {
       <header className="sticky top-0 z-40 print:hidden border-b border-rule bg-paper/90 backdrop-blur supports-[backdrop-filter]:bg-paper/80">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
           <a href="#/" className="flex items-baseline gap-2 no-underline">
-            <span className="whitespace-nowrap font-serif text-[19px] font-bold tracking-tight text-ink">CAT Forecast</span>
+            <span className="whitespace-nowrap font-serif text-[19px] font-bold tracking-tight text-ink">Beyond CAT</span>
             <span className="hidden text-sm text-muted xl:inline">From CAT score to IIM offer</span>
           </a>
           <div className="flex items-center gap-2 lg:order-last">
