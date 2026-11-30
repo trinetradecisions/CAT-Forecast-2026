@@ -76,6 +76,7 @@ function gateFor(c, inp) {
   const g = c.gates || {};
   if (c.slug === "spjimr") return g.base.general; // SPJIMR: no category relaxations
   let gate = (inp.pwd && g.pwd?.[cat]) || g.base?.[cat] || null;
+  if (!gate && c.slug === "iim_shillong" && cat === "nc_obc") gate = (inp.pwd && g.pwd?.general) || g.base?.general || null; // no NC-OBC category: OBC is in "Others"
   if (c.slug === "cap_2027" && nonMale(inp)) { // CAP 2026 relaxation for female & transgender candidates
     const rel = { general: [85, 65, 65, 65], ews: [70, 50, 50, 50], nc_obc: [70, 45, 45, 45], sc: [55, 40, 40, 40], st: [35, 25, 30, 30] }[cat];
     if (rel && !inp.pwd) gate = { o: rel[0], v: rel[1], d: rel[2], q: rel[3] };
@@ -145,14 +146,27 @@ const COMPOSITES = {
   // IIM Ahmedabad, Admission Policy PGP 2027-29: AR = A + B + C + D + E (max 38); raw composite = 0.35 x AR / top-50 average
   // + 0.65 x percentile / 100, then normalised within the UG discipline. The top-50 average and discipline top-1% are not
   // published; we assume a perfect 38 and 1.0, so the figure is your raw composite, not IIMA's final number.
+  // Scored on the 2026-28 formula (0.35 x AR / 38 + 0.65 x scaled score / 204) because the only published cut-off is on it.
   iim_ahmedabad(inp) {
-    const m = +inp.weMonths || 0;
+    const s = overallScaled(inp), m = +inp.weMonths || 0;
     const A = iimaRating(+inp.p10), B = iimaRating(+inp.p12), C = iimaRating(gradPct(inp));
     const D = m < 12 ? 0 : m <= 36 ? 0.2 * (m - 11) : 5, E = nonMale(inp) ? 3 : 0;
     const ar = A + B + C + D + E;
-    return { max: 1, noCompare: true, parts: [["Profile rating out of 38 (x 0.35 / 38)", (0.35 * ar) / 38], ["CAT percentile (x 0.65)", (0.65 * +inp.pOverall) / 100]],
+    return { max: 1, parts: [["CAT (0.65 x scaled / 204)", (0.65 * s.value) / MAX_POSSIBLE], ["Profile rating (0.35 x AR / 38)", (0.35 * ar) / 38]],
              detail: `Profile rating ${Math.round(ar * 100) / 100} of 38: Class 10 ${A}, Class 12 ${B}, degree ${C}, work experience ${Math.round(D * 100) / 100}, gender ${E}`,
-             notes: ["IIMA divides by the average of the top 50 ratings (we assume 38) and then normalises within your degree discipline (not published), so this is your raw composite", "No past cut-off on this new scale yet"] };
+             notes: [s.estimated && "CAT scaled score estimated from your percentile",
+               "Uses last year's formula so it matches last year's cut-off. For 2027-29 IIMA uses your percentile instead of your score and normalises within your degree discipline"].filter(Boolean) };
+  },
+  // IIM Shillong 2026-28: 65% CAT percentile + 35% NARS, NARS = your rating (A+B+C+D, max 44) / average of the top 50
+  // ratings. We take that average as 44. IIM Shillong never discloses cut-offs, so there is nothing to compare with.
+  iim_shillong(inp) {
+    const m = +inp.weMonths || 0;
+    const t = [[95, 10], [90, 9], [85, 8], [80, 5], [75, 2]];
+    const A = slab(+inp.p10, t), B = slab(+inp.p12, t), C = slab(gradPct(inp), [[95, 10], [90, 9], [85, 8], [80, 6], [75, 4], [70, 2]]);
+    const D = m < 7 ? 0 : m < 12 ? 6 : m < 18 ? 12 : m < 24 ? 14 : m < 30 ? 10 : m < 36 ? 6 : m < 42 ? 2 : 0;
+    return { max: 100, noCompare: true, parts: [["CAT percentile (65)", (65 * (+inp.pOverall || 0)) / 100], ["Profile rating (35)", (35 * (A + B + C + D)) / 44]],
+             detail: `Profile rating ${A + B + C + D} of 44: Class 10 ${A}, Class 12 ${B}, degree ${C}, work experience ${D}`,
+             notes: ["Top-50 average rating taken as 44, the maximum", "IIM Shillong never discloses its cut-off; calls are also split by discipline, category and gender"] };
   },
   // IIT Kharagpur VGSoM, 2026-28: CAT out of 20 + A (10th, 3) + B (12th, 4) + C/D (degree) + E (master's) + F (PG/professional, 2) + G (work-ex, 5) + 4 for women.
   iit_kharagpur_vgsom(inp) {
@@ -336,16 +350,19 @@ export function predict(c, inp) {
     const r = fn(inp);
     r.total = r.parts.reduce((t, [, v]) => t + v, 0);
     res.composite = r;
-    if (actual && !r.noCompare && !/percentile/i.test(actual.scale || "")) { // past cut-offs on an old scale are not compared
-      res.compare = { kind: "score", cutoff: actual.value, cycle: actual.cycle, source: actual.source_type, diff: r.total - actual.value };
-      res.band = band(res.compare.diff, MARGIN);
+    const cut = actual && !/percentile/i.test(actual.scale || "") ? actual : !actual ? thirdParty("score", c, inp) : null;
+    if (cut && !r.noCompare) {
+      res.compare = { kind: "score", cutoff: cut.value, cycle: cut.cycle, source: cut.source_type, diff: r.total - cut.value };
+      res.band = band(res.compare.diff, (MARGIN * r.max) / 100); // 3% of the scale either side
     }
     return res;
   }
   const pct = latestActual(c, inp, true);
   if (pct && !PERCENTILE_ONLY.has(c.slug)) res.context = pct; // e.g. IIM Bangalore's lowest percentile called: shown, not banded
-  if (pct && PERCENTILE_ONLY.has(c.slug)) {
-    res.compare = { kind: "percentile", cutoff: pct.value, cycle: pct.cycle, source: pct.source_type, diff: +inp.pOverall - pct.value };
+  const tp = !pct || !PERCENTILE_ONLY.has(c.slug) ? thirdParty("percentile", c, inp) : null;
+  const pc = pct && PERCENTILE_ONLY.has(c.slug) ? pct : tp;
+  if (pc) {
+    res.compare = { kind: "percentile", cutoff: pc.value, cycle: pc.cycle, source: pc.source_type, diff: +inp.pOverall - pc.value };
     res.band = band(res.compare.diff, MARGIN_PCT);
   }
   return res;
@@ -360,13 +377,6 @@ export function predict(c, inp) {
 const CAT_PER_MARK = { iim_calcutta: 56 / 204, iit_delhi_dms: 65 / 204, iit_madras_doms: 75 / 204, iift: 90 / 204, iit_kharagpur_vgsom: 20 / 204,
   iit_bombay_sjmsom: 75 / 204, iim_bangalore: 55 / 204, iim_lucknow: 60 / 177.7, iim_kozhikode: 50 / 204, iim_indore: 0.28247,
   fms_delhi: 100 / 204, iim_ahmedabad: 0.65 / 204 };
-// IIM Ahmedabad's last published cut-off (2026-28) is on its old formula, so we work back with that formula.
-function iimaOld(inp) {
-  const m = +inp.weMonths || 0;
-  const A = iimaRating(+inp.p10), B = iimaRating(+inp.p12), C = iimaRating(gradPct(inp));
-  const D = m < 12 ? 0 : m <= 36 ? 0.2 * (m - 11) : 5, E = nonMale(inp) ? 3 : 0;
-  return { parts: [["CAT", 0], ["Profile rating (0.35 x AR / 38)", (0.35 * (A + B + C + D + E)) / 38]] };
-}
 
 // Figures from a third-party compilation the site owner supplied ("B-School Composite Score RTI Cutoffs &
 // Shortlisting Criteria"), NOT verified against institute documents. Used only to fill gaps where we have no official
@@ -412,13 +422,13 @@ export function neededPercentile(c, inp) {
   if (K) {
     const actual = latestActual(c, inp) || thirdParty("score", c, inp);
     if (actual && !/percentile/i.test(actual.scale || "")) {
-      const r = (c.slug === "iim_ahmedabad" ? iimaOld : COMPOSITES[c.slug])({ ...inp, pOverall: "0", scaled: "" }); // CAT part is the first entry; with no CAT it is 0
+      const r = COMPOSITES[c.slug]({ ...inp, pOverall: "0", scaled: "" }); // CAT part is the first entry; with no CAT it is 0
       const profile = r.parts.slice(1).reduce((t, [, v]) => t + v, 0);
       const catPoints = Math.max(0, actual.value - profile);
       const scaled = catPoints / K;
       const pct = percentileForScaled(scaled);
       const low = false;
-      return { kind: "score", cutoff: actual.value, cycle: actual.cycle, source: actual.source_type, category: actual.category, profile, catPoints, perMark: K, scaled,
+      return { kind: "score", max: r.max, cutoff: actual.value, cycle: actual.cycle, source: actual.source_type, category: actual.category, profile, catPoints, perMark: K, scaled,
                pct: pct == null ? null : Math.max(pct, minO || 0), beyond: pct == null, low, minO, gate };
     }
   }

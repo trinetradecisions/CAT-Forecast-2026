@@ -128,10 +128,10 @@ export default function Shortlist() {
         <h2 id="how-h" className="mb-3 text-[22px] text-ink">How this works</h2>
         <ul className="list-disc space-y-1.5 pl-5">
           <li><strong className="text-ink">Minimum cut-offs</strong> are checked exactly as each institute publishes them, by category and PwD status. Each college shows whether its 2027-29 rules are out or we're using last year's.</li>
-          <li><strong className="text-ink">A score is calculated</strong> only where the institute publishes its full formula and a past cut-off on the same scale exists: IIM Calcutta, IIT Delhi (DMS) and IIT Madras (DoMS). Chances compare your score with last year's last call: within 3 points either side is "Borderline".</li>
-          <li><strong className="text-ink">The percentile you'd need</strong> is worked back for those same five colleges only: your profile points are taken off last year's cut-off and the CAT points left are turned into a percentile with CAT 2025's reported score table. CAT 2026's table will differ, so treat it as a rough guide.</li>
-          <li><strong className="text-ink">Percentile comparisons</strong> are used only where calls go on percentile alone: the JAP IIMs and IISc.</li>
-          <li><strong className="text-ink">Everywhere else</strong> the formula depends on numbers institutes never publish (averages across all applicants, the topper's score, board-wise statistics). We show "Meets the minimum" and what the college weighs, instead of a made-up chance.</li>
+          <li><strong className="text-ink">Your score</strong> is calculated with each college's formula, on the same scale as last year's cut-off shown beside it ("/ 100", "/ 85", "%ile"). Where a college ranks marks against other applicants, the topper or your board (IIM Bangalore, Lucknow, Kozhikode, Indore, SJMSOM), the numbers it would need aren't published, so we approximate them the way the public MBA Call Predictor does. Within 3% of the scale either side of the cut-off is "Borderline".</li>
+          <li><strong className="text-ink">The percentile you'd need</strong>: your profile points are taken off last year's cut-off and the CAT points left are turned into a percentile with a CAT 2025 score table. "Not possible" means more than anyone scored in CAT 2025. CAT 2026's table will differ, so treat it as a rough guide.</li>
+          <li><strong className="text-ink">Percentile cut-offs</strong> (JAP, IISc, IIM Mumbai, Rohtak, CAP, IIT Kanpur, Roorkee, MDI) are compared with your overall percentile directly.</li>
+          <li><strong className="text-ink">Where no past cut-off exists</strong> (IIM Shillong never discloses one; several newer IIMs) we show "Meets the minimum" and the published minimums instead of a made-up chance.</li>
           <li>Past cut-offs marked "reported" come from RTI replies published by coaching sites, not the institute. This is a planning aid: actual cut-offs move every year with CAT difficulty and applicant numbers.</li>
         </ul>
         <p className="mt-4 text-[13.5px] text-muted">
@@ -287,7 +287,11 @@ function Row({ c, n, r, f, mode, cols, open, toggle }) {
     : n.kind === "minimum" && n.gate?.v != null ? `${fmt(Math.max(n.gate.v, n.gate.d ?? 0, n.gate.q ?? 0))}+ each section` : null;
   const score = r?.composite ? `${fmt(r.composite.total, r.composite.max === 1 ? 3 : 2)} / ${r.composite.max}` : r && n.kind === "percentile" ? `${f.pOverall} %ile` : null;
   const mark = (src) => (src === "reported" ? " r" : src === "third-party" ? " u" : "");
-  const cut = n.cutoff != null ? `${fmt(n.cutoff)}${mark(n.source)}` : n.last ? `${fmt(n.last.value, 3)}${mark(n.last.source_type)}` : null;
+  const unit = (v, max) => (max ? `${fmt(v, max === 1 ? 3 : 2)} / ${max}` : `${fmt(v)} %ile`);
+  const cmp = r?.compare;
+  const cut = cmp ? `${unit(cmp.cutoff, cmp.kind === "score" ? r.composite.max : null)}${mark(cmp.source)}`
+    : n.cutoff != null ? `${unit(n.cutoff, n.kind === "score" ? n.max : null)}${mark(n.source)}`
+    : c.slug === "iim_shillong" ? "not disclosed" : null;
   const inelig = n.kind === "ineligible" || r?.band === "ineligible";
   return (
     <>
@@ -334,8 +338,8 @@ function Details({ c, n, r, f, mode }) {
     <div className="text-[14px] leading-relaxed text-ink-soft">
       <p className="text-[12.5px] text-muted">{current ? "Using the 2027-29 rules." : "Using last year's rules; 2027-29 rules aren't published yet."}</p>
       {reasons.length > 0 && <p className="mt-2 font-bold text-warn">{reasons.join(". ")}.</p>}
-      {r?.compare?.kind === "score" && <p className="mt-2">Your score {fmt(r.composite.total)} out of {r.composite.max} vs last year's last call {r.compare.cutoff} ({r.compare.source === "reported" ? "reported" : "official"}). Within 3 points either side is "Borderline".</p>}
-      {r?.compare?.kind === "percentile" && <p className="mt-2">Your {f.pOverall} percentile vs last year's call cut-off {r.compare.cutoff} ({r.compare.source === "reported" ? "reported" : "official"}).</p>}
+      {r?.compare?.kind === "score" && <p className="mt-2">Your score {fmt(r.composite.total)} out of {r.composite.max} vs last year's last call {r.compare.cutoff} ({r.compare.source === "reported" ? "reported" : r.compare.source === "third-party" ? "third-party, not verified" : "official"}). Within {fmt((3 * r.composite.max) / 100, r.composite.max === 1 ? 2 : 1)} either side is "Borderline".</p>}
+      {r?.compare?.kind === "percentile" && <p className="mt-2">Your {f.pOverall} percentile vs last year's call cut-off {r.compare.cutoff} ({r.compare.source === "reported" ? "reported" : r.compare.source === "third-party" ? "third-party, not verified" : "official"}).</p>}
       {r && !r.compare && r.band === "meets" && <p className="mt-2">{r.gate ? "You clear the published minimum percentiles. The final shortlist uses more than CAT." : "No minimum percentiles published."}</p>}
       {mode === "need" && ["score", "percentile"].includes(n.kind) && <p className="mt-2">{neededLine(n, f)}</p>}
       {mode === "need" && n.kind === "minimum" && <p className="mt-2">No past cut-off on the same scale to work back from, so we show only the official minimums.</p>}
