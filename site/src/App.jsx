@@ -12,11 +12,11 @@ const Roi = lazy(() => import("./pages/Roi.jsx"));
 const Interviews = lazy(() => import("./pages/Interviews.jsx"));
 
 const ROUTES = [
-  { path: "/", label: "Home", Component: Home },
-  { path: "/predicted-paper", label: "Predicted Paper", Component: Paper, prefetch: ["questions", "blueprint"], load: () => import("./pages/Paper.jsx") },
-  { path: "/previous-papers", label: "Previous Papers", Component: Archive, prefetch: ["papers"], load: () => import("./pages/Archive.jsx") },
-  { path: "/mba-roi", label: "MBA Calculator", Component: Roi, prefetch: ["colleges"], load: () => import("./pages/Roi.jsx") },
+  { path: "/", label: "Home", Component: Home, prefetch: ["interviews", "colleges"] },
   { path: "/interviews", label: "Interviews", Component: Interviews, prefetch: ["interviews"], load: () => import("./pages/Interviews.jsx") },
+  { path: "/mba-roi", label: "MBA Calculator", Component: Roi, prefetch: ["colleges"], load: () => import("./pages/Roi.jsx") },
+  { path: "/predicted-paper", label: "2026 Forecast", Component: Paper, prefetch: ["questions", "blueprint"], load: () => import("./pages/Paper.jsx") },
+  { path: "/previous-papers", label: "Past Papers", Component: Archive, prefetch: ["papers"], load: () => import("./pages/Archive.jsx") },
 ];
 
 const currentPath = () => (window.location.hash.replace(/^#/, "") || "/").split("?")[0];
@@ -52,13 +52,20 @@ export default function App() {
   const base = "/" + (path.split("/")[1] || "");
   const route = ROUTES.find((r) => r.path === base) || ROUTES[0];
   useEffect(() => {
-    document.title = route.path === "/" ? "CAT 2026 Predicted Paper" : route.path === "/mba-roi" ? "Is an MBA worth it for you? | Free MBA ROI calculator" : route.path === "/interviews" ? "IIM & B-school interview experiences | CAT 2026" : `${route.label} | CAT 2026 Predicted Paper`;
+    const TITLES = {
+      "/": "After CAT 2026: interview experiences and MBA calculator | CAT Forecast",
+      "/interviews": "IIM and B-school interview experiences | CAT Forecast",
+      "/mba-roi": "Is an MBA worth it for you? Free MBA calculator | CAT Forecast",
+      "/predicted-paper": "CAT 2026 forecast and practice questions | CAT Forecast",
+      "/previous-papers": "CAT past papers, 1991 to 2025 | CAT Forecast",
+    };
+    document.title = TITLES[route.path] || `${route.label} | CAT Forecast`;
   }, [route]);
 
   return (
     <div className="flex min-h-screen flex-col">
       {/* Vercel Web Analytics. The site uses hash routes, so pass the page explicitly
-          to count each page (Home, Predicted Paper, Previous Papers) separately. */}
+          to count each page separately. */}
       <Analytics route={route.path} path={path} />
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:bg-card focus:p-3">
         Skip to content
@@ -66,8 +73,8 @@ export default function App() {
       <header className="sticky top-0 z-40 print:hidden border-b border-rule bg-paper/90 backdrop-blur supports-[backdrop-filter]:bg-paper/80">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
           <a href="#/" className="flex items-baseline gap-2 no-underline">
-            <span className="font-serif text-[19px] font-semibold tracking-tight text-ink">CAT 2026</span>
-            <span className="hidden text-sm text-muted sm:inline">Predicted Paper</span>
+            <span className="font-serif text-[19px] font-bold tracking-tight text-ink">CAT Forecast</span>
+            <span className="hidden text-sm text-muted sm:inline">Free MBA admission tools</span>
           </a>
           <button
             className="rounded-md border border-rule bg-card px-3 py-1.5 text-sm text-ink md:hidden"

@@ -11,7 +11,7 @@ export default function Archive() {
 
   return (
     <div>
-      <PageHeader kicker="Previous year papers" title="CAT question paper library">
+      <PageHeader title="CAT past papers, free to download">
         {papers.length} papers from {years.length} exam years ({Math.min(...years)}–{Math.max(...years)}), year-wise and slot-wise. These are the exact files
         analysed for the forecast.
       </PageHeader>

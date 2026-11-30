@@ -8,7 +8,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const input = "w-full rounded-md border border-rule bg-paper px-3.5 py-2.5 text-[15px] text-ink placeholder:text-muted focus:border-accent focus:outline-none";
 
 // Email (+ optional college) form that saves to the sign-up sheet. `product` is recorded in the sheet.
-export function SignupForm({ page, product, button = "Get notified", doneText, collegePlaceholder = "College you're aiming for (optional)" }) {
+export function SignupForm({ page, product, button = "Get notified", doneText, collegePlaceholder = "College you're aiming for (optional)", stacked = false }) {
   const [email, setEmail] = useState("");
   const [college, setCollege] = useState("");
   const [status, setStatus] = useState("idle"); // idle | invalid | sending | done | exists | error
@@ -46,17 +46,19 @@ export function SignupForm({ page, product, button = "Get notified", doneText, c
 
   return (
     <>
-      <form onSubmit={submit} className="mt-3 grid gap-3 sm:grid-cols-[1.3fr_1fr_auto]" noValidate>
+      <form onSubmit={submit} className={`mt-3 grid gap-3 ${stacked ? "grid-cols-[1fr_auto]" : "sm:grid-cols-[1.3fr_1fr_auto]"}`} noValidate>
         <label className="block">
           <span className="sr-only">Email address</span>
           <input type="email" required autoComplete="email" placeholder="Your email" value={email} className={input}
                  onChange={(e) => { setEmail(e.target.value); if (status !== "sending") setStatus("idle"); }} />
         </label>
+        {!stacked && (
         <label className="block">
-          <span className="sr-only">{collegePlaceholder}</span>
-          <input type="text" maxLength={100} placeholder={collegePlaceholder} value={college} className={input}
-                 onChange={(e) => setCollege(e.target.value)} />
-        </label>
+            <span className="sr-only">{collegePlaceholder}</span>
+            <input type="text" maxLength={100} placeholder={collegePlaceholder} value={college} className={input}
+                   onChange={(e) => setCollege(e.target.value)} />
+          </label>
+        )}
         {/* honeypot, hidden from people and screen readers */}
         <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
         <button type="submit" disabled={status === "sending"}
@@ -67,30 +69,24 @@ export function SignupForm({ page, product, button = "Get notified", doneText, c
       {status === "invalid" && <p role="alert" className="mt-2 text-[14px] text-warn">Please enter a valid email address.</p>}
       {status === "error" && <p role="alert" className="mt-2 text-[14px] text-warn">Something went wrong. Please try again in a moment.</p>}
       <p className="mt-3 text-[12.5px] leading-relaxed text-muted">
-        Optional. We save only your email (and the college, if you add one) in a private sheet, to send updates about our free CAT and MBA tools.
+        Optional. We save only your email{stacked ? "" : " (and the college, if you add one)"} in a private sheet, to send updates about our free CAT and MBA tools.
         Reply to any email to be removed.
       </p>
     </>
   );
 }
 
-// Top-of-page box: promotes the MBA calculator and collects sign-ups for the next tool.
+// Top-of-page box on inner pages: after CAT, the most wanted next thing is knowing whether you'll get calls.
 export default function Signup({ page, className = "" }) {
   if (!SIGNUP_URL) return null;
   return (
-    <section aria-labelledby="signup-h" className={`rounded-[5px] border border-accent/30 bg-card p-6 sm:p-8 ${className}`}>
-      <h2 id="signup-h" className="text-[28px] text-ink">Is an MBA worth it for you?</h2>
-      <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-ink-soft">
-        See what an MBA at each of 43 colleges would really cost you, including fees, living costs and the salary you give up,
-        and how fast it pays back, from the colleges' published placement reports.
+    <section aria-labelledby="signup-h" className={`rounded-[5px] border border-accent/30 bg-card px-6 py-5 ${className}`}>
+      <h2 id="signup-h" className="text-[22px] text-ink">Will you get an IIM call?</h2>
+      <p className="mt-1 max-w-3xl text-[15px] leading-relaxed text-ink-soft">
+        Our free shortlist predictor opens when CAT results come out in early January. Leave your email and we'll tell you the day it's live.
+        Meanwhile, see <a href="#/mba-roi" className="font-semibold">which colleges are worth the money</a>.
       </p>
-      <a href="#/mba-roi" className="mt-4 inline-block rounded-md bg-accent px-5 py-2.5 text-[15px] font-semibold text-paper no-underline hover:bg-accent-strong">
-        Open the MBA calculator
-      </a>
-      <p className="mt-6 border-t border-rule pt-5 text-[14.5px] text-ink-soft">
-        <strong className="text-ink">Next up: a free CAT shortlist predictor.</strong> Get an email when it launches.
-      </p>
-      <SignupForm page={page} product="CAT shortlist predictor" doneText="We'll email you when the shortlist predictor launches." />
+      <SignupForm page={page} product="CAT shortlist predictor" button="Notify me" doneText="We'll email you the day the shortlist predictor opens." />
     </section>
   );
 }

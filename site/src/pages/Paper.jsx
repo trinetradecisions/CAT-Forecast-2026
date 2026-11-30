@@ -32,8 +32,9 @@ export default function Paper({ path }) {
 
   return (
     <div>
-      <PageHeader kicker="Predicted Paper" title="CAT 2026 predicted questions">
-        All 68 original questions, arranged by section and topic. Open a question, try it, then reveal the answer and the worked solution.
+      <PageHeader title="CAT 2026 forecast: 68 practice questions">
+        We wrote these before CAT 2026, following the topic mix our model predicted from 42 past papers. The exam is over, so use them as
+        timed practice for CAT 2027: open a question, try it, then reveal the answer and the worked solution.
       </PageHeader>
       <Disclaimer compact />
 
