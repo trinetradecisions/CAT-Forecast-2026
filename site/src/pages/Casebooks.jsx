@@ -88,7 +88,7 @@ export default function Casebooks() {
   return (
     <div>
       <PageHeader title="Consulting casebooks">
-        Casebooks, case guides and guesstimate books from the consulting clubs of IIMs, ISB, IITs and SRCC. Free, no sign-up.
+        Casebooks, case guides and guesstimate books from the consulting clubs of IIMs, ISB, IITs and SRCC, in one place. Free, no sign-up. All rights belong to the clubs that made them.
       </PageHeader>
       {count != null && (
         <p className="-mt-4 mb-10 text-[16px] text-ink-soft"><strong className="font-serif text-[22px] text-ink tnum">{fmtCount(count)}</strong> have downloaded so far</p>
@@ -112,9 +112,17 @@ export default function Casebooks() {
         </ul>
       </section>
 
-      <p className="mt-10 max-w-2xl text-[13.5px] leading-relaxed text-muted">
-        All books belong to the clubs that wrote them. If you run one of these clubs and want a book added, changed or removed, <a href={`mailto:${CONTACT_EMAIL}?subject=Casebooks`}>write to us</a>.
-      </p>
+      <aside aria-label="Copyright" className="mt-10 max-w-3xl rounded-[5px] border border-rule bg-card px-5 py-4 text-[14px] leading-relaxed text-ink-soft">
+        <p className="font-bold text-ink">All rights belong to the clubs and committees</p>
+        <p className="mt-1">
+          Every book here is the work of the consulting club or committee named on its card, and all rights are theirs. We don't own,
+          edit or sell any of them. We only keep the books the clubs have shared publicly in one place, so they're easier to find.
+        </p>
+        <p className="mt-2">
+          If you run one of these clubs and want a book changed or taken down, <a href={`mailto:${CONTACT_EMAIL}?subject=Casebooks`}>write to us</a> and
+          we'll do it promptly.
+        </p>
+      </aside>
     </div>
   );
 }
