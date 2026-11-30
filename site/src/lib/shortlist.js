@@ -359,7 +359,7 @@ export function predict(c, inp) {
   }
   const pct = latestActual(c, inp, true);
   if (pct && !PERCENTILE_ONLY.has(c.slug)) res.context = pct; // e.g. IIM Bangalore's lowest percentile called: shown, not banded
-  const tp = !pct || !PERCENTILE_ONLY.has(c.slug) ? thirdParty("percentile", c, inp) : null;
+  const tp = !pct || !PERCENTILE_ONLY.has(c.slug) ? reportedPct(c, inp) || thirdParty("percentile", c, inp) : null;
   const pc = pct && PERCENTILE_ONLY.has(c.slug) ? pct : tp;
   if (pc) {
     res.compare = { kind: "percentile", cutoff: pc.value, cycle: pc.cycle, source: pc.source_type, diff: +inp.pOverall - pc.value };
@@ -383,7 +383,6 @@ const CAT_PER_MARK = { iim_calcutta: 56 / 204, iit_delhi_dms: 65 / 204, iit_madr
 // or RTI figure; where an official figure exists it always wins. No PwD figures are given, so PwD uses the category's.
 const THIRD_PARTY = {
   percentile: {
-    iim_mumbai: { general: 94, ews: 88, nc_obc: 88, sc: 78, st: 68 },
     cap_2027: { general: 81, ews: 70, nc_obc: 70, sc: 55, st: 40 },
     iim_rohtak: { general: 83, ews: 75, nc_obc: 75, sc: 60, st: 50 },
     iit_kanpur: { general: 90, ews: 85, nc_obc: 82, sc: 70, st: 60 },
@@ -395,6 +394,25 @@ const THIRD_PARTY = {
     iift: { general: 25, ews: 19.5, nc_obc: 18.5, sc: 14, st: 10.5 },
     iit_kharagpur_vgsom: { general: 20.8, ews: 16.5, nc_obc: 15.5, sc: 11.5, st: 8.5 },
   },
+};
+// Lowest CAT percentile called for interview, MBA 2026-28 (CAT 2025), from IIM Mumbai's RTI reply as published by
+// Cracku. Reported, not published by the institute. Split by gender and PwD status as in the reply.
+const REPORTED_PCT = {
+  iim_mumbai: {
+    cycle: "2026-28",
+    male: { general: 97.5, ews: 92, nc_obc: 92, sc: 84, st: 65 },
+    female: { general: 96.5, ews: 84, nc_obc: 85, sc: 73, st: 65 },
+    pwd_male: { general: 97, ews: 91, nc_obc: 87, sc: 82, st: 60 },
+    pwd_female: { general: 94, ews: 82, nc_obc: 83, sc: 70, st: 60 },
+  },
+};
+const reportedPct = (c, inp) => {
+  const t = REPORTED_PCT[c.slug];
+  if (!t) return null;
+  const g = nonMale(inp) ? "female" : "male";
+  const v = t[(inp.pwd ? "pwd_" : "") + g]?.[inp.category];
+  return v == null ? null : { value: v, cycle: t.cycle, source_type: "reported", category: inp.pwd ? "pwd" : inp.category, scale: "percentile",
+    who: `${g === "female" ? "female and transgender" : "male"}${inp.pwd ? " PwD" : ""} candidates` };
 };
 const thirdParty = (kind, c, inp) => {
   const t = THIRD_PARTY[kind][c.slug];
@@ -436,8 +454,8 @@ export function neededPercentile(c, inp) {
     const pct = latestActual(c, inp, true);
     if (pct) return { kind: "percentile", pct: Math.max(pct.value, minO || 0), cutoff: pct.value, cycle: pct.cycle, source: pct.source_type, category: pct.category, minO, gate };
   }
-  const tp = thirdParty("percentile", c, inp);
-  if (tp) return { kind: "percentile", pct: Math.max(tp.value, minO || 0), cutoff: tp.value, cycle: tp.cycle, source: tp.source_type, category: tp.category, minO, gate };
+  const tp = reportedPct(c, inp) || thirdParty("percentile", c, inp);
+  if (tp) return { kind: "percentile", pct: Math.max(tp.value, minO || 0), cutoff: tp.value, cycle: tp.cycle, source: tp.source_type, category: tp.category, who: tp.who, minO, gate };
   // Nothing to work back from: the official minimum overall percentile is still a real floor.
   const last = latestActual(c, inp); // shown for reference only; on the college's own scale
   return gate ? { kind: "minimum", gate, last } : { kind: "none", last };

@@ -194,7 +194,7 @@ function neededLine(n, f = {}) {
   const src = n.source === "reported" ? "reported" : n.source === "third-party" ? "third-party figure, not verified" : "official";
   if (n.kind === "percentile") return n.pct > n.cutoff
     ? `Percentile you'd need: at least ${fmt(n.pct)}, the official minimum for your category, which is higher than last year's${cat} cut-off of ${fmt(n.cutoff)} (${src}).${noPwd}`
-    : `Percentile you'd need: about ${fmt(n.pct)} (last year's${cat} cut-off, ${src}).${noPwd}`;
+    : `Percentile you'd need: about ${fmt(n.pct)} (last year's${cat} cut-off${n.who ? ` for ${n.who}` : ""}, ${src}).${noPwd}`;
   const base = `last year's${cat} cut-off ${fmt(n.cutoff)} (${src}) minus your ${fmt(n.profile)} profile points leaves ${fmt(n.catPoints)} CAT points, a scaled score of about ${fmt(n.scaled, 1)}`;
   if (n.beyond) return `Not possible with this profile: ${base}, more than anyone scored in CAT 2025.${noPwd}`;
   if (n.low) return `Percentile you'd need: under 70, our estimate: ${base}. Last year's score table starts at 70, so we can't be more exact.${noPwd}`;
