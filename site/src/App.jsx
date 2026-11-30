@@ -96,11 +96,11 @@ export default function App() {
       </header>
 
       <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-5 pb-20 pt-10 sm:px-8 sm:pt-14">
-        {/* MBA calculator promo + "Get notified" sign-up for the next tool, at the top of every page except the calculator */}
-        {route.path !== "/mba-roi" && route.path !== "/" && <Signup page={route.path === "/" ? "home" : route.path.slice(1)} className="mb-10 sm:mb-12" />}
-        <Suspense fallback={<Loading />}>
+                <Suspense fallback={<Loading />}>
           <route.Component path={path} />
         </Suspense>
+        {/* Shortlist-predictor sign-up after the page's own content (Home and the calculator have their own). */}
+        {route.path !== "/mba-roi" && route.path !== "/" && <Signup page={route.path.slice(1)} className="mt-16" />}
       </main>
 
       <footer className="border-t border-rule print:hidden">
