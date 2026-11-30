@@ -222,7 +222,7 @@ const COMPOSITES = {
     const parts = [["CAT (50)", (50 * s.value) / MAX_POSSIBLE], ["Class 10 vs board topper (15)", Math.min(15, (15 * (+inp.p10 || 0)) / 99.2)],
       ["Class 12 vs board topper (20)", Math.min(20, (20 * (+inp.p12 || 0)) / 99)],
       ["Work experience (5)", m <= 30 ? m / 6 : Math.max(0, 5 - 0.2 * (m - 30))],
-      ["Women (10)", nonMale(inp) ? 10 : 0], ["Non-engineer (5)", isEngineer(inp) ? 0 : 5]];
+      ["Diversity (10: women 10, or non-engineers 5, not both)", nonMale(inp) ? 10 : isEngineer(inp) ? 0 : 5]];
     return { max: 100, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", "Board toppers taken as 99.2% (Class 10) and 99% (Class 12), as for CBSE",
       "CAT sections taken in proportion to your overall score"].filter(Boolean) };
   },
