@@ -18,9 +18,9 @@ const ROUTES = [
   { path: "/call-predictor", label: "Call Predictor", Component: Shortlist, prefetch: ["shortlist"], load: () => import("./pages/Shortlist.jsx") },
   { path: "/interviews", label: "Interviews", Component: Interviews, prefetch: ["interviews"], load: () => import("./pages/Interviews.jsx") },
   { path: "/mba-roi", label: "MBA Calculator", Component: Roi, prefetch: ["colleges"], load: () => import("./pages/Roi.jsx") },
-  { path: "/predicted-paper", label: "2026 Forecast", Component: Paper, prefetch: ["questions", "blueprint"], load: () => import("./pages/Paper.jsx") },
   { path: "/casebooks", label: "Casebooks", Component: Casebooks, load: () => import("./pages/Casebooks.jsx") },
   { path: "/previous-papers", label: "Past Papers", Component: Archive, prefetch: ["papers"], load: () => import("./pages/Archive.jsx") },
+  { path: "/predicted-paper", label: "2026 Forecast", Component: Paper, prefetch: ["questions", "blueprint"], load: () => import("./pages/Paper.jsx") },
 ];
 
 const currentPath = () => (window.location.hash.replace(/^#/, "") || "/").split("?")[0];
@@ -132,9 +132,11 @@ export default function App() {
 
 function NavLinks({ route, vertical = false }) {
   return (
-    <ul className={vertical ? "mt-2 divide-y divide-rule-soft" : "flex items-center gap-1"}>
-      {ROUTES.map((r) => {
+    <ul className={vertical ? "mt-2 divide-y divide-rule-soft" : "flex items-center gap-0.5"}>
+      {/* The logo already links home, so the desktop bar leaves "Home" out; the call predictor is the main action. */}
+      {ROUTES.filter((r) => vertical || r.path !== "/").map((r) => {
         const active = r.path === route.path;
+        const main = !vertical && r.path === "/call-predictor";
         return (
           <li key={r.path}>
             <a
@@ -143,8 +145,9 @@ function NavLinks({ route, vertical = false }) {
               onFocus={() => prefetch(r)}
               aria-current={active ? "page" : undefined}
               className={`block no-underline transition-colors ${
-                vertical ? "py-3 text-base" : "whitespace-nowrap rounded-md px-2.5 py-1.5 text-[14.5px] lg:px-3"
-              } ${active ? "font-medium text-ink " + (vertical ? "" : "bg-accent-soft") : "text-ink-soft hover:text-ink"}`}
+                vertical ? "py-3 text-base" : "whitespace-nowrap rounded-md px-2.5 py-1.5 text-[14.5px] xl:px-3"
+              } ${main ? `mr-1.5 border border-accent font-medium ${active ? "bg-accent text-paper" : "text-accent-strong hover:bg-accent hover:text-paper"}`
+                : active ? "font-medium text-ink " + (vertical ? "" : "bg-accent-soft") : "text-ink-soft hover:text-ink"}`}
             >
               {r.label}
             </a>
