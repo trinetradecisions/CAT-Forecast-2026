@@ -188,7 +188,9 @@ function Meter({ value, max, cutoff, band }) {
 function neededLine(n, f = {}) {
   const name = { nc_obc: "NC-OBC", ews: "EWS", sc: "SC", st: "ST", pwd: "PwD" }[n.category] || "";
   const cat = name ? ` ${name}` : "";
-  const noPwd = f.pwd && n.category !== "pwd" ? " No PwD figure was published, so this uses your category's." : "";
+  const noPwd = (f.category && f.category !== "general" && n.category === "general"
+    ? " Only the General figure is known, so yours is likely lower." : "")
+    + (f.pwd && n.category !== "pwd" ? " No PwD figure was published, so this uses your category's." : "");
   const src = n.source === "reported" ? "reported" : n.source === "third-party" ? "third-party figure, not verified" : "official";
   if (n.kind === "percentile") return n.pct > n.cutoff
     ? `Percentile you'd need: at least ${fmt(n.pct)}, the official minimum for your category, which is higher than last year's${cat} cut-off of ${fmt(n.cutoff)} (${src}).${noPwd}`
@@ -281,7 +283,8 @@ function Row({ c, n, r, f, mode, cols, open, toggle }) {
   const tp = n.source === "third-party";
   const need = n.kind === "score" ? (n.beyond ? "above 99.9" : n.low ? "under 70" : `~${fmt(n.pct, 1)}`)
     : n.kind === "percentile" ? (n.pct > n.cutoff ? `at least ${fmt(n.pct)}` : `${tp ? "~" : ""}${fmt(n.pct)}`)
-    : n.kind === "minimum" && n.gate?.o != null ? `at least ${fmt(n.gate.o)}` : null;
+    : n.kind === "minimum" && n.gate?.o != null ? `at least ${fmt(n.gate.o)}`
+    : n.kind === "minimum" && n.gate?.v != null ? `${fmt(Math.max(n.gate.v, n.gate.d ?? 0, n.gate.q ?? 0))}+ each section` : null;
   const score = r?.composite ? `${fmt(r.composite.total, r.composite.max === 1 ? 3 : 2)} / ${r.composite.max}` : r && n.kind === "percentile" ? `${f.pOverall} %ile` : null;
   const mark = (src) => (src === "reported" ? " r" : src === "third-party" ? " u" : "");
   const cut = n.cutoff != null ? `${fmt(n.cutoff)}${mark(n.source)}` : n.last ? `${fmt(n.last.value, 3)}${mark(n.last.source_type)}` : null;

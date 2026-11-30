@@ -167,6 +167,18 @@ const COMPOSITES = {
     return { max: 100, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", "Formula as reported for 2026-28, not from an IIFT document",
       "Maximum CAT score taken as 204"].filter(Boolean) };
   },
+  // IIT Bombay SJMSOM, 2026-28: CAT 75 + academics 20 + work experience 5 (official split). The academic breakdown
+  // (degree 10, Class 12 5, Class 10 5) and the 24-36 month work-ex peak come from the owner's third-party compilation;
+  // marks are scored in proportion. Women have their own official cut-off, so no gender points are added.
+  iit_bombay_sjmsom(inp) {
+    const s = overallScaled(inp), m = +inp.weMonths || 0;
+    const parts = [["CAT (75)", (75 * s.value) / MAX_POSSIBLE], ["Degree (10)", (10 * Math.min(gradPct(inp), 100)) / 100],
+      ["Class 12 (5)", (5 * Math.min(+inp.p12 || 0, 100)) / 100], ["Class 10 (5)", (5 * Math.min(+inp.p10 || 0, 100)) / 100],
+      ["Work experience (5)", m >= 24 && m <= 36 ? 5 : 0]];
+    return { max: 100, parts, notes: [s.estimated && "CAT scaled score estimated from your percentile", "Maximum CAT score taken as 204",
+      "Academic split from a third-party compilation, scored in proportion to your marks; not verified",
+      "Work experience counted only at 24-36 months, the one band reported"].filter(Boolean) };
+  },
   // IIM Calcutta, MBA 2027-29 policy: (A/B) x 56 + Class 10 (max 10) + Class 12 (max 15) + 4 for female/transgender.
   iim_calcutta(inp) {
     const s = overallScaled(inp);
@@ -296,7 +308,7 @@ export function predict(c, inp) {
 // (IIM Calcutta, IIT Delhi DMS, IIT Madras DoMS), or calls go on percentile alone (JAP, IISc). Your profile points
 // are taken off last year's cut-off; the CAT points left are turned into a scaled score and then a percentile using
 // CAT 2025's reported score table. Everywhere else we show only the published minimum percentiles.
-const CAT_WEIGHT = { iim_calcutta: 56, iit_delhi_dms: 65, iit_madras_doms: 75, iift: 90, iit_kharagpur_vgsom: 20 };
+const CAT_WEIGHT = { iim_calcutta: 56, iit_delhi_dms: 65, iit_madras_doms: 75, iift: 90, iit_kharagpur_vgsom: 20, iit_bombay_sjmsom: 75 };
 
 // Figures from a third-party compilation the site owner supplied ("B-School Composite Score RTI Cutoffs &
 // Shortlisting Criteria"), NOT verified against institute documents. Used only to fill gaps where we have no official
@@ -307,6 +319,9 @@ const THIRD_PARTY = {
     cap_2027: { general: 81, ews: 70, nc_obc: 70, sc: 55, st: 40 },
     iim_rohtak: { general: 83, ews: 75, nc_obc: 75, sc: 60, st: 50 },
     iit_kanpur: { general: 90, ews: 85, nc_obc: 82, sc: 70, st: 60 },
+    // Last year's (CAT 2025) General cut-off as reported by aggregator sites (Careers360, CollegeDekho); not official.
+    mdi_gurgaon: { general: 95 },
+    iit_roorkee: { general: 96 },
   },
   score: {
     iift: { general: 25, ews: 19.5, nc_obc: 18.5, sc: 14, st: 10.5 },
@@ -314,8 +329,9 @@ const THIRD_PARTY = {
   },
 };
 const thirdParty = (kind, c, inp) => {
-  const v = THIRD_PARTY[kind][c.slug]?.[inp.category];
-  return v == null ? null : { value: v, cycle: "last year", source_type: "third-party", category: inp.category, scale: kind };
+  const t = THIRD_PARTY[kind][c.slug];
+  const v = t?.[inp.category] ?? t?.general; // only the General figure is known: an upper bound for other categories
+  return v == null ? null : { value: v, cycle: "last year", source_type: "third-party", category: t[inp.category] != null ? inp.category : "general", scale: kind };
 };
 
 function percentileForScaled(score) {
