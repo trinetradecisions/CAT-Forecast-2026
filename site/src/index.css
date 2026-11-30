@@ -61,6 +61,16 @@ details > summary::-webkit-details-marker { display: none; }
   .tnum { font-variant-numeric: tabular-nums; }
 }
 
+/* Light mode: warm paper, ink text, a deeper marigold so links and buttons keep 4.5:1 contrast. */
+html[data-theme="light"] {
+  --color-paper: #faf7f0; --color-card: #ffffff; --color-heading: #121a33; --color-ink: #1a2238; --color-ink-soft: #3b4462;
+  --color-muted: #5a6380; --color-rule: #ddd5c4; --color-rule-soft: #ece6d8; --color-accent: #a35a00; --color-accent-strong: #864900;
+  --color-accent-soft: #fbefd9; --color-warn: #b3261e; --color-warn-soft: #fbe9e6; --color-good: #1f6b47; --color-good-soft: #e3f2ea;
+  color-scheme: light;
+}
+html[data-theme="light"] ::selection { background: #a35a00; color: #ffffff; }
+html[data-theme="light"] input:focus-visible, html[data-theme="light"] select:focus-visible, html[data-theme="light"] textarea:focus-visible { box-shadow: 0 0 0 3px rgb(163 90 0 / 0.25); }
+
 /* Print in light colours (dark backgrounds waste ink) */
 @media print {
   :root {

@@ -76,23 +76,26 @@ export default function App() {
       <header className="sticky top-0 z-40 print:hidden border-b border-rule bg-paper/90 backdrop-blur supports-[backdrop-filter]:bg-paper/80">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
           <a href="#/" className="flex items-baseline gap-2 no-underline">
-            <span className="font-serif text-[19px] font-bold tracking-tight text-ink">CAT Forecast</span>
-            <span className="hidden text-sm text-muted sm:inline">From CAT score to IIM offer</span>
+            <span className="whitespace-nowrap font-serif text-[19px] font-bold tracking-tight text-ink">CAT Forecast</span>
+            <span className="hidden text-sm text-muted xl:inline">From CAT score to IIM offer</span>
           </a>
+          <div className="flex items-center gap-2 lg:order-last">
+          <ThemeToggle />
           <button
-            className="rounded-md border border-rule bg-card px-3 py-1.5 text-sm text-ink md:hidden"
+            className="rounded-md border border-rule bg-card px-3 py-1.5 text-sm text-ink lg:hidden"
             aria-expanded={menuOpen}
             aria-controls="mobile-nav"
             onClick={() => setMenuOpen((o) => !o)}
           >
             {menuOpen ? "Close" : "Menu"}
           </button>
-          <nav aria-label="Main" className="hidden md:block">
+          </div>
+          <nav aria-label="Main" className="hidden lg:ml-auto lg:mr-3 lg:block">
             <NavLinks route={route} />
           </nav>
         </div>
         {menuOpen && (
-          <nav id="mobile-nav" aria-label="Main mobile" className="border-t border-rule bg-paper px-5 pb-4 md:hidden">
+          <nav id="mobile-nav" aria-label="Main mobile" className="border-t border-rule bg-paper px-5 pb-4 lg:hidden">
             <NavLinks route={route} vertical />
           </nav>
         )}
@@ -137,7 +140,7 @@ function NavLinks({ route, vertical = false }) {
               onFocus={() => prefetch(r)}
               aria-current={active ? "page" : undefined}
               className={`block no-underline transition-colors ${
-                vertical ? "py-3 text-base" : "rounded-md px-3 py-1.5 text-[14.5px]"
+                vertical ? "py-3 text-base" : "whitespace-nowrap rounded-md px-2.5 py-1.5 text-[14.5px] lg:px-3"
               } ${active ? "font-medium text-ink " + (vertical ? "" : "bg-accent-soft") : "text-ink-soft hover:text-ink"}`}
             >
               {r.label}
@@ -146,5 +149,26 @@ function NavLinks({ route, vertical = false }) {
         );
       })}
     </ul>
+  );
+}
+
+// Light / dark switch. Dark is the default; the choice is saved and applied before first paint by a script in index.html.
+function ThemeToggle() {
+  const [light, setLight] = useState(() => document.documentElement.dataset.theme === "light");
+  const flip = () => {
+    const next = !light;
+    setLight(next);
+    if (next) document.documentElement.dataset.theme = "light";
+    else delete document.documentElement.dataset.theme;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", next ? "#faf7f0" : "#131a30");
+    try { localStorage.setItem("theme", next ? "light" : "dark"); } catch { /* private mode */ }
+  };
+  return (
+    <button type="button" onClick={flip} aria-pressed={light} aria-label="Light mode"
+            title={light ? "Switch to dark mode" : "Switch to light mode"}
+            className="rounded-md border border-rule bg-card px-2.5 py-1.5 text-sm text-ink hover:border-accent">
+      <span aria-hidden>{light ? "☾" : "☀"}</span>
+      <span className="ml-1.5 hidden lg:inline">{light ? "Dark" : "Light"}</span>
+    </button>
   );
 }

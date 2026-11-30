@@ -199,7 +199,7 @@ export const COMPOSITES = {
     return {
       max: 100,
       parts: [["CAT (55)", catPts], ["Class 10 (10)", p10], ["Class 12 (10)", p12], ["Degree (10)", pGr], ["Work experience (10)", we], ["Gender diversity (5)", gd]],
-      notes: ["CAT & academics standardized against all applicants.", "Benchmarked against reported RTI cutoffs (~50.5 for General)."]
+      notes: ["CAT & academics standardized against all applicants.", "Last year's General cut-off was about 50.5 (reported, not official)."]
     };
   },
   iim_calcutta(inp) {
@@ -213,7 +213,7 @@ export const COMPOSITES = {
       parts: [["CAT (56)", cat], ["Class 10 (10)", p10], ["Class 12 (15)", p12], ["Gender diversity (4)", gd]],
       notes: [
         s.estimated && "CAT scaled score estimated from your percentile",
-        "Calibrated with realistic topper scaled score (~115) per RTI practice rather than theoretical 204"
+        "Assumes a topper scaled score of about 115 rather than the maximum 204 (our assumption)"
       ].filter(Boolean)
     };
   },
@@ -230,7 +230,7 @@ export const COMPOSITES = {
     return {
       max: 100,
       parts: [["CAT (60)", catPts], ["Class 12 (10)", p12], ["Degree (10)", pGr], ["Work experience (10)", we], ["Gender diversity (5)", gd], ["Academic diversity (5)", ad]],
-      notes: ["Class 12 and Degree normalized within board/discipline pools.", "Benchmarked against reported RTI cutoffs (~48.0 for General)."]
+      notes: ["Class 12 and Degree normalized within board/discipline pools.", "Last year's General cut-off was about 49.8 (reported, not official)."]
     };
   },
   iim_kozhikode(inp) {
@@ -244,7 +244,7 @@ export const COMPOSITES = {
     return {
       max: 100,
       parts: [["CAT (50)", catPts], ["Class 10 (15)", p10], ["Class 12 (20)", p12], ["Diversity (10)", div], ["Work experience (5)", we]],
-      notes: ["Class 10 and 12 standardized against board highest; evaluated against reported RTI shortlists (~60.0 for General)."]
+      notes: ["Class 10 and 12 standardized against board highest; last year's General cut-off was about 60.7 (reported, not official)."]
     };
   },
   iim_indore(inp) {
@@ -258,7 +258,7 @@ export const COMPOSITES = {
     return {
       max: 100,
       parts: [["CAT (55)", catPts], ["Class 10 (10)", p10], ["Class 12 (25)", p12], ["Gender diversity (7)", gd], ["Work experience (3)", we]],
-      notes: ["Heavily weighted on Class 10 & 12 (35 marks); evaluated against reported RTI shortlists (~61.0 for General)."]
+      notes: ["Heavily weighted on Class 10 & 12 (35 marks); last year's General cut-off was 54.4 (from an RTI reply)."]
     };
   },
   fms_delhi(inp) {
@@ -393,12 +393,17 @@ export const FORMULA_NOTES = {
   tiss: "CAT 95-97% + gender or academic diversity points, depending on the programme."
 };
 
+// Tiers compare your percentile with OUR estimate of what each college needs. They are not probabilities.
 export const TIERS = {
-  safe: { label: "Safe Call", tone: "good", sub: ">85% probability", badge: "🟢 Safe", rank: 0 },
-  target: { label: "Target Call", tone: "accent", sub: "60–85% probability", badge: "🟡 Target", rank: 1 },
-  dream: { label: "Dream Call", tone: "warn", sub: "<60% probability", badge: "🔴 Dream", rank: 2 },
-  ineligible: { label: "Not Eligible", tone: "plain", sub: "Below criteria", badge: "⚪ Ineligible", rank: 3 }
+  safe: { label: "Above our estimate", tone: "good", sub: "your %ile is 0.5+ above it", badge: "🟢 Above", rank: 0 },
+  target: { label: "Close to it", tone: "accent", sub: "within about 1.5 %ile", badge: "🟡 Close", rank: 1 },
+  dream: { label: "Below our estimate", tone: "warn", sub: "more than 1.5 %ile short", badge: "🔴 Below", rank: 2 },
+  ineligible: { label: "Not eligible", tone: "plain", sub: "fails a minimum or cut-off", badge: "⚪ Not eligible", rank: 3 },
+  open: { label: "Enter your percentiles", tone: "plain", sub: "to compare", badge: "Enter %ile", rank: 4 }
 };
+
+// Sectional cut-offs can only be checked once all four percentiles are entered.
+export const hasPercentiles = (inp) => ["pOverall", "pV", "pD", "pQ"].every((k) => inp[k] !== "" && inp[k] != null && !Number.isNaN(+inp[k]));
 
 export const BANDS = {
   strong: { label: "Strong chance", tone: "good", rank: 0 },
@@ -619,7 +624,7 @@ export function solveTargetPercentile(c, inp) {
   let diff = 0;
   if (elig.length > 0) {
     tier = "ineligible";
-  } else if (Number(inp.pOverall) > 0) {
+  } else if (hasPercentiles(inp)) {
     const userP = Number(inp.pOverall);
     diff = userP - target;
     if (g && !checkGate(c, inp).pass) {
@@ -632,8 +637,8 @@ export function solveTargetPercentile(c, inp) {
       tier = "dream";
     }
   } else {
-    // If no score entered yet, classify based on baseline ambition
-    tier = target >= 99.0 ? "dream" : target >= 95.0 ? "target" : "safe";
+    // No percentiles yet: nothing to compare against
+    tier = "open";
   }
 
   return {
@@ -650,7 +655,15 @@ export function solveTargetPercentile(c, inp) {
 // --------------------------------------------------------------------------------------------------------------
 // PREDICT FUNCTION: Combines forward calculation with back-propagation targets
 // --------------------------------------------------------------------------------------------------------------
+// The status always means what the summary tiles say: your overall percentile against the estimate shown.
+// The profile-score comparison with last year's cut-off stays in the card as detail.
 export function predict(c, inp) {
+  const res = predictInner(c, inp);
+  if (res.tier !== "ineligible" && hasPercentiles(inp)) res.tier = res.targetInfo.tier;
+  return res;
+}
+
+function predictInner(c, inp) {
   const elig = eligibility(c, inp);
   const g = checkGate(c, inp);
   const targetInfo = solveTargetPercentile(c, inp);
@@ -668,7 +681,7 @@ export function predict(c, inp) {
     targetInfo
   };
 
-  if (elig.length || !g.pass) {
+  if (elig.length || (hasPercentiles(inp) && !g.pass)) {
     res.band = "ineligible";
     res.tier = "ineligible";
     return res;
@@ -676,6 +689,7 @@ export function predict(c, inp) {
 
   const actual = latestActual(c, inp);
   const fn = COMPOSITES[c.slug];
+  if (!hasPercentiles(inp)) return res;
   if (fn) {
     const r = fn(inp);
     r.total = r.parts.reduce((t, [, v]) => t + v, 0);
@@ -720,7 +734,7 @@ export function predict(c, inp) {
   }
 
   // For colleges without a direct published score cutoff, use back-propagation target difference
-  if (Number(inp.pOverall) > 0) {
+  {
     const diff = Number(inp.pOverall) - targetInfo.targetPercentile;
     if (diff >= 0.5) {
       res.band = "strong";

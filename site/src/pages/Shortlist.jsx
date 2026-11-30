@@ -148,7 +148,7 @@ export default function Shortlist() {
             </h1>
             <p className="mt-2 text-[16px] text-ink-soft sm:text-[17px]">
               {mode === "target"
-                ? "Back-propagate from official RTI cut-offs to calculate the exact CAT 2026 percentile your profile needs across 29 B-schools."
+                ? "Our estimate of the CAT 2026 percentile your profile may need at 29 B-schools, worked back from each college's published rules and past cut-offs. These are estimates, not official figures."
                 : "Evaluate your expected CAT 2026 percentiles against Stage-1 shortlisting rules of 29 IIMs, IITs & top B-schools."}
             </p>
           </div>
@@ -479,30 +479,30 @@ export default function Shortlist() {
         </p>
       ))}
 
-      {/* Cracku-Style Summary Metric Tiles */}
+      {/* Summary tiles: your percentile vs our estimate (not probabilities) */}
       <section className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
         <div className="rounded-lg border border-good/40 bg-good-soft/30 p-3.5 text-center">
           <div className="flex items-center justify-center gap-1.5 text-[13px] font-bold text-good">
-            <span>🟢</span> Safe Calls
+            <span>🟢</span> Above our estimate
           </div>
           <div className="mt-1 text-[26px] font-extrabold text-ink">{counts.safe}</div>
-          <div className="text-[11.5px] text-muted">&gt;85% probability</div>
+          <div className="text-[11.5px] text-muted">0.5+ %ile above it</div>
         </div>
 
         <div className="rounded-lg border border-accent/40 bg-accent-soft/30 p-3.5 text-center">
           <div className="flex items-center justify-center gap-1.5 text-[13px] font-bold text-accent">
-            <span>🟡</span> Target Calls
+            <span>🟡</span> Close to it
           </div>
           <div className="mt-1 text-[26px] font-extrabold text-ink">{counts.target}</div>
-          <div className="text-[11.5px] text-muted">60% – 85% probability</div>
+          <div className="text-[11.5px] text-muted">within about 1.5 %ile</div>
         </div>
 
         <div className="rounded-lg border border-warn/40 bg-warn-soft/30 p-3.5 text-center">
           <div className="flex items-center justify-center gap-1.5 text-[13px] font-bold text-warn">
-            <span>🔴</span> Dream / Reach
+            <span>🔴</span> Below our estimate
           </div>
           <div className="mt-1 text-[26px] font-extrabold text-ink">{counts.dream}</div>
-          <div className="text-[11.5px] text-muted">&lt;60% probability</div>
+          <div className="text-[11.5px] text-muted">more than 1.5 %ile short</div>
         </div>
 
         <div className="rounded-lg border border-rule bg-card p-3.5 text-center">
@@ -510,7 +510,7 @@ export default function Shortlist() {
             <span>⚪</span> Not Eligible
           </div>
           <div className="mt-1 text-[26px] font-extrabold text-ink">{counts.ineligible}</div>
-          <div className="text-[11.5px] text-muted">Below criteria or gate</div>
+          <div className="text-[11.5px] text-muted">fails a minimum or cut-off</div>
         </div>
       </section>
 
@@ -588,9 +588,9 @@ export default function Shortlist() {
                 <th scope="col" className="px-4 py-3">College</th>
                 <th scope="col" className="px-3 py-3">Group</th>
                 <th scope="col" className="px-3 py-3">Category Gate</th>
-                <th scope="col" className="px-3 py-3 text-right">Target %ile Needed</th>
+                <th scope="col" className="px-3 py-3 text-right">Estimated %ile needed</th>
                 <th scope="col" className="px-4 py-3 text-center">Status</th>
-                <th scope="col" className="px-4 py-3">Shortlisting Strategy & RTI Insight</th>
+                <th scope="col" className="px-4 py-3">How they shortlist</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-rule/60 text-ink">
@@ -672,20 +672,20 @@ export default function Shortlist() {
       {/* Explanatory Methodology Card */}
       <section className="mt-10 rounded-lg border border-rule bg-card p-6 text-[14px] leading-relaxed text-ink-soft">
         <h2 className="mb-3 text-[20px] font-bold text-ink">
-          How this predictor outperforms competitor tools
+          How this works
         </h2>
         <ul className="list-disc space-y-2 pl-5">
           <li>
-            <strong className="text-ink">Back-propagation engine:</strong> Unlike forward-only predictors, this tool calculates the exact target percentile needed for every college given your profile before CAT results are declared.
+            <strong className="text-ink">Estimated percentile needed:</strong> for each college we work back from its published shortlisting rules and last year's cut-offs to the CAT percentile your profile might need. Most colleges don't publish everything this needs, so treat each figure as our estimate, not an official cut-off. Colleges change their cut-offs every year.
           </li>
           <li>
-            <strong className="text-ink">RTI-verified composite scoring:</strong> We calibrate IIM Calcutta, Bangalore, Lucknow, Kozhikode, and Indore using official admission rules and realistic topper score normalisation (topper score S_max ~115), avoiding theoretical denominator distortion.
+            <strong className="text-ink">Profile-based colleges:</strong> for IIM Calcutta, Bangalore, Lucknow, Kozhikode and Indore we use their published profile points where available and assume a topper scaled score of about 115. Some of the inputs these colleges use (like the highest score in the applicant pool) aren't public, so these are the least certain estimates.
           </li>
           <li>
-            <strong className="text-ink">Zero hidden paywalls:</strong> Cracku hides formulas behind marketing funnels; our engine is 100% open, transparent, and reproducible with official source links for every college.
+            <strong className="text-ink">Free and open:</strong> no sign-up, and every college links to the official policy we used.
           </li>
           <li>
-            <strong className="text-ink">Gender & discipline diversity:</strong> Full modeling of female supernumerary quotas (CAP, IIMK, FMS) and academic diversity rating pools (IIM Ahmedabad Table 3).
+            <strong className="text-ink">Gender & discipline diversity:</strong> We include the extra points or seats colleges give women (CAP, IIMK, FMS) and academic diversity rating pools (IIM Ahmedabad Table 3).
           </li>
         </ul>
         <p className="mt-4 text-[13px] text-muted">
