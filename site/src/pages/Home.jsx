@@ -46,7 +46,7 @@ export default function Home() {
 
   return (
     <div>
-      <section className="board-grid -mx-5 mb-10 border-y border-rule px-5 py-14 sm:-mx-8 sm:px-8 sm:py-20 lg:mx-0 lg:rounded-[5px] lg:border lg:px-14">
+      <section className="mb-10 border-b border-rule pb-14 pt-6 sm:pb-20 sm:pt-10">
         <p className="mb-6 text-[15px] text-muted">Independent forecast, updated {s.generated}</p>
         <h1 className="max-w-[15ch] text-[46px] text-heading sm:text-[72px] lg:text-[88px]">
           The CAT 2026 paper, predicted from {s.historical_papers} past papers.
