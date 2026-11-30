@@ -53,7 +53,7 @@ export default function App() {
   const route = ROUTES.find((r) => r.path === base) || ROUTES[0];
   useEffect(() => {
     const TITLES = {
-      "/": "After CAT 2026: interview experiences and MBA calculator | CAT Forecast",
+      "/": "From CAT score to IIM offer: free admission tools | CAT Forecast",
       "/interviews": "IIM and B-school interview experiences | CAT Forecast",
       "/mba-roi": "Is an MBA worth it for you? Free MBA calculator | CAT Forecast",
       "/predicted-paper": "CAT 2026 forecast and practice questions | CAT Forecast",
@@ -74,7 +74,7 @@ export default function App() {
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
           <a href="#/" className="flex items-baseline gap-2 no-underline">
             <span className="font-serif text-[19px] font-bold tracking-tight text-ink">CAT Forecast</span>
-            <span className="hidden text-sm text-muted sm:inline">Free MBA admission tools</span>
+            <span className="hidden text-sm text-muted sm:inline">From CAT score to IIM offer</span>
           </a>
           <button
             className="rounded-md border border-rule bg-card px-3 py-1.5 text-sm text-ink md:hidden"

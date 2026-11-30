@@ -19,9 +19,10 @@ export default function Home() {
           CAT is done. Here's what comes next.
         </h1>
         <p className="mt-8 max-w-[62ch] text-[18px] leading-relaxed text-ink-soft">
-          Free tools for the months between your CAT score and your admission offer: find out if you're likely to get calls,
+          We're with you from your CAT score to your IIM offer. Free tools for each step: find out if you're likely to get calls,
           prepare with real interview experiences, and work out which colleges are worth the money.
         </p>
+        <Journey />
       </section>
 
       <section aria-labelledby="next-h">
@@ -80,6 +81,32 @@ export default function Home() {
         <a href={`mailto:${CONTACT_EMAIL}?subject=CAT%20Forecast%20-%20Suggestion`} className="font-semibold">Write to us</a>.
       </p>
     </div>
+  );
+}
+
+// The admission journey from CAT to an IIM offer. The first stop is done; the rest map to the three steps below.
+const STOPS = [
+  { label: "CAT score", when: "29 November", done: true },
+  { label: "Calls", when: "January" },
+  { label: "Interviews", when: "February to April" },
+  { label: "IIM offer", when: "April and May" },
+];
+
+function Journey() {
+  return (
+    <ol aria-label="From CAT to an IIM offer" className="mt-10 grid max-w-3xl grid-cols-4">
+      {STOPS.map((s, i) => (
+        <li key={s.label} className="relative pr-2">
+          {i < STOPS.length - 1 && (
+            <span aria-hidden className={`absolute left-3 right-0 top-[11px] h-[2px] ${s.done ? "bg-accent" : "bg-rule"}`} />
+          )}
+          <span aria-hidden
+                className={`relative z-10 block h-6 w-6 rounded-full border-2 ${s.done ? "border-accent bg-accent" : i === 1 ? "border-accent bg-paper" : "border-rule bg-paper"}`} />
+          <span className="mt-3 block font-serif text-[15px] font-bold leading-tight text-ink sm:text-[20px]">{s.label}</span>
+          <span className="block text-[12px] leading-snug text-muted sm:text-[13px]">{s.done ? "Done" : s.when}</span>
+        </li>
+      ))}
+    </ol>
   );
 }
 
