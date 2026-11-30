@@ -66,6 +66,10 @@ const CLUB_BOOKS = [
   },
 ];
 
+// Top colleges first; books from the same college keep their order.
+const RANK = ["IIM Ahmedabad", "IIM Bangalore", "IIM Calcutta", "IIM Lucknow", "ISB", "BITSoM", "IIT Guwahati", "SRCC"];
+const BOOKS = [...CLUB_BOOKS, ...OTHER_BOOKS].sort((x, y) => RANK.indexOf(x.institute) - RANK.indexOf(y.institute));
+
 const btn = "rounded-md bg-accent px-3.5 py-1.5 text-[13.5px] font-medium text-paper no-underline hover:bg-accent-strong";
 const btn2 = "rounded-md border border-rule px-3.5 py-1.5 text-[13.5px] text-ink-soft no-underline hover:border-accent hover:text-ink";
 
@@ -93,7 +97,7 @@ export default function Casebooks() {
       <section aria-labelledby="dl-h">
         <h2 id="dl-h" className="text-[24px] text-ink">Download free</h2>
         <ul className="mt-5 grid gap-4 md:grid-cols-2">
-          {[...CLUB_BOOKS, ...OTHER_BOOKS].map((b) => (
+          {BOOKS.map((b) => (
             <li key={b.file} className="flex flex-col rounded-[5px] border border-rule bg-card p-5">
               <Tags b={b} extra={`PDF · ${b.mb} MB · ${b.pages} pages`} />
               <p className="mt-2 font-serif text-[18px] font-semibold text-ink">{b.title}</p>
