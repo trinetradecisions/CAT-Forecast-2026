@@ -1,0 +1,53 @@
+{
+  "college": "IIM Amritsar",
+  "programme": "MBA (identical Table 1 and pre-PI weights also published for MBA-BA and MBA-HR 2027-29)",
+  "cycle": "2027-29",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "IIM Amritsar Admission Policy for MBA Batch of 2027-29", "url": "https://www.iimamritsar.ac.in/academics/mba/admission", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_amritsar/mba-admission-policy-2027-29_page_2026-11-30.html"},
+    {"title": "IIM Amritsar Admission Policy for MBA-BA Batch of 2027-29", "url": "https://www.iimamritsar.ac.in/academics/mba-ba/admission-process", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_amritsar/mba-ba-admission-policy-2027-29_page_2026-11-30.html"},
+    {"title": "IIM Amritsar Admission Policy for MBA-HR Batch of 2027-29", "url": "https://www.iimamritsar.ac.in/academics/mba-hr/admission-process", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_amritsar/mba-hr-admission-policy-2027-29_page_2026-11-30.html"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor's degree with minimum % as per CAT 2026 eligibility; final-year candidates: marks up to one year before finals used; must complete all requirements before registration",
+    "min_grad_pct": {"general": null, "sc_st_pwd": null, "note": "Defers to CAT 2026 eligibility criteria"},
+    "other_gates": ["Positive (greater than zero) raw score in all sections of CAT 2026", "Table 1 sectional AND overall percentile minima"]
+  },
+  "min_cutoffs": {
+    "source_note": "Table 1: Minimum Eligibility requirements for the MBA batch of 2027-2029 (printed column order QA, DILR, VARC, Overall)",
+    "general": {"overall": 90, "varc": 80, "dilr": 75, "qa": 80},
+    "ews": {"overall": 90, "varc": 77, "dilr": 75, "qa": 80},
+    "nc_obc": {"overall": 80, "varc": 65, "dilr": 60, "qa": 65},
+    "sc": {"overall": 55, "varc": 52, "dilr": 50, "qa": 55},
+    "st": {"overall": 40, "varc": 37, "dilr": 35, "qa": 40},
+    "pwd": {"overall": 40, "varc": 37, "dilr": 35, "qa": 40},
+    "female_or_other_relaxations": null
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "Pre-PI score weights: CAT score = 50%, 10th board = 10%, 12th board = 10%, Graduation = 5%, Gender Diversity = 10%, Work Experience = 15%. 10th and 12th % are 'adjusted by dividing each such score by the 90th percentile score obtained in their particular board'. Graduation scored per Table 2. Candidates ranked by pre-PI score; 'a reasonable number of candidates will be called for PI based on the order of their rank', with sufficient candidates from each social category.",
+    "components": [
+      {"name": "CAT", "weight": 50, "basis": "'CAT score' - normalisation (score vs percentile, divisor) not specified", "notes": "Para 4 mentions 'candidate's section wise scores in CAT'"},
+      {"name": "Class 10", "weight": 10, "basis": "10th % / 90th percentile score of the candidate's board", "notes": "Board normalisation constant is pool/board dependent and unpublished"},
+      {"name": "Class 12", "weight": 10, "basis": "12th % / 90th percentile score of the candidate's board", "notes": null},
+      {"name": "Graduation", "weight": 5, "table": [{"rule": "<= 55", "points": 0}, {"rule": "55.01 to 65", "points": 1}, {"rule": "65.01 to 70", "points": 2}, {"rule": "70.01 to 80", "points": 3}, {"rule": "80.01 to 90", "points": 4}, {"rule": "90.01 >=", "points": 5}], "notes": "Final-year: incomplete score used; CGPA per university norm else % of max"},
+      {"name": "Gender diversity", "weight": 10, "basis": "Scoring not specified", "notes": null},
+      {"name": "Work experience", "weight": 15, "basis": "Scoring table / cutoff date not specified ('quality of work experience' mentioned in para 4)", "notes": null}
+    ],
+    "work_ex": {"cutoff_date": null, "rule": "Weight 15% pre-PI; scoring rule not published", "unit": null},
+    "gender_diversity": "Weight 10% pre-PI; points not published",
+    "academic_diversity": "Not in pre-PI score; 5% of post-PI score",
+    "pool_dependent_constants": ["90th percentile score of each 10th/12th board", "CAT score normalisation basis", "Number of PI calls per category"]
+  },
+  "final_selection_note": "Post-PI score = PI 70% + Work experience 15% + Gender diversity 10% + Academic diversity 5%. Aggregate = 0.7 x Pre-PI + 0.3 x Post-PI.",
+  "actual_shortlist_cutoffs": [],
+  "actual_shortlist_cutoffs_note": "No official RTI/last-call data found.",
+  "dates": {"shortlist_release": null, "interviews": null},
+  "guide_check": [
+    {"claim": "General 90 / 80-75-80 (VARC-DILR-QA)", "verdict": "confirmed", "correct_value": "VARC 80, DILR 75, QA 80, Overall 90", "evidence": "2027-29 Table 1"},
+    {"claim": "EWS, NC-OBC, SC, ST, PwD: — (not given)", "verdict": "wrong", "correct_value": "EWS 90/77-75-80; NC-OBC 80/65-60-65; SC 55/52-50-55; ST 40/37-35-40; PwD 40/37-35-40 (Overall / VARC-DILR-QA)", "evidence": "Table 1"},
+    {"claim": "Independent process (not in CAP)", "verdict": "confirmed", "correct_value": null, "evidence": "Own policy for 2027-29"},
+    {"claim": "Model via gates + effective threshold scaling only", "verdict": "wrong", "correct_value": "PI calls ranked by published pre-PI composite: CAT 50, 10th 10, 12th 10, Grad 5, Gender 10, WE 15; positive raw score in all sections required", "evidence": "Paras 8-13"}
+  ],
+  "notes": "One of the few 2027-29 (CAT 2026) policies already out. Work-ex and gender scoring and the CAT normalisation are unspecified, so a predictor must assume them."
+}

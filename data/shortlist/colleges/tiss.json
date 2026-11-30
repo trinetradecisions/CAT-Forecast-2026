@@ -1,0 +1,62 @@
+{
+  "college": "TISS Mumbai (Tata Institute of Social Sciences)",
+  "programme": "CAT-PG programmes: MA HRM & LR (intake 60), MA ODCL (35), Master of Hospital Administration (45), MSc Analytics (35)",
+  "cycle": "2027-29",
+  "cycle_note": "Criteria page (CAT-PG tab) carries no year label; the same portal's CAT-PG calendar is 'Admission Timeline for CAT-PG Programmes 2027' and the public notice confirms CAT 2026 for 2027-28. Treat the criteria as current for 2027 but confirm when the 2027 brochure ('will be updated soon') appears.",
+  "process": "other (TISS own OA shortlist using CAT 2026; Online Assessment = ERT + PI)",
+  "uses_cat_for_2027": true,
+  "sources": [
+    {"title": "Admissions Announcement (2027-28): Selection for PG Programmes through CAT 2026 Score", "url": "https://admissions.tiss.ac.in/view/5/admissions/ma-admissions/admissions-announcement-2027-28-selection-for-pg-p/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/tiss/admissions-announcement-2027-28-selection-for-pg-p.html"},
+    {"title": "CAT-PG Programme 2027-28 Admissions Open Now", "url": "https://admissions.tiss.ac.in/view/5/admissions/ma-admissions/cat-pg-programme-2027-28-admissions-open-now/", "type": "official", "accessed": "2026-11-30"},
+    {"title": "Criteria for Selection (CAT-PG tab)", "url": "https://admissions.tiss.ac.in/view/6/admissions/ma-admissions/selection-procedure/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/tiss/selection-procedure.html"},
+    {"title": "Admission Calendar (CAT-PG Programmes 2027)", "url": "https://admissions.tiss.ac.in/view/6/admissions/ma-admissions/admission-calendar/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/tiss/admission-calendar.html"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor's or Master's Degree of minimum 3 or 4 years (15 years formal education), UGC-recognised; 3-year degree students must have passed all subjects of semesters 1-4 (4-year: 1-6) at time of applying",
+    "min_grad_pct": {"general": null, "note": "No minimum percentage stated"},
+    "other_gates": ["MA ODCL: minimum 2 years (24 months) full-time work experience after graduation as on May 1, 2027", "MHA: all final-year requirements incl. internships completed"]
+  },
+  "min_cutoffs": {
+    "ma_hrm_lr_and_ma_odcl": {
+      "general_km_af_ews": {"overall": 70, "varc": 60, "dilr": 60, "qa": 60},
+      "nc_obc": {"overall": 63, "varc": 54, "dilr": 54, "qa": 54},
+      "sc_st": {"overall": 53, "varc": 45, "dilr": 45, "qa": 45}
+    },
+    "msc_analytics": {
+      "general_km_af_ews": {"overall": 50, "varc": 50, "dilr": 50, "qa": 50},
+      "nc_obc": {"overall": 45, "varc": 45, "dilr": 45, "qa": 45},
+      "sc_st": {"overall": 40, "varc": 40, "dilr": 40, "qa": 40}
+    },
+    "mha": {
+      "general_km_af_ews": {"overall": 60}, "nc_obc": {"overall": 54}, "sc_st": {"overall": 45}
+    },
+    "general": {"overall": 70, "varc": 60, "dilr": 60, "qa": 60, "note": "MA HRM & LR / MA ODCL"},
+    "ews": {"overall": 70, "varc": 60, "dilr": 60, "qa": 60},
+    "nc_obc": {"overall": 63, "varc": 54, "dilr": 54, "qa": 54},
+    "sc": {"overall": 53, "varc": 45, "dilr": 45, "qa": 45},
+    "st": {"overall": 53, "varc": 45, "dilr": 45, "qa": 45},
+    "pwd": null,
+    "female_or_other_relaxations": "No percentile relaxation; gender-diversity marks in shortlist weightage (see composite)",
+    "notes": "Tables 1-3 'Minimum CAT (Percentile) Cut off ... for OA shortlisting'. KM/AF grouped with General/EWS. No PwD row."
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "OA shortlisting weightage: MA HRM & LR: CAT score 97% and 3% for Gender diversity (3 marks extra for female and transgender). MA ODCL: CAT score 95% and 5% Gender diversity (5 marks extra for female and transgender). MSc Analytics: CAT score 95% and 5% Gender diversity (5 marks extra for female and transgender). MHA: CAT Score 95% and 5% Academic Diversity (health sciences/medicine graduates).",
+    "components": [
+      {"name": "CAT", "weight": 97, "basis": "CAT score (HRM&LR; 95 for ODCL/Analytics/MHA); scaled vs percentile not stated", "notes": ""},
+      {"name": "Gender diversity", "weight": 3, "basis": "3 marks extra for female and transgender (HRM&LR); 5 for ODCL and MSc Analytics", "notes": ""},
+      {"name": "Academic diversity (MHA only)", "weight": 5, "basis": "MBBS, BDS, BAMS, BHMS, BUMS, BSMS, B.V.Sc, BPT, BPharm, BSc Nursing, BOT, BASLP, BSc Radiography & Medical Imaging, BSc Microbiology, B.Optom, BSc Life Sciences", "notes": ""}
+    ],
+    "work_ex": {"cutoff_date": "2027-05-01 (ODCL eligibility only)", "rule": "Not scored at shortlisting; ODCL requires >= 24 months", "unit": "months"},
+    "gender_diversity": "Female and transgender: +3 (HRM&LR) or +5 (ODCL, MSc Analytics)",
+    "academic_diversity": "MHA only: +5 for listed health-science degrees",
+    "pool_dependent_constants": ["How CAT score is normalised to 97/95", "Number shortlisted for OA"],
+    "final_selection_for_reference": "HRM&LR, ODCL, MSc Analytics: CAT 70% + Online Interview 30%. MHA: CAT 80% + Online Assessment 20% (ERT 10%, OPI 10%)."
+  },
+  "actual_shortlist_cutoffs": [],
+  "dates": {"application": "Opened 9th November 2026; last date 4th December 2026 5:00pm", "shortlist_release": "To be announced", "interviews": "To be announced"},
+  "guide_check": [
+    {"claim": "TISS gate 70 / 60", "verdict": "confirmed", "correct_value": "MA HRM & LR and MA ODCL, General/KM/AF/EWS: Overall 70, each section 60; OBC 63/54; SC/ST 53/45. MSc Analytics 50/50 (OBC 45, SC/ST 40); MHA overall 60/54/45", "evidence": "selection-procedure page Tables 1-3"}
+  ],
+  "notes": "Uses CAT 2026 for 2027 admissions: YES, for four Mumbai programmes only (official public notice). Other TISS MA programmes use CUET-PG / non-CUET routes. Application window (to 4 Dec 2026) is still open as of 2026-11-30."
+}

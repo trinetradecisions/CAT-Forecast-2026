@@ -1,0 +1,71 @@
+{
+  "college": "CAP (Common Admission Process) - IIM Bodh Gaya, IIM Jammu, IIM Sirmaur",
+  "programme": "MBA (plus specialised MBAs of the three IIMs, e.g. IIM Bodh Gaya MBA-DBM / MBA-HHM, IIM Jammu MBA-HC, IIM Sirmaur MBA-TM)",
+  "cycle": "2026-28",
+  "cycle_note": "No official CAP 2027 (2027-29, CAT 2026) notice found on iimbg.ac.in, iimj.ac.in or iimsirmaur.ac.in as of 2026-11-30; cap2027 portal hosts not reachable. Membership and coordinator for 2027-29 are therefore NOT officially established. All rules below are CAP 2026 (2026-28, CAT 2025).",
+  "process": "CAP 2027",
+  "membership_2027_29": {
+    "name": "CAP 2027 (not yet officially announced)",
+    "coordinator": null,
+    "members": null,
+    "evidence": "No official announcement found. Third-party sites (Cracku, KollegeApply) only 'expect' Bodh Gaya, Jammu, Sirmaur.",
+    "previous_cycle": "CAP 2026 (2026-28): IIM Bodh Gaya, IIM Jammu, IIM Sirmaur; coordinator IIM Jammu (signed 'CAP 2026 Coordinator, Admission Office, IIM Jammu', 20 Jan 2026; portal cap2026.iimj.ac.in). IIM Kashipur, Raipur, Ranchi, Tiruchirappalli left CAP for JAP 2026."
+  },
+  "sources": [
+    {"title": "CAP 2026 - Cut-off percentile for PI of Common Admission Process 2026 (IIM Jammu as CAP 2026 Coordinator, 20 Jan 2026)", "url": "https://drive.google.com/file/d/18yXx3AiYHVPpiwwSLIM0FBgOuWGFWL8g/view", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/cap_2027/IIMJ_CAP-2026-PI-Shortlisting-Criteria.pdf", "note": "Linked as 'CAP 2026 - PI shortlisting criteria' from iimj.ac.in MBA admission policy page"},
+    {"title": "IIM Bodh Gaya: EOI Percentile Cut-offs for CAP 2026 (MBA, MBA-DBM, MBA-HHM 2026-28)", "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/cap_2027/IIMBG_EOI-Percentile-Cut-offs-for-CAP-2026.pdf"},
+    {"title": "IIM Jammu MBA Admission Policy (Batch 2026-28)", "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/cap_2027/IIMJ_mba-admission-policy-2026-28_page.html"},
+    {"title": "IIM Sirmaur MBA Admissions Policy 2026", "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/cap_2027/IIMSirmaur_mba-admissions-policy-2026_page.html"},
+    {"title": "IIM Bodh Gaya admissions page", "url": "https://iimbg.ac.in/admissions/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/cap_2027/IIMBG_admissions_page.html"}
+  ],
+  "eligibility": {
+    "degree": "CAT eligibility; academic cut-offs for later stages vary by IIM",
+    "min_grad_pct": {"general": null, "sc_st_pwd": null},
+    "other_gates": ["Stage I: submit Expression of Interest (EOI) via CAP portal if at/above cut-off (mandatory, not a PI call)", "Stage II: shortlisted from EOI pool 'Based on the CAT 2025 percentile and the number of intake slots'; pay application fee and book PI slot", "Single common PI even if shortlisted for multiple programmes"]
+  },
+  "min_cutoffs": {
+    "source_note": "CAP 2026 'Cut-off percentile for PI' (MBA only), common to all three IIMs; identical in IIM Bodh Gaya EOI cut-off sheet and IIM Sirmaur policy. 'actual section-wise and total percentile may be higher ... depend on the final number of candidates called for the PI'. * = male and gender-neutral.",
+    "general": {"overall": 90, "varc": 65, "dilr": 65, "qa": 65},
+    "ews": {"overall": 75, "varc": 50, "dilr": 50, "qa": 50},
+    "nc_obc": {"overall": 75, "varc": 45, "dilr": 45, "qa": 45},
+    "sc": {"overall": 60, "varc": 40, "dilr": 40, "qa": 40},
+    "st": {"overall": 38, "varc": 25, "dilr": 30, "qa": 30},
+    "pwd": {"overall": 38, "varc": 25, "dilr": 30, "qa": 30},
+    "female_or_other_relaxations": "Female & Transgender: General 85/65-65-65; EWS 70/50-50-50; NC-OBC 70/45-45-45; SC 55/40-40-40; ST 35/25-30-30; PwD 35/25-30-30 (Overall / VARC-DILR-QA)"
+  },
+  "specialised_programme_cutoffs_2026_28": {
+    "IIM Bodh Gaya MBA (DBM) GN / SNG": "General 88/83, EWS 73/68, NC-OBC 73/68, SC 58/53, ST 36/33, PwD 36/33 overall; sectionals Gen 65, EWS 50, NC-OBC 45, SC 40, ST/PwD 25-30-30",
+    "IIM Bodh Gaya MBA (HHM) GN / SNG": "General 75/70, EWS 60/55, NC-OBC 60/55, SC 50/45, ST 33/33, PwD 33/33 overall; sectionals Gen 65, EWS 50, NC-OBC 45, SC 35, ST/PwD 25-30-30"
+  },
+  "composite_score": {
+    "published": false,
+    "formula": "No composite for PI shortlisting: Stage II shortlist from EOI pool 'Based on the CAT 2025 percentile and the number of intake slots'. Each IIM builds its own post-PI merit list.",
+    "components": [],
+    "work_ex": {"cutoff_date": null, "rule": "Final merit only, per IIM", "unit": null},
+    "gender_diversity": "Lower PI cut-offs for Female & Transgender (5 percentile points overall; 3 for ST/PwD); further points in each IIM's merit list",
+    "academic_diversity": "Final merit only (e.g. Sirmaur 'Trailblazer score')",
+    "pool_dependent_constants": ["Number of PI slots per category/programme"]
+  },
+  "per_iim_final_merit_2026_28": {
+    "IIM Jammu MBA": "CAT 42 (0.42 x absolute CAT percentile), PI 30, Profile 28 (Academic 10: 10th 2, 12th 3, Grad 5; Work-ex 10: <=12:0, 12.01-18:4, 18.01-24:7, 24.01-36:10, 36.01-48:7, 48.01-60:4, >60:0; Gender 8 female/transgender)",
+    "IIM Sirmaur MBA": "Scaled CAT 35 (VARC 35%, DILR 30%, QA 35% of sectional score / highest 2025 sectional score), PI 20, Academics 15 (10th 3, 12th 4, Grad 8), Work-ex 20, Gender 5, Trailblazer 5 (engineering/medical/design/arch/planning/pharma/CA-CMA-CS degrees)",
+    "IIM Bodh Gaya MBA": "Not retrieved (2026-28 MBA policy not linked on admissions page; latest MBA policy PDF linked is 2023)"
+  },
+  "iim_jammu_own_page_note": "IIM Jammu's MBA 2026-28 policy page shows a different gender-wise PI cut-off table (General M 91/72-72-72, F&T 89/71-71-71; EWS & NC-OBC M 74/48, F&T 72/47; SC M 54/42, F&T 52/41; ST & PwD M 32/24-24-29, F&T 30/23-23-28) with note 'can be higher/lower ... after the declaration of CAT 2025 result'. The later common CAP 2026 notice (20 Jan 2026, after CAT result) is treated as the operative cut-off. A 'female general >=85 with sectional 75' note exists only inside an HTML comment (not displayed).",
+  "actual_shortlist_cutoffs": [],
+  "actual_shortlist_cutoffs_note": "The CAP 2026 table is the published EOI/PI minimum; actual last-call values not published.",
+  "dates": {"shortlist_release": "CAP 2026 cut-off notice 20 Jan 2026 (IIM Bodh Gaya copy dated 21/01/2026)", "interviews": "Offline PI (CAP 2026, per IIM Sirmaur)"},
+  "guide_check": [
+    {"claim": "CAP 2027 members: Bodh Gaya, Jammu, Sirmaur", "verdict": "not_verifiable", "correct_value": "True for CAP 2026 (2026-28); no official CAP 2027 announcement yet", "evidence": "CAP 2026 notice"},
+    {"claim": "General 94-95 / 73-75", "verdict": "wrong", "correct_value": "90 / 65-65-65 (male & gender-neutral) for CAP 2026", "evidence": "CAP 2026 cut-off notice"},
+    {"claim": "Female relaxation (~85 Gen)", "verdict": "confirmed", "correct_value": "General Female & Transgender 85 / 65-65-65", "evidence": "CAP 2026 cut-off notice"},
+    {"claim": "EWS 70-75 / 50-65", "verdict": "confirmed", "correct_value": "75 / 50-50-50 (F&T 70)", "evidence": "same"},
+    {"claim": "NC-OBC 70-75 / 50-65", "verdict": "wrong", "correct_value": "75 / 45-45-45 (F&T 70)", "evidence": "same"},
+    {"claim": "SC 50-60 / 40-50", "verdict": "confirmed", "correct_value": "60 / 40-40-40 (F&T 55)", "evidence": "same"},
+    {"claim": "ST 35-40 / 30-35", "verdict": "wrong", "correct_value": "38 / VARC 25, DILR 30, QA 30 (F&T 35)", "evidence": "same"},
+    {"claim": "PwD 35-40 / 30-35", "verdict": "wrong", "correct_value": "38 / VARC 25, DILR 30, QA 30 (F&T 35)", "evidence": "same"},
+    {"claim": "iimbg.ac.in hosts 'CAP gates'", "verdict": "confirmed", "correct_value": "IIM Bodh Gaya EOI cut-off PDF (2026-28)", "evidence": "iimbg.ac.in admissions page"},
+    {"claim": "Gate-driven shortlists (~90-96.25 effective Gen)", "verdict": "not_verifiable", "correct_value": "Shortlist is CAT-percentile driven (confirmed); effective level not published", "evidence": "CAP 2026 notice Stage I/II"}
+  ],
+  "notes": "Builder: CAP shortlisting = gate (category x gender) + EOI submission + CAT-percentile ranking by intake. Treat 2027-29 membership as unknown until the CAP 2027 notice; IIM Amritsar, Nagpur, Sambalpur, Udaipur, Visakhapatnam, Rohtak run their own processes and Kashipur/Raipur/Ranchi/Trichy are in JAP 2027."
+}

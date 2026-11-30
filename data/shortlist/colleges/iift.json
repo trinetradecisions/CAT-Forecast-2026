@@ -1,0 +1,43 @@
+{
+  "college": "IIFT (Indian Institute of Foreign Trade)",
+  "programme": "MBA (International Business); MBA (Business Analytics) in same process",
+  "cycle": "2026-28",
+  "process": "own shortlist (uses CAT score; no IIFT entrance exam)",
+  "uses_cat_for_2027_29": true,
+  "sources": [
+    {"title": "IIFT2027 MBA(IB) & MBA(BA) admissions page (2027-29)", "url": "https://www.iift.ac.in/admission-2027", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iift/admission-2027.html"},
+    {"title": "Careers360: IIFT Shortlist 2026 Out (2026-28 criteria, dated 04 Feb 2026)", "url": "https://www.careers360.com/mba/articles/iift-shortlist-2026-out-check-mba-ib-ba-pi-status-interview-dates-what-to-do-next-latest-update", "type": "reported", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "MBA (IB): Recognised Bachelor's degree of minimum 3 years in any discipline, or completed CA/CS/ICWA(CMA)/FIAI. MBA (BA): Bachelor's with Mathematics/Statistics at graduation, or B.Tech/B.E., or Bachelor's with Mathematics at 10+2 (Applied Mathematics not considered), or CA/CS/CMA/FIAI.",
+    "min_grad_pct": {"general_ews_obc": 50, "sc_st_pwd": 45, "ba_cgpa": "5.0 out of 10 (MBA BA)"},
+    "other_gates": ["CAT 2026 score", "Final-year: proof of qualification by October 31, 2027", "No age limit"]
+  },
+  "min_cutoffs": {
+    "general": null, "ews": null, "nc_obc": null, "sc": null, "st": null, "pwd": null,
+    "female_or_other_relaxations": "Gender diversity points in composite (see composite_score)",
+    "notes": "No official percentile minimums found. Official 2027-29 page: 'IIFT will use CAT 2026 Score for shortlisting / selecting the candidates for IIFT's MBA (IB) and MBA (BA) 2027-29 programmes.'"
+  },
+  "composite_score": {
+    "published": true,
+    "published_note": "Published in the IIFT prospectus (2027-29 prospectus is behind an email/OTP form on iift.ac.in and was NOT accessed). The 2026-28 formula below is as REPORTED by Careers360, not read from an official document.",
+    "formula": "Shortlisting (2026-28, reported): (CAT Score of Candidate / Maximum Score of CAT 2025) x 90 + Work experience (max 5) + Gender diversity (max 5) = 100",
+    "components": [
+      {"name": "CAT", "weight": 90, "basis": "(CAT Score of Candidate / Maximum Score of CAT 2025) x 90", "notes": "reported"},
+      {"name": "Gender diversity", "weight": 5, "basis": "'gender diversity score allotted to other gender candidates' (reported; other aggregators say female/other = 5, male = 0)", "notes": "reported"}
+    ],
+    "work_ex": {"cutoff_date": "2025-09-30 (2026-28, reported: 'as of September 30, 2025')", "rule": "Months: <6: 0 | >=6 to <=12: 1 | >12 to <=18: 2 | >18 to <=24: 3 | >24 to <=30: 4 | >30 to <=36: 5 | >36 to <=42: 4 | >42 to <=48: 3 | >48 to <=54: 2 | >54 to <=60: 1 | >60: 0 (reported)", "unit": "months"},
+    "gender_diversity": "5 points (reported) to female/other-gender candidates",
+    "academic_diversity": "None at shortlisting; 'Academic consistency' 5 at final stage (reported)",
+    "pool_dependent_constants": ["Maximum Score of CAT (max among candidates vs theoretical - not specified)", "Category cut-off composite"],
+    "final_selection_for_reference": "Reported 2026-28: CAT 55, GD 10, PI 20, Gender diversity 5, Work experience 5, Academic consistency 5"
+  },
+  "actual_shortlist_cutoffs": [],
+  "dates": {"shortlist_release": "First week of February 2026 (2026-28, reported); 2027-29 not published on official page", "interviews": "From March 2026 onwards (2026-28, reported)", "application_deadline_2027_29": "25 November 2026 (official)"},
+  "seats_2027_29": {"mba_ib": {"Delhi": 240, "Kolkata": 240, "Kakinada": 120, "GIFT City": 120, "total": 720}, "mba_ba": {"Delhi": 60}},
+  "guide_check": [
+    {"claim": "IIFT IB/BA shortlist = 90*(CAT/S_max) + WE(<=5) + (5 if gender != Male)", "verdict": "not_verifiable", "correct_value": "Matches the 2026-28 criteria as reported by Careers360 (CAT/max x 90 + WE 5 + GD 5); official prospectus not accessible without email OTP; 2027-29 weights unconfirmed", "evidence": "Careers360 04 Feb 2026"},
+    {"claim": "Confidence MEDIUM", "verdict": "not_verifiable", "correct_value": null, "evidence": ""}
+  ],
+  "notes": "CAT used for 2027-29: YES (official page). Applications closed 25 Nov 2026. The 2027-29 prospectus with the selection formula requires submitting personal details plus email OTP; not accessed under polite-access rules - ask the user to download it if the exact 2027-29 table is needed. Work-ex table and 90/5/5 split are reported only."
+}

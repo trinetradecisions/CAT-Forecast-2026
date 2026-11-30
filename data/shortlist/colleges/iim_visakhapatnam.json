@@ -1,0 +1,54 @@
+{
+  "college": "IIM Visakhapatnam",
+  "programme": "PGP",
+  "cycle": "2026-28",
+  "cycle_note": "Official page 'Admission Process for PGP Batch 2026-28' (CAT 2025). Page states it 'only pertains to the PGP-2026-28 admissions cycle'. No 2027-29 version as of 2026-11-30.",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28 (Admission process & criteria page)", "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_visakhapatnam/pgp-admission-process-criteria_page_2026-11-30.html"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor's degree in any discipline OR completed CA/CS/ICWA(CMA)/FIAI; valid CAT score",
+    "min_grad_pct": {"general": 50, "sc_st_pwd": 45},
+    "other_gates": ["Must have selected IIM Visakhapatnam as a preference in the CAT registration form", "Positive (greater than zero) raw score in all CAT sections", "Table 1 sectional AND overall minima", "Must submit detailed online application (with documents) by deadline", "Must submit PI consent form by due date"]
+  },
+  "min_cutoffs": {
+    "source_note": "Table 1 'Minimum Percentile Requirements for the first shortlist (CAT - 2025)'. '*These cut-offs are not for admission offers, but only for Phase 1 shortlist.'",
+    "general": {"overall": 82, "varc": 70, "dilr": 70, "qa": 70},
+    "ews": {"overall": 72, "varc": 63, "dilr": 63, "qa": 63},
+    "nc_obc": {"overall": 72, "varc": 63, "dilr": 63, "qa": 63},
+    "sc": {"overall": 50, "varc": 40, "dilr": 40, "qa": 40},
+    "st": {"overall": 40, "varc": 30, "dilr": 30, "qa": 30},
+    "pwd": {"overall": 40, "varc": 30, "dilr": 30, "qa": 30},
+    "female_or_other_relaxations": null
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "Pre-PI (Phase-2) weighted aggregate of six components: CAT = 50 (VARC 18, DILR 14, QA 18), 10th Board = 10, 12th Board = 10, Bachelors = 10, Diversity = 10 {Gender (Female & Transgender)}, Work Experience = 10. Each component standardized relative to the qualifying first shortlist: score = Max [0, min {wt, wt/2 + ((val-mean)/sd) * wt/6}]. Ranked list -> second shortlist for PI.",
+    "components": [
+      {"name": "CAT VARC", "weight": 18, "basis": "standardized z-score of section (val vs first-shortlist mean/sd), truncated to [0,18]", "notes": "val type (scaled score vs percentile) not stated"},
+      {"name": "CAT DILR", "weight": 14, "basis": "standardized, truncated to [0,14]", "notes": null},
+      {"name": "CAT QA", "weight": 18, "basis": "standardized, truncated to [0,18]", "notes": null},
+      {"name": "Class 10", "weight": 10, "basis": "10th % / 90th percentile score of that Board (from all CAT applicants of past two years), then standardized", "notes": "If no score due to COVID, weight re-allocated proportionately"},
+      {"name": "Class 12", "weight": 10, "basis": "12th % / 90th percentile score of that Board, then standardized", "notes": null},
+      {"name": "Bachelor's", "weight": 10, "basis": "Graduation score adjusted within its stream, then standardized", "notes": "Final-year: incomplete score"},
+      {"name": "Gender diversity", "weight": 10, "basis": "Female & transgender", "notes": null},
+      {"name": "Work experience OR professional course (higher of two)", "weight": 10, "basis": "Work-ex formula below; CA/ICWA/CS/FIAI final-level score normalized", "notes": null}
+    ],
+    "work_ex": {"cutoff_date": "2025-12-31", "rule": "Score = 0 if x < 12; = 10 - 0.625(24 - x) if 12 <= x <= 24; = 10 if 24 < x <= 36; = 10 - 0.625(x - 36) if 36 < x <= 48; = 2.5 if x > 48 (x = months up to Dec 31, 2025)", "unit": "months"},
+    "gender_diversity": "Weight 10 pre-PI for Female & Transgender",
+    "academic_diversity": "None (graduation adjusted within stream)",
+    "pool_dependent_constants": ["Mean and SD of each component over the first shortlist", "90th percentile score of each 10th/12th Board over past two years of CAT applicants", "Within-stream graduation adjustment", "Number of PI calls per category"]
+  },
+  "final_selection_note": "Final: PI 48, CAT 25, 10th 4, 12th 4, Bachelor's 4, Gender diversity 5, Work Experience 10. Candidates shortlisted for PI by IIM Bangalore, Kozhikode, Lucknow or Indore (PGP/PGPM) are not interviewed separately: average of those PI scores is used (must attend at least one).",
+  "actual_shortlist_cutoffs": [],
+  "actual_shortlist_cutoffs_note": "No official RTI/last-call data found.",
+  "dates": {"shortlist_release": "Phase-1 email by second week of January 2026 (2026-28 cycle)", "interviews": null},
+  "guide_check": [
+    {"claim": "General ~82 OA", "verdict": "confirmed", "correct_value": "82 overall plus sectional 70/70/70 (Phase-1 minimum, not the effective cutoff)", "evidence": "Table 1"},
+    {"claim": "EWS, NC-OBC, SC, ST, PwD: — and no sectionals", "verdict": "wrong", "correct_value": "EWS 72/63-63-63; NC-OBC 72/63-63-63; SC 50/40-40-40; ST 40/30-30-30; PwD 40/30-30-30", "evidence": "Table 1"},
+    {"claim": "Independent process", "verdict": "confirmed", "correct_value": "Own shortlist; but PI scores borrowed from IIM B/K/L/I for candidates shortlisted there", "evidence": "Phase-3 text"},
+    {"claim": "Model via gates + effective threshold scaling only", "verdict": "wrong", "correct_value": "PI shortlist from published z-score composite (CAT 50 split 18/14/18, 10th 10, 12th 10, Bachelors 10, Gender 10, WE 10)", "evidence": "Phase-2 text"}
+  ],
+  "notes": "Requires IIMV to be chosen as a preference in the CAT form. Standardization uses truncated z-scores, so a predictor needs the first-shortlist mean/sd per component (pool-dependent, unpublished)."
+}

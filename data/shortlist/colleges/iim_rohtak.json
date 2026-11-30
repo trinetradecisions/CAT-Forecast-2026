@@ -1,0 +1,50 @@
+{
+  "college": "IIM Rohtak",
+  "programme": "PGP (MBA)",
+  "cycle": "2026-28",
+  "cycle_note": "Latest official document is 'Prospectus - 2026 - 28', 'Admission Process for PGP Batch 17 (Session 2026-28)' (CAT 2025). No PGP 2027-29 / Batch 18 document found on iimrohtak.ac.in as of 2026-11-30 (homepage only lists admission portal links up to pgp-2026-28).",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "IIM Rohtak Prospectus 2026-28 incl. Admission Process for PGP Batch 17 (Session 2026-28)", "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_rohtak/PGP-2026-28-prospectus_17038426332257.pdf"},
+    {"title": "IIM Rohtak PGP page", "url": "https://www.iimrohtak.ac.in/pgp.php", "type": "official", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "Not restated in prospectus (CAT eligibility applies: bachelor's degree)",
+    "min_grad_pct": {"general": null, "sc_st_pwd": null},
+    "other_gates": ["Stage I: must meet minimum aggregate CAT percentile (Table 1) AND complete IIM Rohtak online registration with fee Rs 3095 by the deadline (2026-28: tentatively 26 Dec 2025 to 09 Jan 2026, 11:59 PM)", "No sectional cutoffs"]
+  },
+  "min_cutoffs": {
+    "source_note": "Table-1 'Minimum eligibility criteria based on CAT Score-2025' (aggregate percentile only). '*Meeting minimum eligibility criteria does not ensure that the candidate is shortlisted for the Personal Interview (PI) Process.'",
+    "general": {"overall": 97, "varc": null, "dilr": null, "qa": null},
+    "ews": {"overall": 93, "varc": null, "dilr": null, "qa": null},
+    "nc_obc": {"overall": 83, "varc": null, "dilr": null, "qa": null},
+    "sc": {"overall": 60, "varc": null, "dilr": null, "qa": null},
+    "st": {"overall": 50, "varc": null, "dilr": null, "qa": null},
+    "pwd": {"DAP-General": 87, "DAP-EWS": 83, "DAP-NC-OBC": 73, "DAP-SC": 50, "DAP-ST": 40},
+    "female_or_other_relaxations": null
+  },
+  "composite_score": {
+    "published": false,
+    "formula": "No shortlisting formula published. Stage I eligibility = Table 1 aggregate CAT percentile + registration; how PI shortlist is drawn from registrants is not stated. Final selection (Stage III): 60% CAT Percentile + 20% Personal Interview + 20% Academic diversity and Gender diversity (split and scoring of diversity not given).",
+    "components": [],
+    "work_ex": {"cutoff_date": null, "rule": "Work experience not used", "unit": null},
+    "gender_diversity": "Part of 20% diversity in final selection; details not published",
+    "academic_diversity": "Part of 20% diversity in final selection; details not published",
+    "pool_dependent_constants": ["Number of PI calls (not published)"]
+  },
+  "actual_shortlist_cutoffs": [],
+  "actual_shortlist_cutoffs_note": "No official RTI/last-call data found. Careers360 reports a 2024-26 table (Gen 96, EWS 92, NC-OBC 82, SC 60, ST 50, PwD 40) which are minimum registration cutoffs, not last-call values.",
+  "dates": {"shortlist_release": null, "interviews": null, "registration_2026_28": "2025-12-26 to 2026-01-09 (tentative)"},
+  "intake": "264 seats (2026-28)",
+  "guide_check": [
+    {"claim": "General 97 / no sectional", "verdict": "confirmed", "correct_value": null, "evidence": "Prospectus 2026-28 Table-1"},
+    {"claim": "EWS 93", "verdict": "confirmed", "correct_value": null, "evidence": "Table-1"},
+    {"claim": "NC-OBC 83", "verdict": "confirmed", "correct_value": null, "evidence": "Table-1"},
+    {"claim": "SC 60", "verdict": "confirmed", "correct_value": null, "evidence": "Table-1"},
+    {"claim": "ST 50", "verdict": "confirmed", "correct_value": null, "evidence": "Table-1"},
+    {"claim": "PwD: — (none given)", "verdict": "wrong", "correct_value": "DAP-General 87, DAP-EWS 83, DAP-NC-OBC 73, DAP-SC 50, DAP-ST 40", "evidence": "Table-1"},
+    {"claim": "Values apply to 2027-29 (CAT 2026)", "verdict": "not_verifiable", "correct_value": "Published only for 2026-28 (CAT 2025)", "evidence": "Prospectus title"},
+    {"claim": "Standalone process", "verdict": "confirmed", "correct_value": "Own registration portal and own PI", "evidence": "Prospectus Stage I"}
+  ],
+  "notes": "Rohtak requires a separate post-CAT registration (fee) — non-registrants are not considered regardless of percentile. Cutoffs have shifted year to year (2024-26 reported 96/92/82/60/50/40)."
+}

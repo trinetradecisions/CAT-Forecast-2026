@@ -1,0 +1,89 @@
+{
+  "college": "JAP 2027 (Joint Admission Process) - IIM Kashipur, IIM Raipur, IIM Ranchi, IIM Tiruchirappalli",
+  "programme": "MBA / PGPM of the four IIMs (Ranchi also MBA-BA, MBA-HRM through JAP). Kashipur MBA (Analytics) is NOT in JAP (own process).",
+  "cycle": "2026-28",
+  "cycle_note": "JAP 2027 (for 2027-29, CAT 2026) officially EXISTS: IIM Tiruchirappalli press release dated 2 Nov 2026 'IIM Tiruchirappalli to Coordinate the Joint Admission Process (JAP) for 2027' names participants IIM Kashipur, IIM Raipur, IIM Ranchi and IIM Tiruchirappalli; portal https://jap2027.iimtrichy.ac.in/ is live but says 'Please keep visiting the official website for the admission policy' (admission-policy URL returns 500). No JAP 2027 policy/cutoffs published as of 2026-11-30. All rules below are from JAP 2026 (2026-28, CAT 2025, coordinated by IIM Raipur).",
+  "process": "JAP 2027",
+  "membership_2027_29": {
+    "name": "Joint Admission Process (JAP) 2027",
+    "coordinator": "IIM Tiruchirappalli",
+    "members": ["IIM Kashipur", "IIM Raipur", "IIM Ranchi", "IIM Tiruchirappalli"],
+    "evidence": "IIM Tiruchirappalli press release, 2 Nov 2026; jap2027.iimtrichy.ac.in portal lists the same four",
+    "previous_cycle": "JAP 2026 (2026-28): same four IIMs, coordinator IIM Raipur (IIM Raipur press release 9 Sep 2025; IIM Trichy press release 11 Sep 2025). These four previously took part in CAP."
+  },
+  "sources": [
+    {"title": "IIM Tiruchirappalli press release: IIM Tiruchirappalli to Coordinate the Joint Admission Process (JAP) for 2027 (2 Nov 2026)", "url": "https://www.iimtrichy.ac.in/sites/default/files/pressrelease/English%20-%20JAP%20Press%20Release.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/jap_2027/IIMT_English-JAP-Press-Release.pdf"},
+    {"title": "JAP 2027 portal home", "url": "https://jap2027.iimtrichy.ac.in/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/jap_2027/jap2027-portal_home_2026-11-30.html"},
+    {"title": "IIM Ranchi Admission Criteria 2026 (MBA/MBA-BA/MBA-HRM 2026-28 through JAP, with JAP 2026 policy enclosed)", "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/jap_2027/IIMRanchi_Admission-Criteria-2026.pdf"},
+    {"title": "JAP 2026 Policy (early version, eligibility 'to be announced') hosted by IIM Kashipur", "url": "https://www.iimkashipur.ac.in/admin/pdf/176666233762.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/jap_2027/IIMK_kashipur_176666233762.pdf"},
+    {"title": "IIM Tiruchirappalli MBA Admission Policy: PGPM 2026-28 Batch", "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/jap_2027/IIMT_pgpm-admin-criteria-2026-28_page.html"},
+    {"title": "IIM Raipur MBA Admission Policy and Procedure (Batch 2026-28)", "url": "https://iimraipur.ac.in/admission-policy-4/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/jap_2027/IIMRaipur_admission-policy-2026-28_page.html"},
+    {"title": "IIM Kashipur Admission Policy for MBA Batch 2026-28 (domestic)", "url": "https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/jap_2027/IIMK_kashipur_173372323875_MBA-policy-domestic.pdf"},
+    {"title": "IIM Raipur press release: JAP for Four Leading IIMs (9 Sep 2025)", "url": "https://iimraipur.ac.in/wp-content/uploads/2025/09/Joint-Admission-Process-JAP-for-Four-Leading-IIMs.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/jap_2027/IIMR_raipur_JAP-four-IIMs_2025-09.pdf"},
+    {"title": "IIM Tiruchirappalli press release: participation in JAP 2026 (11 Sep 2025)", "url": "https://www.iimtrichy.ac.in/sites/default/files/pressrelease/Press%20Release%20%20JAP%202026.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/jap_2027/IIMT_Press-Release-JAP-2026.pdf"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor's degree (final-year allowed; average marks till last term used). JAP 2026 Table 1 also sets Class X / XII / Graduation minima.",
+    "min_grad_pct": {"general": 50, "ews": 50, "nc_obc": 50, "sc": 45, "st": 45, "pwd": 45},
+    "min_class_x_pct": {"general": 60, "ews": 60, "nc_obc": 60, "sc": 55, "st": 55, "pwd": 45},
+    "min_class_xii_pct": {"general": 60, "ews": 60, "nc_obc": 60, "sc": 55, "st": 55, "pwd": 45},
+    "other_gates": ["Must have opted for at least one of the four IIMs in the CAT application", "Positive (greater than zero) scaled score in all three CAT sections", "Mandatory online JAP registration after emailed invitation (not an interview call)", "IIM Raipur merit list additionally requires graduation % GEN/EWS/NC-OBC 60, SC 50, ST/PwD 45 (post-PI)", "APAAR ID mandatory"]
+  },
+  "min_cutoffs": {
+    "source_note": "JAP 2026 Policy Table 1 'Minimum eligibility criteria for JAP 2026 Registration Process' (as enclosed in IIM Ranchi Admission Criteria 2026). These are REGISTRATION minima; 'actual section-wise and the overall CAT-2025 percentile cut-offs may be much higher'.",
+    "general": {"overall": 90, "varc": 75, "dilr": 75, "qa": 75},
+    "ews": {"overall": 75, "varc": 60, "dilr": 60, "qa": 60},
+    "nc_obc": {"overall": 75, "varc": 60, "dilr": 60, "qa": 60},
+    "sc": {"overall": 50, "varc": 45, "dilr": 45, "qa": 45},
+    "st": {"overall": 30, "varc": 25, "dilr": 25, "qa": 25},
+    "pwd": {"overall": 30, "varc": 25, "dilr": 25, "qa": 25},
+    "female_or_other_relaxations": null
+  },
+  "pi_shortlist_cutoffs_2026_28": {
+    "source_note": "IIM Ranchi Admission Criteria 2026 Table 1 and IIM Tiruchirappalli PGPM 2026-28 policy (identical values). Ranchi: 'The shortlisted candidates of all the participating IIMs will be merged to make a combined shortlist'; 'cut-off percentile figures are just indicative'. Trichy: 'necessary but not sufficient'. Scaled score >0 in every section.",
+    "general": {"overall": 95.25, "varc": 75, "dilr": 75, "qa": 75},
+    "ews": {"overall": 89, "varc": 60, "dilr": 60, "qa": 60},
+    "nc_obc": {"overall": 88.5, "varc": 60, "dilr": 60, "qa": 60},
+    "sc": {"overall": 75, "varc": 45, "dilr": 45, "qa": 45},
+    "st": {"overall": 44, "varc": 25, "dilr": 25, "qa": 25},
+    "pwd": {"overall": 30, "varc": 25, "dilr": 25, "qa": 25}
+  },
+  "composite_score": {
+    "published": false,
+    "formula": "No composite for PI shortlisting: JAP 2026 Step 2 'A shortlist of candidates in each category ... will be prepared based on the CAT 2025 scores'; Ranchi: Table 1 criteria 'used to rank the candidates in different categories'. Each IIM then builds its own post-PI merit list (see per_iim_final_merit).",
+    "components": [],
+    "work_ex": {"cutoff_date": "2025-12-31", "rule": "Full-time remunerative work-ex in completed months after graduation/CA/ICWA/CS result; scoring differs per IIM (final merit only)", "unit": "months"},
+    "gender_diversity": "Final merit only (per IIM)",
+    "academic_diversity": "Final merit only (per IIM)",
+    "pool_dependent_constants": ["Number of PI calls per category (decided jointly; depends on batch sizes)"]
+  },
+  "per_iim_final_merit_2026_28": {
+    "IIM Tiruchirappalli (PGPM)": "CAT Percentile 52%, PI 20%, Work Experience 10% (0-5m:0, 6-11:2, 12-17:4, 18-23:7, 24-29:10, 30-35:7, 36-41:4, 42-47:2, >=48:0), Normalized 10th 2%, Normalized 12th 3%, UG 5%, Gender diversity (female) 6%, Academic diversity 2% (non-engineering with First Class+ UG)",
+    "IIM Ranchi (MBA/MBA-BA/MBA-HRM)": "CAT 65% (VARC scaled 15, QA scaled 35, DILR scaled 15; each = score/max score in CAT 2025), Profile 20% (Academics 10: SSC <85:0, >=85&<95:1, >=95:2; HSC 0/2/4 same bands; Graduation <70:0, >=70&<85:2, >=85:4; Work-ex 10: <=12:0, >12&<=24:5, >24&<=36:10, >36&<=48:5, >48:0), PI 15%; +5 bonus female & transgender; +5 MBA-HRM for 2-3 yrs work-ex",
+    "IIM Raipur (MBA)": "Final score /150: CAT 2025 Index 50 (three sectional + overall percentile, equal weights), PI 40, Class X 15, Class XII 15 (both: <60:0, 60-65:1.5, 65-70:3, 70-75:4.5, 75-80:6, 80-85:8, 85-90:10, 90-95:12, >=95:15), Work-ex 15, Gender diversity 8 (female/transgender), Profile 5, Academic diversity 2 (gender OR academic, not both)",
+    "IIM Kashipur (MBA)": "PI 25 + merit components incl. CAT Score 41 = (candidate CAT score / highest CAT score)*41 (see raw policy PDF for remaining components)"
+  },
+  "actual_shortlist_cutoffs": [
+    {"cycle": "2026-28", "category": "general", "value": 95.25, "scale": "percentile", "source_type": "official", "source": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf", "note": "Published PI-shortlist criterion for JAP 2026 (also on iimtrichy.ac.in); plus 75 in each section"},
+    {"cycle": "2026-28", "category": "ews", "value": 89, "scale": "percentile", "source_type": "official", "source": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf"},
+    {"cycle": "2026-28", "category": "nc_obc", "value": 88.5, "scale": "percentile", "source_type": "official", "source": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf"},
+    {"cycle": "2026-28", "category": "sc", "value": 75, "scale": "percentile", "source_type": "official", "source": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf"},
+    {"cycle": "2026-28", "category": "st", "value": 44, "scale": "percentile", "source_type": "official", "source": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf"},
+    {"cycle": "2026-28", "category": "pwd", "value": 30, "scale": "percentile", "source_type": "official", "source": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf"}
+  ],
+  "dates": {"shortlist_release": null, "interviews": null, "pi_locations_2026_28": "Bangalore, Guwahati, Hyderabad, Kolkata, Mumbai, New Delhi, IIM Kashipur, IIM Raipur, IIM Ranchi, IIM Tiruchirappalli"},
+  "guide_check": [
+    {"claim": "JAP 2027 exists, Trichy coordinates, members Trichy, Ranchi, Raipur, Kashipur", "verdict": "confirmed", "correct_value": null, "evidence": "IIM Trichy press release 2 Nov 2026; jap2027.iimtrichy.ac.in"},
+    {"claim": "General 90 / 75-75-75", "verdict": "confirmed", "correct_value": "JAP 2026 registration minimum (2026-28); 2027 values not published", "evidence": "JAP 2026 Policy Table 1"},
+    {"claim": "General effective ~95-96+", "verdict": "confirmed", "correct_value": "Published PI shortlist criterion 95.25 overall (75 sectional) for 2026-28; third-party figure 96.25 (CareerLauncher/MBAUniverse) conflicts with official 95.25", "evidence": "IIM Ranchi Admission Criteria 2026 Table 1; IIM Trichy PGPM 2026-28 page"},
+    {"claim": "EWS 75 / 60-60-60", "verdict": "confirmed", "correct_value": "Registration minimum; PI shortlist criterion 89 / 60-60-60", "evidence": "JAP 2026 Table 1; Ranchi Table 1"},
+    {"claim": "NC-OBC 75 / 60-60-60", "verdict": "confirmed", "correct_value": "Registration minimum; PI shortlist criterion 88.5 / 60-60-60", "evidence": "same"},
+    {"claim": "SC 50 / 45-45-45", "verdict": "confirmed", "correct_value": "Registration minimum; PI shortlist criterion 75 / 45-45-45", "evidence": "same"},
+    {"claim": "ST 30 / 25-25-25", "verdict": "confirmed", "correct_value": "Registration minimum; PI shortlist criterion 44 / 25-25-25", "evidence": "same"},
+    {"claim": "PwD 30 / 25-25-25", "verdict": "confirmed", "correct_value": "Registration minimum; PI shortlist criterion 30 / 25-25-25", "evidence": "same"},
+    {"claim": "Unified JAP registration & common PI", "verdict": "confirmed", "correct_value": "Also academic minima (X/XII 60/60, grad 50 for GEN/EWS/OBC; 55/55/45 SC/ST; 45/45/45 PwD) and positive scaled score in all sections", "evidence": "JAP 2026 Table 1"},
+    {"claim": "Gate-driven shortlists", "verdict": "confirmed", "correct_value": "PI shortlist on CAT only, category-wise, merged across the 4 IIMs; profile used only in each IIM's post-PI merit list", "evidence": "JAP 2026 Step 2; Ranchi doc"},
+    {"claim": "iimkashipur.ac.in publishes JAP gates", "verdict": "wrong", "correct_value": "IIM Kashipur's MBA page still shows CAT-2024 cutoffs (95/75-75-75 etc.) with note '2026-28 cut-offs will be updated soon in accordance with JAP 2026 guidelines'; JAP gates are in the JAP policy (copies at IIM Ranchi / Kashipur)", "evidence": "iimkashipur.ac.in/about-institute/mba/mba-admission"}
+  ],
+  "notes": "Builder: one shortlist decision for all four IIMs (merged). For 2027-29 only membership/coordinator are official; reuse JAP 2026 rules as provisional. Kashipur's pre-JAP (CAT-2024) cutoffs on its site are stale."
+}

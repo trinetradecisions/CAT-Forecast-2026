@@ -1,0 +1,69 @@
+{
+  "college": "IIM Lucknow",
+  "programme": "MBA (formerly PGP)",
+  "cycle": "2026-28",
+  "cycle_note": "The 2027-29 (CAT 2026) admission policy is not published on iiml.ac.in as of 2026-11-30 (MBA-ABM and MBA-SM pages still link 'IIML Admission Policy Batch 2026-2028.pdf'; guessed 2027-29 URLs return 404; news search found none). Rules below are the official 2026-28 (CAT 2025) policy.",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "Admission Policy for the MBA, MBA-ABM, and MBA-SM, Academic Year 2026-28 (CAT-2025)", "url": "https://www.iiml.ac.in/sites/default/files/2025-07/IIML%20Admission%20Policy%20Batch%202026-2028.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_lucknow/IIML_Admission_Policy_Batch_2026-2028.pdf"},
+    {"title": "SELECTION_PROCESS-2026-28 (CAT 2025 general notes)", "url": "https://www.iiml.ac.in/sites/default/files/2025-07/SELECTION_PROCESS-2026-28.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_lucknow/SELECTION_PROCESS-2026-28.pdf"},
+    {"title": "InsideIIM: IIM Lucknow RTI Data 2026 (ref IIML/RTI-26/199)", "url": "https://insideiim.com/iim-lucknow-rti-2026-mba-cutoffs-scores-offers", "type": "reported", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor's degree with 50% (45% SC/ST/PwD) per CAT eligibility; final-year candidates: marks up to one year before final exams are used; must complete degree by 2026-06-30 (2026-28 cycle).",
+    "min_grad_pct": {"general": 50, "ews": 50, "nc_obc": 50, "sc_st_pwd": 45},
+    "other_gates": ["Table 1 sectional and total CAT percentile minimums", "MBA-SM only: minimum 24 months work experience", "MBA-ABM/MBA-SM: special form must be submitted by deadline"]
+  },
+  "min_cutoffs": {
+    "note": "Table 1 (MBA column), CAT 2025 percentiles, 2026-28. The table gives no >= / > sign. MBA-ABM and MBA-SM columns are in notes.",
+    "general": {"overall": 90, "varc": 85, "dilr": 85, "qa": 85},
+    "ews": {"overall": 82, "varc": 77, "dilr": 77, "qa": 77},
+    "nc_obc": {"overall": 82, "varc": 77, "dilr": 77, "qa": 77},
+    "sc": {"overall": 65, "varc": 55, "dilr": 55, "qa": 55},
+    "st": {"overall": 60, "varc": 50, "dilr": 50, "qa": 50},
+    "pwd": {"overall": 60, "varc": 50, "dilr": 50, "qa": 50},
+    "female_or_other_relaxations": "None",
+    "mba_abm_and_mba_sm": "MBA-ABM: Gen 85/80-80-80, EWS 77/72, NC-OBC 77/72, SC 65/55, ST 55/50, PwD 55/50. MBA-SM: Gen 85/80, EWS 77/72, NC-OBC 77/72, SC 60/55, ST 55/50, PwD 55/50 (overall/each section)."
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "Composite (100) = CS + 12M + GM + WE + DFa + DFb. CS = (Candidate's CAT score / Highest CAT score of 2025) x 60. 12M = [{Max(P, 80) - 80}/20] x 10, P = candidate's Class 12th percentile computed on CAT applicants' pooled data of the past five years for the respective Boards and Disciplines. GM = [((Grad% - mu)/sigma) x 50/3 + 50] x 10/100, bounded 0-10, mu and sigma of the respective academic discipline (Engineering, Science, Commerce, Arts, Others). WE (MBA) = min{(x - 6) x 0.50, 10} if x > 6, x = completed months as of July 31 of CAT year. DFa = 5 if bachelor's is non-engineering. DFb = 5 if Gender = Female.",
+    "components": [
+      {"name": "CAT", "weight": 60, "basis": "candidate's CAT score / highest CAT score of the year (topper)", "notes": "Overall score; sections not weighted separately"},
+      {"name": "Class 10", "weight": 0, "notes": "Not used"},
+      {"name": "Class 12 (12M)", "weight": 10, "basis": "Percentile P of the candidate's Class 12 % among 5 years of CAT applicants of the same Board and Discipline; points = (max(P,80)-80)/20 x 10", "notes": "All subjects on the mark sheet. P distribution not published."},
+      {"name": "Graduation (GM)", "weight": 10, "basis": "z-score within discipline (Engineering/Science/Commerce/Arts/Others), mapped as (z x 50/3 + 50) x 10/100, clipped 0-10"},
+      {"name": "Work experience (WE)", "weight": 10, "table": "MBA: 0 if x <= 6; min((x-6) x 0.50, 10) if x > 6. MBA-ABM: 0. MBA-SM: min((x-24) x 0.50, 10) if x > 24"},
+      {"name": "Diversity DFa (academic)", "weight": 5, "basis": "5 if bachelor's non-engineering (MBA/MBA-SM); MBA-ABM: 20 if discipline in Table 3"},
+      {"name": "Diversity DFb (gender)", "weight": 5, "basis": "5 if Female"}
+    ],
+    "work_ex": {"cutoff_date": "2025-07-31 for 2026-28 (as entered at CAT registration)", "rule": "MBA: WE = min{(x-6) x 0.50, 10} if x > 6 else 0; full-time after graduation; 30 days across organisations = 1 month", "unit": "completed months"},
+    "gender_diversity": "5 points if Female (policy text says 'Gender = Female')",
+    "academic_diversity": "5 points if bachelor's degree is non-engineering",
+    "pool_dependent_constants": ["Highest CAT score of the year", "Five-year board+discipline Class 12 percentile tables", "Mean and sd of graduation % per discipline"]
+  },
+  "actual_shortlist_cutoffs": [
+    {"cycle": "2026-28", "category": "general", "value": 49.8496, "calls": 1268, "scale": "composite 0-100", "source_type": "reported", "source": "https://insideiim.com/iim-lucknow-rti-2026-mba-cutoffs-scores-offers"},
+    {"cycle": "2026-28", "category": "ews", "value": 37.6676, "calls": 312, "scale": "composite 0-100", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "nc_obc", "value": 35.9812, "calls": 910, "scale": "composite 0-100", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "sc", "value": 28.9563, "calls": 793, "scale": "composite 0-100", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "st", "value": 19.1442, "calls": 396, "scale": "composite 0-100", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "pwd", "value": 11.1590, "calls": 210, "scale": "composite 0-100", "source_type": "reported", "source": "same as above"}
+  ],
+  "actual_shortlist_cutoffs_notes": "RTI ref IIML/RTI-26/199 as reported; reply not seen. Not split by MBA/ABM/SM. PwD counts may overlap other categories. Careers360 lists another set (Gen 48.80616, EWS 35.4395, NC-OBC 38.28033, SC 27.14991, ST 19.40983, PwD 8.736601) with an ambiguous year label; not included.",
+  "dates": {"shortlist_release": null, "interviews": null, "note": "2026-28 policy: composite score and shortlist posted on iiml.ac.in after CAT results; no dates given"},
+  "guide_check": [
+    {"claim": "Gates Gen 90/85, EWS 82/77, NC-OBC 82/77, SC 65/55, ST 60/50, PwD 60/50", "verdict": "confirmed (2026-28 policy)", "correct_value": "2027-29 policy not yet published"},
+    {"claim": "PGP-SM: work-ex >= 24 months", "verdict": "confirmed"},
+    {"claim": "CAT = 60 x overall_scaled / S_max", "verdict": "confirmed", "evidence": "'Highest CAT score of 2025'"},
+    {"claim": "12M = 10 x (max(P12,80)-80)/20 with 5-year board+stream percentile", "verdict": "confirmed"},
+    {"claim": "GM = min(10, max(0, (z x 50/3 + 50) x 0.1)) by discipline", "verdict": "confirmed", "correct_value": "Disciplines: Engineering, Science, Commerce, Arts, Others"},
+    {"claim": "WE 0 if m <= 6; min(10, (m-6) x 0.5); ABM 0", "verdict": "confirmed", "correct_value": "MBA-SM uses min((x-24) x 0.5, 10)"},
+    {"claim": "DFa +5 non-engineer; +20 ABM if agri-eligible", "verdict": "confirmed"},
+    {"claim": "DFb +5 if gender != Male", "verdict": "wrong", "correct_value": "Policy says Gender = Female only"},
+    {"claim": "No Class 10", "verdict": "confirmed"},
+    {"claim": "RTI Gen 49.849, EWS 37.667, NC-OBC 35.981, SC 28.956, ST 19.144, PwD 11.159", "verdict": "confirmed (reported, 2026-28)"},
+    {"claim": "K_calls ~1,275 Gen / ~910 OBC / ~795 SC / ~395 ST / ~312 EWS", "verdict": "confirmed (approx.)", "correct_value": "1268 / 910 / 793 / 396 / 312; PwD 210"}
+  ],
+  "notes": "MBA-ABM and MBA-SM (notes only): same composite structure; ABM has WE = 0 and DFa = 20 for Table 3 disciplines (Agriculture group, Biology/Biochem/Biotech/Botany/Home Science/Life Science/Zoology, Veterinary/Animal Husbandry/Fisheries/Dairy Science, Agricultural Engg/Dairy/Food Technology, Forestry/Horticulture, Rural Studies), DFa+DFb capped at 20; SM needs >= 24 months and WE = min((x-24) x 0.5, 10). Final selection (out of scope): CAT 30 (ABM 35), 12M 5, GM 5, DF 5, WE 5 (ABM NA), WAT 10, PI 40; PI pass mark 12/40."
+}

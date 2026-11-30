@@ -1,0 +1,68 @@
+{
+  "college": "VGSoM IIT Kharagpur (Vinod Gupta School of Management)",
+  "programme": "MBA",
+  "cycle": "2026-28",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "VGSoM MBA Selection Process 2026-2028", "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iit_kharagpur_vgsom/selectionprocess.html"},
+    {"title": "VGSoM MBA Eligibility Criteria 2026-28", "url": "https://som.iitkgp.ac.in/MBA/eligibilitycriteria.php", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iit_kharagpur_vgsom/eligibilitycriteria.html"},
+    {"title": "VGSoM MBA Important Dates (2026-28)", "url": "https://som.iitkgp.ac.in/MBA/impdates.php", "type": "official", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "A Bachelor's degree of minimum 4-year duration in engineering/technology/pharmacy OR a Master's degree in Science/Economics/Commerce (with Mathematics or Statistics at Bachelor's level); 5-year dual degree = 4-year Bachelor's",
+    "min_grad_pct": {"general_ews_obc": 60, "sc_st_pwd": 55, "cgpa_equivalent": "6.5 / 6.0 on a 10-point scale"},
+    "other_gates": ["Minimum CAT overall percentile (Table 1)", "Attending in-person WAT-PI is mandatory"]
+  },
+  "min_cutoffs": {
+    "general": {"overall": 90, "varc": null, "dilr": null, "qa": null},
+    "ews": {"overall": 90, "varc": null, "dilr": null, "qa": null},
+    "nc_obc": {"overall": 81, "varc": null, "dilr": null, "qa": null},
+    "sc": {"overall": 60, "varc": null, "dilr": null, "qa": null},
+    "st": {"overall": 60, "varc": null, "dilr": null, "qa": null},
+    "pwd": {"overall": 60, "varc": null, "dilr": null, "qa": null},
+    "female_or_other_relaxations": "No percentile relaxation for women; +4 GDF marks to all female applicants in shortlisting score.",
+    "notes": "Table 1 'Minimum CAT-2025 Percentile for shortlisting' gives only 'Minimum Overall Percentile for Eligibility'; no sectional minimums."
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "Shortlisting total = overall CAT 2025 scaled score out of 20 + Application Rating (AR) + 4 (GDF, all female applicants). AR = A + B + C + F + G (engineering/tech/pharmacy route) or A + B + D + E + F + G (BA/BSc/BCom followed by MA(Eco)/MSc/MCom route).",
+    "components": [
+      {"name": "CAT", "weight": 20, "basis": "'overall CAT 2025 scaled score out of 20' (how the scaling to 20 is done is not stated)", "notes": ""},
+      {"name": "Class 10 (Rating A)", "weight": 3, "table": [{"from": 85, "to": null, "points": 3, "printed": ">=85%"}, {"from": 75, "to": 85, "points": 2, "printed": "75% to <85%"}, {"from": 65, "to": 75, "points": 1, "printed": "65% to <75%"}], "notes": "below 65%: no row printed (0)"},
+      {"name": "Class 12 (Rating B)", "weight": 4, "table": [{"from": 85, "to": null, "points": 4, "printed": ">=85%"}, {"from": 75, "to": 85, "points": 3, "printed": "75% to <85%"}, {"from": 65, "to": 75, "points": 2, "printed": "65% to <75%"}, {"from": 55, "to": 65, "points": 1, "printed": "55% to <65%"}], "notes": "below 55%: no row (0)"},
+      {"name": "Graduation - 4yr B.Tech/BE/B.Pharma or 5yr Dual (Rating C)", "weight": 7, "table": [{"printed": ">=90%", "points": 7}, {"printed": "80% to <90%", "points": 6}, {"printed": "70% to <80%", "points": 5}, {"printed": "60% to <70%", "points": 4}], "notes": "CGPA converted with VGSoM formula (see notes)"},
+      {"name": "Graduation - BSc/BCom/BA (Rating D)", "weight": 4, "table": [{"printed": ">=80%", "points": 4}, {"printed": "70% to <80%", "points": 2}, {"printed": "60% to <70%", "points": 1}], "notes": ""},
+      {"name": "Master's - MA(Economics)/MSc/MCom/MCA (Rating E)", "weight": 3, "table": [{"printed": ">=75%", "points": 3}, {"printed": "65% to <75%", "points": 2}, {"printed": "55% to <65%", "points": 1}], "notes": "D+E route; max D+E = 7"},
+      {"name": "PG & professional (Rating F, max 02)", "weight": 2, "table": [{"printed": "MTech/ME/MS/M.Pharma (two-year)", "points": 1}, {"printed": "Professional Qualifications: CA (ICAI), CS (ICSI), CMA (ICMAI), CFA (CFA Institute), FRM (GARP)", "points": 1}], "notes": ""}
+    ],
+    "work_ex": {
+      "cutoff_date": "2026-02-05 (2026-28 cycle: 'For applicants continuing in service, the experience will be counted up to February 5, 2026, irrespective of the date they filled out the application form.')",
+      "rule": "Table 2.4 (Rating Score G), Experience in Days: <180: 0 | 180-730: 3+(no. of days-180)x0.003636* | 731-1827: 5-(no. of days-730)x0.003646** | >1827: 0. * =2/(730-180)= 0.003636 ; ** =4/(1827-730)= 0.003646. Only work experience gained after graduation counts; training/projects/internship as part of curriculum requirements not considered.",
+      "unit": "days",
+      "notes": "Max G = 5 at 730 days; falls to ~1 at 1827 days then 0 above 1827."
+    },
+    "gender_diversity": "Four marks added to the total scores of all female applicants (GDF) at shortlisting; ten marks GDF at final selection.",
+    "academic_diversity": "None separately (route-specific graduation tables only).",
+    "cgpa_conversion": "Marks Percentage = 60 + (40/3.5) x [(CGPA obtained / Total CGPA) x 10 - 6.5]. 'This CGPA to percentage marks conversion formula shall be used even if the grade sheet of the candidate has a different conversion formula.' Percentage awarded by University is final; if neither percentage nor CGPA is awarded, percentage is computed from marks in all subjects.",
+    "pool_dependent_constants": ["Method of scaling CAT overall scaled score to 20 (likely relative to max, not stated)", "Shortlist cut-off total (not published)"],
+    "final_selection_for_reference": "Table 3: Application Rating 20; CAT 2025 VARC 20, DILR 10, QA 10; WAT-PI 40; Total 100; +10 GDF for female applicants."
+  },
+  "actual_shortlist_cutoffs": [],
+  "dates": {"shortlist_release": "On 20th February 2026 (2026-28 cycle)", "interviews": "06-08 Mar 2026 Mumbai & Bengaluru; 13-15 Mar 2026 Delhi; 28-29 Mar 2026 Hyderabad & Kolkata (2026-28)", "application_deadline": "5 Feb 2026 on impdates page vs 10 Feb 2026 11:59 PM on selection page (2026-28; pages disagree)"},
+  "guide_check": [
+    {"claim": "CGPA override: pct = 60 + 40/3.5 x (cgpa/scale x 10 - 6.5)", "verdict": "confirmed", "correct_value": "", "evidence": "selectionprocess.php Note under Table 2.4"},
+    {"claim": "Min percentile Gen 90 / EWS 90 / OBC 81 / SC 60 / ST 60 / PwD 60", "verdict": "confirmed", "correct_value": "", "evidence": "Table 1 (CAT 2025)"},
+    {"claim": "Sectional minimums ~50-50-50 (Gen/EWS), ~45 (OBC), ~30 (SC/ST/PwD)", "verdict": "wrong", "correct_value": "No sectional minimums; overall percentile only", "evidence": "Table 1"},
+    {"claim": "CAT = 20 x (overall_scaled / S_max)", "verdict": "not_verifiable", "correct_value": "Printed only as 'overall CAT 2025 scaled score out of 20'", "evidence": "Section I"},
+    {"claim": "10th: 85-100:3 | 75-<85:2 | 65-<75:1 | <65:0", "verdict": "confirmed", "correct_value": "", "evidence": "Table 2.1"},
+    {"claim": "12th: 85-100:4 | 75-<85:3 | 65-<75:2 | 55-<65:1 | <55:0", "verdict": "confirmed", "correct_value": "", "evidence": "Table 2.1"},
+    {"claim": "Rating C (B.Tech etc.): 90-100:7 | 80-<90:6 | 70-<80:5 | 60-<70:4", "verdict": "confirmed", "correct_value": "", "evidence": "Table 2.2"},
+    {"claim": "Rating D (BSc/BCom/BA): 80-100:4 | 75-<80:3 | <75:2", "verdict": "wrong", "correct_value": ">=80%: 4 | 70% to <80%: 2 | 60% to <70%: 1; plus Rating E for MA(Eco)/MSc/MCom/MCA: >=75%: 3 | 65% to <75%: 2 | 55% to <65%: 1 (guide omits E)", "evidence": "Table 2.2"},
+    {"claim": "Rating F: +1 M.Tech/ME/MS/M.Pharma; +1 CA/CS/CMA/CFA/FRM (max 2)", "verdict": "confirmed", "correct_value": "", "evidence": "Table 2.3"},
+    {"claim": "Work-ex G formula <180:0 | 180-730: 3+(d-180)*0.003636 | 731-1827: 5-(d-730)*0.003646 | >1827:0", "verdict": "confirmed", "correct_value": "", "evidence": "Table 2.4"},
+    {"claim": "Work-ex counted at Jan 31 (2027-01-31)", "verdict": "wrong", "correct_value": "2026-28 cycle counted up to February 5, 2026; 2027-29 date not yet published (analogous would be early Feb 2027)", "evidence": "Note under Table 2.4"},
+    {"claim": "GDF +4 if gender != Male at Stage 1", "verdict": "wrong", "correct_value": "+4 to 'all female applicants' (non-binary/transgender not mentioned)", "evidence": "Section I"},
+    {"claim": "Eligibility: 4-yr/Master's degree or equiv", "verdict": "confirmed", "correct_value": "4-year B.E./B.Tech/B.Pharm or Master's in Sci/Eco/Com with Maths/Stats at Bachelor's; 60% (55% SC/ST/PwD)", "evidence": "eligibilitycriteria.php"}
+  ],
+  "notes": "Only the 2026-28 (CAT 2025) policy is published; site still shows 'Admissions 2026-28' and 2027-29 is not out. Engineering and science-master's routes both max out at 7 graduation points. A 2026-28 brochure flipbook exists at https://cygnusweb.in/flipbook/VGSoM-Admission-Brochure-2026-28/ (not read)."
+}

@@ -1,0 +1,41 @@
+{
+  "college": "MDI Gurgaon (Management Development Institute)",
+  "programme": "PGDM (same process: PGDM-HRM, PGDM-IB, PGDM-Business Analytics)",
+  "cycle": "2026-28",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "Selection Criteria for 2 year Full Time PGP 2026-28", "url": "https://www.mdi.ac.in/resources/admin_uploads/announcement/1757419094Selection-Criteria-for-2-year-Full-Time-PGP-2026-28.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/mdi_gurgaon/SelCrit_PGP_2026-28.pdf"},
+    {"title": "PGP/PGDM-HRM/IB/Business Analytics Brochure 2027-29 (05-Oct-2026; image-only PDF)", "url": "https://mdi.ac.in/resources/admin_uploads/brochure/1794554774PGP_PGDM-HRM_IB_Business-Analytics_Brochure_2027-29_05-Oct-2026.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/mdi_gurgaon/Brochure_PGP_2027-29.pdf"},
+    {"title": "Cracku: MDI Gurgaon Selection Criteria 2027 ('Proposed Weightage')", "url": "https://cracku.in/mdi-gurgaon-selection-criteria-2027/", "type": "reported", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {"degree": null, "min_grad_pct": null, "other_gates": ["Eligibility text not extracted (2027-29 brochure is image-only; only placement/alumni spreads were inspected)"]},
+  "min_cutoffs": {
+    "general": null, "ews": null, "nc_obc": null, "sc": null, "st": null, "pwd": null,
+    "female_or_other_relaxations": null,
+    "notes": "No official percentile minimums found in the 2026-28 selection-criteria PDF. Aggregators claim MDI also applies unpublished sectional cut-offs (reported only)."
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "Stage-I (Shortlisting for WAT-GD-PI), 2026-28: CAT Score 70% + Class-10th percentage 5% + Class-12th percentage 5% + Graduation percentage 5% (based on 2nd year / 6th term, i.e., pre-final year, for those yet to complete) + Academic Diversity (Engineer / Non-Engineer) 2.5% + Gender Diversity (Male / Female) 2.5% + Work Experience 10%",
+    "components": [
+      {"name": "CAT", "weight": 70, "basis": "CAT Score (normalisation not stated)", "notes": ""},
+      {"name": "Class 10", "weight": 5, "basis": "percentage (scaling not stated)", "notes": ""},
+      {"name": "Class 12", "weight": 5, "basis": "percentage", "notes": ""},
+      {"name": "Graduation", "weight": 5, "basis": "percentage; pre-final year for those yet to complete", "notes": ""},
+      {"name": "Academic diversity", "weight": 2.5, "basis": "Engineer / Non-Engineer (direction not stated)", "notes": ""}
+    ],
+    "work_ex": {"cutoff_date": null, "rule": "10% weight; scoring curve not published", "unit": null, "notes": "Reported for 2027-29: work-ex counted initially up to 28 Nov 2026, final cut-off 31 Mar 2027 (Cracku, not verified)"},
+    "gender_diversity": "2.5% 'Gender Diversity (Male / Female)' (recipient not explicitly stated)",
+    "academic_diversity": "2.5% Engineer / Non-Engineer",
+    "pool_dependent_constants": ["How each component is scaled to its weight", "Shortlist cut-off"],
+    "final_selection_for_reference": "Stage-II 2026-28: CAT 35%, Behavioural Assessment Test 5%, WAT 5%, GD 10%, PI 20%, Graduation 5%, Academic Diversity 2.5%, Gender Diversity 2.5%, Regional Diversity 2.5% (NE & J&K), Sports 2.5% (national/international), Work Experience 10%",
+    "reported_2027_29_proposed": "Cracku 'Proposed Weightage' for 2027-29: CAT/GMAT 65%, Class 10th 5%, Class 12th 5%, Graduation 5%, Academic Diversity 5%, Gender Diversity 5%, Work Experience 10% (no official source cited; not verified)"
+  },
+  "actual_shortlist_cutoffs": [],
+  "dates": {"shortlist_release": null, "interviews": "WAT-GD-PI Feb-Apr 2027 (reported)", "application": "24 Sep - 28 Nov 2026 (reported)"},
+  "guide_check": [
+    {"claim": "70% CAT + 10% WE + 5% 10th + 5% 12th + 5% Grad + 2.5% AcadDiv + 2.5% GenderDiv", "verdict": "confirmed", "correct_value": "Exactly the official 2026-28 Stage-I table; for 2027-29 aggregators report a change to CAT 65% / AcadDiv 5% / GenderDiv 5% (unverified)", "evidence": "SelCrit_PGP_2026-28.pdf Table 1"},
+    {"claim": "Practical Gen ~94-97 percentile", "verdict": "not_verifiable", "correct_value": null, "evidence": "MDI publishes no cut-offs"}
+  ],
+  "notes": "Official 2027-29 selection-criteria notice not found on mdi.ac.in; the 2027-29 brochure is a 16-spread image-only PDF (pages extracted to raw/mdi_gurgaon/brochure_pages/; spreads 12-15 checked are placements/alumni/campus life - remaining spreads not checked for a criteria table). Builder should treat 2027-29 weights as uncertain between 70/2.5/2.5 (official 2026-28) and 65/5/5 (reported)."
+}

@@ -1,0 +1,113 @@
+{
+  "college": "IIM Ahmedabad",
+  "programme": "PGP (MBA)",
+  "cycle": "2027-29",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "Admission Policy for PGP 2027-29 Batch (Domestic)", "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_ahmedabad/AdmissionProcedure_PGP_1109_2026.pdf"},
+    {"title": "Shortlisting Criteria for PGP 2026-28 Batch (Jan 09, 2026)", "url": "https://iima.ac.in/sites/default/files/2026-01/ShortlistingCriteria_PGP_2026-28_Jan%2009%2C%202026.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_ahmedabad/ShortlistingCriteria_PGP_2026-28_Jan09_2026.pdf"},
+    {"title": "Shortlisting Criteria for PGP 2025-27 Batch (Jan 08, 2025)", "url": "https://iima.ac.in/sites/default/files/2025-01/ShortlistingCriteria_PGP%202025-27%20Batch_Jan%2008%2C%202025%20%281%29.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_ahmedabad/ShortlistingCriteria_PGP_2025-27_Jan08_2025.pdf"},
+    {"title": "Shortlisting Criteria for PGP 2024-26 Batch (updated Feb 02, 2024)", "url": "https://www.iima.ac.in/sites/default/files/2024-02/ShortlistingCriteria_PGP%202024-26%20Batch_Feb%202%2C%202024.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_ahmedabad/ShortlistingCriteria_PGP_2024-26_Feb02_2024.pdf"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor's degree (min 3 years after 10+2) from a recognised university/institution or MoE-recognised equivalent; final-year students may apply (must complete all requirements by 2027-06-30). CGPA without a university conversion scheme = CGPA / max CGPA * 100.",
+    "min_grad_pct": {"general": 50, "ews": 50, "nc_obc": 50, "sc_st_pwd": 45},
+    "other_gates": [
+      "Appeared for CAT-2026",
+      "Age 19 or older by 2027-06-30 (born on or before 2008-06-30)",
+      "Indian national as reported in CAT information (foreign nationals in India must use GMAT via Supernumerary Quota)",
+      "Applied to the 2-year full-time PGP of IIMA",
+      "Meet Table 4 CAT percentile cutoffs (overall and every section)"
+    ]
+  },
+  "min_cutoffs": {
+    "note": "Table 4, CAT-2026 percentile. The 'Sectionwise' value applies to each of PVARC, PDILR, PQA. The policy does not say whether the bound is >= or >; the 2026-28 shortlisting document used '>='. The Admissions Committee may change cutoffs (Additional Information point 8).",
+    "general": {"overall": 95, "varc": 85, "dilr": 85, "qa": 85},
+    "ews": {"overall": 95, "varc": 85, "dilr": 85, "qa": 85},
+    "nc_obc": {"overall": 90, "varc": 80, "dilr": 80, "qa": 80},
+    "sc": {"overall": 85, "varc": 75, "dilr": 75, "qa": 75},
+    "st": {"overall": 75, "varc": 65, "dilr": 65, "qa": 65},
+    "pwd": {
+      "general_ews": {"overall": 85, "varc": 75, "dilr": 75, "qa": 75},
+      "nc_obc": {"overall": 80, "varc": 70, "dilr": 70, "qa": 70},
+      "sc": {"overall": 75, "varc": 65, "dilr": 65, "qa": 65},
+      "st": {"overall": 65, "varc": 55, "dilr": 55, "qa": 55}
+    },
+    "female_or_other_relaxations": "None in the 2027-29 policy. (The 2026-28 shortlisting document gave transgender candidates in General the NC-OBC cutoffs; the 2027-29 policy has no such note.)"
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "Raw Application Rating (AR) = A+B+C+D+E. Normalized AR = AR / (average of the top 50 AR scores across the applicant pool). Raw Composite Score = 0.35 * Normalized application rating + 0.65 * (Normalized total percentile obtained in CAT-2026/100). Normalized Composite Score = Raw Composite Score / (Average of the top 1% raw composite scores within the applicant's undergraduate discipline); a minimum of 5 and a maximum of 100 raw composite scores are considered in the top 1% of a discipline. CAT cutoffs (Table 4) are then applied and the shortlist is generated ensuring reservation categories are represented.",
+    "components": [
+      {"name": "CAT", "weight": 65, "basis": "CAT-2026 total (overall) percentile / 100", "notes": "Printed as 'Normalized total percentile'; no further normalisation is defined."},
+      {"name": "Class 10 (A)", "weight": "part of 35% AR", "table": [{"from": null, "to": 55, "rule": "<= 55", "points": 1}, {"from": 55, "to": 60, "rule": "> 55 and <= 60", "points": 2}, {"from": 60, "to": 70, "rule": "> 60 and <= 70", "points": 3}, {"from": 70, "to": 80, "rule": "> 70 and <= 80", "points": 5}, {"from": 80, "to": 90, "rule": "> 80 and <= 90", "points": 8}, {"from": 90, "to": null, "rule": "> 90", "points": 10}], "notes": "All subjects on the marksheet count, regardless of the board's own percentage practice. No board normalisation."},
+      {"name": "Class 12 (B)", "weight": "part of 35% AR", "table": "same as Class 10 (Table 1)", "notes": "All subjects on the marksheet count. No stream-specific table."},
+      {"name": "Bachelor's (C)", "weight": "part of 35% AR", "table": "same as Class 10 (Table 1)", "notes": "University-awarded percentage is final; else all subjects. CA/CS/ICWA: (Inter % + Final %)/2 as entered in CAT form. FIAI: aggregate %. Integrated/dual degree after 12th: the integrated programme %. Later higher degrees ignored."},
+      {"name": "Work experience (D)", "weight": "part of 35% AR", "table": [{"rule": "< 12 months", "points": 0}, {"rule": ">= 12 and <= 36 months", "points": "0.20 * (months - 11)"}, {"rule": "> 36 months", "points": 5}], "notes": "Months 'as filled in the CAT Application Form'; full-time. MF = 0.20."},
+      {"name": "Gender (E)", "weight": "part of 35% AR", "points": "3 for all non-Male candidates, 0 for Male"}
+    ],
+    "work_ex": {"cutoff_date": null, "rule": "D = 0 if < 12 months; 0.20*(months-11) for 12-36 months; 5 if > 36 months", "unit": "months, as filled in CAT application form (the policy names no date; the CAT form's own reference date applies)"},
+    "gender_diversity": "E = 3 points for all non-Male candidates",
+    "academic_diversity": "No points. Instead the raw composite score is normalised within the applicant's UG discipline (20 disciplines, Table 3): Fashion & Design; Computer Science & IT; Commerce, Accounting & Finance; Medical & Health Sciences; Statistics & Actuarial Science; Economics; Agriculture & Allied Sciences; Social Sciences; Arts & Humanities; Hospitality & Food Sciences; Architecture & Planning; Journalism & Media; Life Sciences; Law; Engineering & Technology; Mathematics; Management; Others; Pure Sciences; Professional (CA/CS/ICWA/FIAI). Admissions Committee has final discretion on classification. Multiple UG degrees in distinct disciplines: score computed per discipline, highest normalised CS used.",
+    "max_raw_ar": 38,
+    "pool_dependent_constants": [
+      "Average of the top 50 AR scores in the applicant pool (published as 38 in 2026-28 and 35 in 2025-27 and 2024-26, when the AR tables were different)",
+      "Average of the top 1% raw composite scores within each UG discipline (bounded to 5-100 scores)",
+      "Number of calls per category (not fixed in the policy)"
+    ]
+  },
+  "actual_shortlist_cutoffs": [
+    {"cycle": "2026-28", "category": "general", "value": 0.605604, "calls_in_stage": 193, "scale": "composite, old formula: AR*0.35/38 + CAT score*0.65/204", "source_type": "official", "source": "https://iima.ac.in/sites/default/files/2026-01/ShortlistingCriteria_PGP_2026-28_Jan%2009%2C%202026.pdf"},
+    {"cycle": "2026-28", "category": "ews", "value": 0.529701, "calls_in_stage": 56, "scale": "composite, old formula", "source_type": "official", "source": "same as above"},
+    {"cycle": "2026-28", "category": "nc_obc", "value": 0.511349, "calls_in_stage": 174, "scale": "composite, old formula", "source_type": "official", "source": "same as above"},
+    {"cycle": "2026-28", "category": "sc", "value": 0.453585, "calls_in_stage": 99, "scale": "composite, old formula", "source_type": "official", "source": "same as above"},
+    {"cycle": "2026-28", "category": "st", "value": 0.382786, "calls_in_stage": 69, "scale": "composite, old formula", "source_type": "official", "source": "same as above"},
+    {"cycle": "2026-28", "category": "pwd_general", "value": 0.467209, "calls_in_stage": 16, "scale": "composite, old formula", "source_type": "official", "source": "same as above"},
+    {"cycle": "2026-28", "category": "pwd_ews", "value": 0.365250, "calls_in_stage": 1, "scale": "composite, old formula", "source_type": "official", "source": "same as above"},
+    {"cycle": "2026-28", "category": "pwd_nc_obc", "value": 0.318960, "calls_in_stage": 11, "scale": "composite, old formula", "source_type": "official", "source": "same as above"},
+    {"cycle": "2026-28", "category": "pwd_sc", "value": 0.275773, "calls_in_stage": 6, "scale": "composite, old formula", "source_type": "official", "source": "same as above"},
+    {"cycle": "2026-28", "category": "pwd_st", "value": 0.588713, "calls_in_stage": 1, "scale": "composite, old formula", "source_type": "official", "source": "same as above"},
+    {"cycle": "2025-27", "category": "general", "value": 0.659095, "calls_in_stage": 153, "scale": "composite: AR*0.35/35 + CAT score*0.65/198", "source_type": "official", "source": "https://iima.ac.in/sites/default/files/2025-01/ShortlistingCriteria_PGP%202025-27%20Batch_Jan%2008%2C%202025%20%281%29.pdf"},
+    {"cycle": "2025-27", "category": "ews", "value": 0.576825, "calls_in_stage": 52, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2025-27", "category": "nc_obc", "value": 0.562360, "calls_in_stage": 104, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2025-27", "category": "sc", "value": 0.498964, "calls_in_stage": 71, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2025-27", "category": "st", "value": 0.435064, "calls_in_stage": 57, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2025-27", "category": "pwd_general", "value": 0.491272, "calls_in_stage": 11, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2025-27", "category": "pwd_ews", "value": 0.455927, "calls_in_stage": 3, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2025-27", "category": "pwd_nc_obc", "value": 0.323581, "calls_in_stage": 15, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2025-27", "category": "pwd_sc", "value": 0.285709, "calls_in_stage": 4, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2025-27", "category": "pwd_st", "value": 0.279694, "calls_in_stage": 2, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2024-26", "category": "general", "value": 0.610503, "calls_in_stage": 157, "scale": "composite: AR*0.35/35 + CAT score*0.65/198", "source_type": "official", "source": "https://www.iima.ac.in/sites/default/files/2024-02/ShortlistingCriteria_PGP%202024-26%20Batch_Feb%202%2C%202024.pdf"},
+    {"cycle": "2024-26", "category": "ews", "value": 0.557798, "calls_in_stage": 19, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2024-26", "category": "nc_obc", "value": 0.524637, "calls_in_stage": 113, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2024-26", "category": "sc", "value": 0.456321, "calls_in_stage": 75, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2024-26", "category": "st", "value": 0.398081, "calls_in_stage": 56, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2024-26", "category": "pwd_general", "value": 0.473227, "calls_in_stage": 16, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2024-26", "category": "pwd_ews", "value": 0.375293, "calls_in_stage": 1, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2024-26", "category": "pwd_nc_obc", "value": 0.345260, "calls_in_stage": 15, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2024-26", "category": "pwd_sc", "value": 0.278215, "calls_in_stage": 5, "scale": "composite", "source_type": "official", "source": "same as above"},
+    {"cycle": "2024-26", "category": "pwd_st", "value": 0.328944, "calls_in_stage": 3, "scale": "composite", "source_type": "official", "source": "same as above"}
+  ],
+  "actual_shortlist_cutoffs_notes": "These are IIMA's own published 'Stage 2 category-wise' minimum CS values. Before Stage 2, a Stage 1 picked exceptional performers per academic category, each with its own minimum CS (also in the PDFs). The values are NOT on the 2027-29 scale: the 2027-29 policy uses CAT percentile/100 instead of CAT score/max and normalises within 20 UG disciplines by the top-1% average, so normalised CS will sit near 1.0 for top candidates. Total AWT-PI calls: 2026-28 = 1308 (Gen 564, EWS 63, NC-OBC 336, SC 186, ST 109, PwD 50); 2025-27 = 1312 (Gen 595, EWS 63, NC-OBC 318, SC 177, ST 105, PwD 54); 2024-26 = 1259 (Gen 585, EWS 30, NC-OBC 312, SC 174, ST 102, PwD 56). Candidates passing the CAT cutoffs (preliminary screening): 2026-28 = 8838; 2025-27 = 33630; 2024-26 = 26720.",
+  "dates": {"shortlist_release": "Tentatively second week of January 2027 (on iima.ac.in, plus email)", "interviews": "AWT & PI in Ahmedabad, Bengaluru, Hyderabad, Kolkata, Mumbai, New Delhi (dates not given); offers tentatively second week of April 2027"},
+  "guide_check": [
+    {"claim": "Cutoffs 95/85 Gen, 95/85 EWS, 90/80 NC-OBC, 85/75 SC, 75/65 ST", "verdict": "confirmed", "evidence": "2027-29 policy Table 4, page 4"},
+    {"claim": "These cutoffs are NEW for 2027-29", "verdict": "wrong", "correct_value": "The same overall/sectional cutoffs were already used for 2026-28 (CAT 2025); 2025-27 used 80/70 Gen", "evidence": "ShortlistingCriteria 2026-28 and 2025-27, Table 1"},
+    {"claim": "PwD cutoffs: verify, typically aligned to ST", "verdict": "wrong", "correct_value": "PwD: Gen/EWS 85/75, NC-OBC 80/70, SC 75/65, ST 65/55", "evidence": "Table 4"},
+    {"claim": "Gate: positive raw score in all sections", "verdict": "not_verifiable", "correct_value": "Not in the 2027-29 policy; the gates are age, nationality, application and the Table 4 percentile cutoffs", "evidence": "policy pages 3-4"},
+    {"claim": "Rating table <=55:1, >55-60:2, >60-70:3, >70-80:5, >80-90:8, >90:10 for 10th/12th/UG; stream-wise and AC tables retired", "verdict": "confirmed", "evidence": "Table 1, page 2"},
+    {"claim": "D = 0 if <12 months; min(5, 0.20*(m-11)) for m>=12", "verdict": "confirmed", "evidence": "Table 2: 0.20*(months-11) for 12-36 months, 5 for >36"},
+    {"claim": "Work-ex measured at 2026-07-31", "verdict": "not_verifiable", "correct_value": "The policy says only 'as filled in the CAT Application Form'"},
+    {"claim": "E = 3 if non-male", "verdict": "confirmed"},
+    {"claim": "Raw AR max 38", "verdict": "confirmed", "evidence": "10+10+10+5+3"},
+    {"claim": "Normalized AR = AR / avg of top-50 AR", "verdict": "confirmed"},
+    {"claim": "Raw CS = 0.35*NormAR + 0.65*CAT percentile/100", "verdict": "confirmed"},
+    {"claim": "Normalized CS = Raw CS / avg of top 1% raw CS in UG discipline, bounded 5-100; multiple UG degrees take max", "verdict": "confirmed", "evidence": "points 12-13 and Additional Information 23"},
+    {"claim": "20-discipline list", "verdict": "confirmed", "evidence": "Table 3"},
+    {"claim": "Old cutoffs 0.605-0.659 are RTI cutoffs", "verdict": "wrong", "correct_value": "They are IIMA's own published shortlisting-criteria values (official, not RTI): 2026-28 Gen 0.605604, 2025-27 Gen 0.659095, 2024-26 Gen 0.610503"},
+    {"claim": "2024-26 Gen cutoff 0.6105, 2026-28 Gen 0.6056", "verdict": "confirmed", "evidence": "0.610503 and 0.605604"},
+    {"claim": "K_calls ~600 Gen / ~315 OBC / ~175 SC / ~102 ST / ~60 EWS", "verdict": "wrong", "correct_value": "2026-28 official totals: Gen 564, EWS 63, NC-OBC 336, SC 186, ST 109, PwD 50 (total 1308)"},
+    {"claim": "Denominator integrity: divide by the topper's scaled score, not the theoretical max", "verdict": "wrong (for IIMA's past formula)", "correct_value": "IIMA 2024-26 to 2026-28 divided the CAT score by the theoretical maximum (198, 198, 204); 2027-29 uses percentile, so no score denominator"}
+  ],
+  "notes": "Big changes vs 2026-28: (1) CAT component is now percentile/100, not overall score/204; (2) a single A/B/C rating table replaces stream-wise and academic-category tables; (3) the Stage-1 'exceptional performers per academic category' step and the 10th/12th average (C2) and bachelor's 80th-percentile (C3) filters are not in the 2027-29 policy; (4) new within-discipline normalisation over 20 UG disciplines; (5) no transgender cutoff relaxation note. Final selection (out of scope): FCS = 0.50 PI + 0.10 AWT + 0.40 normalised CS. PGP-FABM has a separate policy (AdmissionProcedure_PGP-FABM_1009_2026.pdf). The 2027-29 shortlisting-criteria document (actual cutoffs) will only appear around January 2027."
+}

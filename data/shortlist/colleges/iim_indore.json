@@ -1,0 +1,73 @@
+{
+  "college": "IIM Indore",
+  "programme": "PGP (MBA)",
+  "cycle": "2027-29",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants", "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_indore/Admissions-Procedure-PGP-2027-29-Batch.pdf"},
+    {"title": "Summarized Information under RTI for 2026-28 Batch (PGP and PGP-HRM)", "url": "https://iimidr.ac.in/wp-content/uploads/2026/01/RTI-Information_PGP-PGPHRM_2026.pdf", "type": "official_rti", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_indore/RTI-Information_PGP-PGPHRM_2026.pdf"},
+    {"title": "Summarized Information under RTI for 2025-27 Batch (PGP and PGP-HRM)", "url": "https://iimidr.ac.in/wp-content/uploads/2025/01/RTI-Information_PGP-PGPHRM_2025.pdf", "type": "official_rti", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_indore/RTI-Information_PGP-PGPHRM_2025.pdf"},
+    {"title": "InsideIIM: RTI data IIM Indore PGP 2024-26", "url": "https://insideiim.com/rti-data-iim-indore-pgp-2024-26", "type": "reported", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor's degree with at least 50% or equivalent CGPA (45% SC/ST/PwD), or completed CA/CS/ICWA(CMA)/FIAI with required %, or final-year bachelor's (certificate by 2027-06-30). CGPA without a conversion scheme = CGPA / max CGPA x 100.",
+    "min_grad_pct": {"general": 50, "ews": 50, "nc_obc": 50, "sc_st_pwd": 45},
+    "other_gates": ["Must opt for IIM Indore PGP in the CAT 2026 registration form", "Table 1 sectional and overall percentile cutoffs"]
+  },
+  "min_cutoffs": {
+    "note": "Table 1, CAT 2026 percentiles, printed with two decimals; no >= / > sign given.",
+    "general": {"overall": 90.00, "varc": 80.00, "dilr": 80.00, "qa": 80.00},
+    "ews": {"overall": 90.00, "varc": 80.00, "dilr": 80.00, "qa": 80.00},
+    "nc_obc": {"overall": 80.00, "varc": 70.00, "dilr": 70.00, "qa": 70.00},
+    "sc": {"overall": 60.00, "varc": 55.00, "dilr": 55.00, "qa": 55.00},
+    "st": {"overall": 45.00, "varc": 40.00, "dilr": 40.00, "qa": 40.00},
+    "pwd": {"overall": 45.00, "varc": 40.00, "dilr": 40.00, "qa": 40.00},
+    "female_or_other_relaxations": "None"
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "CS = 10 x [(Zcandidate - Zmin)/(Zmax - Zmin)] (10th/SSC) + 25 x [(Zcandidate - Zmin)/(Zmax - Zmin)] (12th/HSC) + 16 x [Candidate's Score in VARC / Highest Score in VARC] + 16 x [Candidate's Score in DILR / Highest Score in DILR] + 23 x [Candidate's Score in QA / Highest Score in QA] + Diversity Factor (DF) 7 + Work Experience (WE) 0-3. 'Z candidate, Z min, Z max for 10th Standard/SSC Score and 12th Standard/HSC Score are computed using the normalisation process.'",
+    "components": [
+      {"name": "CAT VARC", "weight": 16, "basis": "candidate's VARC score / highest score in VARC"},
+      {"name": "CAT DILR", "weight": 16, "basis": "candidate's DILR score / highest score in DILR"},
+      {"name": "CAT QA", "weight": 23, "basis": "candidate's QA score / highest score in QA"},
+      {"name": "Class 10", "weight": 10, "basis": "10 x (Z - Zmin)/(Zmax - Zmin)", "notes": "Normalisation process (grouping, e.g. by board) not described. Aggregate of all subjects on mark sheet. COVID no-marks: weight split pro rata."},
+      {"name": "Class 12", "weight": 25, "basis": "25 x (Z - Zmin)/(Zmax - Zmin)", "notes": "As Class 10"},
+      {"name": "Diversity Factor", "weight": 7, "basis": "Table shows only '7'; who qualifies (gender and/or academic) is not stated"},
+      {"name": "Work Experience", "weight": "0-3", "basis": "Table shows only '0-3'; no formula or reference date given"}
+    ],
+    "work_ex": {"cutoff_date": null, "rule": "0-3 points; rule not printed in the 2027-29 document", "unit": null},
+    "gender_diversity": "Not specified (DF = 7, criteria not printed)",
+    "academic_diversity": "Not specified (DF = 7, criteria not printed)",
+    "pool_dependent_constants": ["Highest section scores in VARC/DILR/QA (topper per section)", "Z normalisation and Zmin/Zmax for Class 10 and 12", "Number of PI calls per category"]
+  },
+  "actual_shortlist_cutoffs": [
+    {"cycle": "2026-28", "category": "general", "value": 54.40180, "max": 72.21893, "calls": 1817, "scale": "composite 0-100", "source_type": "official_rti", "source": "https://iimidr.ac.in/wp-content/uploads/2026/01/RTI-Information_PGP-PGPHRM_2026.pdf"},
+    {"cycle": "2026-28", "category": "ews", "value": 48.81657, "max": 66.66723, "calls": 215, "scale": "composite 0-100", "source_type": "official_rti", "source": "same as above"},
+    {"cycle": "2026-28", "category": "nc_obc", "value": 44.21371, "max": 65.97621, "calls": 1375, "scale": "composite 0-100", "source_type": "official_rti", "source": "same as above"},
+    {"cycle": "2026-28", "category": "sc", "value": 38.75293, "max": 64.56734, "calls": 889, "scale": "composite 0-100", "source_type": "official_rti", "source": "same as above"},
+    {"cycle": "2026-28", "category": "st", "value": 32.30441, "max": 56.50158, "calls": 504, "scale": "composite 0-100", "source_type": "official_rti", "source": "same as above"},
+    {"cycle": "2026-28", "category": "pwd", "value": 16.63188, "max": 65.90915, "calls": 254, "scale": "composite 0-100", "source_type": "official_rti", "source": "same as above"},
+    {"cycle": "2025-27", "category": "general", "value": 66.50028, "calls": 1817, "scale": "composite 0-100", "source_type": "official_rti", "source": "https://iimidr.ac.in/wp-content/uploads/2025/01/RTI-Information_PGP-PGPHRM_2025.pdf"},
+    {"cycle": "2025-27", "category": "ews", "value": 60.50482, "calls": 214, "scale": "composite 0-100", "source_type": "official_rti", "source": "same as above"},
+    {"cycle": "2025-27", "category": "nc_obc", "value": 57.50347, "calls": 1378, "scale": "composite 0-100", "source_type": "official_rti", "source": "same as above"},
+    {"cycle": "2025-27", "category": "sc", "value": 53.50192, "calls": 889, "scale": "composite 0-100", "source_type": "official_rti", "source": "same as above"},
+    {"cycle": "2025-27", "category": "st", "value": 46.02397, "calls": 506, "scale": "composite 0-100", "source_type": "official_rti", "source": "same as above"},
+    {"cycle": "2025-27", "category": "pwd", "value": 19.72848, "calls": 315, "scale": "composite 0-100", "source_type": "official_rti", "source": "same as above"},
+    {"cycle": "2024-26", "category": "general", "value": 60.011, "scale": "composite 0-100", "source_type": "reported", "source": "https://insideiim.com/rti-data-iim-indore-pgp-2024-26"},
+    {"cycle": "2024-26", "category": "ews", "value": 53.66, "scale": "composite 0-100", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2024-26", "category": "pwd", "value": 11.751, "scale": "composite 0-100", "source_type": "reported", "source": "https://insideiim.com/minimum-composite-score-for-iim-blacki"}
+  ],
+  "actual_shortlist_cutoffs_notes": "2025-27 and 2026-28 are IIM Indore's own RTI summaries (PGP table; separate PGP-HRM table also given). 2025-27 maximum CS column misaligned in text extraction, so only minima recorded. 2024-26 official file not found on iimidr.ac.in; NC-OBC/SC/ST for 2024-26 not checked. Total PI shortlist PGP: 5054 (2026-28), 5119 (2025-27). Note that formula components may differ by year.",
+  "dates": {"shortlist_release": "January 2027", "interviews": "Offline in Bangalore, Chennai, Delhi, Hyderabad, Indore, Kolkata, Mumbai and/or online (dates not given)"},
+  "guide_check": [
+    {"claim": "Gates Gen 90/80, EWS 90/80, NC-OBC 80/70, SC 60/55, ST 45/40, PwD 45/40", "verdict": "confirmed", "evidence": "Table 1, page 3"},
+    {"claim": "Positive raw score gate", "verdict": "not_verifiable", "correct_value": "Not in the 2027-29 document"},
+    {"claim": "CS = 16 V/vmax + 16 D/dmax + 23 Q/qmax + 10 (Z10 min-max) + 25 (Z12 min-max) + DF 0-7 + WE 0-3", "verdict": "confirmed", "correct_value": "Denominators are 'Highest Score in' each section (topper per section); DF is printed as 7 (not a 0-7 range) with no criteria; WE 0-3 with no rule"},
+    {"claim": "RTI 2026-28: 54.40 / 48.82 / 44.21 / 38.75 / 32.30 / 16.63", "verdict": "confirmed", "evidence": "official RTI summary 2026"},
+    {"claim": "RTI 2025-27: 66.50 / 60.50 / 57.50 / 53.50 / 46.02 / 19.73", "verdict": "confirmed", "evidence": "official RTI summary 2025"},
+    {"claim": "RTI 2024-26: 60.01 / 53.66 / 51.50 / 46.99 / 40.95 / 11.75", "verdict": "not_verifiable", "correct_value": "Gen 60.01, EWS 53.66, PwD 11.75 match InsideIIM (reported); official PDF not found; other values not checked"},
+    {"claim": "Cutoff order in guide (Gen/EWS/OBC/SC/ST/PwD)", "verdict": "confirmed"}
+  ],
+  "notes": "Applying to PGP also puts the candidate in consideration for PGP-HRM (separate procedure). Final selection (out of scope): 10th 5, 12th 5, CAT sections VARC 20 / DILR 10 / QA 10, PI 45, DF 5. IIM Indore is also the CAT 2026 conducting institute."
+}

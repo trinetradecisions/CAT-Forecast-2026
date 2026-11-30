@@ -1,0 +1,57 @@
+{
+  "college": "FMS Delhi (Faculty of Management Studies, University of Delhi)",
+  "programme": "MBA (Full-Time)",
+  "cycle": "2027-29",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "FMS Information Bulletin MBA Full-Time (2027-2029) & Doctoral Programme", "url": "https://fmsadmissions.co.in/files/bulletin/MBAFT.pdf?v=ba3e4dda", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/fms_delhi/FMS_MBAFT_2027-29_bulletin.pdf"},
+    {"title": "FMS admissions portal (bulletin landing page)", "url": "https://fmsadmissions.co.in/bulletin/MBAFT", "type": "official", "accessed": "2026-11-30"},
+    {"title": "Careers360 FMS 2026 shortlist / RTI cutoffs", "url": "https://bschool.careers360.com/articles/fms-delhi-admission-2026-pi-shortlist-interview-schedule-cut-off-selection-criteria-latest-updates-rti-data", "type": "reported", "accessed": "2026-11-30"},
+    {"title": "Cracku FMS Shortlist Cut-off 2026", "url": "https://cracku.in/fms-shortlist-2026/", "type": "reported", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "At least a Bachelor's Degree programme after twelve years of formal schooling (final-year students may apply)",
+    "min_grad_pct": {"general": 50, "obc_ncl_ews_pwd_cw": 45, "sc_st": "passing marks"},
+    "other_gates": ["Must have taken CAT 2026 ('Applicants who have not taken CAT 2026 will not be considered for admission')", "CGPA holders must state equivalent percentage and furnish the university's official CGPA-to-percentage conversion table", "Foreign nationals route: GMAT >= 650 or GRE >= 320"]
+  },
+  "min_cutoffs": {
+    "general": null, "ews": null, "nc_obc": null, "sc": null, "st": null, "pwd": null,
+    "female_or_other_relaxations": "No CAT percentile minimums are published in the 2027-29 bulletin. Women: +5 marks added to the Weighted Score for shortlisting.",
+    "notes": "Bulletin (page 05) specifies no overall or sectional percentile floor; shortlist is by category-wise Weighted Score cut-off."
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "Weighted Score = 40% x VARC score + 30% x DILR score + 30% x QA score (CAT 2026 section scores 'as provided by the CAT Centre'); +5 marks to the Weighted Score for women candidates for shortlisting. Verbatim: 'A Weighted Score shall be computed giving weightages of 40%, 30%, and 30% to the scores of VARC ..., DILR ... and QA ... sections respectively, as provided by the CAT Centre for the CAT 2026 for candidates who apply to FMS. An additional 5 marks shall be added to the Weighted Score in case of women candidates for the purpose of shortlisting for the interview process.'",
+    "components": [
+      {"name": "CAT VARC", "weight": 40, "basis": "CAT 2026 VARC section score as provided by CAT Centre (bulletin does not mention dividing by a maximum)", "notes": ""},
+      {"name": "CAT DILR", "weight": 30, "basis": "CAT 2026 DILR section score", "notes": ""},
+      {"name": "CAT QA", "weight": 30, "basis": "CAT 2026 QA section score", "notes": ""},
+      {"name": "Women bonus", "weight": 5, "basis": "flat +5 marks for women candidates", "notes": "Bulletin says 'women candidates'; transgender/other not mentioned."}
+    ],
+    "work_ex": {"cutoff_date": null, "rule": "Work experience carries no weight at shortlisting or final selection.", "unit": null},
+    "gender_diversity": "+5 to Weighted Score for women at shortlisting; another +5 to women who appear for interview (final stage).",
+    "academic_diversity": "None in shortlist formula (bulletin says the sectional weighting itself is meant to encourage gender and academic diversity).",
+    "pool_dependent_constants": ["Category-wise shortlist cut-off scores (set by number of calls, not published in advance)"],
+    "final_selection_for_reference": "Weighted CAT 2026 Score 50%; Class X 10% (60% and above but less than 75%: 5%, 75% and above: 10%); Class XII 10% (same slabs); Discussion on SOP 10%; Extempore 5%; Personal Interview 15%; +5 women who appear for interview."
+  },
+  "actual_shortlist_cutoffs": [
+    {"cycle": "2026-28", "category": "general", "value": 46.739, "scale": "FMS weighted score", "source_type": "reported", "source": "https://cracku.in/fms-shortlist-2026/ (also Careers360; Shiksha reports 46.729)"},
+    {"cycle": "2026-28", "category": "nc_obc", "value": 35.189, "scale": "FMS weighted score", "source_type": "reported", "source": "https://bschool.careers360.com/articles/fms-delhi-admission-2026-pi-shortlist-interview-schedule-cut-off-selection-criteria-latest-updates-rti-data"},
+    {"cycle": "2026-28", "category": "sc", "value": 29.370, "scale": "FMS weighted score", "source_type": "reported", "source": "Careers360 / bodmaseducation.com (notice dated 16 Mar 2026)"},
+    {"cycle": "2026-28", "category": "st", "value": 23.140, "scale": "FMS weighted score", "source_type": "reported", "source": "Careers360 / bodmaseducation.com"},
+    {"cycle": "2026-28", "category": "ews", "value": 37.031, "scale": "FMS weighted score", "source_type": "reported", "source": "value from the guide (attributed to CareerBhavan); not independently located in this pass"},
+    {"cycle": "2026-28", "category": "note", "value": null, "scale": null, "source_type": "reported", "source": "Collegedunia: 2,023 candidates shortlisted for 289 seats (2026-28)"}
+  ],
+  "dates": {"shortlist_release": null, "interviews": null, "application_window": "26 Oct - 25 Nov 2026 (reported by aggregators; bulletin directs to website)"},
+  "guide_check": [
+    {"claim": "Formula CS = 40*VARC/v_max + 30*DILR/d_max + 30*QA/q_max", "verdict": "wrong", "correct_value": "0.40*VARC + 0.30*DILR + 0.30*QA using the CAT section scores as provided by the CAT Centre; the bulletin mentions no division by maximum section score", "evidence": "2027-29 bulletin p.05 'Shortlisting of Candidates for Interview Process'"},
+    {"claim": "+5 if gender != 'Male'", "verdict": "wrong", "correct_value": "+5 for 'women candidates' only; transgender/other not mentioned", "evidence": "bulletin p.05"},
+    {"claim": "0 academics, 0 work-ex at shortlisting", "verdict": "confirmed", "correct_value": "", "evidence": "bulletin p.05"},
+    {"claim": "MBA 2027-29 official bulletin verified on fms.edu", "verdict": "confirmed", "correct_value": "Bulletin is hosted at fmsadmissions.co.in", "evidence": "bulletin cover 'session 2027-2029'"},
+    {"claim": "RTI CS benchmarks 2024-26: 47.520/36.484/34.916/28.607/22.572", "verdict": "not_verifiable", "correct_value": null, "evidence": "No official RTI document found; aggregator-only"},
+    {"claim": "RTI CS benchmarks 2025-27: 51.103/40.796/39.154/31.887/23.424", "verdict": "not_verifiable", "correct_value": null, "evidence": "Shiksha reports 51.103 General for 2025 cycle (reported only)"},
+    {"claim": "RTI CS benchmarks 2026-28: 46.739/37.031/35.189/29.370/23.140", "verdict": "confirmed", "correct_value": "Reported only (Careers360/Cracku agree on Gen 46.739, OBC 35.189, SC 29.370, ST 23.140); EWS 37.031 not independently found", "evidence": "aggregator reports, no official doc"},
+    {"claim": "~7x seats shortlisted (2026-28)", "verdict": "confirmed", "correct_value": "Reported 2,023 shortlisted for 289 seats (~7.0x)", "evidence": "Collegedunia (reported)"}
+  ],
+  "notes": "Shortlist is purely CAT-sectional weighted score with category-wise cut-offs; no percentile floors. Sanctioned seats 251 (Gen 101, OBC 69, EWS 25, plus SC/ST) plus supernumerary seats (PwD 12, WT 6, WNT 6, etc.) per 2027-29 bulletin. Final-stage Class X/XII slabs only matter after shortlisting."
+}

@@ -1,0 +1,51 @@
+{
+  "college": "IIM Nagpur",
+  "programme": "MBA (PGP)",
+  "cycle": "2026-28",
+  "cycle_note": "Official Admissions Policy page covers 'MBA 2026-28' (CAT 2025); page last updated Jun 8, 2026. No 2027-29 policy as of 2026-11-30.",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "IIM Nagpur MBA Admissions Policy (MBA 2026-28)", "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_nagpur/mba-admissions-policy-page_2026-11-30.html"}
+  ],
+  "eligibility": {
+    "degree": "CAT eligibility (bachelor's degree)",
+    "min_grad_pct": {"general": null, "sc_st_pwd": null},
+    "other_gates": ["Positive scores (>0) in all sections of CAT", "Meet Table 2 sectional AND overall cut-offs", "Fill IIM Nagpur application form by deadline after email invitation"]
+  },
+  "min_cutoffs": {
+    "source_note": "Table 2 'CAT 2025 Sectional & Overall cut offs for different categories'",
+    "general": {"overall": 95, "varc": 70, "dilr": 70, "qa": 70},
+    "ews": {"overall": 85, "varc": 55, "dilr": 55, "qa": 55},
+    "nc_obc": {"overall": 85, "varc": 55, "dilr": 55, "qa": 55},
+    "sc": {"overall": 65, "varc": 40, "dilr": 40, "qa": 40},
+    "st": {"overall": 40, "varc": 30, "dilr": 30, "qa": 30},
+    "pwd": {"overall": 40, "varc": 25, "dilr": 25, "qa": 25, "label": "DAP"},
+    "female_or_other_relaxations": null
+  },
+  "composite_score": {
+    "published": false,
+    "formula": "Stage 2 'Shortlisting Score (SS)' is named but its formula is NOT published: 'based on the candidate's CAT 2025 score and profile (profile includes 10th, 12th, graduation, work experience and gender diversity details as provided in CAT application form)'. Final Score (post-PI, published): FS = 45% CAT Score + 25% PI Score + 6% PAP + 9% Work Experience + 5% Academic Diversity + 10% Gender Diversity, 'where each component is suitably normalized'. CAT score = (Total CAT Score / Max total CAT Score among Stage-1-eligible candidates)*10. PAP = 1% of Rating A + 2% of Rating B + 3% of Rating C.",
+    "components": [
+      {"name": "Class 10 (A) - final score", "weight": 1, "table": [{"rule": "<= 55", "points": 1}, {"rule": ">55 and <= 60", "points": 3}, {"rule": "> 60 and <= 70", "points": 4}, {"rule": "> 70 and <= 80", "points": 5}, {"rule": "> 80 and <= 90", "points": 9}, {"rule": "> 90", "points": 10}], "notes": "All subjects on marksheet"},
+      {"name": "Class 12 (B) - final score", "weight": 2, "table": [{"rule": "<= 55", "points": 1}, {"rule": "> 55 and <= 60", "points": 3}, {"rule": "> 60 and <= 70", "points": 4}, {"rule": "> 70 and <= 80", "points": 5}, {"rule": "> 80 and <= 90", "points": 9}, {"rule": "> 90", "points": 10}], "notes": null},
+      {"name": "UG (C) - final score", "weight": 3, "table": [{"rule": "<= 55", "points": 1}, {"rule": "> 55 and <= 60", "points": 3}, {"rule": "> 60 and <= 70", "points": 5}, {"rule": "> 70 and <= 80", "points": 6}, {"rule": "> 80 and <= 90", "points": 9}, {"rule": "> 90", "points": 10}], "notes": null}
+    ],
+    "work_ex": {"cutoff_date": "2026-01-31", "rule": "x<6: 0; 6<=x<12: 5; 12<=x<18: 9; 18<=x<=24: 10; 25<=x<30: 7; 30<=x<36: 3; x>=36: 0 (as printed; full-time paid post-graduation only)", "unit": "months"},
+    "gender_diversity": "GDI 10 points: 0 male, 10 female, 10 transgender (final score weight 10%)",
+    "academic_diversity": "ADI 10 points if Non-Engineering Bachelor's degree (final score weight 5%)",
+    "pool_dependent_constants": ["Max total CAT score among Stage-1-eligible candidates", "Unpublished SS formula and number of PI calls"]
+  },
+  "actual_shortlist_cutoffs": [],
+  "actual_shortlist_cutoffs_note": "No official RTI/last-call data found.",
+  "dates": {"shortlist_release": null, "interviews": null, "pi_locations_2026_28": "Bangalore, Delhi, Mumbai, Kolkata, IIM Nagpur campus"},
+  "intake": "340 (Gen 120, EWS 34, NC-OBC 92, SC 51, ST 26; DAP 17 horizontal) for 2026-28",
+  "guide_check": [
+    {"claim": "General 95 / 70-70-70", "verdict": "confirmed", "correct_value": null, "evidence": "Table 2"},
+    {"claim": "EWS, NC-OBC, SC, ST, PwD: — (not given)", "verdict": "wrong", "correct_value": "EWS 85/55-55-55; NC-OBC 85/55-55-55; SC 65/40-40-40; ST 40/30-30-30; DAP 40/25-25-25", "evidence": "Table 2"},
+    {"claim": "No extra gates listed", "verdict": "wrong", "correct_value": "Positive score (>0) in all CAT sections required; must fill IIMN application form", "evidence": "Section 3.2.1"},
+    {"claim": "Model via gates + effective threshold scaling only", "verdict": "wrong", "correct_value": "Stage-2 Shortlisting Score uses CAT score + profile (10th, 12th, grad, work-ex, gender); formula unpublished", "evidence": "Section 3.1 / 3.2.2"},
+    {"claim": "Independent process", "verdict": "confirmed", "correct_value": null, "evidence": "Policy page"},
+    {"claim": "Values apply to 2027-29", "verdict": "not_verifiable", "correct_value": "Only 2026-28 published", "evidence": "Policy page"}
+  ],
+  "notes": "Work-ex table has a gap at 24<x<25 months as printed (18<=x<=24 then 25<=x<30). Final-score weights published but shortlist SS weights are not."
+}

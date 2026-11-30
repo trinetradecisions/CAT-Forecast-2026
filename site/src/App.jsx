@@ -5,14 +5,16 @@ import { Loading, CONTACT_EMAIL } from "./components/ui.jsx";
 import Signup from "./components/Signup.jsx";
 
 // Pages are code-split: each one downloads only when first visited.
-const Home = lazy(() => import("./pages/Home.jsx"));
+import Home from "./pages/Home.jsx"; // the landing page ships in the main bundle so it paints without a second request
 const Paper = lazy(() => import("./pages/Paper.jsx"));
 const Archive = lazy(() => import("./pages/Archive.jsx"));
 const Roi = lazy(() => import("./pages/Roi.jsx"));
 const Interviews = lazy(() => import("./pages/Interviews.jsx"));
+const Shortlist = lazy(() => import("./pages/Shortlist.jsx"));
 
 const ROUTES = [
   { path: "/", label: "Home", Component: Home, prefetch: ["interviews", "colleges"] },
+  { path: "/call-predictor", label: "Call Predictor", Component: Shortlist, prefetch: ["shortlist"], load: () => import("./pages/Shortlist.jsx") },
   { path: "/interviews", label: "Interviews", Component: Interviews, prefetch: ["interviews"], load: () => import("./pages/Interviews.jsx") },
   { path: "/mba-roi", label: "MBA Calculator", Component: Roi, prefetch: ["colleges"], load: () => import("./pages/Roi.jsx") },
   { path: "/predicted-paper", label: "2026 Forecast", Component: Paper, prefetch: ["questions", "blueprint"], load: () => import("./pages/Paper.jsx") },
@@ -55,6 +57,7 @@ export default function App() {
     const TITLES = {
       "/": "From CAT score to IIM offer: free admission tools | CAT Forecast",
       "/interviews": "IIM and B-school interview experiences | CAT Forecast",
+      "/call-predictor": "CAT 2026 call predictor: IIM and B-school shortlists | CAT Forecast",
       "/mba-roi": "Is an MBA worth it for you? Free MBA calculator | CAT Forecast",
       "/predicted-paper": "CAT 2026 forecast and practice questions | CAT Forecast",
       "/previous-papers": "CAT past papers, 1991 to 2025 | CAT Forecast",
@@ -100,7 +103,7 @@ export default function App() {
           <route.Component path={path} />
         </Suspense>
         {/* Shortlist-predictor sign-up after the page's own content (Home and the calculator have their own). */}
-        {route.path !== "/mba-roi" && route.path !== "/" && <Signup page={route.path.slice(1)} className="mt-16" />}
+        {route.path !== "/mba-roi" && route.path !== "/" && route.path !== "/call-predictor" && <Signup page={route.path.slice(1)} className="mt-16" />}
       </main>
 
       <footer className="border-t border-rule print:hidden">

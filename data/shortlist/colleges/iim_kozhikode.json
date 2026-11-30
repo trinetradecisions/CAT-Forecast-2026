@@ -1,0 +1,72 @@
+{
+  "college": "IIM Kozhikode",
+  "programme": "PGP (MBA)",
+  "cycle": "2026-28",
+  "cycle_note": "The 2027-29 (CAT 2026) policy is not published as of 2026-11-30: the official PGP selection-process page (https://www.iimk.ac.in/academic-programmes/pgp/selection-process-pgp-adm) still links only 'PGP Admissions Policy 26-28'. Rules below are that official 2026-28 (CAT 2025) policy.",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "PGP Admissions Policy and Procedure for 2026-2028 Batch", "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_kozhikode/PGP_Admissions_Policy_26-28.pdf"},
+    {"title": "IIMK PGP selection process page", "url": "https://www.iimk.ac.in/academic-programmes/pgp/selection-process-pgp-adm", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_kozhikode/selproc.html"},
+    {"title": "InsideIIM: IIM Kozhikode RTI Data 2026 (MBA 2026-28)", "url": "https://insideiim.com/iim-kozhikode-rti-2026-cat-cutoffs-waitlist-offers", "type": "reported", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "Graduation (min 3 years after 10+2) with at least 60 percent aggregate marks (no category relaxation stated in the policy); or CA/CMA(ICWA)/CS with at least 50 percent aggregate, with or without a graduation degree.",
+    "min_grad_pct": {"general": 60, "ews": 60, "nc_obc": 60, "sc": 60, "st": 60, "pwd": 60, "note": "Policy gives 60% with no category split"},
+    "other_gates": [
+      "Positive (greater than zero) scaled score in all sections of CAT",
+      "Class X and XII minimums (Table 1): GEN 60/60, OBC-NCL/EWS 60/60, SC 55/55, ST/PwD 55/55 (aggregate of all subjects on the mark sheet)",
+      "Must complete Stage 1 online registration to be considered"
+    ]
+  },
+  "min_cutoffs": {
+    "note": "Table 1, CAT 2025 percentiles, 2026-28. 'Sectional Percentile' applies to each section. No >= / > sign given.",
+    "general": {"overall": 85, "varc": 75, "dilr": 75, "qa": 75},
+    "ews": {"overall": 75, "varc": 65, "dilr": 65, "qa": 65},
+    "nc_obc": {"overall": 75, "varc": 65, "dilr": 65, "qa": 65},
+    "sc": {"overall": 65, "varc": 55, "dilr": 55, "qa": 55},
+    "st": {"overall": 55, "varc": 45, "dilr": 45, "qa": 45},
+    "pwd": {"overall": 55, "varc": 45, "dilr": 45, "qa": 45},
+    "female_or_other_relaxations": "None"
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "AIS = CAT Index Score (50%) + Class X Percentage Score (15%) + Class XII Percentage Score (20%) + Gender/Academic Diversity Score (10% / 5%) + Work Experience Score (5%). CAT Index Score: 'Scaled scores from the three sections (with equal weightage) of CAT'; exact scaling not printed. Class X = (candidate % / highest % of that board among all CAT applicants of the past three years incl. current) x 15. Class XII = (candidate % / highest % in that stream of that board, same 3-year database) x 20.",
+    "components": [
+      {"name": "CAT", "weight": 50, "basis": "Scaled scores of the three sections with equal weightage", "notes": "The policy does not say what the sum is divided by (topper, max possible, or other)."},
+      {"name": "Class 10", "weight": 15, "basis": "candidate % / board's highest % (3-year CAT applicant database) x 15", "notes": "All subjects on mark sheet. COVID no-marks: weight split proportionately to CAT and XII."},
+      {"name": "Class 12", "weight": 20, "basis": "candidate % / highest % in the stream of that board (3-year database) x 20", "notes": "COVID no-marks: weight split to CAT and X."},
+      {"name": "Gender/Academic diversity", "weight": "10 or 5", "basis": "Gender 10 for female and transgender only; academic 5 for a bachelor's outside engineering/technology (or engineering plus a non-engineering bachelor's with >= 60%). Only one of the two, not both."},
+      {"name": "Work experience", "weight": 5, "table": "Annexure 1"}
+    ],
+    "work_ex": {
+      "cutoff_date": "2025-12-31 for 2026-28 (length of service as of December 31 of CAT year)",
+      "rule": "Annexure 1 (completed months): below 6 = 0.00; 6 = 0.17, 7 = 0.33, 8 = 0.50, 9 = 0.67, 10 = 0.83, 11 = 1.00, 12 = 1.17, 13 = 1.33, 14 = 1.50, 15 = 1.67, ... rising ~0.1667 per month ... 31 = 4.33, 32 = 4.50, 33 = 4.67, 34 = 4.83, 35-36 = 5.00, 37 = 4.80, 38 = 4.60, 39 = 4.40, 40 = 4.20, 41 = 4.00, ... falling 0.20 per month ... 59 = 0.40, 60 = 0.20, 61 and above = 0.00. Equivalent: 6-34 months = (m-5)/6 rounded to 2 dp; 37-60 = 5 - 0.20 x (m-36).",
+      "unit": "completed months; full-time remunerative after graduation or CA/CMA/CS"
+    },
+    "gender_diversity": "10 points for female and transgender candidates (exclusive with academic diversity)",
+    "academic_diversity": "5 points for non-engineering/technology bachelor's (exclusive with gender diversity)",
+    "pool_dependent_constants": ["CAT index scaling (not printed)", "Highest Class X % per board and highest Class XII % per board-stream over 3 years of CAT applicants", "Number of calls per category"]
+  },
+  "actual_shortlist_cutoffs": [
+    {"cycle": "2026-28", "category": "general", "value": 60.6876, "calls": 1853, "min_cat_percentile": 87.75, "scale": "pre-PI composite (AIS) 0-100", "source_type": "reported", "source": "https://insideiim.com/iim-kozhikode-rti-2026-cat-cutoffs-waitlist-offers"},
+    {"cycle": "2026-28", "category": "ews", "value": 55.9117, "calls": 253, "min_cat_percentile": 82.81, "scale": "AIS 0-100", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "nc_obc", "value": 52.5367, "calls": 1155, "min_cat_percentile": 75.24, "scale": "AIS 0-100", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "sc", "value": 47.4534, "calls": 630, "min_cat_percentile": 66.73, "scale": "AIS 0-100", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "st", "value": 40.6911, "calls": 315, "min_cat_percentile": 55.64, "scale": "AIS 0-100", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "pwd", "value": 40.2364, "calls": 127, "min_cat_percentile": 61.90, "scale": "AIS 0-100", "source_type": "reported", "source": "same as above"}
+  ],
+  "actual_shortlist_cutoffs_notes": "RTI reply not seen. The same source also reports separate PGP-LSM (Gen 69.5745, 403 calls) and PGP-Finance (Gen 50.1969, 436 calls) shortlists; those programmes have their own policies.",
+  "dates": {"shortlist_release": "2026-28 policy: around 2nd week of January 2026 on the IIMK registration portal (2027-29 dates not published)", "interviews": "WAT-PI in Bengaluru, Hyderabad, Kolkata, Kozhikode, Mumbai, New Delhi; offers around first week of May (2026-28)"},
+  "guide_check": [
+    {"claim": "Gates Gen 85/75, EWS 75/65, NC-OBC 75/65, SC 65/55, ST 55/45, PwD 55/45", "verdict": "confirmed (2026-28 policy)"},
+    {"claim": "Positive scaled score in all sections", "verdict": "confirmed"},
+    {"claim": "10/12/Grad >= 60% (Gen/EWS/OBC), >= 55% (SC/ST/PwD)", "verdict": "wrong", "correct_value": "Class X and XII: 60 (Gen, OBC-NCL/EWS), 55 (SC, ST/PwD). Graduation: 60% for all, no category relaxation printed; CA/CMA/CS route 50%"},
+    {"claim": "AIS = 50 x overall_scaled / S_max + ...", "verdict": "not_verifiable", "correct_value": "Policy says only 'scaled scores from the three sections (with equal weightage)'; the denominator is not printed"},
+    {"claim": "15 x pct_10 / Max10_board and 20 x pct_12 / Max12_board,stream", "verdict": "confirmed", "correct_value": "Max taken over all CAT applicants of the past three years including the current year"},
+    {"claim": "Diversity exclusive: 10 if non-male, else 5 if non-engineer", "verdict": "confirmed", "correct_value": "Gender 10 is for female and transgender candidates"},
+    {"claim": "Work-ex at Dec 31, max 5: 6m 0.17, ramp, 35-36 = 5, -0.20/month 37-60, 61+ = 0", "verdict": "confirmed"},
+    {"claim": "RTI AIS 2026-28 Gen 60.69, EWS 55.91, NC-OBC 52.54, SC 47.45, ST 40.69, PwD 40.24", "verdict": "confirmed (reported)"},
+    {"claim": "K_calls ~1,800 Gen / ~950 OBC / ~450 SC / ~450 EWS / ~175 ST", "verdict": "wrong", "correct_value": "2026-28: Gen 1853, NC-OBC 1155, SC 630, EWS 253, ST 315, PwD 127 (reported)"}
+  ],
+  "notes": "Final selection (out of scope): CAT index 35, PI 35, WAT 20, resume 10 (CA/CMA/CS 5, CFA level 1-3 5). PGP-LSM and PGP-Finance have separate policies and shortlists."
+}

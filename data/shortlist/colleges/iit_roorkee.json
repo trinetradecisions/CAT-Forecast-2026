@@ -1,0 +1,39 @@
+{
+  "college": "DoMS IIT Roorkee (Department of Management Studies)",
+  "programme": "MBA",
+  "cycle": "2026-28",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "MBA Information Bulletin Batch 2026-2028", "url": "https://iitr.ac.in/Academics/static/Admission/PG/MBA/2026/MBA_IB_2026.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iit_roorkee/MBA_IB_2026.pdf"},
+    {"title": "DoMS IIT Roorkee Admissions page (MBA Admissions 2026)", "url": "https://iitr.ac.in/Departments/Management%20Studies%20Department/Academics/Admissions%202025.html", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iit_roorkee/admissions.html"},
+    {"title": "IIT Roorkee Admission To MBA Programmes (notifications list)", "url": "https://iitr.ac.in/Academics/Admission%20To%20MBA%20Programmes.html", "type": "official", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "Graduation or a professional qualification equivalent to a UGC-recognised University degree, any discipline",
+    "min_grad_pct": {"general": 60, "sc_st_pd": 55},
+    "other_gates": ["CAT 2025 score", "OR IIT graduates (admitted through IIT-JEE) with CGPA 7.0 or above on 10-point scale exempted from CAT", "Golden Girl Scheme: female first-rank (gold medallist) from IIT or NIRF top-50 institution - direct supernumerary admission"]
+  },
+  "min_cutoffs": {
+    "general": null, "ews": null, "nc_obc": null, "sc": null, "st": null, "pwd": null,
+    "female_or_other_relaxations": "None for CAT shortlisting; Golden Girl Scheme (direct admission) for qualifying female gold medallists.",
+    "notes": "No percentile minimums (overall or sectional) published. 'Initial shortlisting ... shall be done based on their performance in CAT 2025.' 'A certain number of candidates shall be called for Group Discussion and Interview.'"
+  },
+  "composite_score": {
+    "published": false,
+    "formula": "Not published. Shortlisting is 'based on their performance in CAT 2025'; final merit is 'aggregate performance in CAT 2025, followed by an Interview and their Work Experience' (weights not published).",
+    "components": [
+      {"name": "CAT 2025", "weight": null, "basis": "performance in CAT 2025 (overall/sectional basis not stated)", "notes": ""}
+    ],
+    "work_ex": {"cutoff_date": null, "rule": "Used only in final merit; rule not published", "unit": null},
+    "gender_diversity": "No shortlisting points; Golden Girl direct-admission scheme only",
+    "academic_diversity": "None",
+    "pool_dependent_constants": ["Number of candidates called and resulting cut-off (not published)"]
+  },
+  "actual_shortlist_cutoffs": [],
+  "dates": {"shortlist_release": "Third week of February 2026 (2026-28)", "interviews": "GD/PI March 06-08 Greater Noida; March 12-15 Roorkee; March 19-22 Bengaluru; March 27-29 Kolkata (2026)", "application": "January 09 - January 31, 2026 (5:00 p.m.)"},
+  "seats": {"total_cat": 95, "unreserved": 38, "gen_ews": 10, "obc_nc": 26, "sc": 14, "st": 7},
+  "guide_check": [
+    {"claim": "Gate ~94-95 overall / 50-50-50 sectional", "verdict": "wrong", "correct_value": "No overall or sectional percentile minimums published; shortlisting simply 'based on performance in CAT 2025'. ~94-95 is at best an aggregator estimate.", "evidence": "MBA_IB_2026.pdf sections 4-5; DoMS admissions page"}
+  ],
+  "notes": "Only 2026-28 bulletin published; 2027-29 not out. Aggregators report final weights CAT 60 / PI 30 (or 20) / work-ex 10 - not in official documents. IIT graduates (JEE, CGPA >= 7) bypass CAT."
+}

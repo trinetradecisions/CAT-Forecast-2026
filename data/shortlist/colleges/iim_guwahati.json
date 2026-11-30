@@ -1,0 +1,65 @@
+{
+  "college": "IIM Guwahati",
+  "programme": "MBA (PGP)",
+  "cycle": "2026-28",
+  "existence_check": {
+    "exists": true,
+    "evidence": [
+      "Official site iimg.ac.in: 'The Indian Institute of Management Guwahati (IIMG), inaugurated on Feb 14 2026, is the 22nd Indian Institute of Management (IIM) in India. Mentored by the Indian Institute of Management Ahmedabad'",
+      "First MBA batch (2026-28) admitted via CAT 2025 and inaugurated 21 July 2026 (52 students; planned 70)",
+      "CAT 2026 Information Bulletin lists 'IIM Guwahati - MBA - www.iimg.ac.in' among participating programmes (copy obtained from a third-party mirror because iimcat.ac.in is JavaScript-rendered; mirror file saved locally)"
+    ],
+    "admits_through_cat_2026": "Yes per CAT 2026 Information Bulletin (MBA listed). No 2027-29 admission policy published on iimg.ac.in as of 2026-11-30."
+  },
+  "cycle_note": "Only the 'IIM Guwahati Admission Process (MBA 2026-2028 Batch)' (CAT 2025, updated 1 June 2026) is published.",
+  "process": "own process (direct selection on composite score, NO interview in 2026-28)",
+  "sources": [
+    {"title": "IIM Guwahati Admission Process (MBA 2026-2028 Batch)", "url": "https://www.iimg.ac.in/admission-process/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_guwahati/admission-process_2026-28_page.html"},
+    {"title": "IIM Guwahati Seats for MBA (2026-28)", "url": "https://www.iimg.ac.in/seats-for-mba/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_guwahati/seats-for-mba_page.html"},
+    {"title": "IIM Guwahati News & Press Release", "url": "https://www.iimg.ac.in/news-press-release/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_guwahati/news-press-release_page.html"},
+    {"title": "CAT 2026 Information Bulletin (26-07-26) - official IIM document, copy from third-party mirror", "url": "https://www.careerpower.in/blog/wp-content/uploads/2026/07/27104751/CAT_2026_Information_Bulletin_26-07-26.pdf", "type": "reported", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_guwahati/CAT_2026_Information_Bulletin_26-07-26_mirror-careerpower.pdf", "note": "Official bulletin text; hosted by an aggregator, so labelled reported"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor's degree (min. 3 years after 10+2) or equivalent; final-year allowed (complete by June 30 of joining year); CGPA without conversion scheme = CGPA/max x 100. Age: must be 19 as on June 30, 2026.",
+    "min_grad_pct": {"general": 50, "sc_st_pwd": 45},
+    "other_gates": ["Positive (greater than zero) raw score in all CAT sections", "Table I sectional AND overall percentile-rank minima", "Must submit IIMG online application form after Stage-1 email"]
+  },
+  "min_cutoffs": {
+    "source_note": "Table I 'Minimum Cut-offs of CAT-2025 Percentile Ranks' (2026-28). Section-wise value applies to each of VARC, DILR, QA.",
+    "general": {"overall": 85, "varc": 75, "dilr": 75, "qa": 75},
+    "ews": {"overall": 85, "varc": 75, "dilr": 75, "qa": 75},
+    "nc_obc": {"overall": 80, "varc": 70, "dilr": 70, "qa": 70},
+    "sc": {"overall": 75, "varc": 65, "dilr": 65, "qa": 65},
+    "st": {"overall": 65, "varc": 55, "dilr": 55, "qa": 55},
+    "pwd": {"general_ews": {"overall": 75, "sectional": 65}, "nc_obc": {"overall": 70, "sectional": 60}, "sc": {"overall": 65, "sectional": 55}, "st": {"overall": 55, "sectional": 45}},
+    "female_or_other_relaxations": null
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "CS = 0.65 * NCAT + 0.35 * NAR. NCAT = CAT overall normalized score divided by the maximum possible CAT score. NAR = (A+B+C+D)/35. Final selection (no PI) by category-wise CS rank.",
+    "components": [
+      {"name": "CAT", "weight": 65, "basis": "CAT overall normalized (scaled) score / maximum possible CAT score", "notes": "Max POSSIBLE score, not max obtained"},
+      {"name": "Class 10 (A)", "weight": null, "table": [{"rule": "<= 55", "points": 1}, {"rule": "> 55 and <= 60", "points": 2}, {"rule": "> 60 and <= 70", "points": 3}, {"rule": "> 70 and <= 80", "points": 5}, {"rule": "> 80 and <= 90", "points": 8}, {"rule": "> 90", "points": 10}], "notes": "All subjects on marksheet"},
+      {"name": "Class 12 (B)", "weight": null, "table": [{"rule": "<= 55", "points": 1}, {"rule": "> 55 and <= 60", "points": 2}, {"rule": "> 60 and <= 70", "points": 3}, {"rule": "> 70 and <= 80", "points": 5}, {"rule": "> 80 and <= 90", "points": 8}, {"rule": "> 90", "points": 10}], "notes": "Single table, no stream split"},
+      {"name": "Bachelor's (C)", "weight": null, "table": [{"rule": "<= 60", "points": 1}, {"rule": "> 60 and <= 65", "points": 2}, {"rule": "> 65 and <= 70", "points": 3}, {"rule": "> 70 and <= 75", "points": 5}, {"rule": "> 75 and <= 85", "points": 8}, {"rule": "> 85", "points": 10}], "notes": "CA/ICWA/CMA/CS: (Inter%+Final%)/2; FIAI aggregate"}
+    ],
+    "work_ex": {"cutoff_date": null, "rule": "W < 12: 0; 12 to 36: 5*(W-12)/24; 36-60: 5*(60-W)/24; > 60: 0 (max 5 at 36 months)", "unit": "months", "notes": "Cut-off date not stated"},
+    "gender_diversity": null,
+    "academic_diversity": null,
+    "pool_dependent_constants": ["Number of offers per category (seats: Gen 28, EWS 7, NC-OBC 19, SC 11, ST 5; PwD 3 horizontal)"]
+  },
+  "actual_shortlist_cutoffs": [],
+  "actual_shortlist_cutoffs_note": "No official last-offer CS data found.",
+  "dates": {"shortlist_release": "Stage-1 email 1 May 2026 (deadline extended to 21 May 2026)", "interviews": "None (2026-28)", "offers": "June 2026 onwards; seats filled by 1 July 2026"},
+  "intake": "70 planned (2026-28); 52 joined",
+  "guide_check": [
+    {"claim": "IIM Guwahati is new and admits via CAT", "verdict": "confirmed", "correct_value": "Inaugurated 14 Feb 2026; first batch 2026-28 via CAT 2025; listed in CAT 2026 bulletin", "evidence": "iimg.ac.in admission process; CAT 2026 bulletin"},
+    {"claim": "Standalone, mentored by IIM A", "verdict": "confirmed", "correct_value": null, "evidence": "iimg.ac.in"},
+    {"claim": "Gen/EWS gate 85 / 75-75-75", "verdict": "confirmed", "correct_value": null, "evidence": "Table I (2026-28)"},
+    {"claim": "Positive raw score", "verdict": "confirmed", "correct_value": "Positive raw score in all sections", "evidence": "Stage 1 text"},
+    {"claim": "OBC/SC/ST to verify (not given)", "verdict": "wrong", "correct_value": "NC-OBC 80/70-70-70; SC 75/65-65-65; ST 65/55-55-55; PwD: Gen/EWS 75/65, NC-OBC 70/60, SC 65/55, ST 55/45", "evidence": "Table I"},
+    {"claim": "Direct composite ~65% CAT + ~35% AR", "verdict": "confirmed", "correct_value": "Exactly CS = 0.65*NCAT + 0.35*NAR, NAR = (A+B+C+D)/35; no interview", "evidence": "Stage 2"},
+    {"claim": "Values apply to 2027-29", "verdict": "not_verifiable", "correct_value": "Only 2026-28 policy published", "evidence": "admission-process page"}
+  ],
+  "notes": "Unusual: no PI in 2026-28 - the composite decides admission directly, so 'shortlist' = offer. NCAT divides by max POSSIBLE CAT score (not pool max). Policy may change for 2027-29."
+}

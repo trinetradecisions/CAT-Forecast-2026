@@ -1,0 +1,59 @@
+{
+  "college": "IIM Mumbai",
+  "programme": "MBA (General Management); separate policies exist for MBA-OSCM and MBA-Sustainability Management",
+  "cycle": "2026-28",
+  "cycle_note": "Latest MBA policy found is 'Admission Policy for the MBA Programme (Batch 2026-2028)' (CAT 2025). No 2027-29 / CAT 2026 MBA policy on iimmumbai.ac.in as of 2026-11-30 (admissions/assets/admission-policy-2027-MBA.pdf returns 404; the 2026 file is not even linked from the admissions page, which still links the 2025-27 policy).",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "IIM Mumbai Admission Policy for the MBA Programme (Batch 2026-2028)", "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_mumbai/admission-policy-2026-MBA.pdf"},
+    {"title": "IIM Mumbai Admission Policy for the MBA Programme (Batch 2025-2027)", "url": "https://iimmumbai.ac.in/admission-2025/assets/admission-policy-2025-MBA.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_mumbai/admission-policy-2025-MBA.pdf"},
+    {"title": "IIM Mumbai MBA-OSCM admission policy (file named 2025; text refers to CAT 2023)", "url": "https://iimmumbai.ac.in/admission-2025/assets/admission-policy-2025-MBA-OSCM.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_mumbai/admission-policy-2025-MBA-OSCM.pdf"},
+    {"title": "IIM Mumbai MBA eligibility criteria page", "url": "https://iimmumbai.ac.in/mba-eligibility-criteria", "type": "official", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor's degree (min. 3 years after 10+2) or equivalent recognised qualification; final-year/awaiting-result candidates may apply (must complete by June 30 of joining year). CGPA without university conversion scheme = CGPA/max CGPA x 100.",
+    "min_grad_pct": {"general": 50, "sc_st_pwd": 45},
+    "other_gates": ["Must take CAT", "MBA-OSCM: Engineering/Technology degree in any branch (per OSCM policy)"]
+  },
+  "min_cutoffs": {
+    "source_note": "Table 1 'Minimum requirements of CAT percentiles for Stage I', 2026-28 policy (identical to 2025-27). Candidates must meet BOTH sectional and overall. Policy: 'actual section-wise and overall percentile cut-offs may be much higher ... depend upon the number of candidates to be called for PI in each category.'",
+    "general": {"overall": 85, "varc": 80, "dilr": 80, "qa": 75},
+    "nc_obc": {"overall": 75, "varc": 70, "dilr": 65, "qa": 65},
+    "ews": {"overall": 75, "varc": 70, "dilr": 65, "qa": 65},
+    "sc": {"overall": 70, "varc": 65, "dilr": 60, "qa": 60},
+    "st": {"overall": 65, "varc": 55, "dilr": 55, "qa": 55},
+    "pwd": {"overall": 55, "varc": 45, "dilr": 45, "qa": 45},
+    "female_or_other_relaxations": null
+  },
+  "composite_score": {
+    "published": false,
+    "stage1_rule": "Stage I: meet Table 1 minima. Stage II: 'shortlisted candidates will be called for Personal Interview (PI) based on their CAT 2025 score along with sectional cut offs considering their reservation category.' No academics/work-ex in the interview shortlist.",
+    "formula": "No shortlisting composite. FINAL selection (post-PI) composite: CAT 2025 Score 60 + Personal Interview 20 + Academic Performance & Work Experience Score 20 = 100 ('tentative and may vary depending on the applicants data status'). APWE: AR = [0.70*(A+B+C) + 0.20*D].",
+    "components": [
+      {"name": "Class 10 (final selection only)", "weight": null, "table": [{"rule": "<= 55", "points": 1}, {"rule": "> 55 and <= 60", "points": 2}, {"rule": "> 60 and <= 70", "points": 3}, {"rule": "> 70 and <= 80", "points": 5}, {"rule": "> 80 and <= 90", "points": 8}, {"rule": "> 90", "points": 10}], "notes": "Multiplication factor 0.7; all subjects on marksheet counted"},
+      {"name": "Class 12 (final selection only)", "weight": null, "table": {"science": "<=55:1; >55-<=60:2; >60-<=70:3; >70-<=80:5; >80-<=90:8; >90:10", "commerce": "<=50:1; >50-<=55:2; >55-<=65:3; >65-<=75:5; >75-<=90:8; >90:10", "arts": "<=45:1; >45-<=50:2; >50-<=60:3; >60-<=70:5; >70-<=85:8; >85:10"}, "notes": "MF 0.7"},
+      {"name": "Bachelor's (final selection only)", "weight": null, "table": {"AC-1": "<=55:1; >55-<=60:2; >60-<=62:3; >62-<=65:5; >65-<=70:8; >70:10", "AC-2": "<=50:1; >50-<=53:2; >53-<=55:3; >55-<=57:5; >57-<=63:8; >63:10", "AC-3": "<=55:1; >55-<=60:2; >60-<=65:3; >65-<=70:5; >70-<=80:8; >80:10", "AC-4 & AC-6": "<=60:1; >60-<=65:2; >65-<=70:3; >70-<=75:5; >75-<=85:8; >85:10", "AC-5": "<=50:1; >50-<=55:2; >55-<=60:3; >60-<=65:5; >65-<=75:8; >75:10"}, "notes": "MF 0.7; academic categories per Table 6 (CAT application categories)"}
+    ],
+    "work_ex": {"cutoff_date": "2025-12-31", "rule": "< 12 months: 0; >= 12 and <= 36 months: MF*(months - 11); > 36 months: 5; MF = 0.20 (final selection only)", "unit": "months"},
+    "gender_diversity": null,
+    "academic_diversity": null,
+    "pool_dependent_constants": ["Number of PI calls per category (determines actual CAT cutoffs above the minima)"]
+  },
+  "actual_shortlist_cutoffs": [],
+  "actual_shortlist_cutoffs_note": "No official RTI/last-call cutoffs found on iimmumbai.ac.in.",
+  "dates": {"shortlist_release": null, "interviews": null},
+  "guide_check": [
+    {"claim": "General 85 OA with sectional '>80/80/75 exp' (expected)", "verdict": "wrong", "correct_value": "80/80/75 (VARC/DILR/QA) are MANDATORY published Stage-I minima, not expectations; overall 85", "evidence": "2026-28 policy Table 1, p.2-3"},
+    {"claim": "EWS 75 OA", "verdict": "confirmed", "correct_value": "75 overall plus sectional 70/65/65", "evidence": "Table 1"},
+    {"claim": "NC-OBC 75 OA", "verdict": "confirmed", "correct_value": "75 overall plus sectional 70/65/65", "evidence": "Table 1"},
+    {"claim": "SC 70 OA", "verdict": "confirmed", "correct_value": "70 overall plus sectional 65/60/60", "evidence": "Table 1"},
+    {"claim": "ST 65 OA", "verdict": "confirmed", "correct_value": "65 overall plus sectional 55/55/55", "evidence": "Table 1"},
+    {"claim": "PwD 55 OA", "verdict": "confirmed", "correct_value": "55 overall plus sectional 45/45/45", "evidence": "Table 1"},
+    {"claim": "Guide table lists only overall (OA) for non-General categories", "verdict": "wrong", "correct_value": "Every category has sectional minima (see min_cutoffs)", "evidence": "Table 1"},
+    {"claim": ">=50% Grad (45% SC/ST/PwD)", "verdict": "confirmed", "correct_value": null, "evidence": "Eligibility section p.1"},
+    {"claim": "OSCM: Eng/Tech only", "verdict": "confirmed", "correct_value": "Engineering/Technology degree in any branch", "evidence": "MBA-OSCM policy p.1"},
+    {"claim": "Stage 1 governed by CAT overall & sectional gates, 0% acads/WE", "verdict": "confirmed", "correct_value": "PI calls on CAT score with sectional cutoffs per category; academics/WE only in final selection (APWE 20%)", "evidence": "Stage I/II text p.3"},
+    {"claim": "RTI lowest calls Gen 96.5 (~97.5 M), EWS 84, NC-OBC 85, SC 73, ST 65; PwD 60-94", "verdict": "not_verifiable", "correct_value": null, "evidence": "No official RTI reply found; cycle not stated in guide"}
+  ],
+  "notes": "Policy for 2027-29 not yet published; builder should treat 2026-28 Table 1 as provisional. Final-selection weights CAT 60/PI 20/APWE 20 (tentative). Reservation: 27% NC-OBC, 15% SC, 7.5% ST, 5% PwBD, up to 10% EWS."
+}

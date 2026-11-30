@@ -51,7 +51,7 @@ export default function Interviews({ path }) {
       </header>
 
       <div className="grid gap-8 lg:grid-cols-[260px_1fr] lg:items-start">
-        <nav aria-label="Colleges" className="rounded-[5px] border border-rule bg-card p-4 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
+        <nav aria-label="Colleges" className="hidden rounded-[5px] border border-rule bg-card p-4 lg:block lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
           <button type="button" onClick={() => pick(null)} aria-pressed={!college}
                   className={`mb-3 flex w-full justify-between rounded-md px-2.5 py-1.5 text-left text-[14px] ${!college ? "bg-accent-soft font-medium text-ink" : "text-ink-soft hover:text-ink"}`}>
             <span>All colleges</span><span className="tnum text-muted">{experiences.length}</span>
@@ -74,6 +74,18 @@ export default function Interviews({ path }) {
         </nav>
 
         <section id="iv-list" aria-label="Experiences" className="min-w-0 scroll-mt-20">
+          <label htmlFor="college-pick" className="mb-3 block lg:hidden">
+            <span className="block text-[13px] font-bold text-ink">College</span>
+            <select id="college-pick" name="college" value={college || ""} onChange={(e) => pick(e.target.value || null)}
+                    className="mt-1 w-full rounded-md border border-rule bg-paper px-3 py-2.5 text-[15px] text-ink focus:border-accent focus:outline-none">
+              <option value="">All colleges ({experiences.length})</option>
+              {groups.map((g) => (
+                <optgroup key={g.group} label={g.group}>
+                  {g.colleges.map((c) => <option key={c} value={c}>{c} ({count(c)})</option>)}
+                </optgroup>
+              ))}
+            </select>
+          </label>
           <div className="mb-4 flex flex-wrap items-center gap-2">
             <h2 className="mr-auto text-[24px] text-ink">{college || "All colleges"} <span className="text-[15px] font-normal text-muted tnum">({list.length})</span></h2>
             <div className="flex rounded-md border border-rule p-0.5">
@@ -82,7 +94,7 @@ export default function Interviews({ path }) {
                         className={`rounded px-2.5 py-1 text-[13px] ${who === k ? "bg-accent-soft font-medium text-ink" : "text-ink-soft hover:text-ink"}`}>{l}</button>
               ))}
             </div>
-            <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search questions, e.g. mechanical, RBI"
+            <input id="iv-search" name="q" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search questions, e.g. mechanical, RBI"
                    aria-label="Search questions"
                    className="w-full rounded-md border border-rule bg-paper px-3 py-1.5 text-[14px] text-ink placeholder:text-muted focus:border-accent focus:outline-none sm:w-64" />
           </div>

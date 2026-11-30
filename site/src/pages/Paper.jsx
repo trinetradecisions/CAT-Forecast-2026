@@ -34,7 +34,7 @@ export default function Paper({ path }) {
     <div>
       <PageHeader title="CAT 2026 forecast: 68 practice questions">
         We wrote these before CAT 2026, following the topic mix our model predicted from 42 past papers. The exam is over, so use them as
-        timed practice for CAT 2027: open a question, try it, then reveal the answer and the worked solution.
+        practice for CAT 2027: open a question, try it, then reveal the answer and the worked solution.
       </PageHeader>
       <Disclaimer compact />
 
@@ -68,7 +68,7 @@ export default function Paper({ path }) {
             <p className="mt-1 text-[14px] leading-relaxed text-ink-soft">{SECTION_NAMES[section]}</p>
             <p className="mt-3 text-[14px] text-muted">
               {secBp.total} questions
-              {fmt && <>, {fmt.Predicted_MCQ_2026} MCQ and {fmt.Predicted_TITA_2026} TITA</>}
+              {(() => { const qs = questions.filter((q) => q.section === section); const t = qs.filter((q) => q.format === "TITA").length; return <>, {qs.length - t} MCQ and {t} TITA</>; })()}
             </p>
           </div>
 

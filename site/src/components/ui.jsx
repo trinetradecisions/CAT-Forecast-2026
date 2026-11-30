@@ -60,7 +60,7 @@ export function Bar({ value, max, label }) {
 export function Loading({ error }) {
   if (error) return <p className="text-warn">Could not load data: {error}</p>;
   return (
-    <div className="space-y-4" aria-busy="true" aria-label="Loading">
+    <div className="min-h-[75vh] space-y-4" aria-busy="true" aria-label="Loading">
       <div className="h-4 w-32 rounded bg-rule-soft" />
       <div className="h-10 w-2/3 rounded bg-rule-soft" />
       <div className="h-4 w-1/2 rounded bg-rule-soft" />

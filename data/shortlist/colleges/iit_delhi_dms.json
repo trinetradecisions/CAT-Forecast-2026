@@ -1,0 +1,60 @@
+{
+  "college": "DMS IIT Delhi (Department of Management Studies)",
+  "programme": "MBA (also MBA Telecom in same process)",
+  "cycle": "2026-28",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "Shortlisting and Admission Criteria for MBA & MBA (Telecom) 2026-2028", "url": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iit_delhi_dms/Shortlisting-Criteria_2026_mba-Full-Time.pdf"},
+    {"title": "DMS IIT Delhi MBA admission page (Batch 2027-2029 dates, eligibility)", "url": "https://dms.iitd.ac.in/admission-mba/", "type": "official", "accessed": "2026-11-30"},
+    {"title": "Shortlisting Criteria 2023 (older)", "url": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shorlisting-Criteria-2023.pdf", "type": "official", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor's degree or equivalent entailing a minimum of three years of education after 10+2",
+    "min_grad_pct": {"general": 60, "sc_st_pwd": 55, "cgpa_equivalent": "6.00 / 5.50 CGPA on 10-point scale"},
+    "other_gates": ["Must have applied to IIT Delhi MBA programmes on qualifying CAT 2026 (2027-29 page)", "Final-year students may apply (provisional admission)"]
+  },
+  "min_cutoffs": {
+    "general": null, "ews": null, "nc_obc": null, "sc": null, "st": null, "pwd": null,
+    "female_or_other_relaxations": "No CAT percentile minimums published. Shortlist is by minimum shortlisting index per category (see actual_shortlist_cutoffs).",
+    "notes": "2026-28 PDF and 2027-29 admission page state no overall or sectional percentile floors."
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "Shortlisting Index (100) = 65 x (Overall CAT Score / Maximum CAT Score) + Bachelor's Degree Marks (max 5) + 12th Marks (max 5) + 10th Marks (max 5) + Work Experience (max 7) + Gender Diversity (Deficit Male/Female) (8) + Graduate from MoE funded Technical Institution/Institute of Eminence/Institute of National Importance (5)",
+    "components": [
+      {"name": "CAT", "weight": 65, "basis": "Overall CAT Score / Maximum CAT Score", "notes": "'Maximum CAT Score' not defined further (max among applicants vs. theoretical max not stated)"},
+      {"name": "Bachelor's Degree", "weight": 5, "table": [{"range": "<70", "points": 0}, {"range": "70.00-74.99", "points": 1}, {"range": "75.00-79.99", "points": 2}, {"range": "80.00-84.99", "points": 3}, {"range": "85.00-89.99", "points": 4}, {"range": ">=90.00", "points": 5}], "notes": ""},
+      {"name": "Class 12 (10+2)", "weight": 5, "table": [{"range": "<75", "points": 0}, {"range": "75.00-79.99", "points": 1}, {"range": "80.00-84.99", "points": 2}, {"range": "85.00-89.99", "points": 3}, {"range": "=>90.00", "points": 5}], "notes": "no 4-point slab; no board normalisation"},
+      {"name": "Class 10", "weight": 5, "table": [{"range": "<75", "points": 0}, {"range": "75.00-79.99", "points": 1}, {"range": "80.00-84.99", "points": 2}, {"range": "85.00-89.99", "points": 3}, {"range": "=>90.00", "points": 5}], "notes": "no board normalisation"},
+      {"name": "MoE-funded technical institution / IoE / INI graduate", "weight": 5, "basis": "binary", "notes": ""}
+    ],
+    "work_ex": {"cutoff_date": null, "rule": "Months: < 6: 0; 6 to 11: 1; 12 to 18: 4; 19 to 24: 7; 25 to 36: 7; 37 to 48: 4; >48.00: 1", "unit": "months", "notes": "Cutoff date not stated in PDF or on 2027-29 admission page"},
+    "gender_diversity": "'Gender Diversity (Deficit Male/Female)': Deficit Gender = 8 points (the gender in deficit, not stated as women specifically)",
+    "academic_diversity": "None other than the MoE/IoE/INI 5 points",
+    "pool_dependent_constants": ["Maximum CAT Score (definition not given)"],
+    "final_selection_for_reference": "Admission Index MBA (FT): Interview & Extra-Curricular 40; CAT (Overall/Max) 40; Bachelor's 3; 12th 3; 10th 5; Work Experience 6; MoE/IoE/INI graduate 3; 'Weightage will be pro-rata carried from the shortlisting Index table.'"
+  },
+  "actual_shortlist_cutoffs": [
+    {"cycle": "2026-28", "category": "general", "value": 45.00, "scale": "DMS shortlisting index 0-100 (MBA)", "source_type": "official", "source": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf"},
+    {"cycle": "2026-28", "category": "ews", "value": 36.00, "scale": "DMS shortlisting index (MBA)", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "nc_obc", "value": 35.50, "scale": "DMS shortlisting index (MBA)", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "sc", "value": 32.50, "scale": "DMS shortlisting index (MBA)", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "st", "value": 22.50, "scale": "DMS shortlisting index (MBA)", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "pwd", "value": 20.00, "scale": "DMS shortlisting index (MBA)", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "general (MBA Telecom)", "value": 44.00, "scale": "DMS shortlisting index (MBA Telecom); EWS 35.50, OBC 35.50, SC 30.00, ST 21.00, PwD 13.00", "source_type": "official", "source": "same"},
+    {"cycle": "2023 PDF", "category": "general", "value": 46.65, "scale": "DMS shortlisting index", "source_type": "official", "source": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shorlisting-Criteria-2023.pdf (per search snippet; not re-read)"}
+  ],
+  "dates": {"shortlist_release": null, "interviews": "22-26 February 2027 (2027-29 admission page)", "application": "Opens 30 Nov 2026 (tentative), deadline 25 Jan 2027 23:59", "results": "First week of May 2027 (tentative)"},
+  "guide_check": [
+    {"claim": "CS = 65*(overall/S_max) + grad + 12 + 10 + WE + gender + IoE", "verdict": "confirmed", "correct_value": "", "evidence": "2026-28 PDF table"},
+    {"claim": "Grad slabs <70:0 | 70-74.99:1 | 75-79.99:2 | 80-84.99:3 | 85-89.99:4 | >=90:5", "verdict": "confirmed", "correct_value": "", "evidence": "2026-28 PDF"},
+    {"claim": "12th & 10th slabs <75:0 | 75-79.99:1 | 80-84.99:2 | 85-89.99:3 | >=90:5", "verdict": "confirmed", "correct_value": "", "evidence": "2026-28 PDF"},
+    {"claim": "Work-ex <6m:0 | 6-11:1 | 12-18:4 | 19-36:7 | 37-48:4 | >48:1", "verdict": "confirmed", "correct_value": "Printed as 19 to 24: 7 and 25 to 36: 7 (equivalent)", "evidence": "2026-28 PDF"},
+    {"claim": "Gender: 8 if gender != Male", "verdict": "wrong", "correct_value": "8 points to the 'Deficit Gender' ('Gender Diversity (Deficit Male/Female)'); not defined as non-male", "evidence": "2026-28 PDF"},
+    {"claim": "MoE/IoE/INI UG: 5", "verdict": "confirmed", "correct_value": "", "evidence": "2026-28 PDF"},
+    {"claim": "RTI benchmarks Gen 45.00 | EWS 36.00 | OBC 35.50 | SC 32.50 | ST 22.50", "verdict": "confirmed", "correct_value": "These are the official minimum shortlisting index cut-offs printed in the 2026-28 criteria PDF (not RTI); PwD 20.00 also printed", "evidence": "2026-28 PDF"},
+    {"claim": "Gate table: ~90 / ~75-80 percentile minimum", "verdict": "wrong", "correct_value": "No percentile minimums published; shortlist by index cut-off", "evidence": "2026-28 PDF and admission page"},
+    {"claim": "Work-ex cutoff 2027-01-31 used by DMS IIT-D", "verdict": "not_verifiable", "correct_value": null, "evidence": "Not stated in PDF or admission page"}
+  ],
+  "notes": "2027-29 shortlisting criteria PDF not yet published (2027-29 admission page lists dates only; applications open 30 Nov 2026). Values are from the 2026-28 PDF. Eligibility minimum is 60% (55% SC/ST/PwD). MBA and MBA (Telecom) share the index with separate cut-offs."
+}

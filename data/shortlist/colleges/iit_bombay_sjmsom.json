@@ -1,0 +1,53 @@
+{
+  "college": "SJMSOM IIT Bombay (Shailesh J. Mehta School of Management)",
+  "programme": "MBA",
+  "cycle": "2026-28",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "Personal Interviews (PI) Shortlisting Criteria (interviews March 05-08, 2026)", "url": "https://www.som.iitb.ac.in/pi-shortlisting-criteria/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iit_bombay_sjmsom/pi-shortlisting-criteria.html"},
+    {"title": "Composite Score (CS) cut off for PI Shortlisting", "url": "https://www.som.iitb.ac.in/composite-score-cut-off/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iit_bombay_sjmsom/composite-score-cut-off.html"},
+    {"title": "Admission Criteria 2026-28", "url": "https://www.som.iitb.ac.in/mba-admission-criteria/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iit_bombay_sjmsom/mba-admission-criteria.html"},
+    {"title": "MBA Brochure 2026 (contains 2025-27 eligibility text)", "url": "https://www.som.iitb.ac.in/admissions/MBA_Brochure_2026.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iit_bombay_sjmsom/MBA_Brochure_2026.pdf"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor degree (any discipline) from recognised institution/university",
+    "min_grad_pct": {"general": 60, "sc_st_pwd": 55, "cpi_equivalent": "6.5 (6 for SC/ST/PWD) out of 10"},
+    "other_gates": ["Valid CAT score", "Final-year applicants: 60% (55% SC/ST/PWD) aggregate till latest completed exam"]
+  },
+  "min_cutoffs": {
+    "general": null, "ews": null, "nc_obc": null, "sc": null, "st": null, "pwd": null,
+    "female_or_other_relaxations": "'Women applicants may be shortlisted to improve gender diversity without giving any additional weightage.' Separate (lower) women CS cut-offs published (see actual_shortlist_cutoffs).",
+    "notes": "No CAT percentile minimums published on official pages (aggregator claims of 90/81 overall floors not found on official site)."
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "Composite Score = I. Performance in CAT 2025 (Overall Scaled Score) 75% + II. Academic Profile 20% + III. Work Experience 5%",
+    "components": [
+      {"name": "CAT", "weight": 75, "basis": "CAT 2025 Overall Scaled Score (normalisation method not stated)", "notes": ""},
+      {"name": "Academic Profile", "weight": 20, "basis": "not broken down officially (Class 10/12/Graduation/PG/professional split not published)", "notes": "Five bachelor's discipline groups and professional qualifications (CA, ICWA, CFA, CMA, CS, FIAI) are captured in the application form; how they score is not published"},
+      {"name": "Work Experience", "weight": 5, "basis": "duration; slab/curve not published", "notes": ""}
+    ],
+    "work_ex": {"cutoff_date": null, "rule": "Weight 5%; detailed rule not published", "unit": null},
+    "gender_diversity": "No additional weightage; women may be shortlisted via separate lower CS cut-offs.",
+    "academic_diversity": "Not stated in shortlisting formula (discipline categories collected in form).",
+    "pool_dependent_constants": ["CAT normalisation basis", "Academic Profile sub-scoring", "Work-ex scoring curve"]
+  },
+  "actual_shortlist_cutoffs": [
+    {"cycle": "2026-28", "category": "general", "value": 42.28, "scale": "SJMSOM composite score (GN/EWS)", "source_type": "official", "source": "https://www.som.iitb.ac.in/composite-score-cut-off/"},
+    {"cycle": "2026-28", "category": "ews", "value": 42.28, "scale": "SJMSOM composite score (GN/EWS)", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "nc_obc", "value": 38.05, "scale": "SJMSOM composite score", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "sc", "value": 28.19, "scale": "SJMSOM composite score", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "st", "value": 28.19, "scale": "SJMSOM composite score", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "pwd", "value": 28.19, "scale": "SJMSOM composite score", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "general_women (Additional Women, GN/EWS)", "value": 41.28, "scale": "SJMSOM composite score", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "nc_obc_women", "value": 37.15, "scale": "SJMSOM composite score", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "sc_st_pwd_women", "value": 27.52, "scale": "SJMSOM composite score", "source_type": "official", "source": "same"}
+  ],
+  "dates": {"shortlist_release": null, "interviews": "March 05-08, 2026 (2026-28 cycle)"},
+  "guide_check": [
+    {"claim": "Formula 75*(CAT/S_max) + 10*Grad_norm + 5*(pct_12/100) + PG_Prof(<=5) + WE(<=5)", "verdict": "wrong", "correct_value": "Officially only: CAT 2025 overall scaled score 75% + Academic Profile 20% + Work Experience 5%; the 10/5/5 academic split is not published (not verifiable), CAT normalisation not stated", "evidence": "pi-shortlisting-criteria page"},
+    {"claim": "Separate lower women cutoff ~40.60-41.28 Gen F vs ~42.28-43.86 Gen M", "verdict": "confirmed", "correct_value": "2026-28: GN/EWS 42.28; Additional Women GN/EWS 41.28 (43.86 / 40.60 not on official page, possibly other years)", "evidence": "composite-score-cut-off page"},
+    {"claim": "EWS 42.28; OBC 38.05; SC/ST/PwD 28.19", "verdict": "confirmed", "correct_value": "Women: OBC-NC 37.15, SC/ST/PWD 27.52", "evidence": "composite-score-cut-off page"}
+  ],
+  "notes": "Only 2026-28 (CAT 2025) criteria are published; 2027-29 not out. Note says women get no extra weightage but a separate lower CS cut-off. Composite cut-off scale implies CAT term is not simply 75 x percentile/100."
+}

@@ -1,0 +1,60 @@
+{
+  "college": "IIM Shillong",
+  "programme": "PGP",
+  "cycle": "2026-28",
+  "cycle_note": "Latest PGP document is 'PGP (2026-28) Admissions Process' (CAT 2025), posted 2025-12 and revised 2026-01 (revision only adds a work-ex documentary-proof note). No PGP 2027-29 document on iimshillong.ac.in/pgp/admission-process as of 2026-11-30.",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "IIM Shillong PGP 2026-28 Admission Process (Jan 2026 revision)", "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_shillong/PGP-2026-28-Admission-Process_2026-01.pdf"},
+    {"title": "IIM Shillong PGP 2026-28 Admission Process (Dec 2025 original)", "url": "https://www.iimshillong.ac.in/wp-content/uploads/2025/12/PGP-2026-28-Admission-Process.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_shillong/PGP-2026-28-Admission-Process_2025-12.pdf"},
+    {"title": "IIM Shillong PGP admission process page", "url": "https://www.iimshillong.ac.in/pgp/admission-process", "type": "official", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "Graduation or equivalent; admitted candidates must prove completion by 31 December of the joining year (2026 for the 2026-28 batch). Min. grad % not stated in this document (CAT eligibility applies).",
+    "min_grad_pct": {"general": null, "sc_st_pwd": null},
+    "other_gates": ["Must have opted for IIM Shillong PGP in the CAT application", "Sectional percentile minima (Table 1); NO overall percentile minimum"]
+  },
+  "min_cutoffs": {
+    "source_note": "Table 1 'Minimum percentile requirements for shortlisting in various categories' (2026-28). Sectional only; no overall cutoff. Categories used: OTHERS (OT), EWS, SC, ST, DA. NC-OBC is NOT a category in this policy (OBC candidates fall in OT).",
+    "general": {"overall": null, "varc": 75, "dilr": 75, "qa": 75},
+    "ews": {"overall": null, "varc": 75, "dilr": 75, "qa": 75},
+    "nc_obc": null,
+    "sc": {"overall": null, "varc": 60, "dilr": 60, "qa": 60},
+    "st": {"overall": null, "varc": 50, "dilr": 50, "qa": 50},
+    "pwd": {"overall": null, "varc": 50, "dilr": 50, "qa": 50},
+    "female_or_other_relaxations": "None at shortlisting cutoffs; shortlist is split by gender in proportion to genders appearing in CAT"
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "Composite Score = 65% total CAT percentile + 35% NARS. ARS = A+B+C+D. NARS = applicant's ARS / average of the top 50 ARS from the applicant pool (candidates who appeared for CAT-2025 and applied to IIM Shillong). (Document does not state how NARS is rescaled before weighting.)",
+    "components": [
+      {"name": "CAT", "weight": 65, "basis": "total (overall) CAT percentile", "notes": null},
+      {"name": "Class 10 (A)", "weight": null, "table": [{"from": 95, "to": 100, "points": 10}, {"from": 90, "to": 94.99, "points": 9}, {"from": 85, "to": 89.99, "points": 8}, {"from": 80, "to": 84.99, "points": 5}, {"from": 75, "to": 79.99, "points": 2}, {"from": null, "to": 74.99, "points": 0, "printed": "<74.99"}], "notes": "Part of NARS (35%). All subjects on marksheet counted."},
+      {"name": "Class 12 (B), all streams", "weight": null, "table": [{"from": 95, "to": 100, "points": 10}, {"from": 90, "to": 94.99, "points": 9}, {"from": 85, "to": 89.99, "points": 8}, {"from": 80, "to": 84.99, "points": 5}, {"from": 75, "to": 79.99, "points": 2}, {"from": null, "to": 74.99, "points": 0, "printed": "<74.99"}], "notes": "Part of NARS"},
+      {"name": "Graduation (C), all streams", "weight": null, "table": [{"from": 95, "to": 100, "points": 10}, {"from": 90, "to": 94.99, "points": 9}, {"from": 85, "to": 89.99, "points": 8}, {"from": 80, "to": 84.99, "points": 6}, {"from": 75, "to": 79.99, "points": 4}, {"from": 70, "to": 74.99, "points": 2}, {"from": null, "to": 69.99, "points": 0, "printed": "<69.99"}], "notes": "Part of NARS"}
+    ],
+    "work_ex": {"cutoff_date": null, "rule": "<07 months: 0; 07 to <12: 6; 12 to <18: 12; 18 to <24: 14; 24 to <30: 10; 30 to <36: 6; 36 to <42: 2; 42 or more: 0", "unit": "months", "notes": "Cut-off date for counting months not stated in document"},
+    "gender_diversity": "Shortlisting: each discipline x category cell is split by the proportion of genders appearing in CAT-2025. Final merit only: G = 10 to all candidates except the gender of maximum proportion in CAT 2025.",
+    "academic_diversity": "Shortlisting quotas by academic discipline (Annexure I categories AC1-AC5...): share for discipline i = N_i/N x 100 where N = candidates who appeared for CAT and N_i = those in discipline i (Table 4); then by social category; then by gender; ranked within each cell by Composite Score.",
+    "social_category_split": "X = total PI calls; EWS 10%, ST 7.5%, SC 15%, OT 67.5% of X (each rounded up); 5% of shortlisted candidates in each category are DA.",
+    "pool_dependent_constants": ["Average of top-50 ARS among IIM Shillong applicants", "X (total PI calls), decided from CAT performance, seats, overlap and past attendance", "Number of CAT candidates per academic discipline and per gender"]
+  },
+  "final_selection_note": "Phase 2 (not shortlisting): ARS 10%, Gender 10%, PI 40%, CAT 40%; PI and communication minimum %: DA/ST 20, SC 25, EWS/OT 30.",
+  "actual_shortlist_cutoffs": [],
+  "actual_shortlist_cutoffs_note": "Policy states the composite score is never disclosed; no official RTI cutoffs found.",
+  "dates": {"shortlist_release": null, "interviews": null, "admission_status": "on or before second week of May 2026 (2026-28 cycle)"},
+  "guide_check": [
+    {"claim": "General: No OA / 75-75-75", "verdict": "confirmed", "correct_value": null, "evidence": "Table 1, p.1-2"},
+    {"claim": "EWS: No OA / 75-75-75", "verdict": "confirmed", "correct_value": null, "evidence": "Table 1"},
+    {"claim": "NC-OBC: Central norms", "verdict": "wrong", "correct_value": "No NC-OBC category exists in the policy; categories are OT/EWS/SC/ST/DA with PI-call shares OT 67.5%, SC 15%, EWS 10%, ST 7.5%; OBC candidates are in OT (75/75/75)", "evidence": "Table 1 and step 6, p.2-4"},
+    {"claim": "SC: No OA / 60-60-60", "verdict": "confirmed", "correct_value": null, "evidence": "Table 1"},
+    {"claim": "ST: No OA / 50-50-50", "verdict": "confirmed", "correct_value": null, "evidence": "Table 1"},
+    {"claim": "PwD: No OA / 50-50-50", "verdict": "confirmed", "correct_value": "DA 50/50/50", "evidence": "Table 1"},
+    {"claim": "10th & 12th ARS table 95-100:10 | 90-94.99:9 | 85-89.99:8 | 80-84.99:5 | 75-79.99:2 | <75:0", "verdict": "confirmed", "correct_value": "Printed as '<74.99 0'", "evidence": "Table 2, p.2"},
+    {"claim": "Grad table 95-100:10 | 90-94.99:9 | 85-89.99:8 | 80-84.99:6 | 75-79.99:4 | 70-74.99:2 | <70:0", "verdict": "confirmed", "correct_value": "Printed as '<69.99 0'", "evidence": "Table 2"},
+    {"claim": "Work-ex table <7m:0 | 7-<12:6 | 12-<18:12 | 18-<24:14 | 24-<30:10 | 30-<36:6 | 36-<42:2 | >=42:0", "verdict": "confirmed", "correct_value": null, "evidence": "Table 3, p.3"},
+    {"claim": "NARS = (A+B+C+D)/Top50_Avg_ARS; CS = 0.65*overall_pct + 0.35*NARS", "verdict": "confirmed", "correct_value": "Weights and definition confirmed; doc does not say how NARS (a ratio near 1) is put on a 0-100 scale. Guide omits the discipline-, category- and gender-proportional quota allocation that actually decides the shortlist.", "evidence": "Step 2 and Steps 4-7, p.2-6"},
+    {"claim": "Policy is for 2027-29", "verdict": "not_verifiable", "correct_value": "Only 2026-28 published", "evidence": "PGP admission page"}
+  ],
+  "notes": "Shortlisting is NOT a single cutoff: candidates are bucketed by academic discipline (share = discipline's share of CAT takers), then social category (fixed shares of X), then gender (share in CAT), and ranked by composite inside each bucket. A predictor needs per-discipline/gender CAT-taker counts, which are not published."
+}

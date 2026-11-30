@@ -1,15 +1,15 @@
 import { useData } from "../lib/data.js";
-import { SignupForm } from "../components/Signup.jsx";
 import { CONTACT_EMAIL, Disclaimer, Loading } from "../components/ui.jsx";
 
 // After CAT 2026 (exam on 29 Nov 2026) the site leads with what aspirants need next, in the order they need it:
 // calls (results, January) -> interviews (Feb-Apr) -> choosing a college (Apr-May). The forecast moves down as practice.
 export default function Home() {
-  const { data, error } = useData("summary", "interviews", "colleges");
+  const { data, error } = useData("summary");
+  const extra = useData("interviews", "colleges"); // counts only; the page doesn't wait for these larger files
   if (!data) return <Loading error={error} />;
-  const [s, iv, col] = data;
-  const nInterviews = iv.experiences.length;
-  const nColleges = col.colleges.length;
+  const [s] = data;
+  const nInterviews = extra.data ? extra.data[0].experiences.length : 107;
+  const nColleges = extra.data ? extra.data[1].colleges.length : 43;
 
   return (
     <div>
@@ -28,20 +28,21 @@ export default function Home() {
       <section aria-labelledby="next-h">
         <h2 id="next-h" className="sr-only">Your next three steps</h2>
         <ol className="grid gap-5 lg:grid-cols-3">
-          <Step n="1" when="January, when results are out" title="Will you get calls?">
+          <Step n="1" when="Now, and again when results are out" title="Will you get calls?">
             <p>
-              Our free shortlist predictor uses each IIM's published selection criteria to show where your percentile and profile are likely
-              to get you a call. It opens with the results.
+              Check your CAT 2026 percentiles against the official shortlisting rules of 29 IIMs, IIT B-schools and others, by category,
+              with last year's actual call cut-offs where they exist. Use your expected percentiles now and your scorecard in January.
             </p>
-            <SignupForm page="home" product="CAT shortlist predictor" button="Notify me" stacked
-                        doneText="We'll email you the day the shortlist predictor opens." />
+            <a href="#/call-predictor" className="mt-5 inline-block rounded-md bg-accent px-5 py-2.5 text-[15px] font-bold text-paper no-underline hover:bg-accent-strong">
+              Check your calls
+            </a>
           </Step>
           <Step n="2" when="February to April" title="Prepare for the interview">
             <p>
               Read {nInterviews} real interviews from IIMs, IIT B-schools, FMS and more: who was on the panel, every question they asked,
               and how it went. Filter by college, or by freshers and work experience.
             </p>
-            <a href="#/interviews" className="mt-5 inline-block rounded-md bg-accent px-5 py-2.5 text-[15px] font-bold text-paper no-underline hover:bg-accent-strong">
+            <a href="#/interviews" className="mt-5 inline-block rounded-md border border-rule px-5 py-2.5 text-[15px] font-bold text-ink no-underline hover:border-accent">
               Read interview experiences
             </a>
           </Step>

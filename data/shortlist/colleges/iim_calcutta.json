@@ -1,0 +1,62 @@
+{
+  "college": "IIM Calcutta",
+  "programme": "MBA",
+  "cycle": "2027-29",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "Admission Policy for the MBA Programme (Batch 2027-29) - Admission Procedure for Domestic Candidates", "url": "https://iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_calcutta/admission-procedure-domestic-2027-29.html (+ .txt)"},
+    {"title": "InsideIIM: IIM Calcutta RTI 2026 (MBA 2026-28)", "url": "https://insideiim.com/iim-calcutta-rti-2026-mba-cutoffs-scores-offers", "type": "reported", "accessed": "2026-11-30"},
+    {"title": "Cracku: IIM Calcutta RTI Data 2026", "url": "https://cracku.in/iim-calcutta-rti-data-2026", "type": "reported", "accessed": "2026-11-30"},
+    {"title": "Careers360: IIM Calcutta cutoff (2025-27 RTI General 56.105)", "url": "https://bschool.careers360.com/articles/iim-calcutta-cutoff-2026-cat-2025-percentile-interview-call-score-admission-cut-off", "type": "reported", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor's degree with at least 50% marks or equivalent CGPA (45% SC/ST/PwD); CGPA without a university conversion scheme = CGPA / max CGPA * 100. Final-year students may apply (certificate by 2027-06-30).",
+    "min_grad_pct": {"general": 50, "ews": 50, "nc_obc": 50, "sc_st_pwd": 45},
+    "other_gates": ["Non-negative raw scores in all sections of CAT 2026 (wording is 'non-negative', not 'positive')", "Table 1 section-wise and overall percentile minimums (all '>=')"]
+  },
+  "min_cutoffs": {
+    "note": "Table 1, CAT 2026 percentiles, all '>='. 'The actual section-wise and overall percentile cut-offs may be much higher.'",
+    "general": {"overall": 85, "varc": 80, "dilr": 80, "qa": 75},
+    "ews": {"overall": 75, "varc": 70, "dilr": 65, "qa": 65},
+    "nc_obc": {"overall": 75, "varc": 70, "dilr": 65, "qa": 65},
+    "sc": {"overall": 70, "varc": 65, "dilr": 60, "qa": 60},
+    "st": {"overall": 65, "varc": 55, "dilr": 55, "qa": 55},
+    "pwd": {"overall": 55, "varc": 45, "dilr": 45, "qa": 45},
+    "female_or_other_relaxations": "None in cutoffs"
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "Composite (85) = (A/B) x 56 + Class 10 points (max 10, Table 3) + Class 12 points (max 15, Table 3) + Gender Diversity Factor 4. A = Candidate's CAT 2026 Total Overall Scaled Score; B = Maximum possible CAT 2026 Total Overall Scaled Score.",
+    "components": [
+      {"name": "CAT", "weight": 56, "basis": "(A/B) x 56; A = candidate's CAT 2026 total overall scaled score, B = 'Maximum possible CAT 2026 Total Overall Scaled Score'", "notes": "Policy says 'maximum possible', not the topper's score; IIMC does not publish B's value."},
+      {"name": "Class 10", "weight": 10, "table": [{"rule": ">=80", "points": 10}, {"rule": ">=75 and <80", "points": 8}, {"rule": ">=70 and <75", "points": 6}, {"rule": ">=65 and <70", "points": 4}, {"rule": ">=60 and <65", "points": 2}, {"rule": "<60", "points": 0}], "notes": "Aggregate of all subjects on the mark sheet, irrespective of the Board's own calculation. No board normalisation."},
+      {"name": "Class 12", "weight": 15, "table": [{"rule": ">=80", "points": 15}, {"rule": ">=75 and <80", "points": 12}, {"rule": ">=70 and <75", "points": 9}, {"rule": ">=65 and <70", "points": 6}, {"rule": ">=60 and <65", "points": 3}, {"rule": "<60", "points": 0}], "notes": "All subjects on the mark sheet"},
+      {"name": "Gender Diversity Factor", "weight": 4, "basis": "4 points for female and transgender candidates only"}
+    ],
+    "work_ex": {"cutoff_date": "2027-01-31", "rule": "Not used at shortlisting. Used only in final selection (max 8 points, completed months as on 2027-01-31; the points table is an image not captured).", "unit": "months"},
+    "gender_diversity": "4 points for female and transgender candidates only",
+    "academic_diversity": "Not used at shortlisting (only in final selection, Table 5, max 6)",
+    "pool_dependent_constants": ["B (maximum possible CAT 2026 overall scaled score) not published", "Category-wise composite cutoffs, set by the number to be called"]
+  },
+  "actual_shortlist_cutoffs": [
+    {"cycle": "2026-28", "category": "general", "value": 52.662, "calls": 957, "scale": "composite 0-85", "source_type": "reported", "source": "https://insideiim.com/iim-calcutta-rti-2026-mba-cutoffs-scores-offers"},
+    {"cycle": "2026-28", "category": "ews", "value": 48.540, "calls": 75, "scale": "composite 0-85", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "nc_obc", "value": 46.113, "calls": 453, "scale": "composite 0-85", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "sc", "value": 39.890, "calls": 476, "scale": "composite 0-85", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "st", "value": 34.210, "calls": 254, "scale": "composite 0-85", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2025-27", "category": "general", "value": 56.105, "scale": "composite 0-85", "source_type": "reported", "source": "https://bschool.careers360.com/articles/iim-calcutta-cutoff-2026-cat-2025-percentile-interview-call-score-admission-cut-off"}
+  ],
+  "actual_shortlist_cutoffs_notes": "RTI reply not seen; values as reported (InsideIIM and Cracku agree). 2026-28 total calls 2,215 including PwD; PwD cutoff not reported.",
+  "dates": {"shortlist_release": null, "interviews": null, "note": "Not given in the policy page"},
+  "guide_check": [
+    {"claim": "Gates Gen 85/80-80-75, EWS 75/70-65-65, OBC 75/70-65-65, SC 70/65-60-60, ST 65/55-55-55, PwD 55/45-45-45", "verdict": "confirmed", "evidence": "Table 1"},
+    {"claim": "Positive score in all sections", "verdict": "wrong", "correct_value": "Non-negative raw score in all sections"},
+    {"claim": "S10 and S12 tables (10/8/6/4/2/0 and 15/12/9/6/3/0)", "verdict": "confirmed", "evidence": "Table 3"},
+    {"claim": "Gender 4 if gender != Male", "verdict": "confirmed", "correct_value": "Policy wording: female and transgender candidates only"},
+    {"claim": "CS = 56 x overall_scaled / S_max (topper's score)", "verdict": "wrong", "correct_value": "Denominator B is the 'Maximum possible CAT 2026 Total Overall Scaled Score', not the topper's score"},
+    {"claim": "No grad, no work-ex at shortlisting; total 85", "verdict": "confirmed"},
+    {"claim": "RTI Gen 52.66-56.11, EWS 48.54, NC-OBC 46.11, SC 39.89, ST 34.21", "verdict": "confirmed (reported)", "correct_value": "2026-28: 52.662/48.540/46.113/39.890/34.210; 56.105 is 2025-27 General"},
+    {"claim": "K_calls ~945 Gen / ~445 OBC / ~465 SC / ~250 ST / ~72 EWS", "verdict": "wrong (approximate)", "correct_value": "2026-28: Open 957, NC-OBC 453, SC 476, ST 254, EWS 75 (total 2,215)"}
+  ],
+  "notes": "Final selection (out of scope): CAT 30, PI 48, WAT 8, academic diversity 6, work experience 8. Programme renamed MBA (formerly PGP)."
+}

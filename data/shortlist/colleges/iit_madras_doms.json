@@ -1,0 +1,52 @@
+{
+  "college": "DoMS IIT Madras (Department of Management Studies)",
+  "programme": "MBA",
+  "cycle": "2026-28",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "DoMS IIT Madras MBA Admission Report 2026-2028 (26 pages)", "url": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iit_madras_doms/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf"},
+    {"title": "DoMS IIT Madras MBA Admissions page (eligibility, selection roadmap)", "url": "https://doms.iitm.ac.in/index.php/home/admissions/mba-admissions/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iit_madras_doms/mba-admissions.html"}
+  ],
+  "eligibility": {
+    "degree": "Graduate degree in any discipline from a recognised University",
+    "min_grad_pct": {"general_ews_obc": 60, "sc_st_pwd": 55, "notes": "'First Class or 60% Marks (55% for SC/ST/PwD)'; FAQ: 6.5 CPI (6.0 CPI SC/ST/PwD)"},
+    "other_gates": ["Valid CAT score", "IIT graduates with CGPA >= 8.0 (10-point) exempted from CAT; directly shortlisted for PI/WAT", "NRI: GMAT minimum 640 (2026 cycle)", "Sponsored (defence) track separate"]
+  },
+  "min_cutoffs": {
+    "general": null, "ews": null, "nc_obc": null, "sc": null, "st": null, "pwd": null,
+    "female_or_other_relaxations": "No percentile floors published; female +3 in composite score.",
+    "notes": "Shortlist by category-wise composite score cut-off (Table 8)."
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "CS (100) = 75 x (Overall Scaled Score / Total CAT Score) + Class XII (4) + Bachelor's (6) + Work experience (10) + Gender diversity (3) + Academic diversity (2)  [Admission Report 2026-28, Table 6]",
+    "components": [
+      {"name": "CAT 2025", "weight": 75, "basis": "75 x (Overall Scaled Score / Total CAT Score)", "notes": "'Total CAT Score' presumably the maximum possible scaled score; not defined further"},
+      {"name": "Class XII", "weight": 4, "table": [{"printed": "95 = 4", "points": 4, "note": ">= sign lost in PDF text; read as >=95"}, {"printed": "90 & <95 = 3", "points": 3}, {"printed": "85 & <90 = 2", "points": 2}, {"printed": "80 & <85 = 1", "points": 1}, {"printed": "<80 = 0", "points": 0}], "notes": "No Class 10 component in the report"},
+      {"name": "Bachelor's degree", "weight": 6, "table": [{"printed": "90 = 6", "points": 6, "note": "read as >=90"}, {"printed": "85 & <90 = 5", "points": 5}, {"printed": "80 & <85 = 4", "points": 4}, {"printed": "75 & <80 = 3", "points": 3}, {"printed": "70 & <75 = 2", "points": 2}, {"printed": "65 & <70 = 1", "points": 1}, {"printed": "<65 = 0", "points": 0}], "notes": ""},
+      {"name": "Academic diversity", "weight": 2, "basis": "Non-Engineer = 2; Engineer = 0", "notes": ""}
+    ],
+    "work_ex": {"cutoff_date": null, "rule": "<12m = 0; 12-23m = 8; 24-36m = 10; 37-48m = 6; >48m = 2", "unit": "months", "notes": "Cutoff date not stated in report"},
+    "gender_diversity": "Female = 3; Male = 0",
+    "academic_diversity": "Non-Engineer = 2; Engineer = 0",
+    "iit_direct_entry": "IIT direct entry CAT component = (Least CAT score from the respective category among applicants x 75 / Total CAT Score) x (CGPA / 8); other components as in Table 6. IIT grads with both CAT and 8+ CGPA get the better of the two.",
+    "pool_dependent_constants": ["Least CAT score in category (IIT direct-entry track only)", "Category cut-off CS"],
+    "website_discrepancy": "The live admissions page (titled 'MBA Admissions 2025') shows a different breakdown: CAT 75%, Experience 10% (0 <12M, 8 12-23, 10 24-36, 6 37-48, 2 >48M), Academics 10% (Undergrad max 5, 12th max 3, 10th max 2), Diversity 5% (Female 3, Non-Engineers 2). The 2026-28 Admission Report (Table 6) instead gives 12th 4% + Bachelor's 6% and no 10th. Treat the report as what was applied for 2026-28."
+  },
+  "actual_shortlist_cutoffs": [
+    {"cycle": "2026-28", "category": "general", "value": 39.3456, "scale": "DoMS composite 0-100", "source_type": "official", "source": "Admission Report 2026-28, Table 8"},
+    {"cycle": "2026-28", "category": "ews", "value": 31.4765, "scale": "DoMS composite 0-100", "source_type": "official", "source": "Table 8"},
+    {"cycle": "2026-28", "category": "nc_obc", "value": 31.4765, "scale": "DoMS composite 0-100", "source_type": "official", "source": "Table 8"},
+    {"cycle": "2026-28", "category": "sc", "value": 23.6074, "scale": "DoMS composite 0-100", "source_type": "official", "source": "Table 8"},
+    {"cycle": "2026-28", "category": "st", "value": 23.6074, "scale": "DoMS composite 0-100", "source_type": "official", "source": "Table 8"},
+    {"cycle": "2026-28", "category": "pwd", "value": 23.6074, "scale": "DoMS composite 0-100", "source_type": "official", "source": "Table 8"}
+  ],
+  "dates": {"shortlist_release": "19-02-2026 (2026-28)", "interviews": "Mumbai 7-8 Mar; Delhi 13-15 Mar; Chennai 20-22 Mar; Hyderabad & Kolkata 28-29 Mar 2026", "applications": "Opened 25-12-2025; extended deadline 08-02-2026"},
+  "guide_check": [
+    {"claim": "Formula 75*(CAT/S_max) + Profile(<=25)", "verdict": "confirmed", "correct_value": "75 x (Overall Scaled Score / Total CAT Score) + XII 4 + UG 6 + WE 10 + Female 3 + Non-Engineer 2 (S_max = 'Total CAT Score', not max among applicants)", "evidence": "Admission Report Table 6"},
+    {"claim": "Gate: practical ~94-96 percentile", "verdict": "not_verifiable", "correct_value": "No percentile floor; Gen CS cut-off 39.3456 (2026-28)", "evidence": "Table 8"},
+    {"claim": ">=60% Grad", "verdict": "confirmed", "correct_value": "60% or First Class (55% SC/ST/PwD)", "evidence": "admissions page"},
+    {"claim": "IIT grads >=8.0 CGPA CAT-exempt", "verdict": "confirmed", "correct_value": "", "evidence": "Report p.3, admissions page"}
+  ],
+  "notes": "Only 2026-28 data published (report released Sep 2026); 2027-29 criteria not out. Funnel 2026-28: 4,871 applications, 1,302 shortlisted, 106 seats. 18 IIT CAT-takers with 8+ CGPA got max of both routes."
+}

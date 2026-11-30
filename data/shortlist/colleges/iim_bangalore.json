@@ -1,0 +1,77 @@
+{
+  "college": "IIM Bangalore",
+  "programme": "PGP (MBA)",
+  "cycle": "2026-28",
+  "cycle_note": "The official 2027-29 PDF exists (https://www.iimb.ac.in/sites/default/files/inline-files/pgp-admissions-process-2027.pdf) but iimb.ac.in returns HTTP 403 to curl and WebFetch and it is not in the Wayback Machine, so it could not be read. Rules below are copied from the official 2026-28 PDF (Wayback copy of 2026-02-11). Careers360 (2026-10-07) and InsideIIM report the 2027-29 document keeps the same weights and the same cutoff table; InsideIIM says the 2027-29 PDF does not itself publish CAT 2026 cutoffs. Re-check the 2027 PDF by hand.",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "PGP (MBA) 2026-28 Admission Procedure (Wayback copy 2026-02-11)", "url": "https://www.iimb.ac.in/sites/default/files/inline-files/admissions-process-PGP-2026.pdf", "archive_url": "http://web.archive.org/web/20260211180513id_/https://www.iimb.ac.in/sites/default/files/inline-files/admissions-process-PGP-2026.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_bangalore/admissions-process-PGP-2026_wayback20260211.pdf"},
+    {"title": "PGP admissions process 2027 (not readable: HTTP 403)", "url": "https://www.iimb.ac.in/sites/default/files/inline-files/pgp-admissions-process-2027.pdf", "type": "official", "accessed": "2026-11-30"},
+    {"title": "Careers360: IIM Bangalore MBA admission 2027 policy, CAT cut-off stays at 85 percentile (2026-10-07)", "url": "https://news.careers360.com/iim-bangalore-mba-admission-2027-policy-cat-cut-offs-final-round-selection-pi-wat-weightage-same-2-year-pgp/amp", "type": "reported", "accessed": "2026-11-30"},
+    {"title": "InsideIIM: IIM Bangalore PGP 2027-29 selection criteria", "url": "https://insideiim.com/iim-bangalore-pgp-2027-29-selection-criteria-cat-2026-guide", "type": "reported", "accessed": "2026-11-30"},
+    {"title": "InsideIIM: IIM Bangalore RTI data 2026", "url": "https://insideiim.com/iim-bangalore-rti-data-2026-cat-cutoffs-shortlist-waitlist", "type": "reported", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor's degree in any discipline with min 50% or equivalent CGPA (45% SC/ST/PwD), OR a completed professional degree (CA/CS/ICWA(CMA)/FIAI). Applicants without a bachelor's who completed CA/ICWA/CS after Class XII are eligible with the same minimum %. Valid CAT score on date of application.",
+    "min_grad_pct": {"general": 50, "ews": 50, "nc_obc": 50, "sc_st_pwd": 45},
+    "other_gates": ["Minimum raw score that is positive in all sections of CAT", "Percentile cutoffs of Annexure I (all three sections and aggregate)", "Two online reference letters must be submitted before the application deadline"]
+  },
+  "min_cutoffs": {
+    "note": "Annexure I, 'Cut-offs for the batch of 2026-28, based on CAT 2025. Minimum Percentile requirements for the first shortlist'. Footnote: 'The scores of those called for interviews were higher.' Careers360 reports the identical table for 2027-29.",
+    "general": {"overall": 85, "varc": 80, "dilr": 75, "qa": 75},
+    "ews": {"overall": 75, "varc": 70, "dilr": 65, "qa": 65},
+    "nc_obc": {"overall": 75, "varc": 70, "dilr": 65, "qa": 65},
+    "sc": {"overall": 70, "varc": 65, "dilr": 60, "qa": 60},
+    "st": {"overall": 65, "varc": 55, "dilr": 55, "qa": 55},
+    "pwd": {"overall": 60, "varc": 50, "dilr": 50, "qa": 50},
+    "female_or_other_relaxations": "None"
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "Pre-PI score (100) = CAT 55 (VARC 19, DILR 21, QA 15) + 10th 10 + 12th 10 + Bachelor's 10 + Work experience/Professional course 10 + Gender diversity 5. 'For all components mentioned above, the standardized score, truncated between 0 and weight (wt) is computed from the raw score (val) as: Max [0, min {wt, wt/2 + ((val-mean) / sd) * wt / 6}]'. Work experience = 10x/36 if 0 < x < 36; = 10 if x >= 36 (x = months up to July of the CAT year).",
+    "components": [
+      {"name": "CAT VARC", "weight": 19, "basis": "section score; the document does not say 'divided by max'. The standardisation sentence covers 'all components mentioned above', which reads as including CAT sections.", "notes": "Mean and sd of the pool are not published."},
+      {"name": "CAT DILR", "weight": 21, "basis": "as VARC"},
+      {"name": "CAT QA", "weight": 15, "basis": "as VARC"},
+      {"name": "Class 10", "weight": 10, "basis": "normalized (z-score formula above); the document does not say over which group (board/year) mean and sd are taken", "notes": "No weight if no 10th score (COVID); other weights re-adjusted"},
+      {"name": "Class 12", "weight": 10, "basis": "normalized, as Class 10"},
+      {"name": "Bachelor's", "weight": 10, "basis": "normalized; incomplete/intermediate scores used only if final pending", "notes": "Grouping for mean/sd not stated"},
+      {"name": "Work experience / Professional course", "weight": 10, "basis": "max(work-ex score, normalized CA/ICWA/CS final score)"},
+      {"name": "Gender diversity", "weight": 5, "basis": "document gives only the weight; who receives it is not stated"}
+    ],
+    "work_ex": {"cutoff_date": "July 2025 for 2026-28 (InsideIIM reports July 2026 for 2027-29)", "rule": "10x/36 if 0 < x < 36; 10 if x >= 36. Internships, articleship/apprenticeship and unpaid work excluded.", "unit": "months"},
+    "gender_diversity": "5 points (recipients not specified in the document; used only at pre-PI stage)",
+    "academic_diversity": "None as points. Top ten in each of: total CAT score, adjusted bachelor's score (commerce, arts, science disciplines), professional (CA/ICWA/CS) score automatically qualify for PI.",
+    "pool_dependent_constants": ["Mean and sd of each component in the first-shortlist pool", "Number of PI calls per category"]
+  },
+  "actual_shortlist_cutoffs": [
+    {"cycle": "2026-28", "category": "general", "value": 50.4970, "max": 66.9421, "calls": 707, "scale": "pre-PI score 0-100", "source_type": "reported", "source": "https://insideiim.com/iim-bangalore-rti-data-2026-cat-cutoffs-shortlist-waitlist"},
+    {"cycle": "2026-28", "category": "ews", "value": 41.2028, "max": 60.8743, "calls": 155, "scale": "pre-PI score 0-100", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "nc_obc", "value": 42.1592, "max": 67.3052, "calls": 471, "scale": "pre-PI score 0-100", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "sc", "value": 36.1386, "max": 57.3813, "calls": 299, "scale": "pre-PI score 0-100", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2026-28", "category": "st", "value": 29.7532, "max": 51.2805, "calls": 148, "scale": "pre-PI score 0-100", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2025-27", "category": "general", "value": 94.06, "scale": "lowest CAT 2024 percentile among shortlisted", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2025-27", "category": "ews", "value": 86.10, "scale": "percentile", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2025-27", "category": "nc_obc", "value": 75.57, "scale": "percentile", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2025-27", "category": "sc", "value": 73.04, "scale": "percentile", "source_type": "reported", "source": "same as above"},
+    {"cycle": "2025-27", "category": "st", "value": 66.82, "scale": "percentile", "source_type": "reported", "source": "same as above"}
+  ],
+  "actual_shortlist_cutoffs_notes": "RTI reply document itself not seen; figures as reported by InsideIIM. PwD not reported. Careers360 reports a 2025-27 General pre-PI cutoff of about 52.63 (table alignment uncertain, not included above).",
+  "dates": {"shortlist_release": null, "interviews": null, "note": "Not given in the 2026-28 document; 2027-29 document unreadable."},
+  "guide_check": [
+    {"claim": "Gate Gen 85 / 80-75-75", "verdict": "confirmed", "evidence": "Annexure I (2026-28); reported same for 2027-29"},
+    {"claim": "Gate EWS 75/70-65-65, NC-OBC 75/70-65-65, SC 70/65-60-60", "verdict": "confirmed"},
+    {"claim": "Gate ST 60-65 / 55-55-55", "verdict": "wrong", "correct_value": "ST 65 / 55-55-55"},
+    {"claim": "Gate PwD 60 / 50-50-40", "verdict": "wrong", "correct_value": "PwD 60 / 50-50-50"},
+    {"claim": "Positive raw score in all sections", "verdict": "confirmed"},
+    {"claim": "CAT = 19*VARC/vmax + 21*DILR/dmax + 15*QA/qmax", "verdict": "wrong", "correct_value": "Weights 19/21/15 confirmed, but the document never divides by a max; it states that all components are standardised with Max[0, min{wt, wt/2 + ((val-mean)/sd)*wt/6}]"},
+    {"claim": "Norm(val, wt) = max[0, min(wt, wt/2 + z*wt/6)] for 10th, 12th, grad", "verdict": "confirmed", "correct_value": "Formula confirmed; the document does not say the grouping is by board_10/board_12/grad_stream"},
+    {"claim": "WE = min(10, 10*m/36), months to July 31", "verdict": "confirmed", "correct_value": "Document says 'up to July' of the CAT year (no day given)"},
+    {"claim": "Prof qual CA/CS/CMA: max(WE, ProfScore)", "verdict": "confirmed"},
+    {"claim": "+5 if gender != Male", "verdict": "not_verifiable", "correct_value": "Document gives 'Gender diversity = 5' without saying who gets it"},
+    {"claim": "RTI pre-PI Gen ~50.50, NC-OBC ~42.16, SC ~36.14", "verdict": "confirmed (reported)", "evidence": "50.4970 / 42.1592 / 36.1386"},
+    {"claim": "EWS ~39-48, ST ~27-32", "verdict": "confirmed (reported, ranges)", "correct_value": "EWS 41.2028, ST 29.7532"},
+    {"claim": "K_calls 707 Gen / 471 OBC / 299 SC / 155 EWS / 148 ST / ~83 PwD", "verdict": "confirmed except PwD", "correct_value": "PwD not reported (not_verifiable)"}
+  ],
+  "notes": "Top-ten candidates on total CAT score, adjusted bachelor's score and professional score qualify for PI automatically. Post-PI (out of scope): PI 40, WAT 10, CAT 25 (8.75/10/6.25), 10th 5, 12th 5, Bachelor's 5, WE 10 (scaled by quality score). The 2026-28 text says no inference may be made for future cycles."
+}

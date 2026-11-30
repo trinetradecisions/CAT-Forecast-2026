@@ -1,0 +1,56 @@
+{
+  "college": "IISc Bangalore, Department of Management Studies",
+  "programme": "Master of Management (M.Mgt), Business Analytics",
+  "cycle": "2026-28",
+  "process": "own shortlist (IISc central admission portal; GATE/CAT/GMAT routes)",
+  "sources": [
+    {"title": "IISc M.Mgt Programme admissions page (Admissions 2026-27)", "url": "https://iisc.ac.in/admissions/m-mgt/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iisc_mgmt/m-mgt.html"},
+    {"title": "Cut Off Report for M.Mgt Programme, Admissions 2026-27 (dated 03-04-2026)", "url": "https://www.iisc.ac.in/wp-content/uploads/2026/04/MMgt_cutoff_2026.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iisc_mgmt/MMgt_cutoff_2026.pdf"},
+    {"title": "Cut-off Report for M.Mgt Programme 2025 (dated 28-03-2025)", "url": "https://iisc.ac.in/wp-content/uploads/2025/03/Cut-off-Report-for-M.Mgt-Programme-2025.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iisc_mgmt/MMgt_cutoff_2025.pdf"},
+    {"title": "Careers360 IISc CAT cutoff history", "url": "https://bschool.careers360.com/articles/iisc-bangalore-cat-cutoff", "type": "reported", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "BE / B Tech or equivalent degree with a First Class (engineering only)",
+    "min_grad_pct": {"general": "First Class", "sc_st_pwd": null},
+    "other_gates": ["Valid GATE 2024/2025/2026 score, or CAT 2025, or GMAT, valid as on 1st August 2026", "Intake 20"]
+  },
+  "min_cutoffs": {
+    "general": {"overall": 98.85, "varc": null, "dilr": null, "qa": null, "note": "2026 actual CAT shortlist cut-off (UR), not a pre-announced floor"},
+    "ews": {"overall": 95}, "nc_obc": {"overall": 95}, "sc": {"overall": 87}, "st": {"overall": 50}, "pwd": {"overall": 90}, "km": {"overall": 90},
+    "female_or_other_relaxations": "None published",
+    "notes": "IISc publishes post-hoc cut-off reports (percentile for CAT) rather than pre-announced minimums. The 2026 PDF table is laid out with columns UR OBC SC ST EWS PH KM; CAT row read as 98.85 95 87 50 95 90 90 (text extraction places CAT and GATE labels ambiguously - GATE row 604 560 440 300 550 550 550, GMAT rows 675 595 550 500 550 500 500)."
+  },
+  "composite_score": {
+    "published": false,
+    "formula": "Shortlisting: screening on GATE/CAT/GMAT score (CAT percentile cut-off per category). Final selection: 'performance in CAT/GATE/GMAT-15% + UG performance-15% + Communication skill-30% + Interview-40%'",
+    "components": [{"name": "CAT", "weight": null, "basis": "overall percentile, category-wise cut-off", "notes": "Only screening criterion"}],
+    "work_ex": {"cutoff_date": null, "rule": "Not used", "unit": null},
+    "gender_diversity": "None",
+    "academic_diversity": "None (BE/BTech only)",
+    "pool_dependent_constants": ["Category-wise percentile cut-off set each year"]
+  },
+  "actual_shortlist_cutoffs": [
+    {"cycle": "2026-28 (Admissions 2026-27)", "category": "general", "value": 98.85, "scale": "percentile", "source_type": "official", "source": "https://www.iisc.ac.in/wp-content/uploads/2026/04/MMgt_cutoff_2026.pdf"},
+    {"cycle": "2026-28", "category": "nc_obc", "value": 95, "scale": "percentile", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "sc", "value": 87, "scale": "percentile", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "st", "value": 50, "scale": "percentile", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "ews", "value": 95, "scale": "percentile", "source_type": "official", "source": "same"},
+    {"cycle": "2026-28", "category": "pwd", "value": 90, "scale": "percentile", "source_type": "official", "source": "same"},
+    {"cycle": "2025-27 (Admissions 2025-26)", "category": "general", "value": 98.9, "scale": "percentile", "source_type": "official", "source": "https://iisc.ac.in/wp-content/uploads/2025/03/Cut-off-Report-for-M.Mgt-Programme-2025.pdf"},
+    {"cycle": "2025-27", "category": "nc_obc", "value": 96.75, "scale": "percentile", "source_type": "official", "source": "same"},
+    {"cycle": "2025-27", "category": "sc", "value": 85, "scale": "percentile", "source_type": "official", "source": "same"},
+    {"cycle": "2025-27", "category": "st", "value": 50, "scale": "percentile", "source_type": "official", "source": "same"},
+    {"cycle": "2025-27", "category": "ews", "value": 96, "scale": "percentile", "source_type": "official", "source": "same"},
+    {"cycle": "2025-27", "category": "pwd", "value": 90, "scale": "percentile", "source_type": "official", "source": "same"},
+    {"cycle": "2024-26", "category": "general", "value": 98.87, "scale": "percentile", "source_type": "reported", "source": "Careers360 (official 2024 PDF exists at https://www.iisc.ac.in/wp-content/uploads/2024/03/Cut-Off-Report-for-M.Mgt-Programme-2024.pdf, not read)"}
+  ],
+  "dates": {"shortlist_release": "Cut-off report dated 03-04-2026 (2026 cycle)", "interviews": null},
+  "guide_check": [
+    {"claim": "Gen practical ~98.5-99+", "verdict": "confirmed", "correct_value": "Official cut-offs: 98.85 (2026), 98.9 (2025)", "evidence": "IISc cut-off reports"},
+    {"claim": "EWS ~96", "verdict": "confirmed", "correct_value": "96 in 2025; 95 in 2026", "evidence": "cut-off reports"},
+    {"claim": "OBC ~96.75", "verdict": "confirmed", "correct_value": "96.75 in 2025; 95 in 2026", "evidence": "cut-off reports"},
+    {"claim": "SC/ST/PwD 'Adjusted'", "verdict": "not_verifiable", "correct_value": "Actual: SC 87, ST 50, PH 90 (2026); SC 85, ST 50, PH 90 (2025)", "evidence": "cut-off reports"},
+    {"claim": "First-Class Eng/Sci degree only", "verdict": "wrong", "correct_value": "BE/B Tech or equivalent with First Class only - science degrees not listed", "evidence": "m-mgt admissions page"}
+  ],
+  "notes": "2027-28 (CAT 2026) admissions page not yet published; page currently shows Admissions 2026-27 rules (CAT 2025). One-year-old naming: IISc calls it 'Admissions 2026-27'. Shortlisting is pure percentile cut-off; CAT is only 15% of final selection."
+}

@@ -1,0 +1,44 @@
+{
+  "college": "IIT Kanpur, Department of Management Sciences (DoMS; formerly IME)",
+  "programme": "MBA",
+  "cycle": "2026-28",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "Admissions to the MBA Program at DoMS, IIT Kanpur for the 2026-2028 Batch", "url": "https://iitk.ac.in/doms/mba-admission-process", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iit_kanpur/doms-mba-admission-process.html"},
+    {"title": "Same page served at the old IME path", "url": "https://iitk.ac.in/ime/mba-admission-process", "type": "official", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "Bachelor's Degree or equivalent, minimum three years after 10+2 'with Mathematics as one of the subjects'",
+    "min_grad_pct": {"general_ews_obc": 60, "sc_st_pwd": 50, "cpi_equivalent": "6.0 / 5.0 on 10-point scale"},
+    "other_gates": ["GEN/EWS/OBC: 65% and above in Class X and Class XII examinations", "Mathematics as one of the subjects in the bachelor's degree", "Must appear in CAT 2025 (for 2026-28)"]
+  },
+  "min_cutoffs": {
+    "general": {"overall": 80, "varc": null, "dilr": null, "qa": null},
+    "ews": {"overall": 80, "varc": null, "dilr": null, "qa": null},
+    "nc_obc": {"overall": 80, "varc": null, "dilr": null, "qa": null},
+    "sc": {"overall": 55, "varc": null, "dilr": null, "qa": null},
+    "st": {"overall": 55, "varc": null, "dilr": null, "qa": null},
+    "pwd": {"overall": 55, "varc": null, "dilr": null, "qa": null},
+    "female_or_other_relaxations": "None at shortlisting; 'gender diversity multiplier for the shortlisted female applicants' applied to final score (capped at 100).",
+    "notes": "Page text says 'Overall score of 55 percentile or above in CAT-2024' for SC/ST/PWD and Stage 2 refers to 'CAT-2024 percentile' - stale year references on the 2026-28 page (CAT 2025 intended). These are eligibility minimums; actual shortlist cut-off percentiles are decided per category from applications and seats."
+  },
+  "composite_score": {
+    "published": false,
+    "formula": "Shortlisting is on Overall CAT percentile only: 'The department will decide the cut-off percentiles for different categories based on the total number of eligible and completed applications received and the total number of approved seats in each category. Overall CAT-2024 [sic] percentile will be considered for shortlisting.'",
+    "components": [
+      {"name": "CAT", "weight": null, "basis": "overall percentile, category-wise cut-off set by admissions committee", "notes": "No composite formula"}
+    ],
+    "work_ex": {"cutoff_date": null, "rule": "Not used at shortlisting; assessed by PI panel (academic background, work experience, interview) via unpublished scoring matrix", "unit": null},
+    "gender_diversity": "Final-stage multiplier for shortlisted female applicants (value not published), final score capped at 100",
+    "academic_diversity": "None",
+    "pool_dependent_constants": ["Category-wise shortlist percentile cut-offs (depend on applications and seats)"]
+  },
+  "actual_shortlist_cutoffs": [],
+  "dates": {"shortlist_release": "Tentatively by 20-25 February 2026 (2026-28)", "interviews": "13-16 March 2026 (Noida and Kanpur)", "application": "25 Dec 2025 - extended to 10 Feb 2026"},
+  "guide_check": [
+    {"claim": "Gate Gen/EWS/OBC 80, SC/ST/PwD 55 overall, no sectional", "verdict": "confirmed", "correct_value": "", "evidence": "mba-admission-process page (2026-28)"},
+    {"claim": "Maths required", "verdict": "confirmed", "correct_value": "Bachelor's 'with Mathematics as one of the subjects'; also 65% in X and XII for GEN/EWS/OBC (guide omits this gate)", "evidence": "same page"},
+    {"claim": "Effective cutoff ~90-93", "verdict": "not_verifiable", "correct_value": null, "evidence": "No official actual cut-offs published"}
+  ],
+  "notes": "Only 2026-28 policy published; 2027-29 (CAT 2026) not out. Programme runs from DoMS (old IME URL redirects to same content). SC/ST group is processed independently of GN/EWS/OBC group. The 65% Class X/XII gate does not appear for SC/ST/PWD."
+}

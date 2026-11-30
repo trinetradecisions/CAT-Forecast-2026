@@ -1,0 +1,46 @@
+{
+  "college": "IIM Udaipur",
+  "programme": "MBA (two-year)",
+  "cycle": "2026-28",
+  "cycle_note": "Official MBA Admission Policy page describes the '16th MBA Batch (2026-28)' (CAT 2025), last modified 2026-01-08. No 2027-29 (17th batch) policy published as of 2026-11-30.",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "IIM Udaipur MBA Admissions - MBA Admission Policy (16th batch 2026-28)", "url": "https://mba.iimu.ac.in/admissions/", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_udaipur/mba-admissions-page_2026-11-30.html"}
+  ],
+  "eligibility": {
+    "degree": "CAT eligibility (bachelor's degree); CA/ICWA/CS without bachelor's: average of Inter and Final %; CGPA converted per university norm, else CGPA as % of max",
+    "min_grad_pct": {"general": null, "sc_st_pwd": null},
+    "other_gates": ["Meet BOTH overall and sectional CAT percentile cut-offs for category", "Mandatory online registration after emailed invitation (non-registrants not considered)"]
+  },
+  "min_cutoffs": {
+    "source_note": "Cut-off table, 2026-28 policy, Step-1. Policy: if shortlisted numbers are less (or more) than required category-wise, 'the overall as well as section-wise minimum score, would be reduced (or increased)'.",
+    "general": {"overall": 94, "varc": 75, "dilr": 75, "qa": 75},
+    "ews": {"overall": 81, "varc": 55, "dilr": 55, "qa": 55},
+    "nc_obc": {"overall": 81, "varc": 52, "dilr": 52, "qa": 52},
+    "sc": {"overall": 66, "varc": 45, "dilr": 45, "qa": 45},
+    "st": {"overall": 42, "varc": 25, "dilr": 25, "qa": 30},
+    "pwd": {"overall": 42, "varc": 25, "dilr": 25, "qa": 30, "label": "DAP"},
+    "female_or_other_relaxations": null
+  },
+  "composite_score": {
+    "published": false,
+    "formula": "Shortlisting (Step 2) 'based on the candidate's CAT 2025 score and profile (profile includes 10th, 12th, graduation, work experience and gender diversity details as provided in CAT application form)' - weights/tables NOT published. Final merit (post-PI): Normalised CAT Score 55% (CAT score / max CAT score among candidates who applied to IIMU and attended PI; score, not percentile) + PI 25% + Profile 20% (Academic Profile 6, Work Experience 6, Diversity 8).",
+    "components": [],
+    "work_ex": {"cutoff_date": "2026-01-31", "rule": "Completed months = floor(total days across tenures / 30), after minimum qualification; excludes internships, projects, part-time, pre-graduation, articleship, unpaid/fellowship, cash/UPI-paid jobs. Points table not published.", "unit": "months"},
+    "gender_diversity": "Part of profile; not quantified for shortlisting",
+    "academic_diversity": "Part of profile (Diversity 8 in final merit); not quantified",
+    "pool_dependent_constants": ["Number of PI calls per category (cutoffs move to hit it)", "Unpublished shortlisting profile weights"]
+  },
+  "actual_shortlist_cutoffs": [],
+  "actual_shortlist_cutoffs_note": "No official RTI/last-call data found.",
+  "dates": {"shortlist_release": null, "interviews": null, "pi_locations_2026_28": "Bangalore, Delhi, Mumbai, IIM Udaipur campus"},
+  "intake": "Planned batch size 375 (2026-28)",
+  "guide_check": [
+    {"claim": "General 94 / 75-75-75", "verdict": "confirmed", "correct_value": null, "evidence": "MBA Admission Policy page, Step-1 table"},
+    {"claim": "EWS, NC-OBC, SC, ST, PwD: — (not given)", "verdict": "wrong", "correct_value": "EWS 81/55-55-55; NC-OBC 81/52-52-52; SC 66/45-45-45; ST 42/25-25-30; DAP 42/25-25-30 (VARC-DILR-QA)", "evidence": "Step-1 table"},
+    {"claim": "Independent process (standalone)", "verdict": "confirmed", "correct_value": "Own registration, shortlist and PI; not in JAP/CAP for 2026-28", "evidence": "Policy page"},
+    {"claim": "Model via gates + effective threshold scaling only", "verdict": "wrong", "correct_value": "Stage-2 shortlist also uses profile (10th, 12th, graduation, work-ex, gender) per policy, weights unpublished", "evidence": "Step-2 text"},
+    {"claim": "Values apply to 2027-29", "verdict": "not_verifiable", "correct_value": "Only 2026-28 published", "evidence": "Policy page header '16th MBA Batch (2026-28)'"}
+  ],
+  "notes": "Two-step: (1) gate + mandatory registration, (2) CAT score + profile shortlist (unpublished weights). Final merit uses CAT SCALED SCORE normalised by max among PI attendees, not percentile. Work-ex counted to 31 Jan 2026 for 2026-28."
+}

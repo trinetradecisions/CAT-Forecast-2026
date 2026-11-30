@@ -1,0 +1,50 @@
+{
+  "college": "IIM Sambalpur",
+  "programme": "MBA (separate MBA-BA policy exists; latest MBA-BA PDF linked is 2025-27)",
+  "cycle": "2026-28",
+  "cycle_note": "Latest official document is 'Admission Policy for 12th Batch of MBA (2026-28)' (CAT 2025), uploaded 2026/01. No 2027-29 policy on iimsambalpur.ac.in/admissions/mba-mba-ba as of 2026-11-30.",
+  "process": "own shortlist",
+  "sources": [
+    {"title": "IIM Sambalpur Admission Policy for 12th Batch of MBA (2026-28)", "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf", "type": "official", "accessed": "2026-11-30", "local": "data/shortlist/raw/iim_sambalpur/MBA-2026-28-Admission-Policy-1.pdf"},
+    {"title": "IIM Sambalpur MBA / MBA-BA admissions page", "url": "https://iimsambalpur.ac.in/admissions/mba-mba-ba", "type": "official", "accessed": "2026-11-30"}
+  ],
+  "eligibility": {
+    "degree": "CAT eligibility (bachelor's degree); CA/ICWA/CS without bachelor's: average of Inter and Final %",
+    "min_grad_pct": {"general": null, "sc_st_pwd": null},
+    "other_gates": ["Must have selected IIM Sambalpur as a preference in the CAT registration form", "Positive (greater than zero) scaled score in all CAT sections", "No sectional percentile cut-off", "Must submit IIM Sambalpur online application by deadline"]
+  },
+  "min_cutoffs": {
+    "source_note": "Table 1: Minimum percentiles applicable to CAT 2025 for IIM Sambalpur MBA 2026-28 batch (overall only). 'may be increased / lowered / relaxed to ensure enough candidates for each of the categories'.",
+    "general": {"overall": 90, "varc": null, "dilr": null, "qa": null},
+    "ews": {"overall": 80, "varc": null, "dilr": null, "qa": null},
+    "nc_obc": {"overall": 75, "varc": null, "dilr": null, "qa": null},
+    "sc": {"overall": 55, "varc": null, "dilr": null, "qa": null},
+    "st": {"overall": 40, "varc": null, "dilr": null, "qa": null},
+    "pwd": {"overall": 40, "varc": null, "dilr": null, "qa": null, "label": "DAP"},
+    "female_or_other_relaxations": "# For male candidates having at least one year of relevant work experience, and for all the female candidates, the minimum overall percentile in the General Category will be reduced to 85"
+  },
+  "composite_score": {
+    "published": true,
+    "formula": "Pre-PI Score (out of 75) = CAT score 40 + Class X 3 + Class XII 3 + Graduation 4 + Work Experience 20 + Gender Diversity 5. CAT Score = 0.31*Overall Percentile + 0.03*Percentile in VARC section + 0.03*Percentile in QA section + 0.03*Percentile in DILR section. 'a certain number of candidates ... in each category will be invited' to PI.",
+    "components": [
+      {"name": "CAT", "weight": 40, "basis": "0.31*Overall pct + 0.03*VARC pct + 0.03*QA pct + 0.03*DILR pct", "notes": "Percentiles, not scores"},
+      {"name": "Class X", "weight": 3, "table": [{"from": null, "to": 75, "to_exclusive": true, "points": 0}, {"from": 75, "to": 80, "points": 0.75}, {"from": 80, "to": 85, "points": 1.5}, {"from": 85, "to": 90, "points": 2.25}, {"from": 90, "to": null, "points": 3}], "notes": "Ranges printed '>= a and < b'; all subjects on marksheet; no board normalisation"},
+      {"name": "Class XII", "weight": 3, "table": [{"from": null, "to": 75, "to_exclusive": true, "points": 0}, {"from": 75, "to": 80, "points": 0.75}, {"from": 80, "to": 85, "points": 1.5}, {"from": 85, "to": 90, "points": 2.25}, {"from": 90, "to": null, "points": 3}], "notes": ">= lower, < upper"},
+      {"name": "Graduation", "weight": 4, "table": [{"from": null, "to": 75, "to_exclusive": true, "points": 0}, {"from": 75, "to": 80, "points": 1}, {"from": 80, "to": 85, "points": 2}, {"from": 85, "to": 90, "points": 3}, {"from": 90, "to": null, "points": 4}], "notes": "Final-year: completed semesters; CGPA per university norm else % of max"}
+    ],
+    "work_ex": {"cutoff_date": "2025-12-31", "rule": "<12 months: 0; 12: 5; 18: 10; 24: 15; 30: 20; 36: 15; 42: 10; 48: 5; >48: 0; linear interpolation between listed points (relevant, post-graduation, completed months)", "unit": "months"},
+    "gender_diversity": "5 marks to female and transgender candidates only",
+    "academic_diversity": null,
+    "pool_dependent_constants": ["Number of PI invitations per category"]
+  },
+  "final_selection_note": "Final merit (100) = Pre-PI components (75) + Personal Interview 25 (normalized; minimum PI score at IIM Sambalpur's discretion).",
+  "actual_shortlist_cutoffs": [],
+  "actual_shortlist_cutoffs_note": "No official RTI/last-call data found.",
+  "dates": {"shortlist_release": "Stage-1 email in January 2026 (2026-28 cycle)", "interviews": "Online / hybrid mode"},
+  "intake": "approx. 320 (2026-28)",
+  "guide_check": [
+    {"claim": "Sambalpur is a standalone process", "verdict": "confirmed", "correct_value": null, "evidence": "2026-28 policy"},
+    {"claim": "Model via Section 3 gates + effective threshold scaling (no Sambalpur gates given in the table)", "verdict": "wrong", "correct_value": "Overall-only minima Gen 90 (85 for females and males with >=1 yr work-ex), EWS 80, NC-OBC 75, SC 55, ST 40, DAP 40; then a fully published Pre-PI score out of 75 drives PI calls", "evidence": "Table 1, paras 10-18"}
+  ],
+  "notes": "Fully specified pre-PI formula (only pool-dependent piece is the number of PI calls per category). Work-ex carries 20/75 of the pre-PI score, peaking at 30 months."
+}

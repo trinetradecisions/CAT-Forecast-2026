@@ -13,7 +13,7 @@
   --color-accent: #f5a524;       /* marigold */
   --color-accent-strong: #ffbd4a;
   --color-accent-soft: #2a2a3a;  /* marigold wash on ink */
-  --color-warn: #e8675a;         /* red pen */
+  --color-warn: #f2796d;         /* red pen (lightened for 4.5:1 contrast on warn-soft) */
   --color-warn-soft: #3a2433;
   --color-good: #7fd1a8;
   --color-good-soft: #1b3338;

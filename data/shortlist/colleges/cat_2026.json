@@ -1,0 +1,70 @@
+{
+  "exam": "CAT 2026",
+  "admission_cycle": "2027-29",
+  "accessed": "2026-11-30",
+  "access_note": "iimcat.ac.in returns only a JavaScript shell to automated clients (no notice text, no press-release links could be read via curl/WebFetch). All values below are therefore from news reports that cite the official CAT notice / IIM Indore data; none could be read first-hand from iimcat.ac.in.",
+  "conducting_iim": {
+    "value": "IIM Indore",
+    "convenor": "Prof. Aditya Billore (reported)",
+    "source": "Careers360 news 2026-07-25 citing CAT 2026 notification on iimcat.ac.in; collegedekho 2026-10-09; freepressjournal",
+    "source_type": "reported (citing official notice)",
+    "urls": ["https://news.careers360.com/iim-cat-notification-out-iimcat-ac-in-registration-from-august-3-eligibility-exam-date-test-centres-reservation/amp", "https://www.freepressjournal.in/amp/indore/after-five-years-indian-institute-of-management-indore-to-conduct-cat-again"]
+  },
+  "exam_date": {
+    "value": "2026-11-29",
+    "detail": "Sunday, three sessions, computer-based, ~170 test cities",
+    "source": "Careers360 news 2026-07-25 (citing notification); Careers360 news 2026-10-08",
+    "source_type": "reported (citing official notice)",
+    "urls": ["https://news.careers360.com/iim-cat-notification-out-iimcat-ac-in-registration-from-august-3-eligibility-exam-date-test-centres-reservation/amp", "https://news.careers360.com/cat-2026-registration-falls-284-lakh-37-down-last-year-exam-on-nov-29-iim-indore-management-b-schools-admissions-institutes-mba"]
+  },
+  "registration_window": {"value": "2026-08-03 10:00 to 2026-09-15 17:00 (later reported extended to 2026-09-22)", "source_type": "reported", "urls": ["https://news.careers360.com/cat-2026-registration-last-date-extended-september-22-apply-iimcat-ac-in-mba-pg-management-admissions-iim-applications-deadline/amp"]},
+  "duration": {"value": "120 minutes, 40 minutes per section, no switching between sections", "source_type": "reported", "urls": ["https://news.careers360.com/cat-2026-registration-falls-284-lakh-37-down-last-year-exam-on-nov-29-iim-indore-management-b-schools-admissions-institutes-mba"]},
+  "sections": {
+    "official_status": "Not officially pre-announced. The CAT notice does not publish question counts; counts below are post-exam reports from coaching institutes (slot 1).",
+    "varc": {"questions": 24, "max_marks": 72, "non_mcq_reported": 6},
+    "dilr": {"questions": 22, "max_marks": 66, "non_mcq_reported": "9-10"},
+    "qa": {"questions": 22, "max_marks": 66, "non_mcq_reported": 8},
+    "total": {"questions": 68, "max_marks": 204},
+    "source_type": "reported",
+    "urls": ["https://www.careerlauncher.com/cat/analysis-cut-off/2026/slot1/"]
+  },
+  "marking_scheme": {
+    "value": "+3 correct; -1 wrong MCQ; 0 for wrong non-MCQ (TITA) and unattempted",
+    "source_type": "reported (coaching sites; consistent with CAT 2024/2025 pattern). Not read in an official 2026 document.",
+    "urls": ["https://drupal.mbauniverse.com/node/1342"]
+  },
+  "registered": {
+    "value": 284000,
+    "precision": "2.84 lakh (rounded; no exact count found)",
+    "source": "IIM Indore official data as reported by Careers360 (2026-10-08) and collegedekho (2026-10-09); 3.7% below CAT 2025 (~2.95 lakh)",
+    "source_type": "reported (citing official data)",
+    "urls": ["https://news.careers360.com/cat-2026-registration-falls-284-lakh-37-down-last-year-exam-on-nov-29-iim-indore-management-b-schools-admissions-institutes-mba", "https://www.collegedekho.com/news/cat-2026-registrations-count-dipped-trends-80231/"]
+  },
+  "appeared": {"value": null, "note": "Not announced as of 2026-11-30 (searched news; IIMs usually release it with results)."},
+  "result_date": {"value": "First week of January 2027 (tentative)", "source_type": "reported (citing notification)", "urls": ["https://news.careers360.com/iim-cat-notification-out-iimcat-ac-in-registration-from-august-3-eligibility-exam-date-test-centres-reservation/amp"]},
+  "score_validity": "Until 2027-12-31 (reported, citing notification)",
+  "score_reporting": {
+    "value": "Score card gives section-wise and overall scaled scores and section-wise and overall percentiles. Raw scores across the three sessions are normalised (equipercentile equating, as described on iimcat.ac.in in past years) and then scaled; the 2026 normalisation note could not be read because iimcat.ac.in is not machine-readable.",
+    "source_type": "reported / past-cycle practice; not verified for 2026",
+    "note": "The topper's scaled score (S_max) and score-to-percentile tables are only known after results."
+  },
+  "prior_years_reported": {
+    "cat_2025": {"conducted_by": "IIM Kozhikode", "registered": "~2.95 lakh (1.10 lakh women, 1.85 lakh men, 9 transgender)", "appeared": "~2.58 lakh"},
+    "cat_2024": {"conducted_by": "IIM Calcutta", "registered": "3.29 lakh", "appeared": "2.93 lakh"},
+    "cat_2023": {"conducted_by": "IIM Lucknow", "registered": "~3.3 lakh"},
+    "source_type": "reported",
+    "urls": ["https://news.careers360.com/cat-2026-registration-falls-284-lakh-37-down-last-year-exam-on-nov-29-iim-indore-management-b-schools-admissions-institutes-mba", "https://www.collegedekho.com/news/cat-2026-registrations-count-dipped-trends-80231/"]
+  },
+  "guide_check": [
+    {"claim": "Conducting institute IIM Indore", "verdict": "confirmed", "evidence": "news reports citing CAT 2026 notification (iimcat.ac.in not machine-readable)"},
+    {"claim": "Exam on November 29, 2026, 3 slots, 120 min, 40 min per section", "verdict": "confirmed", "evidence": "Careers360 2026-07-25 and 2026-10-08"},
+    {"claim": "68 questions, 204 marks; VARC 24/72, DILR 22/66, QA 22/66", "verdict": "confirmed (reported only)", "correct_value": "same, per post-exam slot-1 analysis; not an official figure", "evidence": "careerlauncher slot-1 analysis"},
+    {"claim": "+3 / -1 MCQ / 0 TITA", "verdict": "not_verifiable", "correct_value": "reported by coaching sites, not in a readable official 2026 document"},
+    {"claim": "Registered > 3.3 lakh, up ~11.9% vs CAT 2025", "verdict": "wrong", "correct_value": "2.84 lakh registered, down 3.7% vs CAT 2025 (~2.95 lakh)", "evidence": "IIM Indore data via Careers360 2026-10-08"},
+    {"claim": "CAT 2025 ~2.95 lakh registered", "verdict": "confirmed (reported)"},
+    {"claim": "CAT 2024 3,29,247 registered, 2,93,212 appeared", "verdict": "confirmed (reported, rounded to 3.29 / 2.93 lakh)"},
+    {"claim": "CAT 2023 ~3.28 lakh registered, ~2.88 lakh appeared", "verdict": "partly not_verifiable", "correct_value": "~3.3 lakh registered reported; appeared figure not checked"},
+    {"claim": "Working N_appeared for CAT 2026 ~2.93-2.95 lakh", "verdict": "wrong", "correct_value": "No official appeared count yet; registrations are 2.84 lakh, so appeared must be below that (CAT 2025 ratio 2.58/2.95 = 87%)"},
+    {"claim": "Sources cracku/pw/testbook/hitbullseye called 'verified'", "verdict": "wrong", "correct_value": "these are coaching/aggregator sites, not official"}
+  ]
+}

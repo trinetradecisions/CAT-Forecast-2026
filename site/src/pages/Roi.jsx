@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useData } from "../lib/data.js";
 import { computeRoi, money } from "../lib/roi.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
@@ -9,7 +9,10 @@ const CATS = [["All", "All colleges"], ["IIM", "IIMs"], ["Private", "Private"], 
 
 export default function Roi() {
   const { data, error } = useData("colleges");
-  const [f, setF] = useState(DEFAULTS);
+  const [f, setF] = useState(() => {
+    try { return { ...DEFAULTS, ...JSON.parse(localStorage.getItem("roi-inputs-v1") || "{}") }; } catch { return DEFAULTS; }
+  });
+  useEffect(() => { try { localStorage.setItem("roi-inputs-v1", JSON.stringify(f)); } catch { /* private mode */ } }, [f]);
   const [cat, setCat] = useState("All");
   const [q, setQ] = useState("");
   const [open, setOpen] = useState(null);
@@ -68,8 +71,8 @@ export default function Roi() {
           <Field label="Pay rise when you switch" unit="%" hint="instead of the normal raise that year" value={f.jump} onChange={set("jump")} step="1" disabled={!Number(f.every)} />
           <Field label="Living costs during the MBA" unit="₹ lakh/yr" hint="mess, travel, personal (not in the fee)" value={f.living} onChange={set("living")} step="0.25" />
           <Field label="One-time costs" unit="₹ lakh" hint="laptop, applications, moving" value={f.oneTime} onChange={set("oneTime")} step="0.25" />
-          <label className="block">
-            <span className="block text-[13px] font-medium text-ink">Count income tax</span>
+          <div className="block" role="group" aria-labelledby="tax-label">
+            <span id="tax-label" className="block text-[13px] font-medium text-ink">Count income tax</span>
             <span className="mt-1 flex rounded-md border border-rule p-0.5">
               {[[true, "After tax"], [false, "Before tax"]].map(([v, l]) => (
                 <button key={l} type="button" onClick={() => setF((s) => ({ ...s, tax: v }))} aria-pressed={f.tax === v}
@@ -77,7 +80,7 @@ export default function Roi() {
               ))}
             </span>
             <span className="mt-1 block text-[12px] text-muted">new tax regime, FY 2025-26 slabs</span>
-          </label>
+          </div>
           <Field label="Value future money at" unit="%/yr" hint="0 = ignore; 6-7% ≈ inflation or what savings earn" value={f.discount} onChange={set("discount")} step="0.5" />
           <label className="block">
             <span className="block text-[13px] font-medium text-ink">Compare over</span>
@@ -161,7 +164,7 @@ function Group({ title, tone, count, note, children }) {
     <section className="mt-6" aria-label={title}>
       <div className="mb-1 flex items-baseline gap-3">
         <h2 className={`text-[22px] ${tone === "good" ? "text-good" : "text-warn"}`}>{title}</h2>
-        <span className="text-[14px] text-muted tnum">{count} colleges</span>
+        <span className="text-[14px] text-muted tnum">{count} {count === 1 ? "college" : "colleges"}</span>
       </div>
       <p className="mb-3 text-[13.5px] text-muted">{note}</p>
       {count > 0 && (

@@ -49,13 +49,13 @@ export function SignupForm({ page, product, button = "Get notified", doneText, c
       <form onSubmit={submit} className={`mt-3 grid gap-3 ${stacked ? "grid-cols-[1fr_auto]" : "sm:grid-cols-[1.3fr_1fr_auto]"}`} noValidate>
         <label className="block">
           <span className="sr-only">Email address</span>
-          <input type="email" required autoComplete="email" placeholder="Your email" value={email} className={input}
+          <input id={`email-${page}`} name="email" type="email" required autoComplete="email" placeholder="Your email" value={email} className={input}
                  onChange={(e) => { setEmail(e.target.value); if (status !== "sending") setStatus("idle"); }} />
         </label>
         {!stacked && (
         <label className="block">
             <span className="sr-only">{collegePlaceholder}</span>
-            <input type="text" maxLength={100} placeholder={collegePlaceholder} value={college} className={input}
+            <input id={`college-${page}`} name="college" type="text" maxLength={100} placeholder={collegePlaceholder} value={college} className={input}
                    onChange={(e) => setCollege(e.target.value)} />
           </label>
         )}
@@ -83,10 +83,10 @@ export default function Signup({ page, className = "" }) {
     <section aria-labelledby="signup-h" className={`rounded-[5px] border border-accent/30 bg-card px-6 py-5 ${className}`}>
       <h2 id="signup-h" className="text-[22px] text-ink">Will you get an IIM call?</h2>
       <p className="mt-1 max-w-3xl text-[15px] leading-relaxed text-ink-soft">
-        Our free shortlist predictor opens when CAT results come out in early January. Leave your email and we'll tell you the day it's live.
-        Meanwhile, see <a href="#/mba-roi" className="font-semibold">which colleges are worth the money</a>.
+        <a href="#/call-predictor" className="font-semibold">Check your calls now</a> against 29 colleges' official shortlisting rules.
+        Leave your email and we'll tell you when CAT results are out and cut-offs are updated.
       </p>
-      <SignupForm page={page} product="CAT shortlist predictor" button="Notify me" doneText="We'll email you the day the shortlist predictor opens." />
+      <SignupForm page={page} product="Results-day alert" button="Notify me" doneText="We'll email you when CAT results are out." />
     </section>
   );
 }

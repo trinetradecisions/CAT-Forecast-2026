@@ -52,7 +52,8 @@ def profile_text(p):
     if p.get("ug"): bits.append(p["ug"])
     if p.get("fresher") is True or p.get("work_ex_months") == 0: bits.append("fresher")
     elif p.get("work_ex_months"):
-        m = p["work_ex_months"]; bits.append(f"{m} months' work experience" if m < 24 else f"{m / 12:g} years' work experience")
+        m = int(round(p["work_ex_months"])); y, mo = divmod(m, 12)
+        bits.append(f"{m} months of work experience" if m < 24 else f"{y} years{f' {mo} month' + ('s' if mo > 1 else '') if mo else ''} of work experience")
     if p.get("work_area"): bits.append(p["work_area"])
     return ", ".join(bits) or "Profile not stated"
 
