@@ -207,6 +207,8 @@ function ResultsTable({ colleges, f, mode, ready, open, setOpen }) {
   const need = mode === "need";
   const cols = need ? 7 : 8;
   const rows = colleges.map((c) => ({ c, n: neededPercentile(c, f), r: ready ? predict(c, f) : null }));
+  // Which colleges' cut-off (as shown in this mode) is reported or unverified, for the legend
+  const srcList = (src) => rows.filter(({ n, r }) => (mode === "call" && r?.compare ? r.compare.source : n.source) === src).map(({ c }) => c.name);
   const hasProfile = Number(f.p10) > 0 && Number(f.p12) > 0 && gradPct(f) > 0;
   const counts = rows.reduce((t, { n, r }) => {
     const b = n.kind === "ineligible" ? "ineligible" : r?.band;
@@ -265,11 +267,16 @@ function ResultsTable({ colleges, f, mode, ready, open, setOpen }) {
           })}
         </table>
       </div>
-      <p className="mt-2 text-[12.5px] leading-relaxed text-muted">
-        {need
-          ? `"~" is an estimate. "at least" is the official minimum, where there's no cut-off to work back from: clearing it gets you considered, not called. "r" marks a cut-off reported from an RTI reply; "u" a figure from a third-party compilation we haven't verified. Cut-offs are on each college's own scale. Click a college for the working and the source.`
-          : `"r" marks a cut-off reported from an RTI reply, not published by the institute. Minimums in red are ones you don't clear. Click a college for the working and the official source.`}
-      </p>
+      <div className="mt-2 space-y-1 text-[12.5px] leading-relaxed text-muted">
+        <p>
+          {need
+            ? `"~" is an estimate. "at least" is the official minimum, where there's no cut-off to work back from: clearing it gets you considered, not called.`
+            : "Minimums in red are ones you don't clear."}{" "}
+          Cut-offs are on each college's own scale and are the institute's own figures unless listed below. Click a college for the working and the source.
+        </p>
+        {srcList("reported").length > 0 && <p><strong className="font-bold">Reported cut-offs</strong> (from RTI replies posted by coaching sites, not the institute): {srcList("reported").join(", ")}.</p>}
+        {srcList("third-party").length > 0 && <p><strong className="font-bold">Unverified cut-offs</strong> (third-party compilation or aggregator sites): {srcList("third-party").join(", ")}.</p>}
+      </div>
     </section>
   );
 }
@@ -286,7 +293,7 @@ function Row({ c, n, r, f, mode, cols, open, toggle }) {
     : n.kind === "minimum" && n.gate?.o != null ? `at least ${fmt(n.gate.o)}`
     : n.kind === "minimum" && n.gate?.v != null ? `${fmt(Math.max(n.gate.v, n.gate.d ?? 0, n.gate.q ?? 0))}+ each section` : null;
   const score = r?.composite ? `${fmt(r.composite.total, r.composite.max === 1 ? 3 : 2)} / ${r.composite.max}` : r && n.kind === "percentile" ? `${f.pOverall} %ile` : null;
-  const mark = (src) => (src === "reported" ? " r" : src === "third-party" ? " u" : "");
+  const mark = () => "";
   const unit = (v, max) => (max ? `${fmt(v, max === 1 ? 3 : 2)} / ${max}` : `${fmt(v)} %ile`);
   const cmp = r?.compare;
   const cut = cmp ? `${unit(cmp.cutoff, cmp.kind === "score" ? r.composite.max : null)}${mark(cmp.source)}`
