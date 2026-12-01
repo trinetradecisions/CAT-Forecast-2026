@@ -82,6 +82,15 @@ main li[class*="bg-card"][class*="border"]:hover, main a[class*="bg-card"][class
 }
 a[class*="bg-accent "]:hover, button[class*="bg-accent "]:not(:disabled):hover { transform: translateY(-1px); box-shadow: 0 6px 16px -8px var(--color-accent); }
 tbody tr { transition: background-color 150ms; }
+/* Home headline: words rise out of a blur one by one, then an underline sweeps under the last phrase. */
+@keyframes word-in { from { opacity: 0; transform: translateY(0.35em); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes sweep { to { background-size: 100% 0.07em; } }
+.word { display: inline-block; opacity: 0; animation: word-in 650ms cubic-bezier(0.16, 1, 0.3, 1) var(--d, 0ms) forwards; }
+.sweep {
+  background-image: linear-gradient(var(--color-accent), var(--color-accent)); background-repeat: no-repeat;
+  background-position: 0 94%; background-size: 0% 0.07em; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  animation: sweep 800ms cubic-bezier(0.65, 0, 0.35, 1) var(--d, 0ms) forwards;
+}
 
 /* Light mode: warm paper, ink text, a deeper marigold so links and buttons keep 4.5:1 contrast. */
 html[data-theme="light"] {

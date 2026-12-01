@@ -3,6 +3,16 @@ import { CONTACT_EMAIL, Disclaimer, Loading } from "../components/ui.jsx";
 
 // After CAT 2026 (exam on 29 Nov 2026) the site leads with what aspirants need next, in the order they need it:
 // calls (results, January) -> interviews (Feb-Apr) -> choosing a college (Apr-May). The forecast moves down as practice.
+// Headline words rise in one after another out of a soft blur; screen readers get the h1's aria-label instead.
+function Words({ text, start, accent = false }) {
+  return text.split(" ").map((w, i) => (
+    <span key={i} aria-hidden="true">
+      {i > 0 && " "}
+      <span className={`word ${accent ? "text-accent" : ""}`} style={{ "--d": `${120 + (start + i) * 110}ms` }}>{w}</span>
+    </span>
+  ));
+}
+
 export default function Home() {
   const { data, error } = useData("summary");
   const extra = useData("interviews", "colleges"); // counts only; the page doesn't wait for these larger files
@@ -13,10 +23,12 @@ export default function Home() {
 
   return (
     <div>
-      <section className="mb-12 border-b border-rule pb-14 pt-6 sm:pb-16 sm:pt-10">
+      <section data-no-reveal className="mb-12 border-b border-rule pb-14 pt-6 sm:pb-16 sm:pt-10">
         <p className="mb-6 text-[15px] text-muted">CAT 2026 was held on 29 November. Results are expected in early January.</p>
-        <h1 className="max-w-[14ch] text-[46px] text-heading sm:text-[72px] lg:text-[88px]">
-          CAT is done. Here's what comes next.
+        <h1 aria-label="CAT is done. Here's what comes next." className="max-w-[14ch] text-[46px] text-heading sm:text-[72px] lg:text-[88px]">
+          <Words text="CAT is done." start={0} />{" "}
+          <Words text="Here's" start={3} />{" "}
+          <span className="sweep" style={{ "--d": "1100ms" }}><Words text="what comes next." start={4} accent /></span>
         </h1>
         <p className="mt-8 max-w-[62ch] text-[18px] leading-relaxed text-ink-soft">
           We're with you from your CAT score to your IIM offer. Free tools for each step: find out if you're likely to get calls,
