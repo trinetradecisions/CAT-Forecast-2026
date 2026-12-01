@@ -1,6 +1,6 @@
 import { track } from "@vercel/analytics";
 import { CONTACT_EMAIL, PageHeader } from "../components/ui.jsx";
-import { fmtCount, useCounter } from "../lib/counter.js";
+import { CountUp, useCounter } from "../lib/counter.js";
 
 // All books are hosted in public/casebooks/. The clubs have shared them publicly (LinkedIn); each card credits its club.
 const OTHER_BOOKS = [
@@ -91,7 +91,7 @@ export default function Casebooks() {
         Casebooks, case guides and guesstimate books from the consulting clubs of IIMs, ISB, IITs and SRCC, in one place. Free, no sign-up. All rights belong to the clubs that made them.
       </PageHeader>
       {count != null && (
-        <p className="-mt-4 mb-10 text-[16px] text-ink-soft"><strong className="font-serif text-[22px] text-ink tnum">{fmtCount(count)}</strong> have downloaded so far</p>
+        <p className="anim-fade -mt-4 mb-10 text-[16px] text-ink-soft"><CountUp value={count} className="font-serif text-[22px] text-ink tnum" /> have downloaded so far</p>
       )}
 
       <section aria-labelledby="dl-h">

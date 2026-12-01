@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useData } from "../lib/data.js";
-import { fmtCount, useCounter } from "../lib/counter.js";
+import { CountUp, useCounter } from "../lib/counter.js";
 import { BANDS, CATS, DISCIPLINES, FORMULA_NOTES, degreeWarnings, gradPct, mathsDefault, neededPercentile, overallScaled, predict } from "../lib/shortlist.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
 
@@ -49,10 +49,10 @@ export default function Shortlist() {
         ))}
       </div>
       <header className="mb-8 max-w-3xl">
-        {checks != null && <p className="mb-3 text-[15px] text-ink-soft"><strong className="font-serif text-[20px] text-ink tnum">{fmtCount(checks)}</strong> have checked their calls</p>}
+        {checks != null && <p className="anim-fade mb-3 text-[15px] text-ink-soft"><CountUp value={checks} className="font-serif text-[20px] text-ink tnum" /> have checked their calls</p>}
         {mode === "need" ? (
           <>
-            <h1 className="text-[34px] text-ink sm:text-[44px]">What percentile do you need?</h1>
+            <h1 key="need" className="anim-in text-[34px] text-ink sm:text-[44px]">What percentile do you need?</h1>
             <p className="mt-3 text-[17px] leading-relaxed text-ink-soft">
               Enter your profile, no CAT scores needed. For each of {n} IIMs, IIT B-schools and others we show the minimum percentiles
               for your category and, where the college publishes its formula and last year's cut-off, the overall percentile your
@@ -61,7 +61,7 @@ export default function Shortlist() {
           </>
         ) : (
           <>
-            <h1 className="text-[34px] text-ink sm:text-[44px]">Will you get the call?</h1>
+            <h1 key="call" className="anim-in text-[34px] text-ink sm:text-[44px]">Will you get the call?</h1>
             <p className="mt-3 text-[17px] leading-relaxed text-ink-soft">
               Enter your CAT 2026 percentiles and profile. We check them against the shortlisting rules of {n} IIMs, IIT B-schools and
               others, taken from each institute's own admission documents. Use your expected percentiles now, your scorecard in January.
@@ -148,7 +148,7 @@ export default function Shortlist() {
       </form>
 
       {shown[mode] && (
-        <div id="results" className="scroll-mt-20">
+        <div id="results" key={mode} className="anim-in scroll-mt-20">
           <ResultsTable colleges={data[0].colleges} f={f} mode={mode} ready={ready} open={open} setOpen={setOpen} />
         </div>
       )}
@@ -358,7 +358,7 @@ function Row({ c, n, r, f, mode, cols, open, toggle }) {
         <tr className="border-b border-rule">
           <td colSpan={cols} className="bg-paper/40 px-5 py-4">
             <div className="sticky left-5 max-w-[calc(100vw-5rem)] sm:max-w-3xl">
-              <Details c={c} n={n} r={r} f={f} mode={mode} />
+              <div className="anim-fade"><Details c={c} n={n} r={r} f={f} mode={mode} /></div>
             </div>
           </td>
         </tr>

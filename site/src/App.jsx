@@ -55,6 +55,7 @@ export default function App() {
 
   const base = "/" + (path.split("/")[1] || "");
   const route = ROUTES.find((r) => r.path === base) || ROUTES[0];
+  useReveal(route.path);
   useEffect(() => {
     const TITLES = {
       "/": "From CAT score to IIM offer: free admission tools | Beyond CAT",
@@ -106,7 +107,9 @@ export default function App() {
 
       <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-5 pb-20 pt-10 sm:px-8 sm:pt-14">
                 <Suspense fallback={<Loading />}>
-          <route.Component path={path} />
+          <div key={route.path} className="anim-page">
+            <route.Component path={path} />
+          </div>
         </Suspense>
         {/* Shortlist-predictor sign-up after the page's own content (Home and the calculator have their own). */}
         {route.path !== "/mba-roi" && route.path !== "/" && route.path !== "/call-predictor" && <Signup page={route.path.slice(1)} className="mt-16" />}
@@ -128,6 +131,41 @@ export default function App() {
       </footer>
     </div>
   );
+}
+
+// Cards and sections fade up as they scroll into view, a few at a time. Content added later (lazy pages, results)
+// is picked up too. With reduced motion on, the CSS makes this instant.
+const REVEAL = "main li[class*='bg-card'], main section, main article, main [data-reveal]";
+function useReveal(page) {
+  useEffect(() => {
+    const main = document.getElementById("main");
+    // Skip when the tab is in the background (observers and frames are paused there), so nothing stays hidden.
+    if (!main || !("IntersectionObserver" in window) || document.hidden) return;
+    const timers = [];
+    const show = (el, i) => {
+      el.style.setProperty("--d", `${Math.min(i * 60, 300)}ms`);
+      el.classList.add("is-in");
+      timers.push(setTimeout(() => { el.classList.remove("reveal", "is-in"); el.style.removeProperty("--d"); }, 900 + i * 60));
+    };
+    const io = new IntersectionObserver((entries) => {
+      entries.filter((e) => e.isIntersecting).forEach((e, i) => { io.unobserve(e.target); show(e.target, i); });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    const scan = () => {
+      let i = 0;
+      main.querySelectorAll(REVEAL).forEach((el) => {
+        if (el.dataset.revealed || el.closest("table, form, header, [data-no-reveal]")) return;
+        el.dataset.revealed = "1";
+        el.classList.add("reveal");
+        // Already on screen: show it now (staggered); further down: show it when scrolled to.
+        if (el.getBoundingClientRect().top < window.innerHeight * 0.95) { const k = i++; requestAnimationFrame(() => requestAnimationFrame(() => show(el, k))); timers.push(setTimeout(() => show(el, k), 120)); }
+        else io.observe(el);
+      });
+    };
+    scan();
+    const mo = new MutationObserver(scan);
+    mo.observe(main, { childList: true, subtree: true });
+    return () => { io.disconnect(); mo.disconnect(); timers.forEach(clearTimeout); };
+  }, [page]);
 }
 
 function NavLinks({ route, vertical = false }) {
