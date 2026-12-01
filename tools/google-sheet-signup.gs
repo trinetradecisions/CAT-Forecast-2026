@@ -11,10 +11,15 @@
  *
  * After editing this script later, use Deploy > Manage deployments > Edit > New version,
  * so the same URL keeps working.
+ *
+ * Feature requests (home page "Missing a tool?" box) send a `message` and land in a
+ * separate "Requests" tab. They are never de-duplicated: one person can ask for several things.
  */
 
 const SHEET_NAME = "Signups";
 const HEADER = ["Time", "Email", "College", "Product", "Page"];
+const REQUESTS_SHEET = "Requests";
+const REQUESTS_HEADER = ["Time", "Email", "Request", "Page"];
 
 function doPost(e) {
   const p = (e && e.parameter) || {};
@@ -27,6 +32,16 @@ function doPost(e) {
   lock.waitLock(10000);
   try {
     const ss = SpreadsheetApp.getActiveSpreadsheet();
+
+    if (p.message) {
+      const message = String(p.message).trim();
+      if (!message) return reply_("invalid");
+      const req = ss.getSheetByName(REQUESTS_SHEET) || ss.insertSheet(REQUESTS_SHEET);
+      if (req.getLastRow() === 0) req.appendRow(REQUESTS_HEADER);
+      req.appendRow([new Date(), email, clean_(message, 1000), clean_(p.page)]);
+      return reply_("ok");
+    }
+
     const sheet = ss.getSheetByName(SHEET_NAME) || ss.insertSheet(SHEET_NAME);
     if (sheet.getLastRow() === 0) sheet.appendRow(HEADER);
 
@@ -43,8 +58,8 @@ function doPost(e) {
 }
 
 // Limit length and stop values being read as spreadsheet formulas.
-function clean_(v) {
-  const s = String(v || "").slice(0, 100);
+function clean_(v, max) {
+  const s = String(v || "").slice(0, max || 100);
   return /^[=+\-@]/.test(s) ? "'" + s : s;
 }
 

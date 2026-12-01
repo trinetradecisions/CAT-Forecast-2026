@@ -1,5 +1,6 @@
 import { useData } from "../lib/data.js";
 import { CONTACT_EMAIL, Disclaimer, Loading } from "../components/ui.jsx";
+import { FeatureRequest } from "../components/Signup.jsx";
 
 // After CAT 2026 (exam on 29 Nov 2026) the site leads with what aspirants need next, in the order they need it:
 // calls (results, January) -> interviews (Feb-Apr) -> choosing a college (Apr-May). The forecast moves down as practice.
@@ -23,7 +24,8 @@ export default function Home() {
 
   return (
     <div>
-      <section data-no-reveal className="mb-12 border-b border-rule pb-14 pt-6 sm:pb-16 sm:pt-10">
+      <section data-no-reveal className="mb-12 grid items-center gap-10 border-b border-rule pb-14 pt-6 sm:pb-16 sm:pt-10 lg:grid-cols-[minmax(0,1fr)_340px] xl:gap-14">
+        <div>
         <p className="mb-6 text-[15px] text-muted">CAT 2026 was held on 29 November. Results are expected in early January.</p>
         <h1 aria-label="CAT is done. Here's what comes next." className="max-w-[14ch] text-[46px] text-heading sm:text-[72px] lg:text-[88px]">
           <Words text="CAT is done." start={0} />{" "}
@@ -35,6 +37,8 @@ export default function Home() {
           prepare with real interview experiences, and work out which colleges are worth the money.
         </p>
         <Journey />
+        </div>
+        <FeatureRequest page="home" />
       </section>
 
       <section aria-labelledby="next-h">
