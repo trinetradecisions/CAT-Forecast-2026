@@ -1,4 +1,5 @@
 import { CONTACT_EMAIL, PageHeader } from "../components/ui.jsx";
+import { MayaSays } from "../components/Maya.jsx";
 
 // The trust page: where every number comes from, how the tools use it, and what we don't know.
 const LABELS = [
@@ -31,6 +32,8 @@ export default function HowItWorks() {
         An admissions decision is worth lakhs and two years of your life. It deserves real numbers, not forum rumours. This is where
         ours come from, how the tools use them, and what we don't know.
       </PageHeader>
+
+      <MayaSays className="mb-10 max-w-xl">If a number on this site can't be traced to a source, it doesn't go on the site. Here's how that works.</MayaSays>
 
       <section aria-labelledby="labels-h">
         <h2 id="labels-h" className="text-[26px] text-ink">Every figure carries a label</h2>
@@ -80,6 +83,9 @@ export default function HowItWorks() {
           Beyond CAT is an independent project. We're not affiliated with the IIMs, the CAT administration or any coaching institute,
           we don't sell courses, and every tool is free with no sign-up. The counters on the site ("have checked their calls",
           "have downloaded so far") count real clicks.
+        </p>
+        <p className="mt-3 text-[15.5px] leading-relaxed text-ink-soft">
+          Maya, who guides you around the site, is an illustrated character, not a real person or counsellor.
         </p>
         <p className="mt-3 text-[15.5px] leading-relaxed text-ink-soft">
           Found a wrong or outdated number? <a href={`mailto:${CONTACT_EMAIL}?subject=Correction`}>Tell us</a> with the source and

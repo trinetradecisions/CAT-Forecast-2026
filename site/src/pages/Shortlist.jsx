@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useData } from "../lib/data.js";
 import { CountUp, useCounter } from "../lib/counter.js";
+import { MayaSays } from "../components/Maya.jsx";
 import { BANDS, CATS, DISCIPLINES, FORMULA_NOTES, degreeWarnings, gradPct, mathsDefault, neededPercentile, overallScaled, predict } from "../lib/shortlist.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
 
@@ -70,6 +71,13 @@ export default function Shortlist() {
         )}
       </header>
 
+      <MayaSays className="mb-5 max-w-xl">
+        {shown[mode]
+          ? "Here's where you stand. Tap any college to see every step of my working and the source."
+          : mode === "need"
+            ? `Tell me about your marks and work experience, then press Predict now. I'll work out the percentile you'd need at all ${n} colleges.`
+            : `Add your percentiles and profile, then press Predict now. I'll check them against all ${n} colleges' rules.`}
+      </MayaSays>
       <form className="rounded-[5px] border border-rule bg-card p-5 sm:p-6" onSubmit={onPredict} aria-label={mode === "call" ? "Your CAT and profile" : "Your profile"}>
         {mode === "call" && (
           <fieldset className="mb-6 grid min-w-0 gap-4 sm:grid-cols-2 lg:grid-cols-5">
