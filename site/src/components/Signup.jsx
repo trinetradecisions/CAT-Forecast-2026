@@ -150,10 +150,10 @@ export default function Signup({ page, className = "" }) {
   if (!SIGNUP_URL) return null;
   return (
     <section aria-labelledby="signup-h" className={`rounded-[5px] border border-accent/30 bg-card px-6 py-5 ${className}`}>
-      <h2 id="signup-h" className="text-[22px] text-ink">Will you get an IIM call?</h2>
+      <h2 id="signup-h" className="text-[22px] text-ink">Get an email when CAT results are out</h2>
       <p className="mt-1 max-w-3xl text-[15px] leading-relaxed text-ink-soft">
-        <a href="/call-predictor" className="font-semibold">Check your calls now</a> against 29 colleges' official shortlisting rules.
-        Leave your email and we'll tell you when CAT results are out and cut-offs are updated.
+        One email on results day, and another when colleges publish new cut-offs or change their rules. No spam, no coaching sales calls.
+        {page !== "call-predictor" && <> Meanwhile, <a href="/call-predictor" className="font-semibold">check your calls</a>.</>}
       </p>
       <SignupForm page={page} product="Results-day alert" button="Notify me" doneText="We'll email you when CAT results are out." />
     </section>

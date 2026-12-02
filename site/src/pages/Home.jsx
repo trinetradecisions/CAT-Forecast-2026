@@ -48,9 +48,10 @@ export default function Home() {
           each college's own rules and last year's real cut-offs, with every estimate labelled.
         </p>
         <div className="anim-in mt-8 flex flex-wrap items-center gap-x-5 gap-y-3" style={{ animationDelay: "900ms" }}>
-          <a href="/call-predictor" className="rounded-md bg-accent px-6 py-3 text-[16px] font-bold text-paper no-underline hover:bg-accent-strong">
-            Check your calls →
+          <a href="/call-predictor?mode=call" className="rounded-md bg-accent px-6 py-3 text-[16px] font-bold text-paper no-underline hover:bg-accent-strong">
+            Check my calls →
           </a>
+          <a href="/call-predictor?mode=need" className="text-[15.5px] font-medium">Or the percentile I'd need</a>
           <a href="/how-it-works" className="text-[15.5px] font-medium">How we get our numbers</a>
         </div>
         <ul aria-label="At a glance" className="anim-in mt-10 grid max-w-3xl grid-cols-2 gap-x-6 gap-y-4 border-t border-rule pt-6 sm:grid-cols-4" style={{ animationDelay: "1100ms" }}>
@@ -62,7 +63,9 @@ export default function Home() {
         <Journey />
         <Chat lines={HERO_CHAT} className="mt-10 max-w-md lg:hidden" />
         </div>
-        <Scene lines={HERO_CHAT} outfit="office" height={400} className="anim-in hidden self-center lg:flex" />
+        <div className="hero-frame anim-in hidden self-start overflow-hidden rounded-2xl border border-rule bg-card/60 px-4 pt-5 lg:block" style={{ maxHeight: 600 }}>
+          <Scene lines={HERO_CHAT} outfit="office" height={400} />
+        </div>
       </section>
 
       <MeetTara />

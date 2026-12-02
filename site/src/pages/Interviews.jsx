@@ -101,7 +101,7 @@ export default function Interviews({ path }) {
                         className={`rounded px-2.5 py-1 text-[13px] ${who === k ? "bg-accent-soft font-medium text-ink" : "text-ink-soft hover:text-ink"}`}>{l}</button>
               ))}
             </div>
-            <input id="iv-search" name="q" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search questions, e.g. mechanical, RBI"
+            <input id="iv-search" name="q" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search questions"
                    aria-label="Search questions"
                    className="w-full rounded-md border border-rule bg-paper px-3 py-1.5 text-[14px] text-ink placeholder:text-muted focus:border-accent focus:outline-none sm:w-64" />
           </div>

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 
 // Tara and Kit, the faces of Beyond CAT (see the Beyond CAT Brand Story Bible).
 // Tara is the visitor's mirror, not an expert: 23, an engineer from Meerut, one year into her first job, self-prepared
@@ -43,6 +43,7 @@ export function TaraFigure({ outfit = "office", mood = "calm", height = 420, cla
 // Kit: an original small orange robot. Moods: calm, happy, wink, thinking. Blinks; antenna light pulses.
 export function Kit({ mood = "calm", size = 56, className = "" }) {
   const eye = "#9fe3c3";
+  const u = useId().replace(/[^a-zA-Z0-9]/g, ""); // own gradient ids: a hidden copy of Kit must not take the others' colours with it
   const eyes = {
     calm: <g className="kit-eyes"><rect x="42" y="53" width="11" height="19" rx="5.5" fill={eye} /><rect x="67" y="53" width="11" height="19" rx="5.5" fill={eye} /></g>,
     happy: <g fill="none" stroke={eye} strokeWidth="5" strokeLinecap="round"><path d="M41 66 q6 -10 12 0" /><path d="M66 66 q6 -10 12 0" /></g>,
@@ -52,19 +53,26 @@ export function Kit({ mood = "calm", size = 56, className = "" }) {
   return (
     <svg viewBox="0 0 120 140" width={size} height={size * 140 / 120} className={`kit shrink-0 overflow-visible ${className}`} role="img" aria-label="Kit, Tara's robot sidekick">
       <defs>
-        <linearGradient id="kit-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ffb04a" /><stop offset="1" stopColor="#e8741a" /></linearGradient>
-        <radialGradient id="kit-bulb"><stop offset="0" stopColor="#fff3c4" /><stop offset="1" stopColor="#f5a524" /></radialGradient>
+        <radialGradient id={`kit-body-${u}`} cx="35%" cy="25%" r="85%"><stop offset="0" stopColor="#ffc46b" /><stop offset=".55" stopColor="#f39a2e" /><stop offset="1" stopColor="#c9600f" /></radialGradient>
+        <radialGradient id={`kit-belly-${u}`} cx="40%" cy="30%" r="80%"><stop offset="0" stopColor="#ffb655" /><stop offset="1" stopColor="#c9600f" /></radialGradient>
+        <linearGradient id={`kit-visor-${u}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#24305a" /><stop offset="1" stopColor="#0d1226" /></linearGradient>
+        <radialGradient id={`kit-bulb-${u}`}><stop offset="0" stopColor="#fff3c4" /><stop offset="1" stopColor="#f5a524" /></radialGradient>
+        <radialGradient id={`kit-ear-${u}`} cx="35%" cy="30%"><stop offset="0" stopColor="#f08a2a" /><stop offset="1" stopColor="#a84d0b" /></radialGradient>
+        <filter id={`kit-glow-${u}`} x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" /></filter>
       </defs>
       <ellipse cx="60" cy="134" rx="26" ry="4" fill="#000" opacity=".25" />
       <line x1="60" y1="24" x2="60" y2="9" stroke="#c95f14" strokeWidth="4" strokeLinecap="round" />
-      <circle className="kit-bulb" cx="60" cy="8" r="6.5" fill="url(#kit-bulb)" />
-      <circle cx="8" cy="64" r="7" fill="#c95f14" /><circle cx="112" cy="64" r="7" fill="#c95f14" />
-      <rect x="10" y="24" width="100" height="80" rx="28" fill="url(#kit-body)" />
-      <path d="M26 34 q14 -8 34 -8" stroke="#fff" strokeOpacity=".45" strokeWidth="4" fill="none" strokeLinecap="round" />
-      <rect x="22" y="40" width="76" height="46" rx="19" fill="#131a30" />
+      <circle className="kit-bulb" cx="60" cy="8" r="6.5" fill={`url(#kit-bulb-${u})`} />
+      <circle cx="8" cy="64" r="7.5" fill={`url(#kit-ear-${u})`} /><circle cx="112" cy="64" r="7.5" fill={`url(#kit-ear-${u})`} />
+      <rect x="38" y="104" width="44" height="24" rx="12" fill={`url(#kit-belly-${u})`} />
+      <rect x="10" y="24" width="100" height="80" rx="28" fill={`url(#kit-body-${u})`} />
+      <rect x="10.5" y="24.5" width="99" height="79" rx="27.5" fill="none" stroke="#fff" strokeOpacity=".18" />
+      <path d="M24 36 q14 -10 36 -10" stroke="#fff" strokeOpacity=".55" strokeWidth="4.5" fill="none" strokeLinecap="round" />
+      <rect x="22" y="40" width="76" height="46" rx="19" fill={`url(#kit-visor-${u})`} />
+      <path d="M30 47 q20 -6 44 -3" stroke="#fff" strokeOpacity=".14" strokeWidth="5" fill="none" strokeLinecap="round" />
+      <g filter={`url(#kit-glow-${u})`} opacity=".7">{eyes}</g>
       {eyes}
-      <rect x="38" y="106" width="44" height="22" rx="11" fill="url(#kit-body)" />
-      <circle cx="60" cy="117" r="4.5" fill="#fff3c4" />
+      <circle cx="60" cy="116" r="4.5" fill="#fff3c4" /><circle cx="60" cy="116" r="7" fill="#fff3c4" opacity=".25" />
     </svg>
   );
 }

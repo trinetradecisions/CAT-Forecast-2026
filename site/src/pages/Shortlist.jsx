@@ -24,6 +24,22 @@ const CHATS = {
 };
 import { BANDS, CATS, DISCIPLINES, FORMULA_NOTES, degreeWarnings, gradPct, mathsDefault, neededPercentile, overallScaled, predict } from "../lib/shortlist.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
+import Signup from "../components/Signup.jsx";
+import { track } from "@vercel/analytics";
+
+// Each college in the call predictor, linked to the same college in the other two tools (cross-tool next steps).
+const NEXT = {
+  iim_ahmedabad: ["IIM Ahmedabad", "S01"], iim_bangalore: ["IIM Bangalore", "S02"], iim_calcutta: ["IIM Calcutta", "S03"],
+  iim_lucknow: ["IIM Lucknow", "S04"], iim_kozhikode: ["IIM Kozhikode", "S05"], iim_indore: ["IIM Indore", "S06"],
+  iim_mumbai: ["IIM Mumbai", "S07"], iim_shillong: ["IIM Shillong", "S08"], iim_rohtak: ["IIM Rohtak", "S09"],
+  iim_udaipur: [null, "S13"], iim_nagpur: [null, "S15"], iim_amritsar: ["IIM Amritsar", "S18"],
+  iim_visakhapatnam: ["IIM Visakhapatnam", "S16"], iim_sambalpur: ["IIM Sambalpur", "S19"], iim_guwahati: [null, null],
+  jap_2027: ["IIM Raipur", "S11"], cap_2027: ["CAP IIMs (college not named)", "S17"], fms_delhi: ["FMS Delhi", "S37"],
+  iit_delhi_dms: ["IIT Delhi (DMS)", "S41"], iit_kharagpur_vgsom: ["IIT Kharagpur (VGSoM)", "S42"],
+  iit_bombay_sjmsom: ["IIT Bombay (SJMSOM)", "S40"], iit_madras_doms: ["IIT Madras (DoMS)", "S43"],
+  iit_kanpur: ["IIT Kanpur (DoMS/IME)", null], iit_roorkee: ["IIT Roorkee (DoMS)", null], iisc_mgmt: [null, null],
+  iift: ["IIFT", "S39"], mdi_gurgaon: ["MDI", "S22"], spjimr: ["SPJIMR", "S25"], tiss: [null, null],
+};
 
 const KEY = "shortlist-inputs-v2";
 const DEFAULTS = { category: "general", pwd: false, gender: "male", pOverall: "", pV: "", pD: "", pQ: "", scaled: "",
@@ -45,7 +61,12 @@ export default function Shortlist() {
   const [open, setOpen] = useState(null);
   // Two separate tools on one page, sharing the profile: "need" asks only for your profile and works out the
   // percentile you'd need; "call" takes your percentiles and checks your chances.
-  const [mode, setMode] = useState(() => { try { return localStorage.getItem("shortlist-mode") || "need"; } catch { return "need"; } });
+  const [mode, setMode] = useState(() => {
+    const q = new URLSearchParams(window.location.search).get("mode");
+    if (q === "call" || q === "need") return q;
+    try { const saved = localStorage.getItem("shortlist-mode"); if (saved) return saved; } catch { /* private mode */ }
+    return [10, 11, 0, 1].includes(new Date().getMonth()) ? "call" : "need"; // results season: people have percentiles
+  });
   useEffect(() => { if (isTara) return; try { localStorage.setItem(KEY, JSON.stringify(f)); } catch { /* private mode */ } }, [f, isTara]);
   useEffect(() => { try { localStorage.setItem("shortlist-mode", mode); } catch { /* private mode */ } setOpen(null); }, [mode]);
 
@@ -69,9 +90,11 @@ export default function Shortlist() {
   return (
     <div>
       <div className="mb-6 inline-flex rounded-md border border-rule bg-card p-1" role="group" aria-label="Choose a tool">
-        {[["need", "What percentile do I need?"], ["call", "Will I get the call?"]].map(([v, l]) => (
+        {[["call", "Will I get the call?", "Check my calls"], ["need", "What percentile do I need?", "Percentile I need"]].map(([v, l, short]) => (
           <button key={v} type="button" aria-pressed={mode === v} onClick={() => setMode(v)}
-                  className={`rounded px-3 py-2 text-[14.5px] sm:px-4 ${mode === v ? "bg-accent font-bold text-paper" : "text-ink-soft hover:text-ink"}`}>{l}</button>
+                  className={`whitespace-nowrap rounded px-3 py-2 text-[14.5px] sm:px-4 ${mode === v ? "bg-accent font-bold text-paper" : "text-ink-soft hover:text-ink"}`}>
+            <span className="sm:hidden">{short}</span><span className="hidden sm:inline">{l}</span>
+          </button>
         ))}
       </div>
       <header className="mb-8 max-w-3xl">
@@ -184,6 +207,7 @@ export default function Shortlist() {
       {shown[mode] && (
         <div id="results" key={mode} className="anim-in scroll-mt-20">
           <ResultsTable colleges={data[0].colleges} f={f} mode={mode} ready={ready} open={open} setOpen={setOpen} />
+          <Signup page="call-predictor" className="mt-10" />
         </div>
       )}
 
@@ -296,6 +320,7 @@ function ResultsTable({ colleges, f, mode, ready, open, setOpen }) {
                 {est.estimated && ` Where a college uses your scaled score, we estimate it at ${fmt(est.value, 1)} from your percentile using CAT 2025's reported score table. Enter your real scaled score once results are out.`}</>
             : "Enter your overall and three sectional percentiles above to see your chances."}
       </p>
+      <ShareSummary rows={rows} mode={mode} ready={ready} />
       <div className="overflow-x-auto rounded-[5px] border border-rule bg-card">
         <table className={`w-full ${need ? "min-w-[680px]" : "min-w-[760px]"} border-collapse text-left text-[14px]`}>
           <thead>
@@ -341,6 +366,35 @@ function ResultsTable({ colleges, f, mode, ready, open, setOpen }) {
         {srcList("third-party").length > 0 && <p><strong className="font-bold">Unverified cut-offs</strong> (third-party compilation or aggregator sites): {srcList("third-party").join(", ")}.</p>}
       </div>
     </section>
+  );
+}
+
+function ShareSummary({ rows, mode, ready }) {
+  const [done, setDone] = useState("");
+  const url = "https://cat-forecast-2026.vercel.app/call-predictor";
+  let text;
+  if (mode === "call" && ready) {
+    const c = rows.reduce((t, { n, r }) => { const b = n.kind === "ineligible" ? "ineligible" : r?.band; return b ? { ...t, [b]: (t[b] || 0) + 1 } : t; }, {});
+    const parts = ["strong", "likely", "borderline", "low"].filter((b) => c[b]).map((b) => `${c[b]} ${BANDS[b].label.toLowerCase()}`);
+    text = `My CAT 2026 call check across ${rows.length} IIMs and B-schools: ${parts.join(", ") || "no chances worked out yet"}. Estimates from last year's cut-offs. Check yours free:`;
+  } else {
+    const need = rows.filter(({ n }) => n.kind === "score" || n.kind === "percentile").length;
+    text = `I checked the CAT percentile my profile needs at ${need} IIMs and B-schools, from their own rules and last year's cut-offs. Check yours free:`;
+  }
+  const share = async () => {
+    track("share_summary", { mode });
+    try {
+      if (navigator.share) { await navigator.share({ title: "Beyond CAT", text, url }); setDone("Shared"); return; }
+      await navigator.clipboard.writeText(`${text} ${url}`); setDone("Copied. Paste it in your CAT group.");
+    } catch { /* cancelled */ }
+  };
+  return (
+    <div className="mb-3 flex flex-wrap items-center gap-2">
+      <button type="button" onClick={share} className="rounded-md border border-accent px-3.5 py-1.5 text-[14px] font-semibold text-accent-strong hover:bg-accent hover:text-paper">Share my summary</button>
+      <a href={`https://wa.me/?text=${encodeURIComponent(`${text} ${url}`)}`} target="_blank" rel="noopener noreferrer" onClick={() => track("share_summary", { mode, via: "whatsapp" })}
+         className="rounded-md border border-rule px-3.5 py-1.5 text-[14px] text-ink-soft no-underline hover:border-accent hover:text-ink">WhatsApp</a>
+      {done && <span role="status" className="text-[13px] text-muted">{done}</span>}
+    </div>
   );
 }
 
@@ -426,6 +480,13 @@ function Details({ c, n, r, f, mode }) {
       )}
       {!r?.composite && FORMULA_NOTES[c.slug] && <p className="mt-2"><strong className="text-ink">How they shortlist: </strong>{FORMULA_NOTES[c.slug]}</p>}
       {r?.context && <p className="mt-2 text-[13px] text-muted">Last year the lowest percentile called was {r.context.value} ({r.context.cycle}, {r.context.source_type}). Profile scores mean this varies a lot by person.</p>}
+      {(NEXT[c.slug]?.[0] || NEXT[c.slug]?.[1]) && (
+        <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[13.5px] font-semibold">
+          <span className="font-normal text-muted">Next for {c.name}:</span>
+          {NEXT[c.slug][0] && <a href={`/interviews/${encodeURIComponent(NEXT[c.slug][0])}`}>Read its real interviews →</a>}
+          {NEXT[c.slug][1] && <a href={`/mba-roi?college=${NEXT[c.slug][1]}`}>Is it worth the money? →</a>}
+        </p>
+      )}
       {c.sources?.length > 0 && (
         <p className="mt-3 text-[13px]">Official source: {c.sources.map((s, i) => <a key={i} href={s.url} target="_blank" rel="noopener noreferrer" className="mr-3">{s.title || "admission policy"}</a>)}</p>
       )}

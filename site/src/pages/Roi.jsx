@@ -21,7 +21,14 @@ export default function Roi() {
   useEffect(() => { try { localStorage.setItem("roi-inputs-v1", JSON.stringify(f)); } catch { /* private mode */ } }, [f]);
   const [cat, setCat] = useState("All");
   const [q, setQ] = useState("");
-  const [open, setOpen] = useState(null);
+  // ?college=S01 (from the call predictor) opens that college and scrolls to it
+  const [open, setOpen] = useState(() => new URLSearchParams(window.location.search).get("college"));
+  useEffect(() => {
+    if (!open) return;
+    const t = setTimeout(() => document.getElementById(`roi-${open}`)?.scrollIntoView({ behavior: "smooth", block: "center" }), 400);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const n = (k) => Number(f[k]) || 0;
   const inp = { salary: n("salary") * 1e5, raise: n("raise") / 100, every: n("every"), jump: n("jump") / 100, living: n("living") * 1e5, oneTime: n("oneTime") * 1e5, tax: !!f.tax, discount: n("discount") / 100,
@@ -189,12 +196,12 @@ function RowItem({ c, r, H, f, maxNet, open, setOpen }) {
   const isOpen = open === c.id;
   return (
     <li className={`rounded-[5px] border bg-card ${isOpen ? "border-accent/50" : "border-rule"}`}>
-      <button type="button" onClick={() => setOpen(isOpen ? null : c.id)} aria-expanded={isOpen}
+      <button type="button" id={`roi-${c.id}`} onClick={() => setOpen(isOpen ? null : c.id)} aria-expanded={isOpen}
               className="grid w-full grid-cols-2 gap-x-4 gap-y-2 px-4 py-3.5 text-left sm:grid-cols-4 lg:grid-cols-[1.6fr_0.9fr_0.9fr_0.8fr_1.3fr] lg:items-center">
         <span className="col-span-2 sm:col-span-4 lg:col-span-1">
           <span className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[15.5px] font-medium text-ink">
             {c.name}
-            {c.fee_basis === "unofficial" && <span className="rounded bg-warn-soft px-1.5 py-0.5 text-[10.5px] font-medium text-warn">unofficial fee</span>}
+            {c.fee_basis === "unofficial" && <span title="The college publishes no total fee, so this figure comes from an education website, not the college." className="rounded bg-accent-soft px-1.5 py-0.5 text-[10.5px] font-medium text-accent-strong">fee: education site</span>}
             {c.fee_basis === "calculated_official" && <span className="rounded bg-rule-soft px-1.5 py-0.5 text-[10.5px] text-muted">fee calculated</span>}
           </span>
           <span className="block text-[12.5px] text-muted">{c.category === "Government" ? "Govt" : c.category}{c.nirf_rank ? `, NIRF #${c.nirf_rank}` : ", not NIRF-ranked"}, {c.city}</span>

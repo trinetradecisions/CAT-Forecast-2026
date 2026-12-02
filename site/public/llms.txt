@@ -1,0 +1,19 @@
+# Beyond CAT
+
+> Free, independent tools for Indian MBA aspirants for every step after the CAT exam: interview-call predictions for 29 IIMs and B-schools built from each institute's own admission rules, 107 real interview experiences, a 10-year post-tax MBA return calculator for 43 colleges, 13 consulting casebooks and 42 CAT past papers. No login. Not affiliated with the IIMs, the CAT administration or any coaching institute.
+
+Every figure on the site is labelled by source: "official" (the institute's own admission policy or results notice), "reported" (an RTI reply published by a coaching site) or "unverified" (a third-party figure used only to fill a gap). Estimates are labelled as estimates. Tara, who appears on the site, is a fictional character; her profile is the example profile used in the tools.
+
+## Tools
+
+- [CAT call predictor](https://cat-forecast-2026.vercel.app/call-predictor): the percentile a profile needs at 29 colleges, or the chance of an interview call, from each college's own formula and last year's cut-offs, by category.
+- [Interview experiences](https://cat-forecast-2026.vercel.app/interviews): 107 real personal-interview accounts from IIMs, IIT B-schools, FMS and others, with the questions asked.
+- [MBA calculator](https://cat-forecast-2026.vercel.app/mba-roi): fees, the salary given up and post-MBA pay for 43 colleges, after tax, over 10 years.
+- [Consulting casebooks](https://cat-forecast-2026.vercel.app/casebooks): 13 casebooks and guesstimate books from IIM Ahmedabad, Bangalore, Calcutta, Lucknow, ISB, BITSoM, IIT Guwahati and SRCC; all rights belong to the clubs.
+- [CAT past papers](https://cat-forecast-2026.vercel.app/previous-papers): 42 papers, 1991 to 2025.
+- [CAT practice questions](https://cat-forecast-2026.vercel.app/predicted-paper): 68 original questions with worked solutions.
+
+## Method and policies
+
+- [How we get our numbers](https://cat-forecast-2026.vercel.app/how-it-works): sources, labels, how predictions are worked out, and what we don't know.
+- [Privacy](https://cat-forecast-2026.vercel.app/privacy)

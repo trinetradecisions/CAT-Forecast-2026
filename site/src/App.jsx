@@ -14,6 +14,8 @@ const Interviews = lazy(() => import("./pages/Interviews.jsx"));
 const Shortlist = lazy(() => import("./pages/Shortlist.jsx"));
 const Casebooks = lazy(() => import("./pages/Casebooks.jsx"));
 const HowItWorks = lazy(() => import("./pages/HowItWorks.jsx"));
+const Privacy = lazy(() => import("./pages/Privacy.jsx"));
+const NotFound = lazy(() => import("./pages/NotFound.jsx"));
 
 const ROUTES = [
   { path: "/", label: "Home", Component: Home, prefetch: ["interviews", "colleges"] },
@@ -23,6 +25,7 @@ const ROUTES = [
   { path: "/casebooks", label: "Casebooks", Component: Casebooks, load: () => import("./pages/Casebooks.jsx") },
   { path: "/previous-papers", label: "Past Papers", Component: Archive, prefetch: ["papers"], load: () => import("./pages/Archive.jsx") },
   { path: "/how-it-works", label: "How it works", Component: HowItWorks, nav: false, load: () => import("./pages/HowItWorks.jsx") },
+  { path: "/privacy", label: "Privacy", Component: Privacy, nav: false, load: () => import("./pages/Privacy.jsx") },
   { path: "/predicted-paper", label: "2026 Forecast", Component: Paper, prefetch: ["questions", "blueprint"], load: () => import("./pages/Paper.jsx") },
 ];
 
@@ -78,7 +81,7 @@ export default function App() {
   }, []);
 
   const base = "/" + (path.split("/")[1] || "");
-  const route = ROUTES.find((r) => r.path === base) || ROUTES[0];
+  const route = ROUTES.find((r) => r.path === base) || { path: "/404", label: "Page not found", Component: NotFound };
   useReveal(route.path);
   useEffect(() => {
     document.title = PAGES[route.path]?.title || `${route.label} | Beyond CAT`;
@@ -134,7 +137,7 @@ export default function App() {
         <div className="mx-auto max-w-6xl px-5 py-8 text-sm text-muted sm:px-8">
           <div className="mb-6 grid gap-6 sm:grid-cols-[1.4fr_1fr]">
             <div>
-              <p className="font-serif text-[20px] font-bold text-ink">Beyond CAT <span className="font-sans text-[14px] font-normal text-muted">· every step after the exam</span></p>
+              <p className="font-serif text-[20px] font-bold text-ink">Beyond CAT <span className="font-sans text-[14px] font-normal text-muted">· From CAT score to IIM offer</span></p>
               <p className="mt-1 max-w-md text-[15px] leading-relaxed text-ink-soft">
                 Every step after CAT, made clear. Free. Follow Tara from CAT score to IIM offer, and check your own on the way.
               </p>

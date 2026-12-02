@@ -1,14 +1,44 @@
 {
   "rewrites": [
-    { "source": "/call-predictor", "destination": "/call-predictor/index.html" },
-    { "source": "/interviews", "destination": "/interviews/index.html" },
-    { "source": "/interviews/:rest*", "destination": "/interviews/index.html" },
-    { "source": "/mba-roi", "destination": "/mba-roi/index.html" },
-    { "source": "/casebooks", "destination": "/casebooks/index.html" },
-    { "source": "/previous-papers", "destination": "/previous-papers/index.html" },
-    { "source": "/predicted-paper", "destination": "/predicted-paper/index.html" },
-    { "source": "/predicted-paper/:rest*", "destination": "/predicted-paper/index.html" },
-    { "source": "/how-it-works", "destination": "/how-it-works/index.html" },
-    { "source": "/((?!assets/|data/|papers/|casebooks/|og/).*)", "destination": "/index.html" }
+    {
+      "source": "/call-predictor",
+      "destination": "/call-predictor/index.html"
+    },
+    {
+      "source": "/interviews",
+      "destination": "/interviews/index.html"
+    },
+    {
+      "source": "/interviews/:rest*",
+      "destination": "/interviews/index.html"
+    },
+    {
+      "source": "/mba-roi",
+      "destination": "/mba-roi/index.html"
+    },
+    {
+      "source": "/casebooks",
+      "destination": "/casebooks/index.html"
+    },
+    {
+      "source": "/previous-papers",
+      "destination": "/previous-papers/index.html"
+    },
+    {
+      "source": "/predicted-paper",
+      "destination": "/predicted-paper/index.html"
+    },
+    {
+      "source": "/predicted-paper/:rest*",
+      "destination": "/predicted-paper/index.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy/index.html"
+    },
+    {
+      "source": "/how-it-works",
+      "destination": "/how-it-works/index.html"
+    }
   ]
 }

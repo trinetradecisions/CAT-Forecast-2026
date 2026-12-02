@@ -46,6 +46,12 @@ export const PAGES = {
     h1: "CAT practice questions with worked solutions",
     og: "predicted-paper",
   },
+  "/privacy": {
+    title: "Privacy | Beyond CAT",
+    description: "What Beyond CAT stores, where and why: no account, your marks stay in your browser, cookie-free visit counts, and your email only if you choose to give it.",
+    h1: "Privacy",
+    og: "how-it-works",
+  },
   "/how-it-works": {
     title: "How we get our numbers | Beyond CAT",
     description: "Where every cut-off, formula and figure on Beyond CAT comes from: official admission policies, RTI replies, and what we label unverified. What we know, and what we don't.",
