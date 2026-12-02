@@ -1,7 +1,27 @@
 import { useEffect, useState } from "react";
 import { useData } from "../lib/data.js";
 import { CountUp, useCounter } from "../lib/counter.js";
-import { TARA_PROFILE, TaraSays } from "../components/Tara.jsx";
+import { Chat, TARA_PROFILE } from "../components/Tara.jsx";
+
+// Tara and Kit above the form; the exchange changes with where the visitor is.
+const CHATS = {
+  need: [
+    { who: "tara", mood: "worried", text: "What if my 10th marks sink me?" },
+    { who: "kit", mood: "calm", text: "At some colleges they count, at others they don't. Put your numbers in and I'll show you, college by college." },
+  ],
+  call: [
+    { who: "tara", mood: "thinking", text: "No scorecard yet. Can I still check?" },
+    { who: "kit", mood: "calm", text: "Yes. Use your expected percentiles now, and your real ones in January." },
+  ],
+  tara: [
+    { who: "tara", mood: "happy", text: "These are my numbers. Example profile, not yours." },
+    { who: "kit", mood: "wink", text: "Change any box and it becomes yours." },
+  ],
+  shown: [
+    { who: "kit", mood: "happy", text: "Tap any college to see every step of the working, and where each number comes from." },
+    { who: "tara", mood: "surprised", text: "Wait, my profile changes the answer that much?" },
+  ],
+};
 import { BANDS, CATS, DISCIPLINES, FORMULA_NOTES, degreeWarnings, gradPct, mathsDefault, neededPercentile, overallScaled, predict } from "../lib/shortlist.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
 
@@ -77,15 +97,7 @@ export default function Shortlist() {
       </header>
 
       <div className="mb-5 flex flex-wrap items-end gap-x-4 gap-y-3">
-        <TaraSays className="max-w-xl">
-          {isTara
-            ? "These are my numbers (example profile), not yours. Change any box to see your own."
-            : shown[mode]
-              ? "Tap any college to see exactly how it was worked out, and where the numbers come from."
-              : mode === "need"
-                ? "I put in my marks and work-ex before anything else. Try yours, or start with my numbers."
-                : "No scorecard yet? Same. Use your expected percentiles for now, and your real ones in January."}
-        </TaraSays>
+        {(() => { const k = isTara ? "tara" : shown[mode] ? "shown" : mode; return <Chat key={k} lines={CHATS[k]} reserve className="w-full max-w-xl" />; })()}
         {!isTara && (
           <button type="button" onClick={useTara} className="rounded-md border border-rule px-3.5 py-2 text-[14px] text-ink-soft hover:border-accent hover:text-ink">
             Use Tara's profile (example)

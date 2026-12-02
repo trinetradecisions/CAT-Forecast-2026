@@ -1,5 +1,10 @@
 import { CONTACT_EMAIL, PageHeader } from "../components/ui.jsx";
-import { TaraSays } from "../components/Tara.jsx";
+import { Chat } from "../components/Tara.jsx";
+
+const TRUST_CHAT = [
+  { who: "tara", mood: "thinking", text: "I didn't want to guess my chances from forum posts." },
+  { who: "kit", mood: "calm", text: "Neither did we. Here's where every number on this site comes from." },
+];
 
 // The trust page: where every number comes from, how the tools use it, and what we don't know.
 const LABELS = [
@@ -33,7 +38,7 @@ export default function HowItWorks() {
         ours come from, how the tools use them, and what we don't know.
       </PageHeader>
 
-      <TaraSays className="mb-10 max-w-xl">I didn't want to guess my chances from forum posts. This is where every number here comes from.</TaraSays>
+      <Chat lines={TRUST_CHAT} className="mb-10 max-w-xl" />
 
       <section aria-labelledby="labels-h">
         <h2 id="labels-h" className="text-[26px] text-ink">Every figure carries a label</h2>

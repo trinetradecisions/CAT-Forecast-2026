@@ -112,8 +112,20 @@ html[data-theme="light"] input:focus-visible, html[data-theme="light"] select:fo
   html { color-scheme: light; }
 }
 
-/* Tara: a slow float, and a bubble tail pointing at her. Off under reduced motion. */
+/* Tara and Kit. All motion is switched off by the prefers-reduced-motion rule above. */
 @keyframes tara-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
 .tara-float { animation: tara-float 5s ease-in-out infinite; }
-.tara-bubble::after { content: ""; position: absolute; left: 50%; bottom: -8px; width: 14px; height: 14px; transform: translateX(-50%) rotate(45deg);
-  background: var(--color-card); border-right: 1px solid var(--color-rule); border-bottom: 1px solid var(--color-rule); }
+/* Blink: the closed-eye frame shows for ~150 ms every 4.6 s. */
+@keyframes blink { 0%, 95.5%, 100% { opacity: 0; } 96.5%, 98.5% { opacity: 1; } }
+.tara-blink { opacity: 0; animation: blink 4.6s infinite; }
+@keyframes kit-hover { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-9px) rotate(3deg); } }
+.kit-hover { animation: kit-hover 3.4s ease-in-out infinite; }
+@keyframes kit-blink { 0%, 93%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+.kit .kit-eyes { transform-box: fill-box; transform-origin: center; animation: kit-blink 3.8s infinite; }
+@keyframes bulb { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
+.kit .kit-bulb { animation: bulb 2.2s ease-in-out infinite; }
+/* Typing dots */
+@keyframes dot { 0%, 80%, 100% { opacity: .25; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-3px); } }
+.chat-typing { display: inline-flex; gap: 4px; }
+.chat-typing i { width: 6px; height: 6px; border-radius: 50%; background: var(--color-muted); animation: dot 1s infinite; }
+.chat-typing i:nth-child(2) { animation-delay: .15s; } .chat-typing i:nth-child(3) { animation-delay: .3s; }

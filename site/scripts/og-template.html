@@ -46,7 +46,7 @@ const P = {
 };
 const page = new URLSearchParams(location.search).get("p") || "home";
 const [k, t, s, c] = P[page];
-document.getElementById("tara").src = `../public/tara/tara-${page === "casebooks" || page === "predicted-paper" || page === "previous-papers" ? "hoodie" : "blazer"}.webp`;
+document.getElementById("tara").src = `../public/tara/tara-${page === "casebooks" || page === "predicted-paper" || page === "previous-papers" ? "hoodie" : "office"}-calm.webp`;
 document.getElementById("k").textContent = k;
 document.getElementById("t").innerHTML = t;
 document.getElementById("s").textContent = s;
