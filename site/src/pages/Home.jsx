@@ -1,7 +1,7 @@
 import { useData } from "../lib/data.js";
 import { Disclaimer, Loading } from "../components/ui.jsx";
 import { CountUp, useCounter } from "../lib/counter.js";
-import { MayaFigure, MayaSays } from "../components/Maya.jsx";
+import { TARA_STATS, TaraFigure, TaraSays } from "../components/Tara.jsx";
 import { FeatureRequest } from "../components/Signup.jsx";
 
 // After CAT 2026 (exam on 29 Nov 2026) the site leads with what aspirants need next, in the order they need it:
@@ -37,8 +37,8 @@ export default function Home() {
           <span className="sweep" style={{ "--d": "1100ms" }}><Words text="what comes next." start={4} accent /></span>
         </h1>
         <p className="mt-8 max-w-[60ch] text-[18px] leading-relaxed text-ink-soft sm:text-[19px]">
-          Free tools for every step from your CAT score to your IIM offer, built only on numbers we can source: each college's own
-          rules and last year's real cut-offs.
+          <strong className="text-ink">Every step after CAT, made clear. Free.</strong> Calls, interviews and college choice, built on
+          each college's own rules and last year's real cut-offs, with every estimate labelled.
         </p>
         <div className="anim-in mt-8 flex flex-wrap items-center gap-x-5 gap-y-3" style={{ animationDelay: "900ms" }}>
           <a href="/call-predictor" className="rounded-md bg-accent px-6 py-3 text-[16px] font-bold text-paper no-underline hover:bg-accent-strong">
@@ -53,16 +53,17 @@ export default function Home() {
           <Proof n={downloads != null ? <CountUp value={downloads} className="tnum" /> : "—"} label="casebook downloads" />
         </ul>
         <Journey />
-        <MayaSays className="anim-in mt-10 max-w-md lg:hidden">I'm Maya. I'll walk you from your CAT score to your IIM offer, one step at a time.</MayaSays>
+        <TaraSays className="anim-in mt-10 max-w-md lg:hidden">Okay. CAT's done. Now what?</TaraSays>
         </div>
-        <MayaFigure outfit="blazer" height={440} className="anim-in hidden self-center lg:flex"
-                    say={<>Hi, I'm <strong>Maya</strong>. I'll walk you from your CAT score to your IIM offer, one step at a time.</>} />
+        <TaraFigure outfit="office" height={440} className="anim-in hidden self-center lg:flex" say={<>Okay. CAT's done. <strong>Now what?</strong></>} />
       </section>
+
+      <MeetTara />
 
       <section aria-labelledby="next-h">
         <h2 id="next-h" className="sr-only">Your next three steps</h2>
         <ol className="grid gap-5 lg:grid-cols-3">
-          <Step n="1" when="Now, and again when results are out" title="Will you get calls?">
+          <Step n="1" when="Now, and again when results are out" title="Will you get calls?" asks="Will I even get a call?">
             <p>
               Check your CAT 2026 percentiles against the official shortlisting rules of 29 IIMs, IIT B-schools and others, by category,
               with last year's actual call cut-offs where they exist. Use your expected percentiles now and your scorecard in January.
@@ -71,7 +72,7 @@ export default function Home() {
               Check your calls
             </a>
           </Step>
-          <Step n="2" when="February to April" title="Prepare for the interview">
+          <Step n="2" when="February to April" title="Prepare for the interview" asks="One year at a job. What if they ask why I'd leave?">
             <p>
               Read {nInterviews} real interviews from IIMs, IIT B-schools, FMS and more: who was on the panel, every question they asked,
               and how it went. Filter by college, or by freshers and work experience.
@@ -80,7 +81,7 @@ export default function Home() {
               Read interview experiences
             </a>
           </Step>
-          <Step n="3" when="April and May, when offers come in" title="Pick the college that pays off">
+          <Step n="3" when="April and May, when offers come in" title="Pick the college that pays off" asks="Is an MBA even worth leaving my job for?">
             <p>
               Compare {nColleges} colleges on the money: fees, the salary you give up, and pay after the MBA, after tax and against your
               current career path.
@@ -148,6 +149,35 @@ function Journey() {
   );
 }
 
+// Tara's profile card: she is the visitor's mirror, and her numbers are the example profile in every tool.
+function MeetTara() {
+  return (
+    <section aria-labelledby="tara-h" className="mb-14 grid gap-6 rounded-[5px] border border-rule bg-card p-6 sm:p-8 md:grid-cols-[auto_1fr] md:items-center">
+      <img src="/tara/tara-avatar.webp" alt="" width="112" height="112" className="h-24 w-24 rounded-full ring-4 ring-accent/30 sm:h-28 sm:w-28" />
+      <div>
+        <p className="text-[13px] font-bold uppercase tracking-wide text-accent">Meet Tara · CAT 2026</p>
+        <h2 id="tara-h" className="mt-1 text-[28px] text-ink sm:text-[32px]">Working, self-prepared, and not sure an MBA is right for her.</h2>
+        <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3">
+          {TARA_STATS.map(([k, v]) => (
+            <div key={k}>
+              <dt className="text-[12px] font-bold uppercase tracking-wide text-muted">{k}</dt>
+              <dd className="font-serif text-[17px] font-bold leading-tight text-ink">{v}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="mt-5 max-w-[62ch] text-[15px] leading-relaxed text-ink-soft">
+          Most people who write CAT look a lot like Tara. Her big question, whether an MBA is worth leaving her job for, runs through
+          everything here. Tara is a fictional character: her profile is the example we use in each tool, so you can see how it works
+          before you try yours.
+        </p>
+        <a href="/call-predictor?example=tara" className="mt-5 inline-block rounded-md border border-accent px-5 py-2.5 text-[15px] font-bold text-accent-strong no-underline hover:bg-accent hover:text-paper">
+          See Tara's calls (example) →
+        </a>
+      </div>
+    </section>
+  );
+}
+
 function Proof({ n, label }) {
   return (
     <li>
@@ -157,9 +187,15 @@ function Proof({ n, label }) {
   );
 }
 
-function Step({ n, when, title, children }) {
+function Step({ n, when, title, asks, children }) {
   return (
     <li className="flex flex-col rounded-[5px] border border-rule bg-card p-6">
+      {asks && (
+        <p className="mb-4 flex items-center gap-2.5 text-[14.5px] italic text-ink-soft">
+          <img src="/tara/tara-avatar.webp" alt="" width="28" height="28" className="h-7 w-7 rounded-full" />
+          <span><span className="sr-only">Tara asks: </span>“{asks}”</span>
+        </p>
+      )}
       <p className="flex items-baseline gap-3">
         <span className="font-serif text-[34px] font-extrabold leading-none text-accent tnum" aria-hidden>{n}</span>
         <span className="text-[14px] text-muted">{when}</span>

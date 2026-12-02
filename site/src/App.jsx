@@ -134,9 +134,9 @@ export default function App() {
         <div className="mx-auto max-w-6xl px-5 py-8 text-sm text-muted sm:px-8">
           <div className="mb-6 grid gap-6 sm:grid-cols-[1.4fr_1fr]">
             <div>
-              <p className="font-serif text-[20px] font-bold text-ink">Beyond CAT</p>
+              <p className="font-serif text-[20px] font-bold text-ink">Beyond CAT <span className="font-sans text-[14px] font-normal text-muted">· every step after the exam</span></p>
               <p className="mt-1 max-w-md text-[15px] leading-relaxed text-ink-soft">
-                The honest guide from CAT score to IIM offer. Free tools, built only on numbers we can source.
+                Every step after CAT, made clear. Free. Follow Tara from CAT score to IIM offer, and check your own on the way.
               </p>
             </div>
             <ul className="grid grid-cols-2 gap-x-6 gap-y-1.5 text-[14.5px]">

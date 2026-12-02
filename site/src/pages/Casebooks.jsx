@@ -1,7 +1,7 @@
 import { track } from "@vercel/analytics";
 import { CONTACT_EMAIL, PageHeader } from "../components/ui.jsx";
 import { CountUp, useCounter } from "../lib/counter.js";
-import { MayaFigure } from "../components/Maya.jsx";
+import { TaraFigure } from "../components/Tara.jsx";
 
 // All books are hosted in public/casebooks/. The clubs have shared them publicly (LinkedIn); each card credits its club.
 const OTHER_BOOKS = [
@@ -89,7 +89,7 @@ export default function Casebooks() {
   return (
     <div>
       <PageHeader title="Consulting casebooks"
-                  aside={<MayaFigure outfit="sweater" height={250} className="hidden lg:flex" say="All 13 are free. Pick one and start practising." />}>
+                  aside={<TaraFigure outfit="hoodie" height={250} className="hidden lg:flex" say="My late-night prep pile. All 13 are free." />}>
         Casebooks, case guides and guesstimate books from the consulting clubs of IIMs, ISB, IITs and SRCC, in one place. Free, no sign-up. All rights belong to the clubs that made them.
       </PageHeader>
       {count != null && (

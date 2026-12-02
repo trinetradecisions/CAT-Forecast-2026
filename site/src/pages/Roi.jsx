@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { TaraSays } from "../components/Tara.jsx";
 import { useData } from "../lib/data.js";
 import { computeRoi, money } from "../lib/roi.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
@@ -51,6 +52,7 @@ export default function Roi() {
           to learn, a career change, the network, the brand, the location and your chances of admission matter too, and aren't counted here.
         </p>
       </header>
+      <TaraSays className="mb-8 max-w-xl">Honestly? I don't know if I even want an MBA. So I'm running my numbers before I decide.</TaraSays>
 
       <section aria-label="Your details" className="rounded-[5px] border border-rule bg-card p-5 sm:p-6">
         <div className="grid gap-x-5 gap-y-4 sm:grid-cols-2 lg:grid-cols-4">

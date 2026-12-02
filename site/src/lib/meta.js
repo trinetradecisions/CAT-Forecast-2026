@@ -6,7 +6,7 @@ export const ORIGIN = "https://cat-forecast-2026.vercel.app";
 export const PAGES = {
   "/": {
     title: "From CAT score to IIM offer: free admission tools | Beyond CAT",
-    description: "Free tools for every step after CAT: check your calls at 29 IIMs and B-schools, read 107 real interview experiences, compare 43 colleges on fees and salary, and download 13 consulting casebooks. Every number sourced.",
+    description: "Every step after CAT, made clear. Free. Check your calls at 29 IIMs and B-schools, read 107 real interview experiences, compare 43 colleges on fees and salary, and download 13 consulting casebooks.",
     h1: "CAT is done. Here's what comes next.",
     og: "home",
   },

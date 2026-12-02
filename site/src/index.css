@@ -112,8 +112,8 @@ html[data-theme="light"] input:focus-visible, html[data-theme="light"] select:fo
   html { color-scheme: light; }
 }
 
-/* Maya, the guide character: a slow float, and a bubble tail pointing at her. Off under reduced motion. */
-@keyframes maya-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
-.maya-float { animation: maya-float 5s ease-in-out infinite; }
-.maya-bubble::after { content: ""; position: absolute; left: 50%; bottom: -8px; width: 14px; height: 14px; transform: translateX(-50%) rotate(45deg);
+/* Tara: a slow float, and a bubble tail pointing at her. Off under reduced motion. */
+@keyframes tara-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+.tara-float { animation: tara-float 5s ease-in-out infinite; }
+.tara-bubble::after { content: ""; position: absolute; left: 50%; bottom: -8px; width: 14px; height: 14px; transform: translateX(-50%) rotate(45deg);
   background: var(--color-card); border-right: 1px solid var(--color-rule); border-bottom: 1px solid var(--color-rule); }

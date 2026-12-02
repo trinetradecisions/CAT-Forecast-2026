@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { TaraSays } from "../components/Tara.jsx";
 import { useData } from "../lib/data.js";
 import { Loading, Pill } from "../components/ui.jsx";
 
@@ -49,6 +50,7 @@ export default function Interviews({ path }) {
           Questions are paraphrased and may be shortened.
         </p>
       </header>
+      <TaraSays className="mb-8 max-w-xl">One year at a job. What if the panel asks why I'd leave? So I read what they actually ask.</TaraSays>
 
       <div className="grid gap-8 lg:grid-cols-[260px_1fr] lg:items-start">
         <nav aria-label="Colleges" className="hidden rounded-[5px] border border-rule bg-card p-4 lg:block lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
