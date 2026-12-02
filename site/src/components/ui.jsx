@@ -1,18 +1,19 @@
 export const CONTACT_EMAIL = "dasari.chanukya23@gmail.com";
 
 export const DISCLAIMER =
-  "This is an independently generated prediction using historical CAT data, statistical analysis and machine learning. It is NOT the actual CAT 2026 question paper. Actual questions and patterns may differ.";
+  "We wrote these questions before CAT 2026 as a forecast, from patterns in past papers. They're practice questions, not the real CAT 2026 paper.";
 
+// A calm note, not a warning: the brand keeps coral for real warnings only. Sizes to its content.
 export function Disclaimer({ compact = false }) {
   return (
     <aside
       role="note"
-      aria-label="Disclaimer"
-      className={`flex gap-3 rounded-lg border border-warn/25 bg-warn-soft text-ink ${compact ? "px-4 py-3 text-[14px]" : "px-5 py-4 text-[15px]"} leading-relaxed`}
+      aria-label="About these questions"
+      className={`flex gap-3 self-start rounded-lg border border-rule bg-card text-ink-soft ${compact ? "px-4 py-3 text-[14px]" : "px-5 py-4 text-[15px]"} leading-relaxed`}
     >
-      <span aria-hidden className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-warn text-xs font-bold text-paper">!</span>
+      <span aria-hidden className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-accent/50 font-serif text-[12px] font-bold text-accent">i</span>
       <p>
-        <strong className="font-semibold text-warn">Disclaimer. </strong>
+        <strong className="font-semibold text-ink">Practice, not the real paper. </strong>
         {DISCLAIMER}
       </p>
     </aside>
