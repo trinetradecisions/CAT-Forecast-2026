@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- Share-image template (1200x630). Open with ?p=<page> and screenshot the viewport to public/og/<page>.png. -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: "Bricolage"; src: url("../node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2") format("woff2"); font-weight: 200 800; }
+@font-face { font-family: "Atkinson"; src: url("../node_modules/@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Atkinson"; src: url("../node_modules/@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+body { background: #131a30; color: #eef0f6; font-family: "Atkinson", Arial, sans-serif; position: relative; }
+.glow { position: absolute; right: -180px; top: -220px; width: 640px; height: 640px; border-radius: 50%;
+        background: radial-gradient(circle, rgba(245,165,36,.22), rgba(245,165,36,0) 65%); }
+.grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 48px 48px; }
+.wrap { position: absolute; inset: 64px 72px 56px; display: flex; flex-direction: column; }
+.brand { display: flex; align-items: center; gap: 14px; font-family: "Bricolage"; font-weight: 800; font-size: 30px; letter-spacing: -.02em; }
+.mark { width: 44px; height: 44px; border-radius: 10px; background: #f5a524; color: #131a30; display: grid; place-items: center; font-size: 28px; }
+.kicker { margin-top: 46px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: 20px; color: #f5a524; }
+h1 { margin: 14px 0 0; font-family: "Bricolage"; font-weight: 800; font-size: 76px; line-height: 1.0; letter-spacing: -.035em; font-stretch: 88%; max-width: 980px; }
+h1 em { font-style: normal; color: #f5a524; }
+.sub { margin-top: 22px; font-size: 28px; line-height: 1.35; color: #c5cbdc; max-width: 900px; }
+.foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; font-size: 22px; color: #9aa3bd; }
+.chips { display: flex; gap: 10px; }
+.chip { border: 1.5px solid #2c3658; border-radius: 999px; padding: 6px 16px; color: #eef0f6; font-size: 20px; }
+</style></head>
+<body>
+<div class="grid"></div><div class="glow"></div>
+<div class="wrap">
+  <div class="brand"><div class="mark">↗</div>Beyond CAT</div>
+  <div class="kicker" id="k"></div>
+  <h1 id="t"></h1>
+  <div class="sub" id="s"></div>
+  <div class="foot"><div class="chips" id="c"></div><div>Free · No sign-up · Every number sourced</div></div>
+</div>
+<script>
+const P = {
+  "home": ["From CAT score to IIM offer", "CAT is done. <em>Here's what comes next.</em>", "Check your calls, read real interviews, pick the college that pays off.", ["29 colleges", "107 interviews", "13 casebooks"]],
+  "call-predictor": ["CAT 2026 call predictor", "Will you get <em>the call?</em>", "Each college's own formula and last year's cut-offs, for your category and profile.", ["29 IIMs & B-schools", "Official + RTI data"]],
+  "interviews": ["Interview experiences", "<em>107 real</em> IIM and B-school interviews", "The panel, every question asked, and how it went. By college, freshers or work-ex.", ["IIMs", "IIT B-schools", "FMS"]],
+  "mba-roi": ["MBA calculator", "Is an MBA <em>worth it</em> for you?", "Fees, the salary you give up, and pay after the MBA, after tax. 43 colleges.", ["43 colleges", "After tax"]],
+  "casebooks": ["Consulting casebooks", "<em>13 casebooks</em>, free to download", "IIM Ahmedabad, Bangalore, Calcutta, Lucknow, ISB, BITSoM, IIT Guwahati and SRCC.", ["Cases", "Guesstimates", "Frameworks"]],
+  "previous-papers": ["CAT past papers", "<em>42 CAT papers</em>, 1991 to 2025", "Year-wise and slot-wise PDFs, free to download.", ["Free PDF", "Slot-wise"]],
+  "predicted-paper": ["CAT practice", "<em>68 questions</em> with worked solutions", "Original CAT-style practice built from 42 past papers. For CAT 2027.", ["VARC", "DILR", "QA"]],
+  "how-it-works": ["Our method", "How we get <em>our numbers</em>", "Official policies, RTI replies, and every figure labelled. What we know, and what we don't.", ["Official", "Reported", "Unverified"]],
+};
+const [k, t, s, c] = P[new URLSearchParams(location.search).get("p") || "home"];
+document.getElementById("k").textContent = k;
+document.getElementById("t").innerHTML = t;
+document.getElementById("s").textContent = s;
+document.getElementById("c").innerHTML = c.map((x) => `<span class="chip">${x}</span>`).join("");
+</script>
+</body></html>

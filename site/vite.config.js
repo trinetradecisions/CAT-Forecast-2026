@@ -2,8 +2,8 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
-// base "./" keeps the build portable (works from any sub-path or static host).
+// Absolute base: pages live at real paths (/interviews/IIM-A), so assets must load from the site root.
 export default defineConfig({
-  base: "./",
+  base: "/",
   plugins: [react(), tailwindcss()],
 });

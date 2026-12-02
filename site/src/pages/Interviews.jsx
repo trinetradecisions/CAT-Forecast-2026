@@ -32,7 +32,7 @@ export default function Interviews({ path }) {
   const count = (c) => experiences.filter((x) => x.college === c).length;
   const pick = (c) => {
     setCollege(c);
-    window.history.replaceState(null, "", c ? `#/interviews/${encodeURIComponent(c)}` : "#/interviews");
+    window.history.replaceState(null, "", c ? `/interviews/${encodeURIComponent(c)}` : "/interviews");
     document.getElementById("iv-list")?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 

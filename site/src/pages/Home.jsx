@@ -1,5 +1,6 @@
 import { useData } from "../lib/data.js";
-import { CONTACT_EMAIL, Disclaimer, Loading } from "../components/ui.jsx";
+import { Disclaimer, Loading } from "../components/ui.jsx";
+import { CountUp, useCounter } from "../lib/counter.js";
 import { FeatureRequest } from "../components/Signup.jsx";
 
 // After CAT 2026 (exam on 29 Nov 2026) the site leads with what aspirants need next, in the order they need it:
@@ -16,6 +17,8 @@ function Words({ text, start, accent = false }) {
 
 export default function Home() {
   const { data, error } = useData("summary");
+  const [checks] = useCounter("call-predictor"); // read only: Home never adds to the counts
+  const [downloads] = useCounter("casebooks");
   const extra = useData("interviews", "colleges"); // counts only; the page doesn't wait for these larger files
   if (!data) return <Loading error={error} />;
   const [s] = data;
@@ -24,7 +27,7 @@ export default function Home() {
 
   return (
     <div>
-      <section data-no-reveal className="mb-12 grid items-center gap-10 border-b border-rule pb-14 pt-6 sm:pb-16 sm:pt-10 lg:grid-cols-[minmax(0,1fr)_340px] xl:gap-14">
+      <section data-no-reveal className="mb-12 border-b border-rule pb-14 pt-6 sm:pb-16 sm:pt-10">
         <div>
         <p className="mb-6 text-[15px] text-muted">CAT 2026 was held on 29 November. Results are expected in early January.</p>
         <h1 aria-label="CAT is done. Here's what comes next." className="max-w-[14ch] text-[46px] text-heading sm:text-[72px] lg:text-[88px]">
@@ -32,13 +35,24 @@ export default function Home() {
           <Words text="Here's" start={3} />{" "}
           <span className="sweep" style={{ "--d": "1100ms" }}><Words text="what comes next." start={4} accent /></span>
         </h1>
-        <p className="mt-8 max-w-[62ch] text-[18px] leading-relaxed text-ink-soft">
-          We're with you from your CAT score to your IIM offer. Free tools for each step: find out if you're likely to get calls,
-          prepare with real interview experiences, and work out which colleges are worth the money.
+        <p className="mt-8 max-w-[60ch] text-[18px] leading-relaxed text-ink-soft sm:text-[19px]">
+          Free tools for every step from your CAT score to your IIM offer, built only on numbers we can source: each college's own
+          rules and last year's real cut-offs.
         </p>
+        <div className="anim-in mt-8 flex flex-wrap items-center gap-x-5 gap-y-3" style={{ animationDelay: "900ms" }}>
+          <a href="/call-predictor" className="rounded-md bg-accent px-6 py-3 text-[16px] font-bold text-paper no-underline hover:bg-accent-strong">
+            Check your calls →
+          </a>
+          <a href="/how-it-works" className="text-[15.5px] font-medium">How we get our numbers</a>
+        </div>
+        <ul aria-label="At a glance" className="anim-in mt-10 grid max-w-3xl grid-cols-2 gap-x-6 gap-y-4 border-t border-rule pt-6 sm:grid-cols-4" style={{ animationDelay: "1100ms" }}>
+          <Proof n={checks != null ? <CountUp value={checks} className="tnum" /> : "—"} label="calls checked" />
+          <Proof n={nInterviews} label="real interviews" />
+          <Proof n="29" label="colleges' official rules" />
+          <Proof n={downloads != null ? <CountUp value={downloads} className="tnum" /> : "—"} label="casebook downloads" />
+        </ul>
         <Journey />
         </div>
-        <FeatureRequest page="home" />
       </section>
 
       <section aria-labelledby="next-h">
@@ -49,7 +63,7 @@ export default function Home() {
               Check your CAT 2026 percentiles against the official shortlisting rules of 29 IIMs, IIT B-schools and others, by category,
               with last year's actual call cut-offs where they exist. Use your expected percentiles now and your scorecard in January.
             </p>
-            <a href="#/call-predictor" className="mt-5 inline-block rounded-md bg-accent px-5 py-2.5 text-[15px] font-bold text-paper no-underline hover:bg-accent-strong">
+            <a href="/call-predictor" className="mt-5 inline-block rounded-md bg-accent px-5 py-2.5 text-[15px] font-bold text-paper no-underline hover:bg-accent-strong">
               Check your calls
             </a>
           </Step>
@@ -58,7 +72,7 @@ export default function Home() {
               Read {nInterviews} real interviews from IIMs, IIT B-schools, FMS and more: who was on the panel, every question they asked,
               and how it went. Filter by college, or by freshers and work experience.
             </p>
-            <a href="#/interviews" className="mt-5 inline-block rounded-md border border-rule px-5 py-2.5 text-[15px] font-bold text-ink no-underline hover:border-accent">
+            <a href="/interviews" className="mt-5 inline-block rounded-md border border-rule px-5 py-2.5 text-[15px] font-bold text-ink no-underline hover:border-accent">
               Read interview experiences
             </a>
           </Step>
@@ -67,7 +81,7 @@ export default function Home() {
               Compare {nColleges} colleges on the money: fees, the salary you give up, and pay after the MBA, after tax and against your
               current career path.
             </p>
-            <a href="#/mba-roi" className="mt-5 inline-block rounded-md border border-rule px-5 py-2.5 text-[15px] font-bold text-ink no-underline hover:border-accent">
+            <a href="/mba-roi" className="mt-5 inline-block rounded-md border border-rule px-5 py-2.5 text-[15px] font-bold text-ink no-underline hover:border-accent">
               Is an MBA worth it for you?
             </a>
           </Step>
@@ -82,10 +96,10 @@ export default function Home() {
             questions with worked solutions. They're still here, along with every past paper we used, free to download.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <a href="#/predicted-paper" className="rounded-md border border-rule px-5 py-2.5 text-[15px] font-bold text-ink no-underline hover:border-accent">
+            <a href="/predicted-paper" className="rounded-md border border-rule px-5 py-2.5 text-[15px] font-bold text-ink no-underline hover:border-accent">
               Practise the {s.total_questions} questions
             </a>
-            <a href="#/previous-papers" className="rounded-md border border-rule px-5 py-2.5 text-[15px] font-bold text-ink no-underline hover:border-accent">
+            <a href="/previous-papers" className="rounded-md border border-rule px-5 py-2.5 text-[15px] font-bold text-ink no-underline hover:border-accent">
               Download {s.historical_papers} past papers
             </a>
           </div>
@@ -93,10 +107,9 @@ export default function Home() {
         <Disclaimer compact />
       </section>
 
-      <p className="mt-14 text-[15px] text-ink-soft">
-        Spotted an error or want a tool we haven't built?{" "}
-        <a href={`mailto:${CONTACT_EMAIL}?subject=CAT%20Forecast%20-%20Suggestion`} className="font-semibold">Write to us</a>.
-      </p>
+      <div className="mt-16 max-w-xl">
+        <FeatureRequest page="home" />
+      </div>
     </div>
   );
 }
@@ -104,9 +117,9 @@ export default function Home() {
 // The admission journey from CAT to an IIM offer. The first stop is done; the rest map to the three steps below.
 const STOPS = [
   { label: "CAT score", when: "29 November", done: true },
-  { label: "Calls", when: "January", href: "#/call-predictor" },
-  { label: "Interviews", when: "February to April", href: "#/interviews" },
-  { label: "IIM offer", when: "April and May", href: "#/mba-roi" },
+  { label: "Calls", when: "January", href: "/call-predictor" },
+  { label: "Interviews", when: "February to April", href: "/interviews" },
+  { label: "IIM offer", when: "April and May", href: "/mba-roi" },
 ];
 
 function Journey() {
@@ -128,6 +141,15 @@ function Journey() {
         </li>
       ))}
     </ol>
+  );
+}
+
+function Proof({ n, label }) {
+  return (
+    <li>
+      <span className="block font-serif text-[26px] font-bold leading-none text-ink sm:text-[30px]">{n}</span>
+      <span className="mt-1 block text-[13.5px] text-muted">{label}</span>
+    </li>
   );
 }
 

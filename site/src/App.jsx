@@ -3,6 +3,7 @@ import { Analytics } from "@vercel/analytics/react";
 import { loadJSON } from "./lib/data.js";
 import { Loading, CONTACT_EMAIL } from "./components/ui.jsx";
 import Signup from "./components/Signup.jsx";
+import { PAGES } from "./lib/meta.js";
 
 // Pages are code-split: each one downloads only when first visited.
 import Home from "./pages/Home.jsx"; // the landing page ships in the main bundle so it paints without a second request
@@ -12,6 +13,7 @@ const Roi = lazy(() => import("./pages/Roi.jsx"));
 const Interviews = lazy(() => import("./pages/Interviews.jsx"));
 const Shortlist = lazy(() => import("./pages/Shortlist.jsx"));
 const Casebooks = lazy(() => import("./pages/Casebooks.jsx"));
+const HowItWorks = lazy(() => import("./pages/HowItWorks.jsx"));
 
 const ROUTES = [
   { path: "/", label: "Home", Component: Home, prefetch: ["interviews", "colleges"] },
@@ -20,10 +22,16 @@ const ROUTES = [
   { path: "/mba-roi", label: "MBA Calculator", Component: Roi, prefetch: ["colleges"], load: () => import("./pages/Roi.jsx") },
   { path: "/casebooks", label: "Casebooks", Component: Casebooks, load: () => import("./pages/Casebooks.jsx") },
   { path: "/previous-papers", label: "Past Papers", Component: Archive, prefetch: ["papers"], load: () => import("./pages/Archive.jsx") },
+  { path: "/how-it-works", label: "How it works", Component: HowItWorks, nav: false, load: () => import("./pages/HowItWorks.jsx") },
   { path: "/predicted-paper", label: "2026 Forecast", Component: Paper, prefetch: ["questions", "blueprint"], load: () => import("./pages/Paper.jsx") },
 ];
 
-const currentPath = () => (window.location.hash.replace(/^#/, "") || "/").split("?")[0];
+// Real paths (/call-predictor), so search engines see every page. Old "#/page" links are moved to the real path.
+const currentPath = () => {
+  const h = window.location.hash;
+  if (h.startsWith("#/")) window.history.replaceState(null, "", h.slice(1) || "/");
+  return window.location.pathname.replace(/\/+$/, "") || "/";
+};
 
 // Warm the next page's code and data when the user hovers or focuses its link.
 function prefetch(route) {
@@ -36,7 +44,7 @@ export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
-    const onHash = () => {
+    const go = () => {
       const next = currentPath();
       setPath((prev) => {
         if (prev.split("/")[1] !== next.split("/")[1]) window.scrollTo(0, 0);
@@ -44,11 +52,27 @@ export default function App() {
       });
       setMenuOpen(false);
     };
-    window.addEventListener("hashchange", onHash);
+    // Same-site links change the page without a reload. Files (PDFs, data), new tabs and modified clicks are left alone.
+    const onClick = (e) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = e.target.closest?.("a[href]");
+      if (!a || a.target || a.hasAttribute("download")) return;
+      const url = new URL(a.href, window.location.href);
+      if (url.origin !== window.location.origin || /\.[a-z0-9]+$/i.test(url.pathname)) return;
+      if (url.pathname === window.location.pathname && url.hash) return; // in-page anchor
+      e.preventDefault();
+      window.history.pushState(null, "", url.pathname + url.search + url.hash);
+      go();
+    };
+    document.addEventListener("click", onClick);
+    window.addEventListener("popstate", go);
+    window.addEventListener("hashchange", go); // old #/ links typed or pasted in
     // idle-time prefetch of the most visited page
     const id = (window.requestIdleCallback || setTimeout)(() => prefetch(ROUTES[1]));
     return () => {
-      window.removeEventListener("hashchange", onHash);
+      document.removeEventListener("click", onClick);
+      window.removeEventListener("popstate", go);
+      window.removeEventListener("hashchange", go);
       (window.cancelIdleCallback || clearTimeout)(id);
     };
   }, []);
@@ -57,29 +81,20 @@ export default function App() {
   const route = ROUTES.find((r) => r.path === base) || ROUTES[0];
   useReveal(route.path);
   useEffect(() => {
-    const TITLES = {
-      "/": "From CAT score to IIM offer: free admission tools | Beyond CAT",
-      "/interviews": "IIM and B-school interview experiences | Beyond CAT",
-      "/call-predictor": "CAT 2026 call predictor: IIM and B-school shortlists | Beyond CAT",
-      "/mba-roi": "Is an MBA worth it for you? Free MBA calculator | Beyond CAT",
-      "/predicted-paper": "CAT 2026 forecast and practice questions | Beyond CAT",
-      "/previous-papers": "CAT past papers, 1991 to 2025 | Beyond CAT",
-      "/casebooks": "Free consulting casebooks from IIMs, ISB, IITs and SRCC | Beyond CAT",
-    };
-    document.title = TITLES[route.path] || `${route.label} | Beyond CAT`;
+    document.title = PAGES[route.path]?.title || `${route.label} | Beyond CAT`;
   }, [route]);
 
   return (
     <div className="flex min-h-screen flex-col">
-      {/* Vercel Web Analytics. The site uses hash routes, so pass the page explicitly
-          to count each page separately. */}
+      {/* Vercel Web Analytics: pass the page explicitly so each page is counted separately. */}
       <Analytics route={route.path} path={path} />
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:bg-card focus:p-3">
         Skip to content
       </a>
       <header className="sticky top-0 z-40 print:hidden border-b border-rule bg-paper/90 backdrop-blur supports-[backdrop-filter]:bg-paper/80">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
-          <a href="#/" className="flex items-baseline gap-2 no-underline">
+          <a href="/" className="flex items-center gap-2 no-underline">
+            <img src="/favicon.svg" alt="" width="26" height="26" className="rounded-[6px]" />
             <span className="whitespace-nowrap font-serif text-[19px] font-bold tracking-tight text-ink">Beyond CAT</span>
             <span className="hidden text-sm text-muted xl:inline">From CAT score to IIM offer</span>
           </a>
@@ -117,15 +132,20 @@ export default function App() {
 
       <footer className="border-t border-rule print:hidden">
         <div className="mx-auto max-w-6xl px-5 py-8 text-sm text-muted sm:px-8">
-          <p className="mb-4 text-[15px] text-ink-soft">
-            Suggestions, corrections or feedback?{" "}
-            <a href={`mailto:${CONTACT_EMAIL}?subject=CAT%202026%20Predicted%20Paper%20-%20Suggestion`} className="font-medium">
-              {CONTACT_EMAIL}
-            </a>
-          </p>
-          <div className="flex flex-col gap-2 sm:flex-row sm:justify-between">
-            <p>Independent research project. Not affiliated with the IIMs or the CAT administration.</p>
-            <p>A forecast, not the actual CAT 2026 paper.</p>
+          <div className="mb-6 grid gap-6 sm:grid-cols-[1.4fr_1fr]">
+            <div>
+              <p className="font-serif text-[20px] font-bold text-ink">Beyond CAT</p>
+              <p className="mt-1 max-w-md text-[15px] leading-relaxed text-ink-soft">
+                The honest guide from CAT score to IIM offer. Free tools, built only on numbers we can source.
+              </p>
+            </div>
+            <ul className="grid grid-cols-2 gap-x-6 gap-y-1.5 text-[14.5px]">
+              {ROUTES.filter((r) => r.path !== "/").map((r) => <li key={r.path}><a href={r.path} className="text-ink-soft no-underline hover:text-ink">{r.label}</a></li>)}
+            </ul>
+          </div>
+          <div className="flex flex-col gap-2 border-t border-rule-soft pt-5 sm:flex-row sm:justify-between">
+            <p>Independent project. Not affiliated with the IIMs, the CAT administration or any coaching institute.</p>
+            <p>Corrections or ideas? <a href={`mailto:${CONTACT_EMAIL}?subject=Beyond%20CAT`} className="font-medium">{CONTACT_EMAIL}</a></p>
           </div>
         </div>
       </footer>
@@ -172,13 +192,13 @@ function NavLinks({ route, vertical = false }) {
   return (
     <ul className={vertical ? "mt-2 divide-y divide-rule-soft" : "flex items-center gap-0.5"}>
       {/* The logo already links home, so the desktop bar leaves "Home" out; the call predictor is the main action. */}
-      {ROUTES.filter((r) => vertical || r.path !== "/").map((r) => {
+      {ROUTES.filter((r) => r.nav !== false && (vertical || r.path !== "/")).map((r) => {
         const active = r.path === route.path;
         const main = !vertical && r.path === "/call-predictor";
         return (
           <li key={r.path}>
             <a
-              href={`#${r.path}`}
+              href={r.path}
               onMouseEnter={() => prefetch(r)}
               onFocus={() => prefetch(r)}
               aria-current={active ? "page" : undefined}

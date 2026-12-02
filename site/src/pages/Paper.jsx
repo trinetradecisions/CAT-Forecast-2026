@@ -46,7 +46,7 @@ export default function Paper({ path }) {
             return (
               <li key={s}>
                 <a
-                  href={`#/predicted-paper/${s}`}
+                  href={`/predicted-paper/${s}`}
                   aria-current={active ? "page" : undefined}
                   className={`-mb-px block whitespace-nowrap border-b-2 px-4 py-3 text-[15px] no-underline ${
                     active ? "border-accent font-semibold text-ink" : "border-transparent text-ink-soft hover:text-ink"
@@ -77,7 +77,7 @@ export default function Paper({ path }) {
             <ul className="flex flex-wrap gap-2 lg:block lg:space-y-1">
               {secBp.topics.map((t) => (
                 <li key={t.code}>
-                  <a href={`#/predicted-paper/${section}`} onClick={(e) => { e.preventDefault(); document.getElementById(`t-${t.code}`)?.scrollIntoView(); }}
+                  <a href={`/predicted-paper/${section}`} onClick={(e) => { e.preventDefault(); document.getElementById(`t-${t.code}`)?.scrollIntoView(); }}
                      className="flex justify-between gap-2 rounded-md border border-rule bg-card px-2.5 py-1 text-[13.5px] text-ink-soft no-underline hover:bg-accent-soft hover:text-ink lg:border-0 lg:bg-transparent lg:px-2 lg:text-[14px]">
                     <span>{t.topic}</span>
                     <span className="text-muted tnum">{t.predicted}</span>
