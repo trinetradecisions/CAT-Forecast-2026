@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { track } from "@vercel/analytics";
 import { useData } from "../lib/data.js";
 import { CountUp, useCounter } from "../lib/counter.js";
@@ -28,8 +28,14 @@ function InterestCheck() {
     try { localStorage.setItem(SEEN, "1"); } catch { /* private mode */ }
     setSaid(true); hit(); track("brief_interest");
   };
+  // Links ending in #daily-brief (from emails and posts) land on this card
+  useEffect(() => {
+    if (window.location.hash !== "#daily-brief") return;
+    const t = setTimeout(() => document.getElementById("daily-brief")?.scrollIntoView({ behavior: "smooth", block: "center" }), 500);
+    return () => clearTimeout(t);
+  }, []);
   return (
-    <section aria-labelledby="interest-h" className="w-full max-w-[22rem] rounded-2xl border border-accent/40 bg-card px-4 py-4">
+    <section id="daily-brief" aria-labelledby="interest-h" className="scroll-mt-24 w-full max-w-[22rem] rounded-2xl border border-accent/40 bg-card px-4 py-4">
       <p className="text-[11.5px] font-bold uppercase tracking-wide text-accent">Coming soon · The Daily Brief</p>
       <h2 id="interest-h" className="mt-1 font-serif text-[20px] font-bold leading-tight text-ink">Want this every morning?</h2>
       <p className="mt-1 text-[14px] leading-snug text-ink-soft">
