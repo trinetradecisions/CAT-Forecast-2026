@@ -371,7 +371,7 @@ function ResultsTable({ colleges, f, mode, ready, open, setOpen }) {
 
 function ShareSummary({ rows, mode, ready }) {
   const [done, setDone] = useState("");
-  const url = "https://cat-forecast-2026.vercel.app/call-predictor";
+  const url = "https://beyondcat.vercel.app/call-predictor";
   let text;
   if (mode === "call" && ready) {
     const c = rows.reduce((t, { n, r }) => { const b = n.kind === "ineligible" ? "ineligible" : r?.band; return b ? { ...t, [b]: (t[b] || 0) + 1 } : t; }, {});

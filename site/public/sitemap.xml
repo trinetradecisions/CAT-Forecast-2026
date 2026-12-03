@@ -1,55 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://cat-forecast-2026.vercel.app/</loc>
+    <loc>https://beyondcat.vercel.app/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://cat-forecast-2026.vercel.app/call-predictor</loc>
+    <loc>https://beyondcat.vercel.app/call-predictor</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://cat-forecast-2026.vercel.app/interviews</loc>
+    <loc>https://beyondcat.vercel.app/interviews</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cat-forecast-2026.vercel.app/casebooks</loc>
+    <loc>https://beyondcat.vercel.app/casebooks</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cat-forecast-2026.vercel.app/mba-roi</loc>
+    <loc>https://beyondcat.vercel.app/mba-roi</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://cat-forecast-2026.vercel.app/how-it-works</loc>
+    <loc>https://beyondcat.vercel.app/how-it-works</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://cat-forecast-2026.vercel.app/previous-papers</loc>
+    <loc>https://beyondcat.vercel.app/previous-papers</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://cat-forecast-2026.vercel.app/predicted-paper</loc>
+    <loc>https://beyondcat.vercel.app/predicted-paper</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://cat-forecast-2026.vercel.app/privacy</loc>
+    <loc>https://beyondcat.vercel.app/privacy</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

@@ -1,7 +1,7 @@
 // One place for each page's search and share text. Used by the app (browser tab title) and by
 // scripts/prerender.mjs, which writes a real HTML file per page so search engines and link previews read it.
 export const SITE = "Beyond CAT";
-export const ORIGIN = "https://cat-forecast-2026.vercel.app";
+export const ORIGIN = "https://beyondcat.vercel.app";
 
 export const PAGES = {
   "/": {

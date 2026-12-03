@@ -6,14 +6,14 @@ Every figure on the site is labelled by source: "official" (the institute's own 
 
 ## Tools
 
-- [CAT call predictor](https://cat-forecast-2026.vercel.app/call-predictor): the percentile a profile needs at 29 colleges, or the chance of an interview call, from each college's own formula and last year's cut-offs, by category.
-- [Interview experiences](https://cat-forecast-2026.vercel.app/interviews): 107 real personal-interview accounts from IIMs, IIT B-schools, FMS and others, with the questions asked.
-- [MBA calculator](https://cat-forecast-2026.vercel.app/mba-roi): fees, the salary given up and post-MBA pay for 43 colleges, after tax, over 10 years.
-- [Consulting casebooks](https://cat-forecast-2026.vercel.app/casebooks): 13 casebooks and guesstimate books from IIM Ahmedabad, Bangalore, Calcutta, Lucknow, ISB, BITSoM, IIT Guwahati and SRCC; all rights belong to the clubs.
-- [CAT past papers](https://cat-forecast-2026.vercel.app/previous-papers): 42 papers, 1991 to 2025.
-- [CAT practice questions](https://cat-forecast-2026.vercel.app/predicted-paper): 68 original questions with worked solutions.
+- [CAT call predictor](https://beyondcat.vercel.app/call-predictor): the percentile a profile needs at 29 colleges, or the chance of an interview call, from each college's own formula and last year's cut-offs, by category.
+- [Interview experiences](https://beyondcat.vercel.app/interviews): 107 real personal-interview accounts from IIMs, IIT B-schools, FMS and others, with the questions asked.
+- [MBA calculator](https://beyondcat.vercel.app/mba-roi): fees, the salary given up and post-MBA pay for 43 colleges, after tax, over 10 years.
+- [Consulting casebooks](https://beyondcat.vercel.app/casebooks): 13 casebooks and guesstimate books from IIM Ahmedabad, Bangalore, Calcutta, Lucknow, ISB, BITSoM, IIT Guwahati and SRCC; all rights belong to the clubs.
+- [CAT past papers](https://beyondcat.vercel.app/previous-papers): 42 papers, 1991 to 2025.
+- [CAT practice questions](https://beyondcat.vercel.app/predicted-paper): 68 original questions with worked solutions.
 
 ## Method and policies
 
-- [How we get our numbers](https://cat-forecast-2026.vercel.app/how-it-works): sources, labels, how predictions are worked out, and what we don't know.
-- [Privacy](https://cat-forecast-2026.vercel.app/privacy)
+- [How we get our numbers](https://beyondcat.vercel.app/how-it-works): sources, labels, how predictions are worked out, and what we don't know.
+- [Privacy](https://beyondcat.vercel.app/privacy)
