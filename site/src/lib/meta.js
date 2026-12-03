@@ -28,6 +28,12 @@ export const PAGES = {
     h1: "Is an MBA worth it for you?",
     og: "mba-roi",
   },
+  "/scholarships": {
+    title: "MBA scholarships in India: IIMs, ISB, XLRI and more | Beyond CAT",
+    description: "Every scholarship, fee waiver and government scheme for MBA students at top Indian B-schools: corporate awards, central and state schemes, and each college's own need-based aid, with amounts, income limits and when to apply.",
+    h1: "Scholarships for MBA students",
+    og: "scholarships",
+  },
   "/casebooks": {
     title: "Free consulting casebooks: IIM A, B, C, L, ISB and more | Beyond CAT",
     description: "Download 13 consulting casebooks, case guides and guesstimate books from IIM Ahmedabad, Bangalore, Calcutta, Lucknow, ISB, BITSoM, IIT Guwahati and SRCC. Free, no sign-up.",

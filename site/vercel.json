@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/scholarships",
+      "destination": "/scholarships/index.html"
+    },
+    {
       "source": "/call-predictor",
       "destination": "/call-predictor/index.html"
     },

@@ -15,6 +15,7 @@ const Shortlist = lazy(() => import("./pages/Shortlist.jsx"));
 const Casebooks = lazy(() => import("./pages/Casebooks.jsx"));
 const HowItWorks = lazy(() => import("./pages/HowItWorks.jsx"));
 const Privacy = lazy(() => import("./pages/Privacy.jsx"));
+const Scholarships = lazy(() => import("./pages/Scholarships.jsx"));
 const NotFound = lazy(() => import("./pages/NotFound.jsx"));
 
 const ROUTES = [
@@ -22,11 +23,12 @@ const ROUTES = [
   { path: "/call-predictor", label: "Call Predictor", Component: Shortlist, prefetch: ["shortlist"], load: () => import("./pages/Shortlist.jsx") },
   { path: "/interviews", label: "Interviews", Component: Interviews, prefetch: ["interviews"], load: () => import("./pages/Interviews.jsx") },
   { path: "/mba-roi", label: "MBA Calculator", Component: Roi, prefetch: ["colleges"], load: () => import("./pages/Roi.jsx") },
+  { path: "/scholarships", label: "Scholarships", Component: Scholarships, prefetch: ["scholarships"], load: () => import("./pages/Scholarships.jsx") },
   { path: "/casebooks", label: "Casebooks", Component: Casebooks, load: () => import("./pages/Casebooks.jsx") },
   { path: "/previous-papers", label: "Past Papers", Component: Archive, prefetch: ["papers"], load: () => import("./pages/Archive.jsx") },
   { path: "/how-it-works", label: "How it works", Component: HowItWorks, nav: false, load: () => import("./pages/HowItWorks.jsx") },
   { path: "/privacy", label: "Privacy", Component: Privacy, nav: false, load: () => import("./pages/Privacy.jsx") },
-  { path: "/predicted-paper", label: "2026 Forecast", Component: Paper, prefetch: ["questions", "blueprint"], load: () => import("./pages/Paper.jsx") },
+  { path: "/predicted-paper", label: "2026 Forecast", nav: false, Component: Paper, prefetch: ["questions", "blueprint"], load: () => import("./pages/Paper.jsx") },
 ];
 
 // Real paths (/call-predictor), so search engines see every page. Old "#/page" links are moved to the real path.
