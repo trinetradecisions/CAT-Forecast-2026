@@ -1,0 +1,43 @@
+[
+  {
+    "_how_to_update": "One issue per day. Replace the fields below with the day's issue and push; the Home page preview reads this file. Every news item needs a real source link. Keep each line short: it is read on a phone.",
+    "date": "2026-12-03",
+    "subject": "Real vs nominal GDP, inflation over 6%, and the RBI tomorrow",
+    "concept": {
+      "title": "Real vs nominal GDP",
+      "plain": "Nominal GDP counts what India produced at today's prices. Real GDP takes out price rises, so it shows how much more was actually produced.",
+      "example": "July to September 2026: nominal GDP grew 12.5%, real GDP 7.9%. Most of the gap is prices going up.",
+      "asked": "IIM Raipur panel: \"Nominal vs real GDP?\""
+    },
+    "news": [
+      {
+        "tag": "Economy",
+        "headline": "GDP grew 7.9% in July to September",
+        "why": "Faster than the RBI's 7.2% projection. Consumer spending, the biggest part of GDP, grew 7.1%.",
+        "ask": "Is this growth broad-based, or led by a few sectors?",
+        "source": "DD News (government data)",
+        "url": "https://ddnews.gov.in/en/indias-gdp-grows-7-9-in-july-september-quarter-beats-estimates-pm-modi-calls-country-a-global-bright-spot/"
+      },
+      {
+        "tag": "Inflation",
+        "headline": "Retail inflation reached 6.09% in October",
+        "why": "Above the RBI's 2 to 6% comfort band. Food inflation was 8.94%.",
+        "ask": "Why do food prices move India's inflation so much?",
+        "source": "MoSPI",
+        "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794478693814_7c90e80f-9e64-4aa4-b44a-1dc727b0fed9_Press_Release_of_CPI_for_October_2026_.pdf"
+      },
+      {
+        "tag": "RBI",
+        "headline": "RBI announces its rate decision on 4 December",
+        "why": "The repo rate is 5.50% after an October hike. Most economists expect a rise to 5.75%.",
+        "ask": "Why would the RBI raise rates when growth is strong?",
+        "source": "SME Futures",
+        "url": "https://smefutures.com/rbi-mpc-december-2026-25-bps-repo-rate-hike/"
+      }
+    ],
+    "question": {
+      "college": "IIM Ahmedabad",
+      "q": "How are interest rates and inflation related, and which moves first?"
+    }
+  }
+]

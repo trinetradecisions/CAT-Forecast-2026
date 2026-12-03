@@ -6,7 +6,7 @@ const ITEMS = [
   ["Your marks stay in your browser", "What you type into the call predictor and MBA calculator is saved only in your own browser (local storage), so it's there when you come back. It isn't sent to us."],
   ["Visit counts", "We use Vercel Web Analytics to count page views. It doesn't use cookies and doesn't identify you."],
   ["The public counters", "\"Have checked their calls\" and \"have downloaded so far\" add 1 at a free counter service (Abacus) when you use a tool. Only the +1 is sent, nothing about you."],
-  ["Emails, only if you give one", "If you sign up for results-day alerts or send a tool request, your email (and the college or request you type) is saved in a private Google Sheet. We use it only to send those updates or reply to you. Reply to any email and we'll delete it."],
+  ["Emails, only if you give one", "If you sign up for the Daily Brief or results-day alerts, or send a tool request, your email (and the college or request you type) is saved in a private Google Sheet. We use it only to send the brief, those updates, or a reply to you. Reply to any email and we'll delete it."],
   ["Sharing", "The share buttons send only the text you see, to the app you pick."],
   ["Who else is involved", "Vercel hosts the site. Google stores the sign-up sheet. Abacus keeps the counters. We don't sell or share anything with anyone else, and there are no ads or trackers."],
 ];
