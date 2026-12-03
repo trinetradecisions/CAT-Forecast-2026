@@ -30,7 +30,7 @@ export default function Home() {
 
   return (
     <div>
-      <section data-no-reveal className="mb-12 grid items-end gap-8 border-b border-rule pb-14 pt-6 sm:pb-16 sm:pt-10 lg:grid-cols-[minmax(0,1fr)_400px] lg:items-start">
+      <section data-no-reveal className="mb-12 grid items-end gap-8 border-b border-rule pb-14 pt-6 sm:pb-16 sm:pt-10 lg:grid-cols-[minmax(0,1fr)_360px] lg:items-start">
         <div>
         <p className="mb-6 text-[15px] text-muted">CAT 2026 was held on 29 November. Results are expected in early January.</p>
         <h1 aria-label="CAT is done. Here's what comes next." className="max-w-[14ch] text-[46px] text-heading sm:text-[72px] lg:text-[88px]">

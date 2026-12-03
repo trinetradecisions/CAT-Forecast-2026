@@ -133,3 +133,7 @@ html[data-theme="light"] input:focus-visible, html[data-theme="light"] select:fo
 
 /* Hero card: Tara fades out at the knees instead of standing beside the stats. */
 .hero-frame { -webkit-mask-image: linear-gradient(#000 82%, transparent); mask-image: linear-gradient(#000 82%, transparent); }
+
+/* Phone mock-up: scroll inside the screen without a visible scrollbar */
+.phone-scroll { scrollbar-width: none; overscroll-behavior: contain; }
+.phone-scroll::-webkit-scrollbar { display: none; }
