@@ -295,7 +295,7 @@ export const FORMULA_NOTES = {
   iim_nagpur: "CAT plus profile; the shortlisting weights aren't published.",
   iim_rohtak: "Shortlisting formula not published.",
   jap_2027: "Calls are on CAT percentile alone, merged across the four IIMs.",
-  cap_2027: "Calls are on CAT percentile; lower minimums for female and transgender candidates.",
+  cap_2027: "Calls are on CAT percentile, ranked within each category. The figures shown are CAP 2026's official PI cut-offs; the actual last call can be higher and isn't published. Lower cut-offs for female and transgender candidates.",
   fms_delhi: "40% VARC + 30% DILR + 30% QA scores, +5 for women. No academics or work experience.",
   iit_kharagpur_vgsom: "CAT out of 20 + Class 10, 12, degree ratings + PG/professional + work experience (by days) + 4 for women.",
   iit_bombay_sjmsom: "CAT 75% + academic profile 20% + work experience 5%.",
@@ -383,7 +383,6 @@ const CAT_PER_MARK = { iim_calcutta: 56 / 204, iit_delhi_dms: 65 / 204, iit_madr
 // or RTI figure; where an official figure exists it always wins. No PwD figures are given, so PwD uses the category's.
 const THIRD_PARTY = {
   percentile: {
-    cap_2027: { general: 81, ews: 70, nc_obc: 70, sc: 55, st: 40 },
     iim_rohtak: { general: 83, ews: 75, nc_obc: 75, sc: 60, st: 50 },
     iit_kanpur: { general: 90, ews: 85, nc_obc: 82, sc: 70, st: 60 },
     // Last year's (CAT 2025) General cut-off as reported by aggregator sites (Careers360, CollegeDekho); not official.
