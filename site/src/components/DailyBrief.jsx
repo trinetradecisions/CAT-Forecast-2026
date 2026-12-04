@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { track } from "@vercel/analytics";
 import { useData } from "../lib/data.js";
 import { CountUp, useCounter } from "../lib/counter.js";
-import { SignupForm } from "./Signup.jsx";
+import { SIGNUP_URL } from "./Signup.jsx";
 import { Kit, TaraAvatar } from "./Tara.jsx";
 
 // The Daily Brief (not launched yet): an interest check with a live count, and a phone showing the email itself.
@@ -19,21 +19,42 @@ export default function DailyBrief({ className = "" }) {
   );
 }
 
-// "Would you read it?" One click per browser adds 1; then an optional email for issue #1.
+// "Would you read it?" Interest counts only with an email. Each yes is saved twice in the sign-up sheet: in Signups
+// (product "Daily Brief", so new people join the mailing list) and in Requests ("Daily Brief: interested"), which records
+// every entry even for people already on the list. The public count goes up by 1 once the email is accepted.
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 function InterestCheck() {
   const [count, hit] = useCounter("daily-brief");
-  const [said, setSaid] = useState(() => { try { return !!localStorage.getItem(SEEN); } catch { return false; } });
-  const yes = () => {
-    if (said) return;
-    try { localStorage.setItem(SEEN, "1"); } catch { /* private mode */ }
-    setSaid(true); hit(); track("brief_interest");
-  };
-  // Links ending in #daily-brief (from emails and posts) land on this card
+  const [email, setEmail] = useState("");
+  const [status, setStatus] = useState(() => { try { return localStorage.getItem(SEEN) ? "done" : "idle"; } catch { return "idle"; } });
   useEffect(() => {
     if (window.location.hash !== "#daily-brief") return;
     const t = setTimeout(() => document.getElementById("daily-brief")?.scrollIntoView({ behavior: "smooth", block: "center" }), 500);
     return () => clearTimeout(t);
   }, []);
+
+  async function submit(e) {
+    e.preventDefault();
+    const form = e.currentTarget;
+    const addr = email.trim().toLowerCase();
+    if (!EMAIL_RE.test(addr)) { setStatus("invalid"); return; }
+    if (form.website.value) { setStatus("done"); return; } // honeypot: bots get a quiet "thanks"
+    setStatus("sending");
+    const post = async (fields) => {
+      const body = new URLSearchParams({ email: addr, page: "home-brief", website: "", ...fields });
+      try { const r = await fetch(SIGNUP_URL, { method: "POST", body }); return (await r.json()).result; }
+      catch { await fetch(SIGNUP_URL, { method: "POST", body, mode: "no-cors" }); return "ok"; } // the sheet still records it
+    };
+    try {
+      const [joined, noted] = await Promise.all([post({ product: "Daily Brief" }), post({ message: "Daily Brief: interested" })]);
+      if (noted !== "ok" && joined !== "ok" && joined !== "exists") throw new Error("not saved");
+      try { localStorage.setItem(SEEN, "1"); } catch { /* private mode */ }
+      setStatus("done"); hit(); track("brief_interest");
+    } catch {
+      setStatus("error");
+    }
+  }
+
   return (
     <section id="daily-brief" aria-labelledby="interest-h" className="scroll-mt-24 w-full max-w-[22rem] rounded-2xl border border-accent/40 bg-card px-4 py-4">
       <p className="text-[11.5px] font-bold uppercase tracking-wide text-accent">Coming soon · The Daily Brief</p>
@@ -42,16 +63,25 @@ function InterestCheck() {
         One MBA concept, the news that matters for IIM interviews, and a real panel question. 5 minutes. Free.
         If enough of you want it, we start.
       </p>
-      {!said ? (
-        <button type="button" onClick={yes} className="mt-3 w-full rounded-md bg-accent px-4 py-2.5 text-[15px] font-bold text-paper hover:bg-accent-strong">
-          Yes, I'm interested
-        </button>
+      {status === "done" ? (
+        <p role="status" className="mt-3 text-[14.5px] font-semibold text-good">Thanks, you're counted. We'll email you when issue #1 is ready.</p>
       ) : (
-        <div className="mt-3">
-          <p role="status" className="text-[14px] font-semibold text-ink">Thanks, you're counted. Want issue #1 in your inbox?</p>
-          <SignupForm page="home-brief" product="Daily Brief" button="Notify me" stacked
-                      doneText="You're on the list for issue #1." />
-        </div>
+        <form onSubmit={submit} noValidate className="mt-3 grid gap-2">
+          <label className="block">
+            <span className="sr-only">Your email</span>
+            <input type="email" name="email" required autoComplete="email" placeholder="Your email" value={email}
+                   onChange={(e) => { setEmail(e.target.value); if (status !== "sending") setStatus("idle"); }}
+                   className="w-full rounded-md border border-rule bg-paper px-3.5 py-2.5 text-[15px] text-ink placeholder:text-muted focus:border-accent focus:outline-none" />
+          </label>
+          <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
+          <button type="submit" disabled={status === "sending"}
+                  className="w-full rounded-md bg-accent px-4 py-2.5 text-[15px] font-bold text-paper hover:bg-accent-strong disabled:opacity-60">
+            {status === "sending" ? "Adding you…" : "Yes, I'm interested"}
+          </button>
+          {status === "invalid" && <p role="alert" className="text-[13.5px] text-warn">Please enter a valid email address.</p>}
+          {status === "error" && <p role="alert" className="text-[13.5px] text-warn">Something went wrong. Please try again in a moment.</p>}
+          <p className="text-[12px] leading-snug text-muted">We use your email only for The Daily Brief. Reply to any email to be removed.</p>
+        </form>
       )}
       {count != null && count >= 0 && (
         <p className="mt-2.5 text-[13.5px] text-ink-soft">
