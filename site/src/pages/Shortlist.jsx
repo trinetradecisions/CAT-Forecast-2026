@@ -22,7 +22,7 @@ const CHATS = {
     { who: "tara", mood: "surprised", text: "Wait, my profile changes the answer that much?" },
   ],
 };
-import { BANDS, CATS, DISCIPLINES, FORMULA_NOTES, degreeWarnings, gradPct, mathsDefault, neededPercentile, overallScaled, predict } from "../lib/shortlist.js";
+import { BANDS, CALLS_AT_MIN, CATS, DISCIPLINES, FORMULA_NOTES, degreeWarnings, gradPct, mathsDefault, neededPercentile, overallScaled, predict } from "../lib/shortlist.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
 import Signup from "../components/Signup.jsx";
 import { track } from "@vercel/analytics";
@@ -218,7 +218,9 @@ export default function Shortlist() {
           <li><strong className="text-ink">Your score</strong> is calculated with each college's formula, on the same scale as last year's cut-off shown beside it ("/ 100", "/ 85", "%ile"). Where a college ranks marks against other applicants, the topper or your board (IIM Bangalore, Lucknow, Kozhikode, Indore, SJMSOM), the numbers it would need aren't published, so we approximate them the way the public MBA Call Predictor does. Within 3% of the scale either side of the cut-off is "Borderline".</li>
           <li><strong className="text-ink">The percentile you'd need</strong>: your profile points are taken off last year's cut-off and the CAT points left are turned into a percentile with a CAT 2025 score table. "Not possible" means more than anyone scored in CAT 2025. CAT 2026's table will differ, so treat it as a rough guide.</li>
           <li><strong className="text-ink">Percentile cut-offs</strong> (JAP, IISc, IIM Mumbai, Rohtak, CAP, IIT Kanpur, Roorkee, MDI) are compared with your overall percentile directly.</li>
-          <li><strong className="text-ink">Where no past cut-off exists</strong> (IIM Shillong never discloses one; several newer IIMs) we show "Meets the minimum" and the published minimums instead of a made-up chance.</li>
+          <li><strong className="text-ink">Where calls reached the minimum</strong> (RTI data for IIM Udaipur, Visakhapatnam, Sambalpur and CAP), the minimum is the cut-off, and your chance is how far above it you are.</li>
+          <li><strong className="text-ink">Where nothing is published</strong> (IIM Shillong, Nagpur, Amritsar, Guwahati, SPJIMR, TISS), we say "Eligible · no cut-off published" instead of a made-up chance.</li>
+          <li><strong className="text-ink">The number next to each chance</strong> is how far above (+) or below (−) last year's cut-off you are. We don't show a percentage probability: nobody publishes the outcome data needed to calculate one honestly.</li>
           <li>Past cut-offs marked "reported" come from RTI replies published by coaching sites, not the institute. This is a planning aid: actual cut-offs move every year with CAT difficulty and applicant numbers.</li>
         </ul>
         <p className="mt-4 text-[13.5px] text-muted">
@@ -369,6 +371,15 @@ function ResultsTable({ colleges, f, mode, ready, open, setOpen }) {
   );
 }
 
+// How far above (+) or below (-) last year's cut-off you are, on the college's own scale.
+function Margin({ r }) {
+  const d = r.compare.diff;
+  const dp = r.compare.kind === "score" && r.composite?.max === 1 ? 3 : 1;
+  const v = (Math.round(Math.abs(d) * 10 ** dp) / 10 ** dp).toFixed(dp);
+  const unit = r.compare.kind === "percentile" ? " %ile" : "";
+  return <span className={`text-[12.5px] tnum ${d >= 0 ? "text-good" : "text-warn"}`} title="How far above or below last year's cut-off you are">{d >= 0 ? "+" : "−"}{v}{unit}</span>;
+}
+
 function ShareSummary({ rows, mode, ready }) {
   const [done, setDone] = useState("");
   const url = "https://beyondcat.vercel.app/call-predictor";
@@ -409,7 +420,7 @@ function Row({ c, n, r, f, mode, cols, open, toggle }) {
     : n.kind === "percentile" ? (n.pct > n.cutoff ? `at least ${fmt(n.pct)}` : `${tp ? "~" : ""}${fmt(n.pct)}`)
     : n.kind === "minimum" && n.gate?.o != null ? `at least ${fmt(n.gate.o)}`
     : n.kind === "minimum" && n.gate?.v != null ? `${fmt(Math.max(n.gate.v, n.gate.d ?? 0, n.gate.q ?? 0))}+ each section` : null;
-  const score = r?.composite ? `${fmt(r.composite.total, r.composite.max === 1 ? 3 : 2)} / ${r.composite.max}` : r && n.kind === "percentile" ? `${f.pOverall} %ile` : null;
+  const score = r?.composite ? `${fmt(r.composite.total, r.composite.max === 1 ? 3 : 2)} / ${r.composite.max}` : r && (n.kind === "percentile" || r.compare?.kind === "percentile") ? `${f.pOverall} %ile` : null;
   const mark = () => "";
   const unit = (v, max) => (max ? `${fmt(v, max === 1 ? 3 : 2)} / ${max}` : `${fmt(v)} %ile`);
   const cmp = r?.compare;
@@ -437,7 +448,7 @@ function Row({ c, n, r, f, mode, cols, open, toggle }) {
         {mode === "call" && (
           <td className="whitespace-nowrap px-4 py-3">
             {inelig ? <Pill tone="warn">Not eligible</Pill>
-              : r ? <Pill tone={BANDS[r.band].tone}>{BANDS[r.band].label}</Pill>
+              : r ? <span className="inline-flex flex-wrap items-center gap-1.5"><Pill tone={BANDS[r.band].tone}>{BANDS[r.band].label}</Pill>{r.compare && <Margin r={r} />}</span>
               : dash}
           </td>
         )}
@@ -464,7 +475,9 @@ function Details({ c, n, r, f, mode }) {
       {reasons.length > 0 && <p className="mt-2 font-bold text-warn">{reasons.join(". ")}.</p>}
       {r?.compare?.kind === "score" && <p className="mt-2">Your score {fmt(r.composite.total)} out of {r.composite.max} vs last year's last call {r.compare.cutoff} ({r.compare.source === "reported" ? "reported" : r.compare.source === "third-party" ? "third-party, not verified" : "official"}). Within {fmt((3 * r.composite.max) / 100, r.composite.max === 1 ? 2 : 1)} either side is "Borderline".</p>}
       {r?.compare?.kind === "percentile" && <p className="mt-2">Your {f.pOverall} percentile vs last year's call cut-off {r.compare.cutoff} ({r.compare.source === "reported" ? "reported" : r.compare.source === "third-party" ? "third-party, not verified" : "official"}).</p>}
-      {r && !r.compare && r.band === "meets" && <p className="mt-2">{r.gate ? "You clear the published minimum percentiles. The final shortlist uses more than CAT." : "No minimum percentiles published."}</p>}
+      {r?.compare?.atMin && <p className="mt-2">{CALLS_AT_MIN[c.slug]} So clearing the minimum has been enough for a call; how far above it you are is shown next to your chance.</p>}
+      {r && !r.compare && r.band === "meets" && <p className="mt-2">{r.gate ? "You clear every minimum this college publishes, but it hasn't published how high last year's interview calls went, so we can't give an honest chance. The final shortlist also uses your profile." : "This college publishes no minimum percentiles, and no past cut-off is available."}</p>}
+      {!r && n.kind === "minimum" && CALLS_AT_MIN[c.slug] && <p className="mt-2">{CALLS_AT_MIN[c.slug]} So the minimum shown has been enough for a call.</p>}
       {mode === "need" && ["score", "percentile"].includes(n.kind) && <p className="mt-2">{neededLine(n, f)}</p>}
       {mode === "need" && n.kind === "minimum" && <p className="mt-2">No past cut-off on the same scale to work back from, so we show only the official minimums.</p>}
       {r?.composite && (

@@ -328,7 +328,7 @@ export const BANDS = {
   likely: { label: "Good chance", tone: "good", rank: 1 },
   borderline: { label: "Borderline", tone: "warn", rank: 2 },
   low: { label: "Low chance", tone: "warn", rank: 3 },
-  meets: { label: "Meets the minimum", tone: "plain", rank: 4 },
+  meets: { label: "Eligible · no cut-off published", tone: "plain", rank: 4 },
   ineligible: { label: "Not eligible", tone: "warn", rank: 5 },
 };
 
@@ -338,6 +338,15 @@ function band(diff, margin) {
   if (diff >= -margin) return "borderline";
   return "low";
 }
+
+// Colleges where RTI data shows last year's interview calls went all the way down to the published minimum, so
+// clearing the minimum is itself the cut-off (reported, not published by the institute).
+export const CALLS_AT_MIN = {
+  iim_udaipur: "IIM Udaipur's RTI reply for 2026-28 shows everyone at or above these cut-offs was called for interview (10,001 calls).",
+  iim_visakhapatnam: "RTI data shows IIM Visakhapatnam's lowest General call at 82.03 percentile, its published minimum.",
+  iim_sambalpur: "RTI data (2025-27) shows IIM Sambalpur's lowest calls at 85.01 General, 75.01 NC-OBC and 55.08 SC, its published minimums.",
+  cap_2027: "RTI data shows IIM Jammu's lowest General call at 90.6 percentile, just above CAP's published 90.",
+};
 
 export function predict(c, inp) {
   const elig = eligibility(c, inp);
@@ -363,6 +372,10 @@ export function predict(c, inp) {
   const pc = pct && PERCENTILE_ONLY.has(c.slug) ? pct : tp;
   if (pc) {
     res.compare = { kind: "percentile", cutoff: pc.value, cycle: pc.cycle, source: pc.source_type, diff: +inp.pOverall - pc.value };
+    res.band = band(res.compare.diff, MARGIN_PCT);
+  } else if (CALLS_AT_MIN[c.slug] && g.gate?.o != null) {
+    // Calls reached the minimum last year, so the minimum is the cut-off to beat.
+    res.compare = { kind: "percentile", cutoff: g.gate.o, cycle: "last year", source: "reported", diff: +inp.pOverall - g.gate.o, atMin: true };
     res.band = band(res.compare.diff, MARGIN_PCT);
   }
   return res;
