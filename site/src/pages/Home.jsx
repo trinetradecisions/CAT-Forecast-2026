@@ -22,6 +22,7 @@ export default function Home() {
   const { data, error } = useData("summary");
   const [checks] = useCounter("call-predictor"); // read only: Home never adds to the counts
   const [downloads] = useCounter("casebooks");
+  const [roiUses] = useCounter("mba-calculator");
   const extra = useData("interviews", "colleges"); // counts only; the page doesn't wait for these larger files
   if (!data) return <Loading error={error} />;
   const [s] = data;
@@ -52,7 +53,7 @@ export default function Home() {
         <ul aria-label="At a glance" className="anim-in mt-10 grid max-w-3xl grid-cols-2 gap-x-6 gap-y-4 border-t border-rule pt-6 sm:grid-cols-4" style={{ animationDelay: "1100ms" }}>
           <Proof n={checks != null ? <CountUp value={checks} className="tnum" /> : "—"} label="calls checked" />
           <Proof n={nInterviews} label="real interviews" />
-          <Proof n="29" label="colleges' official rules" />
+          <Proof n={roiUses != null ? <CountUp value={roiUses} className="tnum" /> : "—"} label="MBA calculator uses" />
           <Proof n={downloads != null ? <CountUp value={downloads} className="tnum" /> : "—"} label="casebook downloads" />
         </ul>
         <Journey />

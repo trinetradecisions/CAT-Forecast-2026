@@ -1,9 +1,10 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Chat } from "../components/Tara.jsx";
 import { useData } from "../lib/data.js";
 import { computeRoi, money } from "../lib/roi.js";
 import { CONTACT_EMAIL, Loading, Pill } from "../components/ui.jsx";
 import { SignupForm } from "../components/Signup.jsx";
+import { CountUp, useCounter } from "../lib/counter.js";
 
 const ROI_CHAT = [
   { who: "tara", mood: "thinking", text: "Honestly? I don't know if I even want an MBA." },
@@ -30,6 +31,12 @@ export default function Roi() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // Shared "times used" counter: adds 1 once per visit, the first time someone changes an input or opens a college.
+  const [uses, hitUse] = useCounter("mba-calculator");
+  const counted = useRef(false);
+  const used = () => { if (!counted.current) { counted.current = true; hitUse(); } };
+  const toggle = (v) => { used(); setOpen(v); };
+
   const n = (k) => Number(f[k]) || 0;
   const inp = { salary: n("salary") * 1e5, raise: n("raise") / 100, every: n("every"), jump: n("jump") / 100, living: n("living") * 1e5, oneTime: n("oneTime") * 1e5, tax: !!f.tax, discount: n("discount") / 100,
                 horizon: n("horizon") || 10, loanShare: n("loanShare"), loanRate: n("loanRate"), loanYears: n("loanYears") };
@@ -47,13 +54,14 @@ export default function Roi() {
   }, [data, cat, q, JSON.stringify(f)]);
 
   if (!data) return <Loading error={error} />;
-  const set = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.value }));
+  const set = (k) => (e) => { used(); setF((s) => ({ ...s, [k]: e.target.value })); };
   const maxNet = Math.max(1, ...[...good, ...bad].map((x) => Math.abs(x.r.net)));
   const anyRow = good[0] || bad[0];
 
   return (
     <div>
       <header className="mb-8 max-w-3xl">
+        {uses != null && <p className="anim-fade mb-3 text-[15px] text-ink-soft"><CountUp value={uses} className="font-serif text-[20px] text-ink tnum" /> times used</p>}
         <h1 className="text-[34px] text-ink sm:text-[44px]">Is an MBA worth it for you?</h1>
         <p className="mt-3 text-[17px] leading-relaxed text-ink-soft">
           We compare two paths: you do the MBA, or you stay on your current career path. Both grow with yearly raises and job switches.
@@ -89,7 +97,7 @@ export default function Roi() {
             <span id="tax-label" className="block text-[13px] font-medium text-ink">Count income tax</span>
             <span className="mt-1 flex rounded-md border border-rule p-0.5">
               {[[true, "After tax"], [false, "Before tax"]].map(([v, l]) => (
-                <button key={l} type="button" onClick={() => setF((s) => ({ ...s, tax: v }))} aria-pressed={f.tax === v}
+                <button key={l} type="button" onClick={() => { used(); setF((s) => ({ ...s, tax: v })); }} aria-pressed={f.tax === v}
                         className={`flex-1 rounded px-2 py-1.5 text-[13.5px] ${f.tax === v ? "bg-accent-soft font-medium text-ink" : "text-ink-soft hover:text-ink"}`}>{l}</button>
               ))}
             </span>
@@ -136,11 +144,11 @@ export default function Roi() {
 
       <Group title="MBA worth it, financially" tone="good" count={good.length}
              note={`These colleges leave you ahead of your no-MBA path after ${H} years, after paying the fee and giving up 2 years of salary.`}>
-        {good.map((x) => <RowItem key={x.c.id} {...x} H={H} f={f} maxNet={maxNet} open={open} setOpen={setOpen} />)}
+        {good.map((x) => <RowItem key={x.c.id} {...x} H={H} f={f} maxNet={maxNet} open={open} setOpen={toggle} />)}
       </Group>
       <Group title="Not worth it, financially" tone="warn" count={bad.length}
              note={`After ${H} years you'd still be behind where you'd be without the MBA.`}>
-        {bad.map((x) => <RowItem key={x.c.id} {...x} H={H} f={f} maxNet={maxNet} open={open} setOpen={setOpen} />)}
+        {bad.map((x) => <RowItem key={x.c.id} {...x} H={H} f={f} maxNet={maxNet} open={open} setOpen={toggle} />)}
       </Group>
 
       <section aria-labelledby="updates-h" className="mt-10 rounded-[5px] border border-accent/30 bg-card p-6">

@@ -86,7 +86,7 @@ export default function HowItWorks() {
         <h2 id="who-h" className="text-[22px] text-ink">Who we are</h2>
         <p className="mt-2 text-[15.5px] leading-relaxed text-ink-soft">
           Beyond CAT is an independent project. We're not affiliated with the IIMs, the CAT administration or any coaching institute,
-          we don't sell courses, and every tool is free with no sign-up. The counters on the site ("have checked their calls",
+          we don't sell courses, and every tool is free with no sign-up. The counters on the site ("have checked their calls", "times used",
           "have downloaded so far") count real clicks.
         </p>
         <p className="mt-3 text-[15.5px] leading-relaxed text-ink-soft">
